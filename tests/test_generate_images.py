@@ -721,6 +721,91 @@ class GenerateImageTests(unittest.TestCase):
             "https://cdn.example.invalid/image.webp",
         )
 
+    def test_new_api_gpt_image_uses_selected_model_and_references(self) -> None:
+        response = MemoryResponse(
+            json.dumps(
+                {
+                    "data": [
+                        {
+                            "url": "https://cdn.example.invalid/flare.webp",
+                        }
+                    ]
+                }
+            ).encode("utf-8")
+        )
+        references = [
+            "[image omitted]",
+            "[image omitted]",
+        ]
+        with mock.patch.object(
+            image_module,
+            "_api_key",
+            return_value="new-api-key",
+        ) as api_key, mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+            return_value=response,
+        ) as urlopen:
+            result = image_module._request_result(
+                "prompt",
+                "1792*1024",
+                30.0,
+                negative_prompt="no copied identity",
+                provider="new-api-image",
+                model="gpt-image-2.6-flare",
+                ref_data_urls=references,
+            )
+
+        api_key.assert_called_once_with("new-api-image")
+        request = urlopen.call_args.args[0]
+        payload = json.loads(request.data.decode("utf-8"))
+        self.assertEqual(
+            request.full_url,
+            "https://api.freeshengtu.com/v1/images/generations",
+        )
+        self.assertEqual(payload["model"], "gpt-image-2.6-flare")
+        self.assertEqual(payload["size"], "1792x1024")
+        self.assertEqual(payload["response_format"], "b64_json")
+        self.assertEqual(payload["images"], references)
+        self.assertIn("no copied identity", payload["prompt"])
+        self.assertNotIn("timeout", payload)
+        self.assertEqual(
+            result["data"][0]["url"],
+            "https://cdn.example.invalid/flare.webp",
+        )
+
+    def test_new_api_gpt_image_rejects_an_unknown_model_before_request(self) -> None:
+        with mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+        ) as urlopen:
+            with self.assertRaises(ValueError):
+                image_module._request_result(
+                    "prompt",
+                    "1792*1024",
+                    30.0,
+                    provider="new-api-image",
+                    model="gpt-image-does-not-exist",
+                )
+
+        urlopen.assert_not_called()
+
+    def test_manifest_model_column_is_kept_on_generation_task(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            manifest.write_text(
+                "name,prompt,size,provider,model\n"
+                "head,prompt,1792*1024,new-api-image,gpt-image-2.6-sunburst\n",
+                encoding="utf-8-sig",
+            )
+
+            tasks = image_module.load_tasks(manifest, root / "generated")
+
+        self.assertEqual(len(tasks), 1)
+        self.assertEqual(tasks[0].provider, "new-api-image")
+        self.assertEqual(tasks[0].model, "gpt-image-2.6-sunburst")
+
     def test_new_api_delivery_failure_400_is_retryable(self) -> None:
         error = urllib.error.HTTPError(
             image_module.NEW_API_MUSE_BASE_URL,

@@ -8,13 +8,27 @@
 - 全身图与同阶段生成头像比较，低相似阈值 `0.65`
 - 非单脸、无法识别单脸或明显低相似的文件移出项目
 
-本轮共隔离 40 个文件，报告为 `character_refs/_asset_quarantine_1_608.json`。隔离文件保存在项目外的可恢复目录 `D:\workspace\ming-dynasty-portrait_quarantine\20261205_reference_similarity_pass1`。
+检测确认 1-608 旧批次整体不符合 609 风格，已整批移入 `D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass2`。首轮阈值检测报告保留在 `character_refs/_asset_quarantine_1_608.json`。
+
+保留的 609 风格批次继续执行 `scripts/audit_cross_identity.py`：
+
+- 非亲属跨人物相似度阈值 `0.80`
+- 同一人物跨阶段相似度阈值 `0.50`
+- 再隔离 52 个文件、26 个阶段到 `D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass3_609`
+- 清理报告：`character_refs/_style_cleanup_609_882_pass2.json`
+- 清理后审计：`character_refs/_cross_identity_609_882_post_cleanup.json`
+- 头像终检：`character_refs/_cross_identity_609_882_heads_final.json`
+- 全身图终检：`character_refs/_cross_identity_609_882_figures_final.json`
+
+清理后只保留 609 统一风格资产：124 张头像、122 张全身图。头像与全身图的非亲属跨人物相似度违规均为 `0`，头像同人物阶段违规为 `0`。张居正青年／晚年的全身图阶段相似度为 `0.4536`，视觉上骨相、五官方向和服装轮廓一致，只是年龄和胡须改变，经人工复核保留。另有 14 张全身图因小脸或侧脸未被 YuNet 稳定截取，已逐张人工确认其构图和 609 风格。
+
+有明确血缘关系的角色允许保留相承的面部特征，例外组包括明朝朱氏皇族、努尔哈赤家族、严嵩／严世蕃、李成梁／李如松／李如柏、徐达／徐辉祖。无明显血缘关系的角色仍执行跨人物硬阈值。
 
 ## 目标
 
 所有角色都必须先取得可追溯的网络视觉资料，再进入头像、全身图和视频生成。禁止把文字 DNA、旧生成图、影视剧照或同名搜索结果直接当成历史人物依据。
 
-当前覆盖两套角色圣经的 249 个角色键、278 个年龄/状态阶段。人工审阅表为：
+当前覆盖两套角色圣经的 249 个角色记录、292 个年龄/状态阶段；合并同一人物后为 248 个去重人物。人工审阅表为：
 
 - `character_refs/人物造型参考总表.xlsx`
 - `character_refs/人物造型参考总表.csv`
@@ -46,11 +60,13 @@ Excel 的“图像预览”列直接嵌入单元格，不是只放图片路径�
 
 `AI生成阶段图` 工作表按“角色 × 年龄/身份阶段”列出已有生成资源：
 
-- 292 张头像
-- 291 张全身图
+- 124 张头像
+- 122 张全身图
 - 头像与全身图均嵌入预览单元格
 - 相邻单元格提供可点击的原始图片文件链接
-- 张璁老年全身图缺失，表中明确标为“部分缺失”
+- 122 个阶段头像与全身图均完整，170 个阶段因统一风格重制资产缺失而在表中明确标记“部分缺失”
+
+609 高混淆身份的 32 张候选经过全组合 SFace 筛选，只把 8 张最终头像留在项目。入选哈希与相似度矩阵保存在 `character_refs/_identity_rebuild_flare_selection.json`；未入选候选、重复入选副本、对照图、状态文件和覆盖前备份保存在 `D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass4_candidates`。
 
 ## 图表字段
 
@@ -108,6 +124,16 @@ py -3 scripts\build_character_reference_table.py
 ## 验收
 
 ```powershell
+py -3 scripts\build_character_reference_table.py
+py -3 scripts\audit_cross_identity.py `
+  --cross-threshold 0.80 `
+  --stage-threshold 0.50 `
+  --report character_refs\_cross_identity_609_882_heads_final.json
+py -3 scripts\audit_cross_identity.py `
+  --heads-dir assets\character_figures_v1 `
+  --cross-threshold 0.80 `
+  --stage-threshold 0.50 `
+  --report character_refs\_cross_identity_609_882_figures_final.json
 py -3 -m unittest tests.test_build_character_reference_table
 py -3 -m unittest tests.test_collect_character_references
 py -3 -m unittest discover -s tests

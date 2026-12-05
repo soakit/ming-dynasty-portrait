@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "heads_dir": "assets\\character_figures_v1",
+  "cross_threshold": 0.8,
+  "stage_threshold": 0.5,
+  "summary": {
+    "embeddings": 108,
+    "errors": 41,
+    "cross_violations": 0,
+    "blood_related_similar_pairs": 0,
+    "stage_pairs_below_threshold": 1
+  },
+  "cross_pairs": [],
+  "stage_pairs": [
+    {
+      "role_id": "zhang_juzheng",
+      "first": "zhang_juzheng_elder",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.4535682201385498
+    }
+  ],
+  "errors": [
+    {
+      "base_name": "xu_jie_young",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "yan_song_elder",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\yan_song_elder.png"
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "chou_luan_decline",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_exile",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhao_wenhua_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\zhao_wenhua_prime.png"
+    },
+    {
+      "base_name": "jiajing_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\jiajing_prime.png"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\yu_dayou_elder.png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\xu_qianxue_prime.png"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\chen_dong_prime.png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\kato_kiyomasa_prime.png"
+    },
+    {
+      "base_name": "seonjo_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\seonjo_prime.png"
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\shen_weijing_prime.png"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "deng_zilong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\deng_zilong_prime.png"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "mao_wenlong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\mao_wenlong_prime.png"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "dorgon_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\dorgon_prime.png"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "chen_qiyu_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\chen_qiyu_prime.png"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_xianzhong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\zhang_xianzhong_prime.png"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_cong_elder",
+      "error": "missing"
+    }
+  ]
+}

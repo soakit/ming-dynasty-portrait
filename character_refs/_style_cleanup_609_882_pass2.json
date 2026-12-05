@@ -1,0 +1,411 @@
+{
+  "cross_threshold": 0.8,
+  "cross_pairs": [
+    {
+      "first": "man_gui_prime",
+      "second": "yuan_chonghuan_prime",
+      "similarity": 0.8266549110412598,
+      "blood_related": false
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "yuan_chonghuan_prime",
+      "similarity": 0.8257827758789062,
+      "blood_related": false
+    },
+    {
+      "first": "shen_lian_exile",
+      "second": "zuo_guangdou_prime",
+      "similarity": 0.822573184967041,
+      "blood_related": false
+    },
+    {
+      "first": "ma_gui_prime",
+      "second": "qi_jiguang_elder",
+      "similarity": 0.8202264308929443,
+      "blood_related": false
+    },
+    {
+      "first": "huang_daozhou_prime",
+      "second": "tang_shunzhi_prime",
+      "similarity": 0.8201712369918823,
+      "blood_related": false
+    },
+    {
+      "first": "li_sancai_prime",
+      "second": "li_zicheng_prime",
+      "similarity": 0.8125514984130859,
+      "blood_related": false
+    },
+    {
+      "first": "li_rusong_prime",
+      "second": "xu_hai_prime",
+      "similarity": 0.8117905855178833,
+      "blood_related": false
+    },
+    {
+      "first": "gao_yingxiang_prime",
+      "second": "xiong_tingbi_prime",
+      "similarity": 0.8111194968223572,
+      "blood_related": false
+    },
+    {
+      "first": "song_yingchang_prime",
+      "second": "zhang_wenda_prime",
+      "similarity": 0.8066633939743042,
+      "blood_related": false
+    },
+    {
+      "first": "ma_gui_prime",
+      "second": "zu_dashou_prime",
+      "similarity": 0.8026004433631897,
+      "blood_related": false
+    },
+    {
+      "first": "zhao_zhenji_prime",
+      "second": "zuo_guangdou_prime",
+      "similarity": 0.8013536334037781,
+      "blood_related": false
+    }
+  ],
+  "stage_pairs": [
+    {
+      "role_id": "chou_luan",
+      "first": "chou_luan_decline",
+      "second": "chou_luan_prime",
+      "similarity": 0.19375337660312653
+    },
+    {
+      "role_id": "xu_jie",
+      "first": "xu_jie_elder",
+      "second": "xu_jie_young",
+      "similarity": 0.45446228981018066
+    },
+    {
+      "role_id": "xu_wei",
+      "first": "xu_wei_late",
+      "second": "xu_wei_prime",
+      "similarity": 0.48849159479141235
+    },
+    {
+      "role_id": "xu_jie",
+      "first": "xu_jie_elder",
+      "second": "xu_jie_prime",
+      "similarity": 0.4946369230747223
+    }
+  ],
+  "removed": [
+    {
+      "base_name": "chou_luan_decline",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\chou_luan_decline.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\chou_luan_decline.png"
+    },
+    {
+      "base_name": "chou_luan_decline",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\chou_luan_decline.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\chou_luan_decline.png"
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\chou_luan_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\chou_luan_prime.png"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\gao_yingxiang_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\gao_yingxiang_prime.png"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\gao_yingxiang_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\gao_yingxiang_prime.png"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\huang_daozhou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\huang_daozhou_prime.png"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\huang_daozhou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\huang_daozhou_prime.png"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\li_rusong_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\li_rusong_prime.png"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\li_rusong_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\li_rusong_prime.png"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\li_sancai_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\li_sancai_prime.png"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\li_sancai_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\li_sancai_prime.png"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\li_zicheng_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\li_zicheng_prime.png"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\li_zicheng_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\li_zicheng_prime.png"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\ma_gui_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\ma_gui_prime.png"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\ma_gui_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\ma_gui_prime.png"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\man_gui_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\man_gui_prime.png"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\man_gui_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\man_gui_prime.png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\qi_jiguang_elder.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\qi_jiguang_elder.png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\qi_jiguang_elder.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\qi_jiguang_elder.png"
+    },
+    {
+      "base_name": "shen_lian_exile",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\shen_lian_exile.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\shen_lian_exile.png"
+    },
+    {
+      "base_name": "shen_lian_exile",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\shen_lian_exile.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\shen_lian_exile.png"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\shen_lian_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\shen_lian_prime.png"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\shen_lian_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\shen_lian_prime.png"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\song_yingchang_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\song_yingchang_prime.png"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\song_yingchang_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\song_yingchang_prime.png"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\tang_shunzhi_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\tang_shunzhi_prime.png"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\tang_shunzhi_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\tang_shunzhi_prime.png"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xiong_tingbi_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xiong_tingbi_prime.png"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xiong_tingbi_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xiong_tingbi_prime.png"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_hai_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_hai_prime.png"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_hai_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_hai_prime.png"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_jie_elder.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_jie_elder.png"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_jie_elder.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_jie_elder.png"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_jie_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_jie_prime.png"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_jie_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_jie_prime.png"
+    },
+    {
+      "base_name": "xu_jie_young",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_jie_young.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_jie_young.png"
+    },
+    {
+      "base_name": "xu_jie_young",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_jie_young.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_jie_young.png"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_wei_late.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_wei_late.png"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_wei_late.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_wei_late.png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\xu_wei_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\xu_wei_prime.png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\xu_wei_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\xu_wei_prime.png"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\yuan_chonghuan_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\yuan_chonghuan_prime.png"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\yuan_chonghuan_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\yuan_chonghuan_prime.png"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\zhang_wenda_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\zhang_wenda_prime.png"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\zhang_wenda_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\zhang_wenda_prime.png"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\zhao_zhenji_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\zhao_zhenji_prime.png"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\zhao_zhenji_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\zhao_zhenji_prime.png"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\zu_dashou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\zu_dashou_prime.png"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\zu_dashou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\zu_dashou_prime.png"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "asset_type": "head",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\zuo_guangdou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\heads\\zuo_guangdou_prime.png"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "asset_type": "figure",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1\\zuo_guangdou_prime.png",
+      "quarantine": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261205_style_unification_pass3_609\\figures\\zuo_guangdou_prime.png"
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "asset_type": "head",
+      "source": "D:/workspace/ming-dynasty-portrait/assets/character_heads/chou_luan_prime.png",
+      "quarantine": "D:/workspace/ming-dynasty-portrait_quarantine/20261205_style_unification_pass3_609/heads/chou_luan_prime.png"
+    }
+  ]
+}

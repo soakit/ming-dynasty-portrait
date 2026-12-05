@@ -45,9 +45,20 @@ NEW_API_MUSE_BASE_URL = "https://api.freeshengtu.com"
 LYZM_BASE_URL = "https://llm.lyzm.xyz"
 MUSE2API_MODEL = "muse-image"
 LYZM_MODEL = "gpt-image-2.6"
+NEW_API_IMAGE_DEFAULT_MODEL = "gpt-image-2.6-flare"
+NEW_API_IMAGE_MODELS = {
+    "gpt-image-2.6",
+    "gpt-image-2.6-flare",
+    "gpt-image-2.6-sunburst",
+}
 DEFAULT_IMAGE_PROVIDER = "teleapi"
 MUSE_IMAGE_PROVIDERS = {"muse2api", "new-api-muse"}
-SUPPORTED_IMAGE_PROVIDERS = {"teleapi", "lyzm-image", *MUSE_IMAGE_PROVIDERS}
+SUPPORTED_IMAGE_PROVIDERS = {
+    "teleapi",
+    "lyzm-image",
+    "new-api-image",
+    *MUSE_IMAGE_PROVIDERS,
+}
 MAX_PROMPT_CHARS = 500
 MAX_NEGATIVE_PROMPT_CHARS = 200
 MUSE2API_MAX_PROMPT_CHARS = 1600
@@ -60,6 +71,7 @@ ALLOWED_SIZES = {
     "2048*2048",
     "2048*1080",
     "1920*1080",
+    "1792*1024",
     "4K",
     "4096*4096",
     "3840*2160",
@@ -176,6 +188,28 @@ def _new_api_muse_size(size: str) -> str:
     raise ValueError(f"New API Muse does not support image size {size!r}")
 
 
+def _new_api_image_size(size: str) -> str:
+    if size in {"9*16", "2160*3840"}:
+        return "1024x1792"
+    if size in {"16*9", "1920*1080", "2048*1080", "3840*2160", "1792*1024"}:
+        return "1792x1024"
+    if size in {"1*1", "2048*2048", "4096*4096"}:
+        return "1024x1024"
+    if size in {"2K", "4K"}:
+        return "auto"
+    raise ValueError(f"New API GPT Image does not support image size {size!r}")
+
+
+def _new_api_image_model(model: str | None) -> str:
+    selected = (model or NEW_API_IMAGE_DEFAULT_MODEL).strip()
+    if selected not in NEW_API_IMAGE_MODELS:
+        allowed = ", ".join(sorted(NEW_API_IMAGE_MODELS))
+        raise ValueError(
+            f"unknown new-api-image model {selected!r}; allowed: {allowed}"
+        )
+    return selected
+
+
 def _lyzm_size(size: str) -> str:
     if size in {"9*16", "2160*3840"}:
         return "1024x1536"
@@ -192,18 +226,21 @@ def validate_image_request(
     size: str = "1920*1080",
     *,
     provider: str = DEFAULT_IMAGE_PROVIDER,
+    model: str | None = None,
 ) -> None:
     _validate_provider(provider)
+    if provider == "new-api-image":
+        _new_api_image_model(model)
     if not prompt.strip():
         raise ValueError("prompt must not be empty")
     max_prompt = (
         MUSE2API_MAX_PROMPT_CHARS
-        if _is_muse_provider(provider)
+        if _is_muse_provider(provider) or provider == "new-api-image"
         else MAX_PROMPT_CHARS
     )
     max_negative = (
         MUSE2API_MAX_NEGATIVE_PROMPT_CHARS
-        if _is_muse_provider(provider)
+        if _is_muse_provider(provider) or provider == "new-api-image"
         else MAX_NEGATIVE_PROMPT_CHARS
     )
     if len(prompt) > max_prompt:
@@ -232,6 +269,7 @@ class GenerationTask:
     ref_image: Path | None = None
     ref_images: tuple[Path, ...] = ()
     provider: str = DEFAULT_IMAGE_PROVIDER
+    model: str = ""
 
     def reference_paths(self) -> tuple[Path, ...]:
         if self.ref_images:
@@ -387,6 +425,8 @@ def image_task_identity(task: GenerationTask) -> dict[str, str]:
             if _is_muse_provider(task.provider)
             else LYZM_MODEL
             if task.provider == "lyzm-image"
+            else _new_api_image_model(task.model)
+            if task.provider == "new-api-image"
             else MODEL
         ),
         "prompt_sha256": _sha256_bytes(task.prompt.encode("utf-8")),
@@ -511,7 +551,7 @@ def _api_key(provider: str = DEFAULT_IMAGE_PROVIDER) -> str:
     _validate_provider(provider)
     if provider == "lyzm-image":
         return load_lyzm_image_key()
-    if provider == "new-api-muse":
+    if provider in {"new-api-muse", "new-api-image"}:
         return load_new_api_muse_key()
     if provider == "muse2api":
         return load_muse2api_key()
@@ -536,6 +576,7 @@ def _request_result(
     ref_b64: str = "",
     *,
     provider: str = DEFAULT_IMAGE_PROVIDER,
+    model: str | None = None,
     base_url: str | None = None,
     ref_data_urls: list[str] | tuple[str, ...] = (),
 ) -> dict[str, Any]:
@@ -544,7 +585,7 @@ def _request_result(
         LYZM_BASE_URL
         if provider == "lyzm-image"
         else NEW_API_MUSE_BASE_URL
-        if provider == "new-api-muse"
+        if provider in {"new-api-muse", "new-api-image"}
         else MUSE2API_BASE_URL
     )
     if provider == "lyzm-image":
@@ -561,6 +602,34 @@ def _request_result(
             "model": LYZM_MODEL,
             "prompt": lyzm_prompt,
             "size": _lyzm_size(size),
+            "n": 1,
+            "response_format": "b64_json",
+        }
+        if ref_data_urls:
+            payload["images"] = list(ref_data_urls)
+        endpoint = f"{base_url.rstrip('/')}/v1/images/generations"
+    elif provider == "new-api-image":
+        if ref_b64:
+            raise ValueError(
+                "New API GPT Image multi-reference requests must use ref_data_urls"
+            )
+        selected_model = _new_api_image_model(model)
+        image_prompt = prompt
+        if negative_prompt:
+            image_prompt = (
+                prompt.rstrip()
+                + "\nNegative constraints (never render these): "
+                + negative_prompt
+            )
+        if len(image_prompt) > MUSE2API_MAX_PROMPT_CHARS:
+            raise ValueError(
+                "New API GPT Image prompt plus negative constraints exceeds "
+                f"{MUSE2API_MAX_PROMPT_CHARS} characters"
+            )
+        payload = {
+            "model": selected_model,
+            "prompt": image_prompt,
+            "size": _new_api_image_size(size),
             "n": 1,
             "response_format": "b64_json",
         }
@@ -614,9 +683,12 @@ def _request_result(
             payload["ref_b64"] = ref_b64
         endpoint = API_URL
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    if _is_muse_provider(provider) and len(body) > MUSE2API_MAX_REQUEST_BYTES:
+    if (
+        (provider in MUSE_IMAGE_PROVIDERS or provider == "new-api-image")
+        and len(body) > MUSE2API_MAX_REQUEST_BYTES
+    ):
         raise GenerationError(
-            "Muse2API request body exceeds the local 413 guard: "
+            "Image API request body exceeds the local 413 guard: "
             f"{len(body)} > {MUSE2API_MAX_REQUEST_BYTES} bytes",
             retryable=False,
         )
@@ -664,7 +736,9 @@ def _request_result(
                     "proxy client_max_body_size above 1 MiB"
             )
             detail += ")"
-        quota_exhausted = _is_muse_provider(provider) and any(
+        quota_exhausted = (
+            provider in MUSE_IMAGE_PROVIDERS or provider == "new-api-image"
+        ) and any(
             marker in body_text.lower()
             for marker in (
                 "已达用量上限",
@@ -739,10 +813,17 @@ def generate_image(
     ref_image: Path | None = None,
     ref_images: Sequence[Path] | None = None,
     provider: str = DEFAULT_IMAGE_PROVIDER,
+    model: str | None = None,
     base_url: str | None = None,
     pacer: RequestPacer | None = None,
 ) -> dict[str, Any]:
-    validate_image_request(prompt, negative_prompt, size, provider=provider)
+    validate_image_request(
+        prompt,
+        negative_prompt,
+        size,
+        provider=provider,
+        model=model,
+    )
     if retries < 0:
         raise ValueError("retries must be non-negative")
     reference_paths = tuple(ref_images or ())
@@ -756,7 +837,8 @@ def generate_image(
     reference_b64 = ""
     reference_data_urls: list[str] = []
     if reference_paths and (
-        _is_muse_provider(provider) or provider == "lyzm-image"
+        _is_muse_provider(provider)
+        or provider in {"lyzm-image", "new-api-image"}
     ):
         reference_data_urls, reference = prepare_muse_reference_data_urls(
             reference_paths
@@ -775,6 +857,7 @@ def generate_image(
                         negative_prompt,
                         ref_b64=reference_b64,
                         provider=provider,
+                        model=model,
                         base_url=base_url,
                         ref_data_urls=reference_data_urls,
                     )
@@ -789,6 +872,8 @@ def generate_image(
                         if _is_muse_provider(provider)
                         else LYZM_MODEL
                         if provider == "lyzm-image"
+                        else _new_api_image_model(model)
+                        if provider == "new-api-image"
                         else MODEL
                     ),
                     "reference": reference,
@@ -1008,6 +1093,7 @@ def load_tasks(manifest: Path, output_dir: Path) -> list[GenerationTask]:
             size = (row.get("size") or "1920*1080").strip()
             negative_prompt = (row.get("negative_prompt") or "").strip()
             provider = (row.get("provider") or DEFAULT_IMAGE_PROVIDER).strip()
+            model = (row.get("model") or "").strip()
             if not prompt:
                 raise ValueError(f"manifest row {index} has an empty prompt")
             try:
@@ -1016,6 +1102,7 @@ def load_tasks(manifest: Path, output_dir: Path) -> list[GenerationTask]:
                     negative_prompt,
                     size,
                     provider=provider,
+                    model=model or None,
                 )
             except ValueError as error:
                 raise ValueError(f"manifest row {index}: {error}") from error
@@ -1063,6 +1150,7 @@ def load_tasks(manifest: Path, output_dir: Path) -> list[GenerationTask]:
                     ref_image=reference,
                     ref_images=ordered_references,
                     provider=provider,
+                    model=model,
                 )
             )
     return tasks
@@ -1116,12 +1204,25 @@ def run_batch(
     max_consecutive_failures: int = 3,
     state_file: Path | None = None,
     provider: str | None = None,
+    model: str | None = None,
     base_url: str | None = None,
 ) -> list[dict[str, Any]]:
     tasks = load_tasks(manifest, output_dir)
     if provider is not None:
         _validate_provider(provider)
         tasks = [replace(task, provider=provider) for task in tasks]
+    if model is not None:
+        if not tasks:
+            raise ValueError("model override requires at least one manifest row")
+        for task in tasks:
+            validate_image_request(
+                task.prompt,
+                task.negative_prompt,
+                task.size,
+                provider=task.provider,
+                model=model,
+            )
+        tasks = [replace(task, model=model) for task in tasks]
     if dry_run:
         return [
             {
@@ -1232,6 +1333,7 @@ def run_batch(
                 ref_image=task.ref_image,
                 ref_images=task.ref_images,
                 provider=task.provider,
+                model=task.model or None,
                 base_url=base_url,
                 pacer=pacer,
             )
@@ -1340,6 +1442,7 @@ def _direct_generation_result(args: argparse.Namespace) -> dict[str, Any]:
         ref_image=args.ref_image,
         ref_images=args.ref_images,
         provider=args.provider or DEFAULT_IMAGE_PROVIDER,
+        model=args.model,
         base_url=args.base_url,
     )
 
@@ -1360,6 +1463,7 @@ def main() -> int:
         choices=sorted(SUPPORTED_IMAGE_PROVIDERS),
         default=None,
     )
+    parser.add_argument("--model")
     parser.add_argument("--base-url")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--output-dir", type=Path, default=Path("assets/generated"))
@@ -1385,6 +1489,7 @@ def main() -> int:
                 max_consecutive_failures=args.max_consecutive_failures,
                 state_file=args.state_file,
                 provider=args.provider,
+                model=args.model,
                 base_url=args.base_url,
             )
             if args.dry_run or args.validate_only:
@@ -1407,6 +1512,7 @@ def main() -> int:
                 + list(args.ref_images)
             ),
             provider=args.provider or DEFAULT_IMAGE_PROVIDER,
+            model=args.model or "",
         )
         if output.is_file() and not args.overwrite:
             if not state_file.is_file():

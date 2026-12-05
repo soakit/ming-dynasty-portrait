@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "heads_dir": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads",
+  "cross_threshold": 0.8,
+  "stage_threshold": 0.5,
+  "summary": {
+    "embeddings": 122,
+    "errors": 27,
+    "cross_violations": 0,
+    "blood_related_similar_pairs": 0,
+    "stage_pairs_below_threshold": 0
+  },
+  "cross_pairs": [],
+  "stage_pairs": [],
+  "errors": [
+    {
+      "base_name": "xu_jie_young",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "chou_luan_decline",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_exile",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "error": "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\assets\\character_heads\\chen_dong_prime.png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "error": "missing"
+    }
+  ]
+}

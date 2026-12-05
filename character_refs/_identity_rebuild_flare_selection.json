@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "max_pair_similarity": 0.55,
+  "max_pair": {
+    "roles": [
+      "lu_bing",
+      "zhang_cong"
+    ],
+    "similarity": 0.5195839405059814
+  },
+  "violations": [],
+  "issues": [],
+  "heads": {
+    "chou_luan": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.890580466388007,
+        "bbox": [
+          770.6165965514637,
+          148.1901598087015,
+          1022.6459637207529,
+          489.1199067896591
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\chou_luan.png",
+      "sha256": "392b16f178fe6568c87fc72a137e4daaeb8ce6ae6259679a427af2b3f689893e"
+    },
+    "jiajing": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.9186045966226993,
+        "bbox": [
+          735.3139351109296,
+          245.96844177034373,
+          1060.4322547694414,
+          664.3056627805443
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\jiajing.png",
+      "sha256": "d69b695cff2d7164564370474e637ba97c2cc1b3f25ade27912c8b1d490050d7"
+    },
+    "lu_bing": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.9115329541496927,
+        "bbox": [
+          722.3417528289785,
+          154.23459937106898,
+          1069.0441289764412,
+          595.527626337606
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\lu_bing.png",
+      "sha256": "11f10afd7ace35aa1a4f2d046d0eee396067399eab1dd2c1128f0ceeb0558b55"
+    },
+    "xia_yan": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.9168004599290738,
+        "bbox": [
+          711.0768611054774,
+          188.83900324335653,
+          1072.087828530753,
+          654.4696118522719
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\xia_yan.png",
+      "sha256": "df602b7213cc83f23785cb4b55c87afad7369482545bb462fc7d8c3794fad6b6"
+    },
+    "yan_shifan": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.8893790230311284,
+        "bbox": [
+          685.627594642225,
+          137.470325983185,
+          1108.8535088734,
+          638.2185294642194
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\yan_shifan.png",
+      "sha256": "b82cb3dd20cb8771369b6ead86655230c5d030cb4959f5396aa44319b0af4b95"
+    },
+    "yan_song": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.8674499749180614,
+        "bbox": [
+          716.178930214971,
+          159.9386323042013,
+          1059.8096165379584,
+          627.0295413638315
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\yan_song.png",
+      "sha256": "e86a49853fddd0c7024bb589efcef35966fbf51f823c15da42dac73acea9e0e0"
+    },
+    "zeng_xian": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.9041814683859923,
+        "bbox": [
+          758.1472856930116,
+          180.36435118190371,
+          1041.1639043399473,
+          555.1870330820991
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\zeng_xian.png",
+      "sha256": "46a2f09df0623bffd297a3068b7e0de2ada8c2b6f49358e541cf3a3d330a4e9e"
+    },
+    "zhang_cong": {
+      "face_count": 1,
+      "detection": {
+        "score": 0.9242123871317182,
+        "bbox": [
+          720.4782984123788,
+          197.51646866837987,
+          1072.6150029792227,
+          674.647636522877
+        ]
+      },
+      "path": "generated\\identity_rebuild\\flare\\selected\\zhang_cong.png",
+      "sha256": "035bde53e19df97fc0372716d97d96c09cfbb89784c5461933d75fe48a70bf12"
+    }
+  },
+  "matrix": {
+    "chou_luan": {
+      "chou_luan": 1.0,
+      "jiajing": 0.3570925295352936,
+      "lu_bing": 0.4223172664642334,
+      "xia_yan": 0.5185302495956421,
+      "yan_shifan": 0.3500456213951111,
+      "yan_song": 0.46394628286361694,
+      "zeng_xian": 0.5040698051452637,
+      "zhang_cong": 0.44381532073020935
+    },
+    "jiajing": {
+      "chou_luan": 0.3570925295352936,
+      "jiajing": 1.0,
+      "lu_bing": 0.1082783043384552,
+      "xia_yan": 0.2705554962158203,
+      "yan_shifan": 0.14194366335868835,
+      "yan_song": 0.3804106116294861,
+      "zeng_xian": 0.5117717981338501,
+      "zhang_cong": 0.329261839389801
+    },
+    "lu_bing": {
+      "chou_luan": 0.4223172664642334,
+      "jiajing": 0.1082783043384552,
+      "lu_bing": 1.0,
+      "xia_yan": 0.5032888650894165,
+      "yan_shifan": 0.40853044390678406,
+      "yan_song": 0.29920926690101624,
+      "zeng_xian": 0.41381675004959106,
+      "zhang_cong": 0.5195839405059814
+    },
+    "xia_yan": {
+      "chou_luan": 0.5185302495956421,
+      "jiajing": 0.2705554962158203,
+      "lu_bing": 0.5032888650894165,
+      "xia_yan": 1.0,
+      "yan_shifan": 0.29065412282943726,
+      "yan_song": 0.446172833442688,
+      "zeng_xian": 0.3848699927330017,
+      "zhang_cong": 0.4778272211551666
+    },
+    "yan_shifan": {
+      "chou_luan": 0.3500456213951111,
+      "jiajing": 0.14194366335868835,
+      "lu_bing": 0.40853044390678406,
+      "xia_yan": 0.29065412282943726,
+      "yan_shifan": 1.0,
+      "yan_song": 0.3604043424129486,
+      "zeng_xian": 0.2949126958847046,
+      "zhang_cong": 0.24138545989990234
+    },
+    "yan_song": {
+      "chou_luan": 0.46394628286361694,
+      "jiajing": 0.3804106116294861,
+      "lu_bing": 0.29920926690101624,
+      "xia_yan": 0.446172833442688,
+      "yan_shifan": 0.3604043424129486,
+      "yan_song": 1.0,
+      "zeng_xian": 0.39937272667884827,
+      "zhang_cong": 0.3666885495185852
+    },
+    "zeng_xian": {
+      "chou_luan": 0.5040698051452637,
+      "jiajing": 0.5117717981338501,
+      "lu_bing": 0.41381675004959106,
+      "xia_yan": 0.3848699927330017,
+      "yan_shifan": 0.2949126958847046,
+      "yan_song": 0.39937272667884827,
+      "zeng_xian": 1.0,
+      "zhang_cong": 0.5004558563232422
+    },
+    "zhang_cong": {
+      "chou_luan": 0.44381532073020935,
+      "jiajing": 0.329261839389801,
+      "lu_bing": 0.5195839405059814,
+      "xia_yan": 0.4778272211551666,
+      "yan_shifan": 0.24138545989990234,
+      "yan_song": 0.3666885495185852,
+      "zeng_xian": 0.5004558563232422,
+      "zhang_cong": 1.0
+    }
+  }
+}

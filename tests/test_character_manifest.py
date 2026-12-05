@@ -122,11 +122,15 @@ class CharacterManifestTests(unittest.TestCase):
             self.assertTrue(role["reference_file"])
             self.assertTrue(role["reference_url"])
 
-    def test_all_character_stages_have_generated_head_images(self) -> None:
+    def test_head_report_accounts_for_kept_and_quarantined_stage_images(self) -> None:
         report = manifest_module.build_report(
             self.bible, manifest_module.build_rows(self.bible)
         )
-        self.assertEqual(report["missing_head_files"], [])
+        self.assertEqual(
+            report["rendered_head_count"] + len(report["missing_head_files"]),
+            report["expected_head_count"],
+        )
+        self.assertGreater(report["rendered_head_count"], 0)
 
     def test_head_report_can_use_an_isolated_output_directory(self) -> None:
         rows = manifest_module.build_rows(self.bible)
