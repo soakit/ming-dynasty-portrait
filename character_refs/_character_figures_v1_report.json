@@ -4,9 +4,33 @@
   "role_count": 137,
   "stage_count": 149,
   "expected_figure_count": 149,
-  "rendered_figure_count": 148,
+  "rendered_figure_count": 124,
   "missing_files": [
-    "zhang_cong_elder.png"
+    "xu_jie_young.png",
+    "xu_jie_prime.png",
+    "xu_jie_elder.png",
+    "chou_luan_decline.png",
+    "shen_lian_prime.png",
+    "shen_lian_exile.png",
+    "xu_wei_prime.png",
+    "xu_wei_late.png",
+    "xu_hai_prime.png",
+    "qi_jiguang_elder.png",
+    "zhao_zhenji_prime.png",
+    "tang_shunzhi_prime.png",
+    "song_yingchang_prime.png",
+    "li_rusong_prime.png",
+    "ma_gui_prime.png",
+    "li_sancai_prime.png",
+    "zhang_wenda_prime.png",
+    "xiong_tingbi_prime.png",
+    "yuan_chonghuan_prime.png",
+    "zu_dashou_prime.png",
+    "man_gui_prime.png",
+    "zuo_guangdou_prime.png",
+    "gao_yingxiang_prime.png",
+    "li_zicheng_prime.png",
+    "huang_daozhou_prime.png"
   ],
   "invalid_files": [],
   "duplicate_files": [],
@@ -16,6 +40,72 @@
     156,
     150
   ],
-  "background_outliers": [],
+  "background_outliers": [
+    {
+      "name": "chou_luan_prime",
+      "reasons": [
+        "inconsistent_background"
+      ],
+      "background_rgb": [
+        48,
+        43,
+        37
+      ],
+      "distance_from_batch_median": 193.44,
+      "near_white_fraction": 0.0
+    },
+    {
+      "name": "jiajing_prime",
+      "reasons": [
+        "inconsistent_background"
+      ],
+      "background_rgb": [
+        35,
+        31,
+        27
+      ],
+      "distance_from_batch_median": 213.63,
+      "near_white_fraction": 0.0
+    },
+    {
+      "name": "yan_song_elder",
+      "reasons": [
+        "inconsistent_background"
+      ],
+      "background_rgb": [
+        41,
+        39,
+        33
+      ],
+      "distance_from_batch_median": 202.07,
+      "near_white_fraction": 0.0
+    },
+    {
+      "name": "zeng_xian_prime",
+      "reasons": [
+        "inconsistent_background"
+      ],
+      "background_rgb": [
+        36,
+        36,
+        38
+      ],
+      "distance_from_batch_median": 203.92,
+      "near_white_fraction": 0.0
+    },
+    {
+      "name": "zhang_cong_elder",
+      "reasons": [
+        "inconsistent_background"
+      ],
+      "background_rgb": [
+        37,
+        37,
+        39
+      ],
+      "distance_from_batch_median": 202.19,
+      "near_white_fraction": 0.0
+    }
+  ],
   "ready": false
 }

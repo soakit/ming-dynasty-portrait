@@ -1,0 +1,6632 @@
+{
+  "schema_version": 1,
+  "asset_type": "figures",
+  "asset_dir": "assets\\character_figures_v1",
+  "heads_dir": "assets\\character_figures_v1",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "summary": {
+    "embeddings": 112,
+    "errors": 37,
+    "cross_violations": 1067,
+    "blood_related_similar_pairs": 8,
+    "stage_pairs_below_threshold": 2,
+    "ready_for_release": false
+  },
+  "cross_pairs": [
+    {
+      "first": "du_song_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.7979341745376587,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7920452356338501,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7920085191726685,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "du_song_prime",
+      "similarity": 0.7826703190803528,
+      "blood_related": false
+    },
+    {
+      "first": "ye_xianggao_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.7823727130889893,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.7798267602920532,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.7761651277542114,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.7756251096725464,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7740838527679443,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7733901739120483,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.7685286998748779,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_xijue_prime",
+      "similarity": 0.7669245004653931,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.7668887376785278,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.7660885453224182,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.7636114954948425,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.7631622552871704,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.761093258857727,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.7604526877403259,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.7565158605575562,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.7542417645454407,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.7515923976898193,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.7508494853973389,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.7473880648612976,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.7468093037605286,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.7466379404067993,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7462019920349121,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.7454544901847839,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7434677481651306,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7415575981140137,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.7406670451164246,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7402760982513428,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.7398418188095093,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.7387188076972961,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.7379850149154663,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.737903356552124,
+      "blood_related": true
+    },
+    {
+      "first": "yan_song_elder",
+      "second": "zhang_cong_elder",
+      "similarity": 0.7375164031982422,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7367954254150391,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.7361670136451721,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.7355263233184814,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.7353171110153198,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.7349529266357422,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.7341340780258179,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.7330266833305359,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.7321803569793701,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.7316428422927856,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.7306616306304932,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.7295125722885132,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.729365348815918,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.7292736768722534,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.728324294090271,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.7283210754394531,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.7278569936752319,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.7278544306755066,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7266732454299927,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yang_bo_prime",
+      "similarity": 0.7265900373458862,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.7262217998504639,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7258412837982178,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.7244998216629028,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.7237818241119385,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.7196214199066162,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7193447351455688,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7182391881942749,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.7180381417274475,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "hai_rui_prime",
+      "similarity": 0.717475414276123,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.7160489559173584,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.7154202461242676,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.7149653434753418,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.7146128416061401,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.7145715951919556,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.7142314910888672,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7138269543647766,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.7137545943260193,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.7136154174804688,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7132087349891663,
+      "blood_related": false
+    },
+    {
+      "first": "zhao_nanxing_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7131935358047485,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.7125126123428345,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.7122178077697754,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.7121831178665161,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.7115339636802673,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7105286121368408,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.7092858552932739,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.7091802954673767,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.7087056636810303,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.7086344957351685,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.7082031965255737,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.7081889510154724,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.7078157663345337,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.7077585458755493,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_siwei_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.7075664401054382,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.7072181701660156,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.7072073221206665,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.7071967124938965,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.7063517570495605,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.7056680917739868,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.7054755687713623,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.7054327726364136,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7052212953567505,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.7050251364707947,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.7049490213394165,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7045737504959106,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.7036838531494141,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.7034640908241272,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.7025178670883179,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.7019551992416382,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.701620876789093,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.701608419418335,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.7011971473693848,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.7011314630508423,
+      "blood_related": false
+    },
+    {
+      "first": "wang_gao_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.7007154822349548,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.7000929117202759,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6994197368621826,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6992909908294678,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6990631818771362,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6987947225570679,
+      "blood_related": false
+    },
+    {
+      "first": "zhou_yanru_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.698779821395874,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6975340843200684,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6970664262771606,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.696691632270813,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6965627670288086,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6962899565696716,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "gao_gong_elder",
+      "similarity": 0.6958146095275879,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6942148208618164,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.6941566467285156,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.6929032802581787,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6924287676811218,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.6923621892929077,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6920628547668457,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.6920153498649597,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6917029619216919,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6915596127510071,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.691414475440979,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6912543177604675,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6905718445777893,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.690291702747345,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6902453899383545,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6899144053459167,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6899060010910034,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6894544363021851,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.6891781687736511,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6888048052787781,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6885380148887634,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6885369420051575,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.6882879734039307,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6873965263366699,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.686962366104126,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6869581937789917,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6867545247077942,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6859872937202454,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6857424974441528,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "daishan_prime",
+      "similarity": 0.6855800151824951,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.685073733329773,
+      "blood_related": false
+    },
+    {
+      "first": "ma_ye_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6849368810653687,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.6848906874656677,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.6846638321876526,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6845818161964417,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6841616034507751,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.6840404868125916,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6839123964309692,
+      "blood_related": false
+    },
+    {
+      "first": "xu_weixue_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6836845874786377,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "yang_bo_prime",
+      "similarity": 0.6836369037628174,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6833013296127319,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6829638481140137,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6825633645057678,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6825054883956909,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6818459630012512,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6814625263214111,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.68108731508255,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.680565595626831,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6804218888282776,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6800227165222168,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6799962520599365,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6787551045417786,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6786816120147705,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.678532600402832,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.6784589290618896,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "gu_lin_prime",
+      "similarity": 0.6777576208114624,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6774483919143677,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.6767157316207886,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6766802072525024,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6766290664672852,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6763479113578796,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6763042211532593,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6761655807495117,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "zheng_guotai_prime",
+      "similarity": 0.6759313344955444,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.6757500171661377,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.675504207611084,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "shi_xing_prime",
+      "similarity": 0.6751781702041626,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6743206977844238,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6742900609970093,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6734268665313721,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.673200249671936,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.672887921333313,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.672834038734436,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6721867322921753,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_juzheng_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6721178889274597,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.6721020340919495,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6714187860488892,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "kong_youde_prime",
+      "similarity": 0.6713341474533081,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6705453395843506,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6705382466316223,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6703602075576782,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.6698477864265442,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6692904233932495,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.6690660715103149,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6690410375595093,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6688423752784729,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.6686452627182007,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6682449579238892,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.668116569519043,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.667993426322937,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.667795717716217,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6677303314208984,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6675657033920288,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6675496101379395,
+      "blood_related": false
+    },
+    {
+      "first": "toyotomi_hideyoshi_prime",
+      "second": "wang_zhicai_prime",
+      "similarity": 0.6672337055206299,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6669783592224121,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.666005551815033,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "xia_yan_elder",
+      "similarity": 0.6659941673278809,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.6659206748008728,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6658980846405029,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6657639741897583,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6657270789146423,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6655159592628479,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "yin_shidan_prime",
+      "similarity": 0.6652470827102661,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6646938920021057,
+      "blood_related": false
+    },
+    {
+      "first": "ma_ye_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.66460782289505,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.6645485162734985,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6640134453773499,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6638420820236206,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6634466648101807,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.6630595326423645,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6629273891448975,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6626783609390259,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6621959209442139,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6621842384338379,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.6621173620223999,
+      "blood_related": true
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6613611578941345,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6609357595443726,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6607321500778198,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6605994701385498,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6601415872573853,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6601173877716064,
+      "blood_related": true
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6598775386810303,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6598580479621887,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.6596214771270752,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6589364409446716,
+      "blood_related": false
+    },
+    {
+      "first": "jiajing_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.658775806427002,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6585719585418701,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6585620641708374,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6578591465950012,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.657727837562561,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6576470136642456,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6576131582260132,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6575782895088196,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6572754383087158,
+      "blood_related": false
+    },
+    {
+      "first": "kong_youde_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.657203733921051,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6571630239486694,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6571428179740906,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6569621562957764,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "kong_youde_prime",
+      "similarity": 0.6567997336387634,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6566989421844482,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6565872430801392,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6563876867294312,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6562230587005615,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6560060381889343,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6559983491897583,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.65577632188797,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6557715535163879,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.6555612683296204,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.6551896333694458,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6550948023796082,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6550672650337219,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.6549468040466309,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6546082496643066,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6544259786605835,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6543406844139099,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.6541258096694946,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wang_zhicai_prime",
+      "similarity": 0.6533979177474976,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6533148288726807,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "shi_xing_prime",
+      "similarity": 0.6530820727348328,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6527819633483887,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6526190042495728,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.652616560459137,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6524703502655029,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.6522646546363831,
+      "blood_related": false
+    },
+    {
+      "first": "wang_gao_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.6519390344619751,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "du_song_prime",
+      "similarity": 0.6518363356590271,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.651619553565979,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_bengu_prime",
+      "similarity": 0.6514660120010376,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6513293981552124,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6509029865264893,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.6508866548538208,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6503291130065918,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6501585245132446,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6497153043746948,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6495656967163086,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6492526531219482,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.648960530757904,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6485095620155334,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6483012437820435,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6481389999389648,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6479113698005676,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6478986740112305,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.6477557420730591,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "ma_lin_prime",
+      "similarity": 0.6477174758911133,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6475605964660645,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6473442316055298,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "kong_youde_prime",
+      "similarity": 0.6472400426864624,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6472325921058655,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.646439254283905,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6462216973304749,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.6461946368217468,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6461610794067383,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6460471153259277,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "gao_gong_elder",
+      "similarity": 0.6456612348556519,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6456453800201416,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.645534873008728,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6454121470451355,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6451820135116577,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6450597643852234,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "gu_lin_prime",
+      "similarity": 0.6447690725326538,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.644599437713623,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6444520950317383,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6442630887031555,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6442427635192871,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.6439549326896667,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6439347863197327,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.6439067125320435,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6438292264938354,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6434977650642395,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.643470287322998,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6434471011161804,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "toyotomi_hideyoshi_prime",
+      "similarity": 0.6432335376739502,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.6429318189620972,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6428623199462891,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6425142884254456,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.642264723777771,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6420625448226929,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6419177651405334,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6418091058731079,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6417717933654785,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "tan_lun_prime",
+      "similarity": 0.6417583227157593,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6414300203323364,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.6413315534591675,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6408864855766296,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6407454013824463,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.6406155824661255,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6397920846939087,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6397546529769897,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6395432353019714,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.639424204826355,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.6393244862556458,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.6393239498138428,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6392624974250793,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "gao_gong_elder",
+      "similarity": 0.6392540335655212,
+      "blood_related": false
+    },
+    {
+      "first": "kong_youde_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.6385156512260437,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6385023593902588,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.6382874250411987,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "chen_lin_prime",
+      "similarity": 0.6382433176040649,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.638203501701355,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6379430890083313,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6379136443138123,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6374874114990234,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6374011635780334,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6368029713630676,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6367820501327515,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6366861462593079,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "gao_panlong_prime",
+      "similarity": 0.6366457343101501,
+      "blood_related": false
+    },
+    {
+      "first": "ye_xianggao_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6366350650787354,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "shen_yiguan_prime",
+      "similarity": 0.6364542245864868,
+      "blood_related": false
+    },
+    {
+      "first": "luo_longwen_prime",
+      "second": "shao_daxia_prime",
+      "similarity": 0.6361582279205322,
+      "blood_related": false
+    },
+    {
+      "first": "xia_yan_elder",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6356984376907349,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6355020999908447,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6353943347930908,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6353113651275635,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6351496577262878,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6350786685943604,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6348302960395813,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.6345188021659851,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.63427734375,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.6342176198959351,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6339812874794006,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6334884166717529,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.6334807872772217,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6333532929420471,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6333225965499878,
+      "blood_related": false
+    },
+    {
+      "first": "xu_xiake_prime",
+      "second": "zhang_cha_prime",
+      "similarity": 0.6332211494445801,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.6330322027206421,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6327844858169556,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6326196193695068,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6325850486755371,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6324846744537354,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6324824690818787,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6322692632675171,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6317920088768005,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6315537095069885,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6315031051635742,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6314606666564941,
+      "blood_related": false
+    },
+    {
+      "first": "zeng_xian_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6314413547515869,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6313672065734863,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.6313657760620117,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "nurhaci_prime",
+      "similarity": 0.6312577724456787,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6310327053070068,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6306838989257812,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6305251717567444,
+      "blood_related": false
+    },
+    {
+      "first": "shimazu_yoshihiro_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.630469560623169,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6303465366363525,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.6299502849578857,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6297350525856018,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.6296218633651733,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6289888024330139,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_juzheng_elder",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6289480924606323,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "dong_yiyuan_prime",
+      "similarity": 0.6287697553634644,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6284222602844238,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6283018589019775,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6277691721916199,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6277278065681458,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6276296377182007,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6272956132888794,
+      "blood_related": false
+    },
+    {
+      "first": "shimazu_yoshihiro_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6266787052154541,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "yin_shidan_prime",
+      "similarity": 0.6262564659118652,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6260789632797241,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6258834004402161,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6257248520851135,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6257225871086121,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6256403923034668,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6254593133926392,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.625403642654419,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6249103546142578,
+      "blood_related": false
+    },
+    {
+      "first": "xia_zheng_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6247739791870117,
+      "blood_related": false
+    },
+    {
+      "first": "feng_bao_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6247681975364685,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6247255802154541,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6245772838592529,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6245608329772949,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6243473291397095,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6243072748184204,
+      "blood_related": false
+    },
+    {
+      "first": "ma_ye_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.6242122650146484,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6238601207733154,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6235278248786926,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6230164170265198,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "liu_ting_prime",
+      "similarity": 0.6229794025421143,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.6228952407836914,
+      "blood_related": false
+    },
+    {
+      "first": "ye_xianggao_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6228703260421753,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6228660345077515,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.6227273344993591,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6226990818977356,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "cui_chengxiu_prime",
+      "similarity": 0.6226073503494263,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6224596500396729,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6223071813583374,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.621773362159729,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.6212246417999268,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6212151646614075,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6210219264030457,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.6210159063339233,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yan_song_elder",
+      "similarity": 0.6209390759468079,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6208525896072388,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.6206694841384888,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6205835938453674,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6205464005470276,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6204060316085815,
+      "blood_related": false
+    },
+    {
+      "first": "zeng_xian_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6202519536018372,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.620110273361206,
+      "blood_related": false
+    },
+    {
+      "first": "xu_hong_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6199941635131836,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6199228763580322,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6197775602340698,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.6197384595870972,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6197049617767334,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6194822788238525,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6192957162857056,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6191226243972778,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.6189749240875244,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.6187719106674194,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.6187183856964111,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6185749769210815,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6184354424476624,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.6183226108551025,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6178780794143677,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6178524494171143,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.6177910566329956,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.6177732348442078,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.617675244808197,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6176679134368896,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.6176073551177979,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6175581216812134,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.617518424987793,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.6173821687698364,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "dong_yiyuan_prime",
+      "similarity": 0.6171413660049438,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6170802116394043,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "li_chengliang_prime",
+      "similarity": 0.6170697212219238,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.6170625686645508,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6170356273651123,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "shi_xing_prime",
+      "similarity": 0.6170076131820679,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.6167285442352295,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.6166769862174988,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6166394948959351,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6166077256202698,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6163128614425659,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.616272509098053,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6162401437759399,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6162369251251221,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6162018179893494,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6161555051803589,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6161036491394043,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.6158978939056396,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6153845191001892,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6153766512870789,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.6153398752212524,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6152751445770264,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6151814460754395,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6151739358901978,
+      "blood_related": false
+    },
+    {
+      "first": "yi_sun_sin_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.615149199962616,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6150461435317993,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6150265336036682,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.6148778200149536,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "yin_shidan_prime",
+      "similarity": 0.6147929430007935,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "dong_yiyuan_prime",
+      "similarity": 0.6145795583724976,
+      "blood_related": false
+    },
+    {
+      "first": "jiajing_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6145734190940857,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6145720481872559,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_siwei_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6143016815185547,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6139273643493652,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.6139105558395386,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.6138596534729004,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.6138489842414856,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.613768458366394,
+      "blood_related": false
+    },
+    {
+      "first": "wang_furen_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6137219667434692,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6135826706886292,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6133989691734314,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6131922602653503,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6130761504173279,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6129019260406494,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.6126646995544434,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6126235723495483,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6125849485397339,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6123815178871155,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.6122128367424011,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.612044095993042,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_youjian_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.6119499206542969,
+      "blood_related": true
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6119144558906555,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.611869752407074,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6117031574249268,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.611675500869751,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.6107540130615234,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6106735467910767,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_juzheng_young",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.6103239059448242,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "shen_yiguan_prime",
+      "similarity": 0.6100172996520996,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6099486351013184,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "cui_chengxiu_prime",
+      "similarity": 0.6099422574043274,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "daishan_prime",
+      "similarity": 0.6096742153167725,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "liu_ting_prime",
+      "similarity": 0.6095976233482361,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "xiong_wencan_prime",
+      "similarity": 0.6095077991485596,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.6094708442687988,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.609319806098938,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6092233657836914,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.6089087724685669,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.6088451147079468,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.608781099319458,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.6086406707763672,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.6086111068725586,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6084203720092773,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6083332896232605,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6083290576934814,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.6082192659378052,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "dong_yiyuan_prime",
+      "similarity": 0.6081353425979614,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6081209182739258,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6080501079559326,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6079767942428589,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.6078312993049622,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6078250408172607,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.6076334714889526,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6075764894485474,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.607355535030365,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.6073029637336731,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6069179773330688,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.6068505644798279,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6067008972167969,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6062016487121582,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "wanli_prime",
+      "similarity": 0.6060799360275269,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.6059443950653076,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6058295369148254,
+      "blood_related": false
+    },
+    {
+      "first": "shen_yiguan_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.605729341506958,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6056901812553406,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6056790947914124,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6056524515151978,
+      "blood_related": true
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.6056138277053833,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6055952310562134,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6054738163948059,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "nurhaci_prime",
+      "similarity": 0.6054366827011108,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "ma_ye_prime",
+      "similarity": 0.6053770184516907,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.6050379276275635,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.6050209403038025,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.6049724221229553,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.6048569679260254,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.604488730430603,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "zhang_cha_prime",
+      "similarity": 0.6044783592224121,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6040648818016052,
+      "blood_related": true
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.6038417816162109,
+      "blood_related": false
+    },
+    {
+      "first": "ma_ye_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6036334037780762,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.6035910844802856,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6034870147705078,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.6033210754394531,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6027753353118896,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.6027441620826721,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.6025987863540649,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.6024957895278931,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.6021983027458191,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.6021662950515747,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.6021625995635986,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.6020717620849609,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6018224954605103,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.6017889380455017,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.6014753580093384,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6014424562454224,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6014280915260315,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.6013050079345703,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6012873649597168,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.601273238658905,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6011877059936523,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.6010961532592773,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.6009093523025513,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.6008545160293579,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.6006324291229248,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "taksi_prime",
+      "similarity": 0.6005274057388306,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.6003791093826294,
+      "blood_related": false
+    },
+    {
+      "first": "jiajing_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.6002179384231567,
+      "blood_related": false
+    },
+    {
+      "first": "zeng_xian_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.6001397371292114,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "li_tianchong_prime",
+      "similarity": 0.6000169515609741,
+      "blood_related": false
+    },
+    {
+      "first": "kong_youde_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5999117493629456,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "xu_weixue_prime",
+      "similarity": 0.5998767614364624,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.599602222442627,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5992869138717651,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5991395115852356,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.5989880561828613,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "wanli_prime",
+      "similarity": 0.5984403491020203,
+      "blood_related": false
+    },
+    {
+      "first": "giocangga_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5983954071998596,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "ma_lin_prime",
+      "similarity": 0.5983855128288269,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5981258153915405,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5980653762817383,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5979549884796143,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5979142189025879,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5976712703704834,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5976516008377075,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5976144671440125,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5975101590156555,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5974825024604797,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.5974490642547607,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "kong_youde_prime",
+      "similarity": 0.5973665714263916,
+      "blood_related": false
+    },
+    {
+      "first": "jingwen_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5968693494796753,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.596833348274231,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5967084169387817,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5965784788131714,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "zheng_guotai_prime",
+      "similarity": 0.5961290597915649,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "gao_gong_elder",
+      "similarity": 0.5960243344306946,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5959069132804871,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5957663059234619,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5956909656524658,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5955820679664612,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "lu_bing_prime",
+      "similarity": 0.5953344106674194,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.5952627062797546,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5951732397079468,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_juzheng_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5950585603713989,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5948614478111267,
+      "blood_related": false
+    },
+    {
+      "first": "wang_huazhen_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.5946680307388306,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5942497253417969,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5942361950874329,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.5941462516784668,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5940721035003662,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5938700437545776,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5937643647193909,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.5935601592063904,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.5935054421424866,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.59340900182724,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5931687951087952,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5930474996566772,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5930188894271851,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5929765701293945,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5929009318351746,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5928998589515686,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "lu_bing_prime",
+      "similarity": 0.5925700664520264,
+      "blood_related": false
+    },
+    {
+      "first": "luo_longwen_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.5924518704414368,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5921825170516968,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "cui_chengxiu_prime",
+      "similarity": 0.5920158624649048,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5919073224067688,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.591596245765686,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5914170742034912,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.5913091897964478,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5911339521408081,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "taksi_prime",
+      "similarity": 0.5910621881484985,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.5910476446151733,
+      "blood_related": false
+    },
+    {
+      "first": "shimazu_yoshihiro_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5909942388534546,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.5909233093261719,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5907760262489319,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5907752513885498,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "nikan_wailan_prime",
+      "similarity": 0.5907100439071655,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.5906760692596436,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.5905929803848267,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.5902875065803528,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.5902252197265625,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5901105999946594,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5898378491401672,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.589728057384491,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5897036790847778,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5894407033920288,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.5891175270080566,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5890942811965942,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.588757336139679,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5885511636734009,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5884004831314087,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5883468389511108,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5881112813949585,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5880025029182434,
+      "blood_related": true
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "gu_lin_prime",
+      "similarity": 0.5879818797111511,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.587868869304657,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "shen_yiguan_prime",
+      "similarity": 0.5878641605377197,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5877524614334106,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5877509713172913,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.5876699090003967,
+      "blood_related": false
+    },
+    {
+      "first": "xiong_wencan_prime",
+      "second": "yan_shifan_fall",
+      "similarity": 0.5874513387680054,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "xia_yan_elder",
+      "similarity": 0.5874060392379761,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5873644948005676,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5873621702194214,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5873548984527588,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "nikan_wailan_prime",
+      "similarity": 0.5873497724533081,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5872983932495117,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.5871003866195679,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5868889689445496,
+      "blood_related": false
+    },
+    {
+      "first": "yang_jisheng_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5867244005203247,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.586689829826355,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.5866798162460327,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5864757895469666,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.5864744186401367,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.5864606499671936,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "li_taihou_prime",
+      "similarity": 0.5864412188529968,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_jing_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5862563848495483,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5862204432487488,
+      "blood_related": false
+    },
+    {
+      "first": "yi_sun_sin_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5861787796020508,
+      "blood_related": false
+    },
+    {
+      "first": "toyotomi_hideyoshi_prime",
+      "second": "yang_lian_prime",
+      "similarity": 0.5860648155212402,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.585972785949707,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.585936963558197,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5859239101409912,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.5858755707740784,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "taksi_prime",
+      "similarity": 0.5856492519378662,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5856236815452576,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.5851413607597351,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5851010084152222,
+      "blood_related": false
+    },
+    {
+      "first": "xia_zheng_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5850276947021484,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5848239064216614,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5846048593521118,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5841512084007263,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "xu_hong_prime",
+      "similarity": 0.5840967893600464,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.584068775177002,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shizhen_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.5838643312454224,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.5838560461997986,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5836880803108215,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5836110711097717,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5836080312728882,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5835556387901306,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chuanting_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5834213495254517,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5830581784248352,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5828518867492676,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.5828311443328857,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5821025967597961,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5819571018218994,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.581939697265625,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.5819110870361328,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5816542506217957,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5816330909729004,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5815916061401367,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5815660953521729,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "gao_gong_young",
+      "similarity": 0.5815550684928894,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.5815463066101074,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5815435647964478,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "taksi_prime",
+      "similarity": 0.5814914703369141,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5814425945281982,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5814186930656433,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.5813478231430054,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "gu_lin_prime",
+      "similarity": 0.5812739133834839,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5811646580696106,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "li_rubai_prime",
+      "similarity": 0.5811431407928467,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "shen_shixing_prime",
+      "similarity": 0.5809730291366577,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.5809454917907715,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5808410048484802,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.5807192921638489,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "wanli_prime",
+      "similarity": 0.5806713700294495,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "wanli_prime",
+      "similarity": 0.5806374549865723,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5805765390396118,
+      "blood_related": false
+    },
+    {
+      "first": "giocangga_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.580561637878418,
+      "blood_related": false
+    },
+    {
+      "first": "yi_sun_sin_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5804953575134277,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5802882313728333,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5802364945411682,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.5801643133163452,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "ma_lin_prime",
+      "similarity": 0.5801205635070801,
+      "blood_related": false
+    },
+    {
+      "first": "xiong_wencan_prime",
+      "second": "zheng_guotai_prime",
+      "similarity": 0.5801103115081787,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5800341367721558,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.579673171043396,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.5796718597412109,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5795010328292847,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.5794950127601624,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.5794529914855957,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5794304013252258,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5794183015823364,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5793886184692383,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5790224671363831,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5789130926132202,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5788652300834656,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5788345336914062,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "zhang_cha_prime",
+      "similarity": 0.5788059234619141,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5784677267074585,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5783979892730713,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5782594084739685,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5781271457672119,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "nikan_wailan_prime",
+      "similarity": 0.5780425071716309,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.577716588973999,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "xu_hong_prime",
+      "similarity": 0.5775777101516724,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5775471329689026,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5774976015090942,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5774184465408325,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5773112177848816,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5772842168807983,
+      "blood_related": false
+    },
+    {
+      "first": "wang_cuiqiao_prime",
+      "second": "zheng_guifei_prime",
+      "similarity": 0.5772397518157959,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.5771654844284058,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "shi_xing_prime",
+      "similarity": 0.5767393112182617,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5767149925231934,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.5765076279640198,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "xu_xiake_prime",
+      "similarity": 0.576442301273346,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5763513445854187,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.576160192489624,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.576077938079834,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "shen_yiguan_prime",
+      "similarity": 0.5759652256965637,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5756715536117554,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "nikan_wailan_prime",
+      "similarity": 0.5755349397659302,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5754075050354004,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5753674507141113,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5752614736557007,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.5750932693481445,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5750737190246582,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5750027894973755,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5749073624610901,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.5748856067657471,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5748791694641113,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "lu_bing_prime",
+      "similarity": 0.5743288397789001,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.5740904211997986,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "jiao_shengguang_prime",
+      "similarity": 0.5740903615951538,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.574079155921936,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.573959469795227,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "li_taihou_prime",
+      "similarity": 0.5737259984016418,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5737196207046509,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5735282897949219,
+      "blood_related": false
+    },
+    {
+      "first": "xia_yan_elder",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5734207630157471,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.5733158588409424,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5732470154762268,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5732418298721313,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5732166171073914,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "xiong_wencan_prime",
+      "similarity": 0.5732162594795227,
+      "blood_related": false
+    },
+    {
+      "first": "wang_furen_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5730496048927307,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5728367567062378,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.5727512240409851,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5726909041404724,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5726563930511475,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.572632908821106,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.5725530385971069,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhang_cong_elder",
+      "similarity": 0.572513222694397,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5724288821220398,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.5723703503608704,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5719645023345947,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "yang_hao_prime",
+      "similarity": 0.5719558000564575,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "gu_xiancheng_prime",
+      "similarity": 0.5717432498931885,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5716359615325928,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "ma_lin_prime",
+      "similarity": 0.5716103315353394,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5714183449745178,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5713224411010742,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.5712080001831055,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5711917877197266,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.571113646030426,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "taksi_prime",
+      "similarity": 0.5710618495941162,
+      "blood_related": false
+    },
+    {
+      "first": "wang_gao_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.571026086807251,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.5708942413330078,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "wanli_prime",
+      "similarity": 0.5708718299865723,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5706311464309692,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5705974102020264,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5704319477081299,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5704293251037598,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "ma_ye_prime",
+      "similarity": 0.5703662633895874,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.5703514814376831,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5702654123306274,
+      "blood_related": false
+    },
+    {
+      "first": "kong_youde_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5700911283493042,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5700038075447083,
+      "blood_related": false
+    },
+    {
+      "first": "wang_chonggu_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5699453949928284,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "longqing_prime",
+      "similarity": 0.5699214339256287,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5697858333587646,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "hai_rui_prime",
+      "similarity": 0.5697501301765442,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "xia_yan_elder",
+      "similarity": 0.5697120428085327,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5695649981498718,
+      "blood_related": false
+    },
+    {
+      "first": "wang_furen_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.569170355796814,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.5689123272895813,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "zhang_cong_elder",
+      "similarity": 0.5688925981521606,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5688692927360535,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5687195658683777,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "yan_song_elder",
+      "similarity": 0.5686073303222656,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5685323476791382,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.5684400200843811,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5684340000152588,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_jing_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5684123635292053,
+      "blood_related": false
+    },
+    {
+      "first": "shen_yiguan_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5681014060974121,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5680873990058899,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5680862665176392,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5679887533187866,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "gao_gong_elder",
+      "similarity": 0.567971408367157,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_huazhen_prime",
+      "similarity": 0.5679141879081726,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5678201913833618,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.567693829536438,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.5676895380020142,
+      "blood_related": false
+    },
+    {
+      "first": "jiao_shengguang_prime",
+      "second": "xu_xiake_prime",
+      "similarity": 0.5675162076950073,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5674961805343628,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.5672740936279297,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5671891570091248,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5669407844543457,
+      "blood_related": false
+    },
+    {
+      "first": "shao_daxia_prime",
+      "second": "yang_lian_prime",
+      "similarity": 0.5666718482971191,
+      "blood_related": false
+    },
+    {
+      "first": "wu_weizhong_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5666524171829224,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wanli_prime",
+      "similarity": 0.5663530826568604,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.5662208795547485,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5662047863006592,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "lu_bing_prime",
+      "similarity": 0.5661729574203491,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "shen_yiguan_prime",
+      "similarity": 0.5661725997924805,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "du_song_prime",
+      "similarity": 0.5661442279815674,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "lu_xiangsheng_prime",
+      "similarity": 0.5660954117774963,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "zhao_quan_prime",
+      "similarity": 0.5660492181777954,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "hai_rui_prime",
+      "similarity": 0.5657739043235779,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "wang_zhicai_prime",
+      "similarity": 0.5656408667564392,
+      "blood_related": false
+    },
+    {
+      "first": "feng_bao_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5656360387802124,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "du_song_prime",
+      "similarity": 0.5655911564826965,
+      "blood_related": false
+    },
+    {
+      "first": "xu_weixue_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5655605792999268,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5652965903282166,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "qian_qianyi_prime",
+      "similarity": 0.5652763843536377,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "shi_xing_prime",
+      "similarity": 0.5652696490287781,
+      "blood_related": false
+    },
+    {
+      "first": "chen_lin_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5652687549591064,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5651443600654602,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "li_chengliang_prime",
+      "similarity": 0.5647956132888794,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5645466446876526,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.5644353628158569,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhicai_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5644130706787109,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.5642465353012085,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.5639751553535461,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.563896894454956,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.5637997388839722,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5637996196746826,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.5633364915847778,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5632348656654358,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "wang_huazhen_prime",
+      "similarity": 0.5631234645843506,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "taksi_prime",
+      "similarity": 0.5631017088890076,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5630084872245789,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_young",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5629899501800537,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5628359913825989,
+      "blood_related": false
+    },
+    {
+      "first": "yang_hao_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5627748966217041,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "xia_yan_elder",
+      "similarity": 0.5627548694610596,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.562738299369812,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5626810789108276,
+      "blood_related": false
+    },
+    {
+      "first": "xia_zheng_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5626055002212524,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5624874830245972,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5622965693473816,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5620425939559937,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.5620144605636597,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5618816614151001,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5617083311080933,
+      "blood_related": false
+    },
+    {
+      "first": "zou_yinglong_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5613399744033813,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "qi_jiguang_prime",
+      "similarity": 0.5612616539001465,
+      "blood_related": false
+    },
+    {
+      "first": "li_chengliang_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5611295700073242,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "wang_shizhen_prime",
+      "similarity": 0.560854434967041,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5608473420143127,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5608124136924744,
+      "blood_related": false
+    },
+    {
+      "first": "feng_bao_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5607904195785522,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5606811046600342,
+      "blood_related": false
+    },
+    {
+      "first": "du_song_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.560651957988739,
+      "blood_related": false
+    },
+    {
+      "first": "yu_dayou_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5603876113891602,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.5603309869766235,
+      "blood_related": false
+    },
+    {
+      "first": "wen_tiren_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.5602987408638,
+      "blood_related": false
+    },
+    {
+      "first": "shimazu_yoshihiro_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5601515769958496,
+      "blood_related": false
+    },
+    {
+      "first": "li_rubai_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5601398944854736,
+      "blood_related": false
+    },
+    {
+      "first": "zhang_juzheng_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5601314902305603,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "zeng_xian_prime",
+      "similarity": 0.5600290894508362,
+      "blood_related": false
+    },
+    {
+      "first": "yang_lian_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5599409341812134,
+      "blood_related": false
+    },
+    {
+      "first": "wanli_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5599365234375,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "wang_furen_prime",
+      "similarity": 0.5599188804626465,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "zhou_yanru_prime",
+      "similarity": 0.559855580329895,
+      "blood_related": false
+    },
+    {
+      "first": "hong_chengchou_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5596086978912354,
+      "blood_related": false
+    },
+    {
+      "first": "shi_xing_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5595096349716187,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5594613552093506,
+      "blood_related": false
+    },
+    {
+      "first": "wang_jiabing_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5592828989028931,
+      "blood_related": false
+    },
+    {
+      "first": "liu_ting_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5591880083084106,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.5590006709098816,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5589846968650818,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "ye_xianggao_prime",
+      "similarity": 0.5589408874511719,
+      "blood_related": false
+    },
+    {
+      "first": "ryu_seong_ryong_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5589178204536438,
+      "blood_related": false
+    },
+    {
+      "first": "xia_yan_elder",
+      "second": "zhang_cong_elder",
+      "similarity": 0.5587514638900757,
+      "blood_related": false
+    },
+    {
+      "first": "feng_bao_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5587327480316162,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5586942434310913,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.558599591255188,
+      "blood_related": false
+    },
+    {
+      "first": "chou_luan_prime",
+      "second": "hong_taiji_prime",
+      "similarity": 0.5585606694221497,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "wang_chonggu_prime",
+      "similarity": 0.5583996772766113,
+      "blood_related": false
+    },
+    {
+      "first": "qian_qianyi_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.5579652786254883,
+      "blood_related": false
+    },
+    {
+      "first": "shen_yiguan_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5578523874282837,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.557688295841217,
+      "blood_related": false
+    },
+    {
+      "first": "nurhaci_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5576314926147461,
+      "blood_related": false
+    },
+    {
+      "first": "ke_shi_prime",
+      "second": "li_xuanshi_prime",
+      "similarity": 0.5575696229934692,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5574688911437988,
+      "blood_related": false
+    },
+    {
+      "first": "tang_xianzu_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5574535131454468,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "zou_yinglong_prime",
+      "similarity": 0.5572433471679688,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.5571839213371277,
+      "blood_related": false
+    },
+    {
+      "first": "yang_bo_prime",
+      "second": "yin_shidan_prime",
+      "similarity": 0.5567996501922607,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "yin_shidan_prime",
+      "similarity": 0.5567110776901245,
+      "blood_related": false
+    },
+    {
+      "first": "ke_shi_prime",
+      "second": "li_taihou_prime",
+      "similarity": 0.5565882921218872,
+      "blood_related": false
+    },
+    {
+      "first": "wang_gao_prime",
+      "second": "wei_zhongxian_prime",
+      "similarity": 0.556567907333374,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.5565528869628906,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5564354658126831,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "sun_chuanting_prime",
+      "similarity": 0.5564221143722534,
+      "blood_related": false
+    },
+    {
+      "first": "li_taihou_prime",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.5564143657684326,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5563346147537231,
+      "blood_related": false
+    },
+    {
+      "first": "shimazu_yoshihiro_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5563282370567322,
+      "blood_related": false
+    },
+    {
+      "first": "gu_xiancheng_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.5561857223510742,
+      "blood_related": false
+    },
+    {
+      "first": "qi_jiguang_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.556146502494812,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5560513734817505,
+      "blood_related": false
+    },
+    {
+      "first": "xu_weixue_prime",
+      "second": "yang_bo_prime",
+      "similarity": 0.5557932257652283,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.5556933283805847,
+      "blood_related": false
+    },
+    {
+      "first": "ma_ye_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5555620193481445,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "wanli_prime",
+      "similarity": 0.555132269859314,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.5550403594970703,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "wu_weizhong_prime",
+      "similarity": 0.5548202991485596,
+      "blood_related": false
+    },
+    {
+      "first": "sun_chengzong_prime",
+      "second": "zhao_nanxing_prime",
+      "similarity": 0.5548045635223389,
+      "blood_related": false
+    },
+    {
+      "first": "yang_sichang_prime",
+      "second": "yi_sun_sin_prime",
+      "similarity": 0.5547535419464111,
+      "blood_related": false
+    },
+    {
+      "first": "xia_zheng_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.554527759552002,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.554426372051239,
+      "blood_related": false
+    },
+    {
+      "first": "wang_xijue_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.5542168021202087,
+      "blood_related": false
+    },
+    {
+      "first": "daishan_prime",
+      "second": "gao_gong_prime",
+      "similarity": 0.5540425181388855,
+      "blood_related": false
+    },
+    {
+      "first": "ma_lin_prime",
+      "second": "zhang_siwei_prime",
+      "similarity": 0.5540331602096558,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "tan_lun_prime",
+      "similarity": 0.5540086030960083,
+      "blood_related": false
+    },
+    {
+      "first": "zeng_xian_prime",
+      "second": "zhu_youjian_prime",
+      "similarity": 0.5538821816444397,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "zhang_juzheng_prime",
+      "similarity": 0.553714394569397,
+      "blood_related": false
+    },
+    {
+      "first": "longqing_prime",
+      "second": "zhu_youxiao_prime",
+      "similarity": 0.5536407232284546,
+      "blood_related": true
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5536129474639893,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "xia_yan_elder",
+      "similarity": 0.553516149520874,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5534118413925171,
+      "blood_related": false
+    },
+    {
+      "first": "tan_lun_prime",
+      "second": "wang_bengu_prime",
+      "similarity": 0.5532866716384888,
+      "blood_related": false
+    },
+    {
+      "first": "anda_prime",
+      "second": "chen_lin_prime",
+      "similarity": 0.5532357096672058,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "shimazu_yoshihiro_prime",
+      "similarity": 0.5529718399047852,
+      "blood_related": false
+    },
+    {
+      "first": "toyotomi_hideyoshi_prime",
+      "second": "yang_sichang_prime",
+      "similarity": 0.552928626537323,
+      "blood_related": false
+    },
+    {
+      "first": "shen_yiguan_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5529106855392456,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.5527458190917969,
+      "blood_related": false
+    },
+    {
+      "first": "gao_panlong_prime",
+      "second": "taksi_prime",
+      "similarity": 0.5526438355445862,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5525344014167786,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5525166988372803,
+      "blood_related": false
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.552426815032959,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "li_rubai_prime",
+      "similarity": 0.5524104237556458,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "tang_xianzu_prime",
+      "similarity": 0.5523842573165894,
+      "blood_related": false
+    },
+    {
+      "first": "wei_zhongxian_prime",
+      "second": "zu_chengxun_prime",
+      "similarity": 0.5519275665283203,
+      "blood_related": false
+    },
+    {
+      "first": "hai_rui_prime",
+      "second": "zhang_juzheng_elder",
+      "similarity": 0.5518510341644287,
+      "blood_related": false
+    },
+    {
+      "first": "cao_wenzhao_prime",
+      "second": "nurhaci_prime",
+      "similarity": 0.5518002510070801,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.5517362952232361,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "hong_chengchou_prime",
+      "similarity": 0.5516921281814575,
+      "blood_related": false
+    },
+    {
+      "first": "shen_shixing_prime",
+      "second": "wang_zhicai_prime",
+      "similarity": 0.551453173160553,
+      "blood_related": false
+    },
+    {
+      "first": "nikan_wailan_prime",
+      "second": "wang_zhicai_prime",
+      "similarity": 0.5512840747833252,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "shen_shixing_prime",
+      "similarity": 0.551194429397583,
+      "blood_related": false
+    },
+    {
+      "first": "konishi_yukinaga_prime",
+      "second": "lin_run_prime",
+      "similarity": 0.551141619682312,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.5511069297790527,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "wang_jiabing_prime",
+      "similarity": 0.5510905385017395,
+      "blood_related": false
+    },
+    {
+      "first": "lu_xiangsheng_prime",
+      "second": "wang_xijue_prime",
+      "similarity": 0.5509438514709473,
+      "blood_related": false
+    },
+    {
+      "first": "gao_gong_elder",
+      "second": "mao_haifeng_prime",
+      "similarity": 0.5507161617279053,
+      "blood_related": false
+    },
+    {
+      "first": "mao_haifeng_prime",
+      "second": "ryu_seong_ryong_prime",
+      "similarity": 0.5506808757781982,
+      "blood_related": false
+    },
+    {
+      "first": "taksi_prime",
+      "second": "wang_gao_prime",
+      "similarity": 0.5506165623664856,
+      "blood_related": false
+    },
+    {
+      "first": "wang_bengu_prime",
+      "second": "zhang_jing_prime",
+      "similarity": 0.5505906343460083,
+      "blood_related": false
+    },
+    {
+      "first": "lin_run_prime",
+      "second": "xia_zheng_prime",
+      "similarity": 0.550586998462677,
+      "blood_related": false
+    },
+    {
+      "first": "gu_lin_prime",
+      "second": "wen_tiren_prime",
+      "similarity": 0.5504189133644104,
+      "blood_related": false
+    },
+    {
+      "first": "atai_prime",
+      "second": "gu_lin_prime",
+      "similarity": 0.5503170490264893,
+      "blood_related": false
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "yu_dayou_prime",
+      "similarity": 0.5502095222473145,
+      "blood_related": false
+    },
+    {
+      "first": "hong_taiji_prime",
+      "second": "sun_chengzong_prime",
+      "similarity": 0.5501512289047241,
+      "blood_related": false
+    },
+    {
+      "first": "dong_yiyuan_prime",
+      "second": "xu_weixue_prime",
+      "similarity": 0.5501331090927124,
+      "blood_related": false
+    },
+    {
+      "first": "cui_chengxiu_prime",
+      "second": "wang_zhi_prime",
+      "similarity": 0.5501090884208679,
+      "blood_related": false
+    }
+  ],
+  "stage_pairs": [
+    {
+      "role_id": "yan_shifan",
+      "first": "yan_shifan_fall",
+      "second": "yan_shifan_prime",
+      "similarity": 0.38791149854660034
+    },
+    {
+      "role_id": "zhang_juzheng",
+      "first": "zhang_juzheng_elder",
+      "second": "zhang_juzheng_young",
+      "similarity": 0.4535682201385498
+    }
+  ],
+  "errors": [
+    {
+      "base_name": "xu_jie_young",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "chou_luan_decline",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "shen_lian_exile",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhao_wenhua_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\zhao_wenhua_prime.png"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\yu_dayou_elder.png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\xu_qianxue_prime.png"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\chen_dong_prime.png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\kato_kiyomasa_prime.png"
+    },
+    {
+      "base_name": "seonjo_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\seonjo_prime.png"
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\shen_weijing_prime.png"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "deng_zilong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\deng_zilong_prime.png"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "mao_wenlong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\mao_wenlong_prime.png"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "dorgon_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\dorgon_prime.png"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "chen_qiyu_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\chen_qiyu_prime.png"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "error": "missing"
+    },
+    {
+      "base_name": "zhang_xianzhong_prime",
+      "error": "YuNet found no qualifying face in assets\\character_figures_v1\\zhang_xianzhong_prime.png"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "error": "missing"
+    }
+  ]
+}

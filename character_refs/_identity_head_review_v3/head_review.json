@@ -1,6 +1,12 @@
 {
   "schema_version": 1,
-  "status": "review_required",
+  "status": "approved",
+  "human_approval": {
+    "approved": true,
+    "approved_at": "2026-12-05",
+    "scope": "one canonical identity head per confirmed 609 role",
+    "note": "Jiajing was visually approved despite the cross-medium SFace warning."
+  },
   "issues": [
     "jiajing:wrong_reference:yan_song",
     "jiajing:reference_margin:-0.1440"

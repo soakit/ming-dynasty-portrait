@@ -18,4 +18,9 @@ All eight anchors and all eight selected full-body figures pass these automatic 
 - `anchors/`: verified upper-body identity anchors.
 - `figure_review.json`: calibration, thresholds, rankings, margins, and assets.
 
-Canonical production assets are not modified until human approval.
+## Approval
+
+All eight full-body figures were approved on 2026-12-05 and installed under
+`assets/character_figures_v1/`. The corresponding approved heads were installed
+under `assets/character_heads/`. Pre-install versions were backed up under
+`_sync_backups/20261205_identity_install_v2/`.

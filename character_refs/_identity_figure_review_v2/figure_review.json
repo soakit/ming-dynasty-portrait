@@ -1,6 +1,16 @@
 {
   "schema_version": 2,
-  "status": "auto_passed_review_required",
+  "status": "approved_installed",
+  "human_approval": {
+    "approved": true,
+    "approved_at": "2026-12-05",
+    "scope": "all eight selected full-body figures"
+  },
+  "installation": {
+    "canonical_heads": "assets/character_heads",
+    "canonical_figures": "assets/character_figures_v1",
+    "backup_manifest": "_sync_backups/20261205_identity_install_v2/install_manifest.json"
+  },
   "model": {
     "provider": "new-api-muse",
     "model": "muse-image"
@@ -1455,5 +1465,161 @@
     }
   },
   "face_patch_or_compositing_used": false,
-  "canonical_assets_modified": false
+  "canonical_assets_modified": false,
+  "post_install_audit": {
+    "same_stage_head_figure": [
+      {
+        "base_name": "yan_song_elder",
+        "similarity": 0.7151439785957336,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "chou_luan_prime",
+        "similarity": 0.8306939601898193,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "zeng_xian_prime",
+        "similarity": 0.7699560523033142,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "yan_shifan_prime",
+        "similarity": 0.6564973592758179,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "lu_bing_prime",
+        "similarity": 0.8719264268875122,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "jiajing_prime",
+        "similarity": 0.8041240572929382,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "xia_yan_elder",
+        "similarity": 0.7757169604301453,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "base_name": "zhang_cong_elder",
+        "similarity": 0.7480998039245605,
+        "threshold": 0.5,
+        "passed": true
+      }
+    ],
+    "same_stage_all_passed": true,
+    "full_cast_head_audit": {
+      "embeddings": 123,
+      "errors": 26,
+      "cross_violations": 1476,
+      "blood_related_similar_pairs": 17,
+      "stage_pairs_below_threshold": 0,
+      "ready_for_release": false
+    },
+    "full_cast_figure_audit": {
+      "embeddings": 112,
+      "errors": 37,
+      "cross_violations": 1067,
+      "blood_related_similar_pairs": 8,
+      "stage_pairs_below_threshold": 2,
+      "ready_for_release": false
+    },
+    "stage_consistency": {
+      "roles": 137,
+      "complete_roles": 104,
+      "incomplete_roles": 33,
+      "multi_stage_roles": 9,
+      "passed_multi_stage_roles": 1,
+      "incomplete_multi_stage_roles": 5,
+      "review_required_multi_stage_roles": 3,
+      "metadata_issues": 0,
+      "missing_asset_entries": 25,
+      "errors": 13,
+      "similarity_records": 127,
+      "failed_comparisons": 2,
+      "ready_for_release": false
+    },
+    "background_outliers_for_installed": [
+      {
+        "name": "chou_luan_prime",
+        "reasons": [
+          "inconsistent_background"
+        ],
+        "background_rgb": [
+          48,
+          43,
+          37
+        ],
+        "distance_from_batch_median": 193.44,
+        "near_white_fraction": 0.0
+      },
+      {
+        "name": "jiajing_prime",
+        "reasons": [
+          "inconsistent_background"
+        ],
+        "background_rgb": [
+          35,
+          31,
+          27
+        ],
+        "distance_from_batch_median": 213.63,
+        "near_white_fraction": 0.0
+      },
+      {
+        "name": "yan_song_elder",
+        "reasons": [
+          "inconsistent_background"
+        ],
+        "background_rgb": [
+          41,
+          39,
+          33
+        ],
+        "distance_from_batch_median": 202.07,
+        "near_white_fraction": 0.0
+      },
+      {
+        "name": "zeng_xian_prime",
+        "reasons": [
+          "inconsistent_background"
+        ],
+        "background_rgb": [
+          36,
+          36,
+          38
+        ],
+        "distance_from_batch_median": 203.92,
+        "near_white_fraction": 0.0
+      },
+      {
+        "name": "zhang_cong_elder",
+        "reasons": [
+          "inconsistent_background"
+        ],
+        "background_rgb": [
+          37,
+          37,
+          39
+        ],
+        "distance_from_batch_median": 202.19,
+        "near_white_fraction": 0.0
+      }
+    ],
+    "notes": [
+      "The confirmed eight identities pass their own head-to-figure identity gate.",
+      "Full-cast audits remain not ready because 25 stage assets are missing and the existing full-body corpus has known SFace cross-similarity/background calibration issues.",
+      "Human visual approval was recorded for all eight installed figures."
+    ]
+  }
 }

@@ -1,8 +1,8 @@
 # 609 Identity Head Review V3
 
-This package contains one proposed identity head per character. It does not
-contain expression stages or full-body figures, and it does not replace the
-canonical assets in `assets/character_heads`.
+This package contains the human-approved identity head per character. It does
+not contain expression stages or full-body figures. The selected files are now
+installed as the canonical 609 identity heads.
 
 ## Review Sheet
 
@@ -43,5 +43,9 @@ must be judged visually against the official portrait before approval.
 - Automated status is `review_required` only because of the Jiajing
   cross-medium reference ranking.
 
-The next step is human confirmation of these eight heads. Full-body generation
-must wait until the heads are approved.
+## Approval
+
+The eight heads were approved on 2026-12-05 and installed under
+`assets/character_heads/`. Jiajing was approved through visual comparison
+against the official portrait; the retained SFace warning remains documented
+above.
