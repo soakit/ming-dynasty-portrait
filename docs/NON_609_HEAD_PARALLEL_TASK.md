@@ -13,8 +13,9 @@ face-compositing gates. Only failures are repaired.
 
 ## Repositories
 
-- Source and policy: `D:\workspace\tools\ming`
+- Source and policy: `D:\workspace\ming-dynasty-portrait`
 - Production target: `D:\workspace\ming-dynasty-portrait`
+- Downstream consumer: `D:\workspace\tools\ming` read-only through the release manifest
 - Character bible: `character_refs/_character_bible.json`
 - Structured no-reference cards:
   `character_refs/_identity_cards.json`

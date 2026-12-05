@@ -2,6 +2,48 @@
 
 本目录是《明朝那些事儿》动画人物造型资料的独立项目。
 
+## 项目职责边界
+
+本仓库是所有人物相关内容的唯一权威源，负责角色圣经、身份卡、参考图、正式头像与
+全身图、风格资产、人物生成/审计代码、测试和文档。
+
+`D:\workspace\tools\ming` 是下游动画编排项目，只读取本项目已批准的人物资料，负责
+动作派生、分镜编排、镜头组织、渲染和成片制作。不得在下游复制或建立第二套可编辑的
+人物资产。
+
+下游引用必须是带批准记录且 SHA-256 匹配的定稿。定稿缺失、审批状态不明确或哈希
+不一致时，下游必须失败关闭，禁止回退到候选图、本地旧副本、备份、隔离文件或任何
+临时替代品。
+
+完整职责、引用契约、写入边界和变更流程见
+[`docs/PROJECT_RESPONSIBILITIES.md`](docs/PROJECT_RESPONSIBILITIES.md)。
+
+2026-12-06 已完成从 `D:\workspace\tools\ming` 的人物内容迁移：人物参考、
+manifest、身份模型、人物专用代码/测试、人物文档及人物生成成果均已归入本库。
+迁移清单、冲突隔离记录和验证结果见
+[`generated/migration_from_tools/README.md`](generated/migration_from_tools/README.md)。
+
+## 发布契约
+
+下游只能通过 [`character_refs/_release_manifest.json`](character_refs/_release_manifest.json)
+读取已批准且 SHA-256 匹配的人物资产。发布清单由
+[`scripts/release_manifest.py`](scripts/release_manifest.py) 构建和校验，完整规则见
+[`docs/RELEASE_CONTRACT.md`](docs/RELEASE_CONTRACT.md)。
+
+```powershell
+py -3 scripts\release_manifest.py build `
+  --libraries character_refs\_release_libraries.json `
+  --approvals character_refs\_release_approvals.json
+
+py -3 scripts\release_manifest.py validate `
+  --libraries character_refs\_release_libraries.json `
+  --manifest character_refs\_release_manifest.json `
+  --require-ready
+```
+
+当前 `ready_for_release=false`：584 个发布项中已有 16 个头像/全身图通过审批和哈希
+校验，仍有 568 项缺失或未批准。
+
 ## 主要内容
 
 - `character_refs/`
