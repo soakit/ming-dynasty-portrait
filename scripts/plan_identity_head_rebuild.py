@@ -11,17 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT_DIR = (
     ROOT / "productions" / "609_quality_v3" / "identity_rebuild"
 )
-STYLE_HEAD_DIR = ROOT / "assets" / "character_heads"
-STYLE_HEAD_FILES = {
-    "yan_song": "yan_song_elder.png",
-    "zhang_cong": "zhang_cong_elder.png",
-    "jiajing": "jiajing_prime.png",
-    "xia_yan": "xia_yan_elder.png",
-    "zeng_xian": "zeng_xian_prime.png",
-    "lu_bing": "lu_bing_prime.png",
-    "chou_luan": "chou_luan_prime.png",
-    "yan_shifan": "yan_shifan_prime.png",
-}
+STYLE_EXEMPLAR = "assets/character_heads/hu_zongxian_prime.png"
 DEFAULT_REBUILD_ROLES = (
     "yan_song",
     "zhang_cong",
@@ -32,20 +22,20 @@ DEFAULT_REBUILD_ROLES = (
 )
 NEGATIVE_SUFFIX = (
     "multiple people, duplicate faces, collage, text, watermark, logo, "
-    "modern clothing, photorealistic"
+    "modern clothing"
 )
 ROLE_SPECS: dict[str, dict[str, str]] = {
     "yan_song": {
         "prompt": (
-            "Ming historical 2D animation identity bust portrait. Use [image1] "
-            "only for the historical anatomy of Yan Song: extremely long gaunt "
-            "face, hollow temples, narrow pointed jaw, high thin brows, long "
-            "narrow calculating eyes, long straight nose, thin downturned mouth, "
-            "sparse long grey moustache and stringy grey beard, pale yellowed "
-            "skin, high black-and-gold ceremonial cap, cinnabar-red "
-            "grand-secretary robe. Centered front bust, one person, plain dark "
-            "neutral background. Ink-cel tapered lines and flat gouache, adult "
-            "caricature, no text."
+            "Use [image1] as the exact historical identity reference for Yan "
+            "Song. Preserve the source portrait's exact facial geometry: long "
+            "gaunt face, hollow temples, narrow jaw, high thin brows, narrow "
+            "eyes, long nose, downturned mouth, beard pattern and headwear "
+            "relationships. Change only the rendering medium to 609 animation: "
+            "dense tapered ink contours, flat-gouache fill, restrained Ming "
+            "mineral palette, subtle paper grain, adult caricature. Replace the "
+            "paper background with a flat dark neutral background. Centered "
+            "front bust, one person, no text."
         ),
         "negative": (
             "young, round face, broad jaw, thick brows, heavy beard, "
@@ -56,14 +46,16 @@ ROLE_SPECS: dict[str, dict[str, str]] = {
     },
     "zhang_cong": {
         "prompt": (
-            "Ming historical 2D animation identity bust portrait. Use [image1] "
-            "only for Zhang Cong historical facial anatomy: high broad forehead, "
-            "long face but compact square chin, thick straight brows, wider-set "
-            "narrow eyes, full cheekbones, straight medium nose, thin firm mouth, "
-            "short neat grey moustache, no long beard, black gauze cap and "
-            "deep-blue senior-official robe. Centered front bust, one person, "
-            "plain dark neutral background. Ink-cel tapered lines and flat "
-            "gouache, adult caricature, no text."
+            "Use [image1] as the exact historical identity reference for Zhang "
+            "Cong. Preserve the source portrait's exact facial geometry: high "
+            "broad forehead, long face with compact chin, thick straight brows, "
+            "wider-set narrow eyes, full cheekbones, straight medium nose, "
+            "firm mouth, moustache and beard pattern, and official headwear. "
+            "Change only the rendering medium to 609 animation: dense tapered "
+            "ink contours, flat-gouache fill, restrained Ming mineral palette, "
+            "subtle paper grain, adult caricature. Replace the paper background "
+            "with a flat dark neutral background. Centered front bust, one "
+            "person, no text."
         ),
         "negative": (
             "gaunt cheeks, pointed chin, long beard, red robe, "
@@ -74,14 +66,16 @@ ROLE_SPECS: dict[str, dict[str, str]] = {
     },
     "jiajing": {
         "prompt": (
-            "Ming historical 2D animation identity bust portrait. Use [image1] "
-            "only for Emperor Jiajing's historical facial anatomy: narrow oval "
-            "face, high forehead, softly tapered lower face, level narrow eyes, "
-            "straight medium nose, thin moustache and short pointed goatee, "
-            "remote reserved gaze, formal black imperial cap and "
-            "imperial-yellow robe with dark trim. Centered front bust, one "
-            "person, plain dark neutral background. Ink-cel tapered lines and "
-            "flat gouache, adult caricature, no text."
+            "Use [image1] as the exact official historical identity reference "
+            "for Emperor Jiajing. Preserve the source portrait's exact facial "
+            "geometry: narrow oval face, high forehead, softly tapered lower "
+            "face, level narrow eyes, straight medium nose, thin moustache and "
+            "short pointed goatee, plus the imperial cap and robe relationship. "
+            "Change only the rendering medium to 609 animation: dense tapered "
+            "ink contours, flat-gouache fill, restrained Ming mineral palette, "
+            "subtle paper grain, adult caricature. Replace the palace "
+            "background with a flat dark neutral background. Centered front "
+            "bust, one person, no text."
         ),
         "negative": (
             "square jaw, thick brows, full beard, official robe, armor"
@@ -92,86 +86,93 @@ ROLE_SPECS: dict[str, dict[str, str]] = {
     "xia_yan": {
         "prompt": (
             "Ming historical 2D animation identity bust portrait of Xia Yan. "
-            "Distinctive face: long rectangular face with pronounced cheekbones "
-            "and a square chin, thick iron-grey brows, deep-set direct eyes, "
-            "large straight nose with a slightly broad tip, full short grey "
-            "beard, rigid upright neck, black gauze cap and dark-red "
-            "grand-secretary robe. Centered front bust, one person, plain dark "
-            "neutral background. Ink-cel tapered lines and flat gouache, adult "
-            "caricature, no text."
+            "Structured identity card: long dignified rectangular face, strong "
+            "brow ridge, direct deep-set eyes, prominent straight nose, square "
+            "chin, trim iron-grey moustache and narrow grey beard, rigid upright "
+            "neck. Black gauze cap and dark-red senior-official robe. He must "
+            "not resemble Yan Song's hollow gaunt face or Zhang Cong's compact "
+            "chin. Centered front bust, one person, plain dark neutral "
+            "background. Ink-cel lines and flat gouache, adult caricature, no "
+            "text."
         ),
         "negative": (
-            "hollow temples, pointed chin, narrow slanted eyes, "
-            "thin moustache, blue robe, imperial robe"
+            "Yan Song, Zhang Cong, hollow temples, pointed chin, "
+            "narrow slanted eyes, blue robe, imperial robe"
         ),
         "reference": "",
     },
     "zeng_xian": {
         "prompt": (
             "Ming historical 2D animation identity bust portrait of Zeng Xian. "
-            "Distinctive face: lean diamond-shaped face, high sharp cheekbones, "
-            "wide-set narrow eyes, straight thin brows, straight narrow nose, "
-            "tightly closed mouth, short cropped black moustache and compact "
-            "goatee, sun-weathered tan skin, black gauze cap and dark-blue "
-            "official-military robe with plain leather belt. Centered front "
-            "bust, one person, plain dark neutral background. Ink-cel tapered "
-            "lines and flat gouache, adult caricature, no text."
+            "Structured identity card: lean rectangular face, straight stern "
+            "brows, wide-set clear eyes, high nose bridge, tightly closed mouth, "
+            "short black moustache and compact goatee, sun-weathered tan skin, "
+            "frontier discipline. Black gauze cap and dark-blue "
+            "official-military robe with plain leather belt. He must not resemble "
+            "Lu Bing's broad square face or Qiu Luan's soft heavy jowls. "
+            "Centered front bust, one person, plain dark neutral background. "
+            "Ink-cel lines and flat gouache, adult caricature, no text."
         ),
         "negative": (
-            "broad square face, heavy brows, small eyes, thick moustache, "
-            "brocade, imperial robe, red robe"
+            "Lu Bing, Qiu Luan, broad square face, heavy brows, small eyes, "
+            "thick moustache, brocade, imperial robe, red robe"
         ),
         "reference": "",
     },
     "lu_bing": {
         "prompt": (
             "Ming historical 2D animation identity bust portrait of Lu Bing. "
-            "Distinctive face: broad square face, wide heavy jaw, flat wide "
-            "cheekbones, thick horizontal brows, deep-set small watchful eyes, "
-            "broad flat nose, thick drooping black moustache, clean shaven chin, "
-            "disciplined dangerous expression, black embroidered Jinyiwei guard "
-            "cap and dark brocade uniform with narrow metal belt. Centered front "
-            "bust, one person, plain dark neutral background. Ink-cel tapered "
-            "lines and flat gouache, adult caricature, no text."
+            "Structured identity card: strong square face, severe chiseled jaw, "
+            "flat cheekbones, heavy straight brows, deep-set small watchful "
+            "eyes, broad nose, trimmed moustache, clean chin and disciplined "
+            "dangerous bearing. Black embroidered Jinyiwei cap and dark brocade "
+            "uniform with narrow metal belt. He must not resemble Qiu Luan's "
+            "soft smug jowls or Zeng Xian's lean wide-set-eyed frontier face. "
+            "Centered front bust, one person, plain dark neutral background. "
+            "Ink-cel lines and flat gouache, adult caricature, no text."
         ),
         "negative": (
-            "lean diamond face, sharp cheekbones, narrow eyes, long beard, "
-            "official robe, imperial robe"
+            "Qiu Luan, Zeng Xian, soft jowls, smug half-lidded eyes, "
+            "lean diamond face, long beard, official robe, imperial robe"
         ),
         "reference": "",
     },
     "chou_luan": {
         "prompt": (
-            "Ming historical 2D animation identity bust portrait of Chou Luan. "
-            "Redesign the facial identity rather than copying the reference face: "
-            "tall lean hard-edged face, long rectangular skull, angular broad "
-            "cheekbones, stern high brow, wide-set small unyielding eyes, long "
-            "straight nose, thin clipped black moustache and clean shaven chin, "
-            "rigid neck, black gauze cap and dark-red military official robe "
-            "with a broad leather belt. Centered front bust, one person, plain "
-            "dark neutral background. Ink-cel tapered lines and flat gouache, "
-            "adult caricature, no text."
+            "Ming historical 2D animation identity bust portrait of Qiu Luan. "
+            "Structured identity card: broad round-cornered face with soft heavy "
+            "sagging jowls, short broad forehead, short thick slanting brows, "
+            "small half-lidded self-satisfied eyes with slightly uneven eyelids, "
+            "short broad flat nose, full pouty lips curled in contempt, thick "
+            "black moustache and clean chin. Both eyes are clear and sighted. "
+            "Short powerful neck, black gauze cap and dark-red military robe "
+            "with broad leather belt. He must not resemble Lu Bing's severe "
+            "chiseled jaw or Yan Shifan's obese blind-eyed face. Centered front "
+            "bust, one person, plain dark neutral background. Ink-cel lines and "
+            "flat gouache, adult caricature, no text."
         ),
         "negative": (
-            "round fleshy face, obese neck, goatee, blind eye, gold robe, "
-            "Jinyiwei brocade"
+            "Lu Bing, Yan Shifan, chiseled severe jaw, deep-set watchful eyes, "
+            "blind eye, extreme obesity, gold robe, Jinyiwei brocade"
         ),
         "reference": "",
     },
     "yan_shifan": {
         "prompt": (
             "Ming historical 2D animation identity bust portrait of Yan Shifan. "
-            "Redesign the facial identity rather than copying the reference face: "
-            "extremely broad corpulent round face, short thick neck, heavy fleshy "
-            "cheeks, one clouded blind eye and one narrow cunning eye, short thick "
-            "brows, broad flat nose, small hard mouth, sparse black moustache, "
-            "black gauze cap and dark gold-trimmed robe with a jade belt. Centered "
-            "front bust, one person, plain dark neutral background. Ink-cel "
-            "tapered lines and flat gouache, adult caricature, no text."
+            "Structured identity card: extremely broad corpulent round face, "
+            "short thick neck, heavy fleshy cheeks, one clouded blind eye and one "
+            "narrow cunning eye, short thick brows, broad flat nose, cruel "
+            "curling lips and sparse black moustache. Black gauze cap and dark "
+            "gold-trimmed robe with jade belt. He must not resemble Qiu Luan's "
+            "sighted soft-jowled face, Lu Bing's disciplined square face, or Yan "
+            "Song's extremely gaunt face. Centered front bust, one person, plain "
+            "dark neutral background. Ink-cel lines and flat gouache, adult "
+            "caricature, no text."
         ),
         "negative": (
-            "lean angular face, long face, long nose, symmetrical clear eyes, "
-            "red official robe, imperial yellow robe, armor"
+            "Yan Song, Qiu Luan, Lu Bing, lean angular face, long nose, "
+            "symmetrical clear eyes, red official robe, imperial yellow robe, armor"
         ),
         "reference": "",
     },
@@ -222,21 +223,23 @@ def write_plan(
     for role_id in selected_roles:
         spec = ROLE_SPECS[role_id]
         historical_reference = _manifest_reference(spec["reference"])
-        style_reference = _manifest_reference(
-            str((STYLE_HEAD_DIR / STYLE_HEAD_FILES[role_id]).relative_to(ROOT))
+        style_reference = (
+            None
+            if historical_reference
+            else _manifest_reference(STYLE_EXEMPLAR)
         )
         reference_paths = (
-            [historical_reference, style_reference]
+            [historical_reference]
             if historical_reference
-            else [style_reference]
+            else [str(style_reference)]
         )
-        style_image_index = 2 if historical_reference else 1
-        prompt = (
-            spec["prompt"].rstrip()
-            + f" Use [image{style_image_index}] only for the established 609 "
-            "ink-cel line weight, flat-gouache texture, restrained palette, "
-            "and bust composition; do not copy its facial identity."
-        )
+        prompt = spec["prompt"].rstrip()
+        if style_reference:
+            prompt += (
+                " Use [image1] only for the established 609 ink-cel line "
+                "weight, flat-gouache texture, restrained palette, and bust "
+                "composition; do not copy its facial identity."
+            )
         sources[role_id] = {
             "historical_source": spec.get("source") or None,
             "reference_crop": spec["reference"] or None,

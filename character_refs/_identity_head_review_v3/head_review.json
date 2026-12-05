@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "status": "review_required",
+  "issues": [
+    "jiajing:wrong_reference:yan_song",
+    "jiajing:reference_margin:-0.1440"
+  ],
+  "minimum_reference_similarity": 0.3183647096157074,
+  "selected": {
+    "yan_song": {
+      "role": "yan_song",
+      "name": "yan_song_c05",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\historical_all\\yan_song_c05.png",
+      "face_count": 1,
+      "reference_scores": {
+        "yan_song": 0.43705442547798157,
+        "zhang_cong": 0.36486750841140747,
+        "jiajing": 0.20268496870994568
+      },
+      "best_reference": "yan_song",
+      "reference_margin": 0.0721869170665741
+    },
+    "zhang_cong": {
+      "role": "zhang_cong",
+      "name": "zhang_cong_c06",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\historical_all\\zhang_cong_c06.png",
+      "face_count": 1,
+      "reference_scores": {
+        "yan_song": 0.24909542500972748,
+        "zhang_cong": 0.3651822805404663,
+        "jiajing": 0.3001154363155365
+      },
+      "best_reference": "zhang_cong",
+      "reference_margin": 0.06506684422492981
+    },
+    "jiajing": {
+      "role": "jiajing",
+      "name": "jiajing_c03",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\historical_all\\jiajing_c03.png",
+      "face_count": 1,
+      "reference_scores": {
+        "yan_song": 0.4623313546180725,
+        "zhang_cong": 0.42242610454559326,
+        "jiajing": 0.3183647096157074
+      },
+      "best_reference": "yan_song",
+      "reference_margin": -0.1439666450023651
+    },
+    "yan_shifan": {
+      "role": "yan_shifan",
+      "name": "yan_shifan_c01",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\no_ref\\candidates\\yan_shifan_c01.png",
+      "face_count": 1,
+      "reference_scores": {},
+      "best_reference": null,
+      "reference_margin": null
+    },
+    "lu_bing": {
+      "role": "lu_bing",
+      "name": "lu_bing_c02",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\no_ref\\candidates\\lu_bing_c02.png",
+      "face_count": 1,
+      "reference_scores": {},
+      "best_reference": null,
+      "reference_margin": null
+    },
+    "xia_yan": {
+      "role": "xia_yan",
+      "name": "xia_yan_c04",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\no_ref\\candidates\\xia_yan_c04.png",
+      "face_count": 1,
+      "reference_scores": {},
+      "best_reference": null,
+      "reference_margin": null
+    },
+    "zeng_xian": {
+      "role": "zeng_xian",
+      "name": "zeng_xian_c03",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\no_ref\\candidates\\zeng_xian_c03.png",
+      "face_count": 1,
+      "reference_scores": {},
+      "best_reference": null,
+      "reference_margin": null
+    },
+    "chou_luan": {
+      "role": "chou_luan",
+      "name": "chou_luan_c02",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_head_review_v3\\no_ref\\candidates\\chou_luan_c02.png",
+      "face_count": 1,
+      "reference_scores": {},
+      "best_reference": null,
+      "reference_margin": null
+    }
+  },
+  "top_pairs": [
+    {
+      "roles": [
+        "yan_song",
+        "zhang_cong"
+      ],
+      "similarity": 0.5448037385940552,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "chou_luan"
+      ],
+      "similarity": 0.5440647602081299,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "lu_bing"
+      ],
+      "similarity": 0.5101780891418457,
+      "related": false
+    },
+    {
+      "roles": [
+        "yan_song",
+        "jiajing"
+      ],
+      "similarity": 0.5063791275024414,
+      "related": false
+    },
+    {
+      "roles": [
+        "yan_song",
+        "chou_luan"
+      ],
+      "similarity": 0.4958011209964752,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "jiajing"
+      ],
+      "similarity": 0.4693077802658081,
+      "related": false
+    },
+    {
+      "roles": [
+        "zeng_xian",
+        "chou_luan"
+      ],
+      "similarity": 0.4676223397254944,
+      "related": false
+    },
+    {
+      "roles": [
+        "lu_bing",
+        "chou_luan"
+      ],
+      "similarity": 0.4610920250415802,
+      "related": false
+    },
+    {
+      "roles": [
+        "yan_song",
+        "lu_bing"
+      ],
+      "similarity": 0.45008087158203125,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "zeng_xian"
+      ],
+      "similarity": 0.43856048583984375,
+      "related": false
+    },
+    {
+      "roles": [
+        "jiajing",
+        "zeng_xian"
+      ],
+      "similarity": 0.4237349331378937,
+      "related": false
+    },
+    {
+      "roles": [
+        "lu_bing",
+        "xia_yan"
+      ],
+      "similarity": 0.4236889183521271,
+      "related": false
+    },
+    {
+      "roles": [
+        "jiajing",
+        "chou_luan"
+      ],
+      "similarity": 0.42020678520202637,
+      "related": false
+    },
+    {
+      "roles": [
+        "yan_song",
+        "zeng_xian"
+      ],
+      "similarity": 0.4051171541213989,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "xia_yan"
+      ],
+      "similarity": 0.3863205015659332,
+      "related": false
+    },
+    {
+      "roles": [
+        "yan_song",
+        "xia_yan"
+      ],
+      "similarity": 0.35141533613204956,
+      "related": false
+    },
+    {
+      "roles": [
+        "xia_yan",
+        "zeng_xian"
+      ],
+      "similarity": 0.3285360038280487,
+      "related": false
+    },
+    {
+      "roles": [
+        "jiajing",
+        "xia_yan"
+      ],
+      "similarity": 0.3220882713794708,
+      "related": false
+    },
+    {
+      "roles": [
+        "zhang_cong",
+        "yan_shifan"
+      ],
+      "similarity": 0.3051917254924774,
+      "related": false
+    },
+    {
+      "roles": [
+        "xia_yan",
+        "chou_luan"
+      ],
+      "similarity": 0.2946006655693054,
+      "related": false
+    }
+  ]
+}

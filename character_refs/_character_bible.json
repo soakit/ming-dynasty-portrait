@@ -119,7 +119,12 @@
       "reference_status": "unverified-source-metadata",
       "reference_file": "character_refs/web_source/chou_luan_reference.webp",
       "reference_url": "https://news.qq.com/rain/a/20220914A0812P00",
-      "identity_dna": "broad square face with heavy jowls, thick aggressive brows, small smug eyes, wide blunt nose, full lips and powerful shoulders",
+      "identity_dna": "broad round-cornered face with soft, heavy, sagging jowls; short broad forehead; short thick slanting brows; small half-lidded self-satisfied eyes with slightly uneven eyelids; short broad flat nose; full pouty lips curled in contempt; thick black moustache; clean chin; both eyes sighted; short powerful neck and arrogant military posture without extreme obesity",
+      "do_not_resemble": [
+        "Lu Bing's severe chiseled jaw and deep-set watchful eyes",
+        "Yan Shifan's obese blind-eyed face",
+        "Zeng Xian's lean wide-set-eyed frontier face"
+      ],
       "costume": "black gauze cap, dark red military official robe with a broad leather belt and restrained metal fittings",
       "archetype": "arrogant opportunist and weak field commander",
       "stages": {
@@ -147,7 +152,11 @@
       "reference_status": "unverified-source-metadata",
       "reference_file": "character_refs/web_source/zeng_xian_reference.jpg",
       "reference_url": "https://mbd.baidu.com/newspage/data/dtlandingwise?nid=dt_5420446945617174341&amp;sourceFrom=homepage",
-      "identity_dna": "lean rectangular face, straight stern brows, clear wide-set eyes, high nose bridge, tightly closed mouth and disciplined bearing",
+      "identity_dna": "lean rectangular face, straight stern brows, clear wide-set eyes, high nose bridge, tightly closed mouth, short black moustache and compact goatee, sun-weathered skin and disciplined frontier bearing",
+      "do_not_resemble": [
+        "Lu Bing's broad square face and severe jaw",
+        "Qiu Luan's soft heavy jowls and smug half-lidded eyes"
+      ],
       "costume": "black gauze cap, dark blue official-military robe and plain leather belt",
       "archetype": "capable border strategist, wrongly sacrificed",
       "stages": {
@@ -198,7 +207,12 @@
       "reference_status": "verified-name-matched-reference",
       "reference_file": "character_refs/web_source/yan_shifan_reference.webp",
       "reference_url": "http://baike.baidu.com/subview/724591/724591.htm",
-      "identity_dna": "short-necked heavy obese body, broad fleshy face, one blind clouded eye and one narrow cunning eye, thick short brows, broad nose, cruel curling lips and sparse moustache",
+      "identity_dna": "short-necked heavy obese body, broad fleshy round face, one blind clouded eye and one narrow cunning eye, thick short brows, broad nose, cruel curling lips and sparse moustache",
+      "do_not_resemble": [
+        "Qiu Luan's sighted soft-jowled face",
+        "Lu Bing's disciplined square face",
+        "Yan Song's extremely gaunt face"
+      ],
       "costume": "black gauze cap, dark gold-trimmed robe and jade belt",
       "archetype": "brilliant pampered schemer, ruthless and overconfident",
       "stages": {
@@ -315,7 +329,11 @@
       "reference_status": "verified-name-matched-reference",
       "reference_file": "character_refs/web_source/lu_bing_reference.webp",
       "reference_url": "http://baike.baidu.com/subview/972964/972964.htm",
-      "identity_dna": "strong square face, heavy straight brows, watchful deep-set eyes, broad nose, trimmed moustache and severe jawline",
+      "identity_dna": "strong square face, severe chiseled jaw, heavy straight brows, deep-set small watchful eyes, broad nose, trimmed moustache, clean chin and disciplined dangerous bearing",
+      "do_not_resemble": [
+        "Qiu Luan's soft smug jowls",
+        "Zeng Xian's lean wide-set-eyed frontier face"
+      ],
       "costume": "black embroidered guard cap and dark brocade Jinyiwei uniform with a narrow metal belt",
       "archetype": "powerful imperial guard commander, composed and dangerous",
       "stages": {
@@ -361,7 +379,11 @@
       "reference_status": "verified-name-matched-reference",
       "reference_file": "character_refs/web_source/xia_yan_reference.webp",
       "reference_url": "http://baike.baidu.com/subview/236342/236342.htm",
-      "identity_dna": "long dignified face, strong brow ridge, direct eyes, prominent nose, trim grey beard and rigid posture",
+      "identity_dna": "long dignified rectangular face, strong brow ridge, direct deep-set eyes, prominent straight nose, square chin, trim iron-grey moustache and narrow grey beard, rigid upright posture",
+      "do_not_resemble": [
+        "Yan Song's hollow gaunt face",
+        "Zhang Cong's compact-chinned face"
+      ],
       "costume": "black gauze cap and dark red senior-official robe",
       "archetype": "austere senior minister and political patron",
       "stages": {
