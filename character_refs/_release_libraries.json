@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "libraries": [
+    {
+      "library_id": "609_882",
+      "bible": "character_refs/_character_bible.json",
+      "head_root": "assets/character_heads",
+      "figure_root": "assets/character_figures_v1"
+    },
+    {
+      "library_id": "1_608",
+      "bible": "character_refs/_character_bible_1_608.json",
+      "head_root": "assets/character_heads_1_608",
+      "figure_root": "assets/character_figures_v1_1_608"
+    }
+  ]
+}
