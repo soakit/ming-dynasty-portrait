@@ -97,6 +97,7 @@ def run_audit(
     report_path: Path = DEFAULT_REPORT,
     cross_threshold: float = 0.55,
     stage_threshold: float = 0.50,
+    asset_type: str = "heads",
 ) -> dict[str, Any]:
     bible = json.loads(bible_path.read_text(encoding="utf-8-sig"))
     roles = bible.get("roles")
@@ -175,21 +176,26 @@ def run_audit(
                     }
                 )
     stage_pairs.sort(key=lambda item: item["similarity"])
+    cross_violations = sum(not item["blood_related"] for item in cross_pairs)
+    blood_related_similar_pairs = sum(
+        item["blood_related"] for item in cross_pairs
+    )
     report = {
         "schema_version": 1,
+        "asset_type": asset_type,
+        "asset_dir": str(heads_dir),
         "heads_dir": str(heads_dir),
         "cross_threshold": cross_threshold,
         "stage_threshold": stage_threshold,
         "summary": {
             "embeddings": len(embeddings),
             "errors": len(errors),
-            "cross_violations": sum(
-                not item["blood_related"] for item in cross_pairs
-            ),
-            "blood_related_similar_pairs": sum(
-                item["blood_related"] for item in cross_pairs
-            ),
+            "cross_violations": cross_violations,
+            "blood_related_similar_pairs": blood_related_similar_pairs,
             "stage_pairs_below_threshold": len(stage_pairs),
+            "ready_for_release": (
+                not errors and not cross_violations and not stage_pairs
+            ),
         },
         "cross_pairs": cross_pairs,
         "stage_pairs": stage_pairs,
@@ -209,6 +215,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
     parser.add_argument("--cross-threshold", type=float, default=0.55)
     parser.add_argument("--stage-threshold", type=float, default=0.50)
+    parser.add_argument(
+        "--asset-type",
+        choices=("heads", "figures"),
+        default="heads",
+        help="Label included in the report; the directory may contain either asset type.",
+    )
     args = parser.parse_args(argv)
     report = run_audit(
         bible_path=args.bible,
@@ -217,9 +229,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         report_path=args.report,
         cross_threshold=args.cross_threshold,
         stage_threshold=args.stage_threshold,
+        asset_type=args.asset_type,
     )
     print(json.dumps(report["summary"], ensure_ascii=False))
-    return 0
+    return 0 if report["summary"]["ready_for_release"] else 2
 
 
 if __name__ == "__main__":

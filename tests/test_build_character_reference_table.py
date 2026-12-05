@@ -306,6 +306,85 @@ class CharacterReferenceTableTests(unittest.TestCase):
         self.assertTrue(rows[0]["head_image"].endswith("role_a_monk.png"))
         self.assertTrue(rows[0]["figure_image"].endswith("role_a_monk.png"))
 
+    def test_generated_stage_sheet_renders_consistency_evidence(self) -> None:
+        generated_rows = [
+            {
+                "batch": "测试批次",
+                "person": "角色甲",
+                "role_id": "role_a",
+                "stage_id": "elder",
+                "occupation": "晚年",
+                "age": "late 50s",
+                "first_episode": "10",
+                "head_image": "",
+                "figure_image": "",
+                "head_exists": False,
+                "figure_exists": False,
+                "stage_identity_status": "元数据完整",
+                "stage_similarity_status": "通过（最低 0.61）",
+                "same_stage_similarity": "0.67",
+            }
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "references.xlsx"
+
+            module.write_xlsx([], output, generated_rows=generated_rows)
+            workbook = load_workbook(output)
+
+        stage_sheet = workbook["AI生成阶段图"]
+        self.assertEqual(stage_sheet["M1"].value, "阶段身份校验")
+        self.assertEqual(stage_sheet["N1"].value, "同人物跨阶段")
+        self.assertEqual(stage_sheet["O1"].value, "头像-全身同阶段")
+        self.assertEqual(stage_sheet["M2"].value, "元数据完整")
+        self.assertEqual(stage_sheet["N2"].value, "通过（最低 0.61）")
+        self.assertEqual(stage_sheet["O2"].value, "0.67")
+
+    def test_stage_consistency_annotation_marks_low_pair_for_review(self) -> None:
+        rows = [
+            {
+                "role_id": "role_a",
+                "stage_id": "young",
+                "head_exists": True,
+                "figure_exists": True,
+            },
+            {
+                "role_id": "role_a",
+                "stage_id": "elder",
+                "head_exists": True,
+                "figure_exists": True,
+            },
+        ]
+        report = {
+            "roles": [
+                {
+                    "role_id": "role_a",
+                    "complete_stage_count": 2,
+                    "metadata_issues": [],
+                    "similarity_records": [
+                        {
+                            "comparison": "figure_cross_stage",
+                            "similarity": 0.45,
+                            "passed": False,
+                        },
+                        {
+                            "comparison": "same_stage_head_figure",
+                            "stage_id": "young",
+                            "similarity": 0.67,
+                            "passed": True,
+                        },
+                    ],
+                }
+            ]
+        }
+
+        module.annotate_stage_consistency(rows, report)
+
+        self.assertEqual(
+            rows[0]["stage_similarity_status"],
+            "待复核（最低 0.450）",
+        )
+        self.assertEqual(rows[1]["same_stage_similarity"], "人脸未检出")
+
 
 if __name__ == "__main__":
     unittest.main()

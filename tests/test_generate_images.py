@@ -774,6 +774,44 @@ class GenerateImageTests(unittest.TestCase):
             "https://cdn.example.invalid/flare.webp",
         )
 
+    def test_new_api_gpt_image_maps_exact_609_figure_size(self) -> None:
+        response = MemoryResponse(
+            json.dumps(
+                {
+                    "data": [
+                        {
+                            "b64_json": base64.b64encode(png_bytes()).decode(
+                                "ascii"
+                            )
+                        }
+                    ]
+                }
+            ).encode("utf-8")
+        )
+        with mock.patch.object(
+            image_module,
+            "_api_key",
+            return_value="new-api-key",
+        ), mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+            return_value=response,
+        ) as urlopen:
+            image_module._request_result(
+                "prompt",
+                "736*1312",
+                30.0,
+                provider="new-api-image",
+                model="gpt-image-2.6-flare",
+            )
+
+        payload = json.loads(urlopen.call_args.args[0].data.decode("utf-8"))
+        self.assertEqual(payload["size"], "1024x1792")
+        self.assertEqual(
+            image_module.EXPLICIT_PIXEL_SIZES["736*1312"],
+            (736, 1312),
+        )
+
     def test_new_api_gpt_image_rejects_an_unknown_model_before_request(self) -> None:
         with mock.patch.object(
             image_module.urllib.request,

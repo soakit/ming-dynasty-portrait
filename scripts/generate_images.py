@@ -72,6 +72,7 @@ ALLOWED_SIZES = {
     "2048*1080",
     "1920*1080",
     "1792*1024",
+    "736*1312",
     "4K",
     "4096*4096",
     "3840*2160",
@@ -177,7 +178,7 @@ def _muse_size(size: str) -> str:
 
 
 def _new_api_muse_size(size: str) -> str:
-    if size in {"9*16", "2160*3840"}:
+    if size in {"9*16", "2160*3840", "736*1312"}:
         return "1024x1792"
     if size in {"16*9", "1920*1080", "2048*1080", "3840*2160"}:
         return "1792x1024"
@@ -189,7 +190,7 @@ def _new_api_muse_size(size: str) -> str:
 
 
 def _new_api_image_size(size: str) -> str:
-    if size in {"9*16", "2160*3840"}:
+    if size in {"9*16", "2160*3840", "736*1312"}:
         return "1024x1792"
     if size in {"16*9", "1920*1080", "2048*1080", "3840*2160", "1792*1024"}:
         return "1792x1024"

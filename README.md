@@ -43,6 +43,7 @@ Excel 包含：
 - 有更高等级来源时替换低等级来源。
 - 无画像时查史书外貌描述；仍无记载则使用人物特点生成想象设定，并明确标注。
 - 嘉靖帝与朱厚熜合并为同一人物；两位汪直分列为西厂宦官与徽商／海盗。
+- 禁止把头像脸部裁切、变形或重锁后直接贴到全身图；人物身份必须在生成阶段自然完成。
 
 ## 生成资产风格统一与清理
 
@@ -84,6 +85,72 @@ Excel 包含：
 ```text
 D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass4_candidates
 ```
+
+## 609 风格阶段补全
+
+生图开始前先清理候选与 QA 图片。2026-12-05 已将 160 张非最终图片
+（183.97 MB）移出项目，包括生成候选、生成备份和 contact sheet。
+
+- 隔离目录：`D:\workspace\ming-dynasty-portrait_quarantine\20261205_generated_and_qa_cleanup`
+- 哈希清单：`manifest.json` 与 `manifest.csv`
+- 核验结果：160/160 文件存在，SHA-256 全部一致
+
+项目内只保留 125 张正式最优头像、124 张正式最优全身图，以及生成所需的来源参考图和 Excel 缩略图。`generated/` 已加入 `.gitignore`，后续只有在正式资产入选后才能移出候选区。
+
+阶段资产按角色圣经中的 137 人、149 个阶段计算。补图前先审计正式目录，只生成缺失阶段：
+
+```powershell
+py -3 scripts\plan_missing_stage_assets.py --kind heads --candidates 4
+```
+
+头像候选用 `gpt-image-2.6-flare` 直写磁盘，提示词统一包含 609 的墨线、平涂、克制配色与深中性背景。历史画像只提供骨相和年龄依据；已有同角色阶段头像时，优先作为唯一身份锚点。
+
+候选必须同时满足以下硬门槛才安装为正式资产：
+
+- 非亲属跨人物 SFace 相似度不高于 `0.55`。
+- 同人物跨阶段相似度不低于 `0.50`。
+- 每张图只允许一个可用正脸，且人脸面积不低于 `4096` 像素。
+- 选择结果写入报告后才原子复制到正式目录；未入选候选最终统一移入隔离区。
+
+```powershell
+py -3 scripts\select_stage_asset_candidates.py `
+  --manifest generated\stage_completion\missing_stage_heads.csv `
+  --candidates-dir generated\stage_completion\heads_candidates `
+  --fixed-dir assets\character_heads `
+  --output-dir assets\character_heads `
+  --report generated\stage_completion\head_selection.json `
+  --install
+```
+
+头像齐备后再规划全身图：
+
+```powershell
+py -3 scripts\plan_missing_stage_assets.py --kind figures
+```
+
+最终发布审计：
+
+```powershell
+py -3 scripts\audit_cross_identity.py `
+  --heads-dir assets\character_heads `
+  --report character_refs\_cross_identity_609_heads.json
+
+py -3 scripts\audit_cross_identity.py `
+  --heads-dir assets\character_figures_v1 `
+  --asset-type figures `
+  --report character_refs\_cross_identity_609_figures.json
+
+py -3 scripts\audit_stage_consistency.py
+```
+
+审计报告中的 `ready_for_release=true` 才表示 149 个阶段全部齐备、元数据完整、阶段一致性通过。
+
+### 413 处理
+
+2026-12-05 出现的 `413 Payload Too Large` 来自本地模型代理
+`http://127.0.0.1:57321/v1/responses`，上游为
+`deepseek-flash / chatCompletions`，不是项目生图接口。会话历史中的内联图片被代理重放后超过上游体积限制。处理方式是停止重试同一会话，保留磁盘上的清单、状态和哈希，从本 README 的命令继续；详见
+`docs/413_INCIDENT_20261205.md`。
 
 ## 重建表格
 

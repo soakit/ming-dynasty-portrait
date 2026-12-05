@@ -1,7 +1,12 @@
 __pycache__/
+.pytest_cache/
 *.py[cod]
 *.part
 *.tmp
 *.log
 .env
 .env.*
+generated/
+tmp/
+_sync_backups/
+character_refs/_quarantine_*/

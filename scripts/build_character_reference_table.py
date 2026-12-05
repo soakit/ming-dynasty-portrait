@@ -33,6 +33,9 @@ DEFAULT_PREFERRED_MANIFEST = (
 DEFAULT_CSV = ROOT / "character_refs" / "人物造型参考总表.csv"
 DEFAULT_XLSX = ROOT / "character_refs" / "人物造型参考总表.xlsx"
 DEFAULT_THUMB_DIR = ROOT / "character_refs" / "web_source" / "_table_thumbs"
+DEFAULT_STAGE_CONSISTENCY_REPORT = (
+    ROOT / "character_refs" / "_stage_consistency_609.json"
+)
 DEFAULT_GENERATED_SOURCES = (
     (
         "1-608",
@@ -569,6 +572,69 @@ def build_generated_stage_rows(
     return rows
 
 
+def annotate_stage_consistency(
+    rows: Sequence[dict[str, Any]],
+    report: Mapping[str, Any],
+) -> None:
+    roles = {
+        str(role.get("role_id") or ""): role
+        for role in report.get("roles", [])
+        if isinstance(role, dict)
+    }
+    for row in rows:
+        role = roles.get(str(row.get("role_id") or ""))
+        if role is None:
+            row["stage_identity_status"] = "未审计"
+            row["stage_similarity_status"] = "未审计"
+            row["same_stage_similarity"] = ""
+            continue
+        metadata_issues = role.get("metadata_issues") or []
+        row["stage_identity_status"] = (
+            "元数据完整" if not metadata_issues else "需修正元数据"
+        )
+        records = [
+            record
+            for record in role.get("similarity_records", [])
+            if isinstance(record, dict)
+        ]
+        cross_stage = [
+            record
+            for record in records
+            if record.get("comparison")
+            in {"head_cross_stage", "figure_cross_stage"}
+        ]
+        if int(role.get("complete_stage_count") or 0) < 2:
+            row["stage_similarity_status"] = "单阶段"
+        elif cross_stage:
+            minimum = min(float(record["similarity"]) for record in cross_stage)
+            passed = all(bool(record.get("passed")) for record in cross_stage)
+            row["stage_similarity_status"] = (
+                f"{'通过' if passed else '待复核'}（最低 {minimum:.3f}）"
+            )
+        else:
+            row["stage_similarity_status"] = "待审计"
+        same_stage = next(
+            (
+                record
+                for record in records
+                if record.get("comparison") == "same_stage_head_figure"
+                and record.get("stage_id") == row.get("stage_id")
+            ),
+            None,
+        )
+        if same_stage is None:
+            row["same_stage_similarity"] = (
+                "资产缺失"
+                if not row.get("head_exists") or not row.get("figure_exists")
+                else "人脸未检出"
+            )
+        else:
+            row["same_stage_similarity"] = (
+                f"{float(same_stage['similarity']):.3f}"
+                f"（{'通过' if same_stage.get('passed') else '待复核'}）"
+            )
+
+
 def _resolve_local(path_text: str) -> Path | None:
     if not path_text:
         return None
@@ -785,6 +851,9 @@ def write_xlsx(
         "全身预览",
         "全身文件",
         "状态",
+        "阶段身份校验",
+        "同人物跨阶段",
+        "头像-全身同阶段",
     ]
     stage_sheet.append(stage_headers)
     for cell in stage_sheet[1]:
@@ -810,6 +879,21 @@ def write_xlsx(
             else "部分缺失"
         )
         stage_sheet.cell(index, 12, status)
+        stage_sheet.cell(
+            index,
+            13,
+            row.get("stage_identity_status") or "未审计",
+        )
+        stage_sheet.cell(
+            index,
+            14,
+            row.get("stage_similarity_status") or "未审计",
+        )
+        stage_sheet.cell(
+            index,
+            15,
+            row.get("same_stage_similarity") or "",
+        )
         for preview_col, file_col, path_key, exists_key, label, suffix in (
             (8, 9, "head_image", "head_exists", "打开头像", "head"),
             (10, 11, "figure_image", "figure_exists", "打开全身图", "figure"),
@@ -854,10 +938,13 @@ def write_xlsx(
         "J": 11,
         "K": 16,
         "L": 12,
+        "M": 18,
+        "N": 24,
+        "O": 22,
     }.items():
         stage_sheet.column_dimensions[column].width = width
     if generated_rows:
-        stage_sheet.auto_filter.ref = f"A1:L{len(generated_rows)+1}"
+        stage_sheet.auto_filter.ref = f"A1:O{len(generated_rows)+1}"
     workbook.save(output)
 
 
@@ -882,6 +969,11 @@ def build_character_reference_table(
     generated_rows = build_generated_stage_rows(
         bibles, sources=generated_sources
     )
+    if DEFAULT_STAGE_CONSISTENCY_REPORT.is_file():
+        annotate_stage_consistency(
+            generated_rows,
+            _load_json(DEFAULT_STAGE_CONSISTENCY_REPORT),
+        )
     write_csv(rows, csv_path)
     write_xlsx(
         rows,
