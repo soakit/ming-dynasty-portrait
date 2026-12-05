@@ -89,6 +89,9 @@ not sufficient because it collapses many characters into the same template.
 
 Each card records:
 
+- `identity_read`: a unique 28-plus-word character portrait that orders the
+  dominant visual hook, structural features, body and posture, weathering,
+  grooming, and costume silhouette into a recognizable person
 - face silhouette and jaw
 - forehead and cheekbones
 - eyebrow shape and spacing
@@ -101,6 +104,42 @@ Each card records:
 - costume silhouette and identity cues
 - three nearest visual conflicts
 - explicit features that those conflicting characters reserve for themselves
+
+### No-Reference Basis Rules
+
+The absence of a reliable portrait is not evidence of a historical face. Use
+the following evidence order:
+
+1. A verified individual portrait or statue.
+2. A traceable historical text that explicitly describes the person's
+   appearance.
+3. Project inference from role function, stage age, occupation, climate,
+   social status, costume, archetype, and documented visual conflicts.
+
+Level 3 details must remain explicitly project-designed. Every card therefore
+records:
+
+- `basis.kind = project_inference`
+- `basis.historical_claim = false`
+- `basis.confidence = project_design_only`
+- `basis.historical_appearance_evidence = none_verified`
+- the source fields actually used
+- the inference rules applied
+
+The card audit rejects any `identity_read` that is shorter than 28 words,
+generic on its own, exactly duplicated, or lexically over-concentrated with an
+accepted card. Normalized-token Jaccard similarity must remain at or below
+`0.42`; this is a language-diversity guard, not a visual identity score.
+
+Required inference rules cover role-shaped build and posture, climate- and
+service-shaped weathering, stage age and grooming, costume silhouette, visual
+conflict avoidance, and exclusion of actor or film likeness.
+
+Do not encode ethnicity, religion, disability, or moral character as facial
+physiognomy. Ethnicity and religion may affect historically plausible clothing,
+grooming, names, and context only when supported by the character record. Evil,
+weakness, cunning, or honesty must be carried by gaze, tension, grooming, body
+posture, and staging, not by racial caricature or disability symbolism.
 
 The generated head must satisfy the positive card and avoid the negative
 identity anchors.
@@ -115,7 +154,10 @@ has fewer than three distinct visual-conflict roles.
 The positive prompt contains the complete face card. The negative prompt
 contains the traits reserved by the nearest conflicting characters. This
 separation keeps every field visible without silently truncating the final
-conflict at the API prompt limit.
+conflict at the API prompt limit. The positive prompt also contains the card's
+`identity_read` and a concise statement that the result is project-designed,
+not a historical likeness. The prompt limit is 1600 characters; no-reference
+generation still sends only the face-free style board as its image reference.
 
 Audit the current description-mode tasks with:
 
@@ -125,6 +167,13 @@ py -3 scripts\audit_identity_cards.py
 
 The command writes `character_refs/_identity_cards_audit.json`. A non-zero exit
 status blocks generation until every required card passes.
+
+Description-mode generation must use
+`assets/style/609_style_board_no_face.png` as its only image reference. The
+board contains line treatment, flat-gouache paint, costume color and the dark
+neutral background but no face. A face-bearing style exemplar must not be used
+for no-reference identities because the image model can copy or average the
+exemplar's facial identity even when the prompt says not to.
 
 ## Current 609 No-Reference Cards
 

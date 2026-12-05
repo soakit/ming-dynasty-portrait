@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "scope": "all",
+  "bible": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_character_bible.json",
+  "audit": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_unified_head_audit_non609.json",
+  "identity_cards": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_cards.json",
+  "identity_cards_audit": {
+    "status": "accepted",
+    "checked": 50,
+    "required": 50,
+    "issues": []
+  },
+  "selected_heads": 138,
+  "skipped_presentation_only": [
+    "shen_lian_exile"
+  ],
+  "batch_size": 24,
+  "batches": [
+    {
+      "batch": 1,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_01.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_01",
+      "tasks": 24,
+      "first_episode_min": 611,
+      "first_episode_max": 625
+    },
+    {
+      "batch": 2,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_02.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_02",
+      "tasks": 24,
+      "first_episode_min": 626,
+      "first_episode_max": 672
+    },
+    {
+      "batch": 3,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_03.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_03",
+      "tasks": 24,
+      "first_episode_min": 672,
+      "first_episode_max": 723
+    },
+    {
+      "batch": 4,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_04.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_04",
+      "tasks": 24,
+      "first_episode_min": 727,
+      "first_episode_max": 794
+    },
+    {
+      "batch": 5,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_05.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_05",
+      "tasks": 24,
+      "first_episode_min": 794,
+      "first_episode_max": 845
+    },
+    {
+      "batch": 6,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests\\batch_06.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates\\batch_06",
+      "tasks": 18,
+      "first_episode_min": 846,
+      "first_episode_max": 882
+    }
+  ],
+  "reference_crops": {
+    "gao_gong": {
+      "status": "reused"
+    },
+    "xu_jie": {
+      "status": "reused"
+    },
+    "zhang_juzheng": {
+      "status": "reused"
+    },
+    "shen_lian": {
+      "status": "reused"
+    },
+    "li_tianchong": {
+      "status": "reused"
+    },
+    "yu_dayou": {
+      "status": "reused"
+    },
+    "xu_qianxue": {
+      "status": "reused"
+    },
+    "chen_dong": {
+      "status": "reused"
+    },
+    "luo_longwen": {
+      "status": "reused"
+    },
+    "ma_ye": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_ye_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_ye_reference.webp"
+    },
+    "xia_zheng": {
+      "status": "reused"
+    },
+    "qi_jiguang": {
+      "status": "reused"
+    },
+    "tan_lun": {
+      "status": "reused"
+    },
+    "tang_shunzhi": {
+      "status": "reused"
+    },
+    "wang_shizhen": {
+      "status": "reused"
+    },
+    "lin_run": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\lin_run_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\lin_run_reference.webp"
+    },
+    "hai_rui": {
+      "status": "reused"
+    },
+    "gu_lin": {
+      "status": "reused"
+    },
+    "longqing": {
+      "status": "reused"
+    },
+    "zhao_zhenji": {
+      "status": "reused"
+    },
+    "anda": {
+      "status": "reused"
+    },
+    "zhao_quan": {
+      "status": "reused"
+    },
+    "feng_bao": {
+      "status": "reused"
+    },
+    "wanli": {
+      "status": "reused"
+    },
+    "li_taihou": {
+      "status": "reused"
+    },
+    "wang_dachen": {
+      "status": "reused"
+    },
+    "zhang_siwei": {
+      "status": "reused"
+    },
+    "shen_shixing": {
+      "status": "reused"
+    },
+    "toyotomi_hideyoshi": {
+      "status": "reused"
+    },
+    "kato_kiyomasa": {
+      "status": "reused"
+    },
+    "konishi_yukinaga": {
+      "status": "reused"
+    },
+    "shimazu_yoshihiro": {
+      "status": "reused"
+    },
+    "yi_sun_sin": {
+      "status": "reused"
+    },
+    "seonjo": {
+      "status": "reused"
+    },
+    "ryu_seong_ryong": {
+      "status": "reused"
+    },
+    "shen_weijing": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\shen_weijing_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\shen_weijing_reference.webp"
+    },
+    "song_yingchang": {
+      "status": "reused"
+    },
+    "li_rubai": {
+      "status": "reused"
+    },
+    "li_rusong": {
+      "status": "reused"
+    },
+    "wu_weizhong": {
+      "status": "reused"
+    },
+    "ma_gui": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_gui_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_gui_reference.webp"
+    },
+    "liu_ting": {
+      "status": "reused"
+    },
+    "dong_yiyuan": {
+      "status": "reused"
+    },
+    "chen_lin": {
+      "status": "reused"
+    },
+    "zheng_guifei": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zheng_guifei_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zheng_guifei_reference.webp"
+    },
+    "zhu_changluo": {
+      "status": "reused"
+    },
+    "wang_jiabing": {
+      "status": "reused"
+    },
+    "tang_xianzu": {
+      "status": "reused"
+    },
+    "gu_xiancheng": {
+      "status": "reused"
+    },
+    "gao_panlong": {
+      "status": "reused"
+    },
+    "zhao_nanxing": {
+      "status": "reused"
+    },
+    "shen_yiguan": {
+      "status": "reused"
+    },
+    "zhu_changxun": {
+      "status": "reused"
+    },
+    "zheng_guotai": {
+      "status": "reused"
+    },
+    "ye_xianggao": {
+      "status": "reused"
+    },
+    "wang_zhicai": {
+      "status": "reused"
+    },
+    "zhang_wenda": {
+      "status": "reused"
+    },
+    "li_chengliang": {
+      "status": "reused"
+    },
+    "atai": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\atai_reference.jpg",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\atai_reference.jpg"
+    },
+    "nurhaci": {
+      "status": "reused"
+    },
+    "taksi": {
+      "status": "reused"
+    },
+    "xiong_tingbi": {
+      "status": "reused"
+    },
+    "li_xuanshi": {
+      "status": "reused"
+    },
+    "yang_lian": {
+      "status": "reused"
+    },
+    "zhu_youxiao": {
+      "status": "reused"
+    },
+    "zuo_guangdou": {
+      "status": "reused"
+    },
+    "sun_chengzong": {
+      "status": "reused"
+    },
+    "yuan_chonghuan": {
+      "status": "reused"
+    },
+    "mao_wenlong": {
+      "status": "reused"
+    },
+    "zu_dashou": {
+      "status": "reused"
+    },
+    "man_gui": {
+      "status": "reused"
+    },
+    "wei_zhongxian": {
+      "status": "reused"
+    },
+    "ke_shi": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ke_shi_reference.png",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ke_shi_reference.png"
+    },
+    "daishan": {
+      "status": "reused"
+    },
+    "dorgon": {
+      "status": "reused"
+    },
+    "hong_taiji": {
+      "status": "reused"
+    },
+    "zhu_youjian": {
+      "status": "reused"
+    },
+    "qian_qianyi": {
+      "status": "reused"
+    },
+    "wen_tiren": {
+      "status": "reused"
+    },
+    "li_zicheng": {
+      "status": "reused"
+    },
+    "zhang_xianzhong": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhang_xianzhong_reference.jpg",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhang_xianzhong_reference.jpg"
+    },
+    "hong_chengchou": {
+      "status": "reused"
+    },
+    "lu_xiangsheng": {
+      "status": "reused"
+    },
+    "sun_chuanting": {
+      "status": "reused"
+    },
+    "zhou_yanru": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zhou_yanru_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zhou_yanru_reference.webp"
+    },
+    "yang_sichang": {
+      "status": "reused"
+    },
+    "huang_daozhou": {
+      "status": "reused"
+    },
+    "xu_xiake": {
+      "status": "reused"
+    }
+  },
+  "models": {
+    "historical_reference": "gpt-image-2.6-flare",
+    "description": "gpt-image-2.6-flare"
+  }
+}

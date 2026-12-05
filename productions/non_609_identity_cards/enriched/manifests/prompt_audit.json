@@ -1,0 +1,473 @@
+{
+  "source_manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_identity_cards\\generated\\manifests\\description_complete.csv",
+  "output_manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_identity_cards\\enriched\\manifests\\description_enriched.csv",
+  "tasks": 51,
+  "cards": 50,
+  "prompt_chars": {
+    "min": 1353,
+    "max": 1587
+  },
+  "prompt_limit": 1600,
+  "all_prompts_within_limit": true,
+  "rows": [
+    {
+      "role_id": "yang_bo",
+      "stage_id": "prime",
+      "display_name": "杨博",
+      "prompt_chars": 1493,
+      "negative_chars": 382,
+      "prompt_sha256": "219b3cd1d74ec784b28a69cd4e150fd8508b34b3971aa4282d3ede3c3ca310b5",
+      "identity_read_sha256": "1ad1232ace3267c02050f0f3418293f3ed508c1f96f33cbb7c01f03a9cbf30df"
+    },
+    {
+      "role_id": "yang_jisheng",
+      "stage_id": "prime",
+      "display_name": "杨继盛",
+      "prompt_chars": 1454,
+      "negative_chars": 377,
+      "prompt_sha256": "43f8a74fe9b9485d1548928753bb1ada0d65915808d954f02bcbb4b21d871956",
+      "identity_read_sha256": "3fca206da1f8f8904892e2451f70a40c66fd7f368dc9ff794060115f81b36862"
+    },
+    {
+      "role_id": "zhang_jing",
+      "stage_id": "prime",
+      "display_name": "张经",
+      "prompt_chars": 1501,
+      "negative_chars": 387,
+      "prompt_sha256": "09655ec17faa285575639ccbab05af8c82ff7395a078f409f6b3ab4f03a73fab",
+      "identity_read_sha256": "e4f94caafea1536937f53a8509ab32e130db310c18a0b7d3b8ea213dba6134f9"
+    },
+    {
+      "role_id": "zhao_wenhua",
+      "stage_id": "prime",
+      "display_name": "赵文华",
+      "prompt_chars": 1411,
+      "negative_chars": 402,
+      "prompt_sha256": "becd043a97c6f1ddf872de99b09478c37d9cb12736def710efd797a40b5d14e0",
+      "identity_read_sha256": "ace1a83a179c7776fd8ab2a06d5dd9145598ad49bba449dac63b1f902a20b6e7"
+    },
+    {
+      "role_id": "hu_zongxian",
+      "stage_id": "prime",
+      "display_name": "胡宗宪",
+      "prompt_chars": 1489,
+      "negative_chars": 381,
+      "prompt_sha256": "445228c0e6ea90f059160a39adf637c9d9299edbe84d97dd354c0a5fdb5dff1b",
+      "identity_read_sha256": "53a62d9ba1ef76231e93fa7267ba084fb43b715ae929e4013467c42593feca3d"
+    },
+    {
+      "role_id": "xu_wei",
+      "stage_id": "late",
+      "display_name": "徐渭",
+      "prompt_chars": 1535,
+      "negative_chars": 392,
+      "prompt_sha256": "d6aa520e06717f581e8b2850e89aafade8cea9bbf2f7f132ab2904cc8dd2e52f",
+      "identity_read_sha256": "898d9148adf9df296c9460077a704ab49ffcaf5b83fc4a3d2cb7ae880cc6bebb"
+    },
+    {
+      "role_id": "xu_wei",
+      "stage_id": "prime",
+      "display_name": "徐渭",
+      "prompt_chars": 1587,
+      "negative_chars": 392,
+      "prompt_sha256": "8707f3a494db2e0f102e750ec30aeffdc0ab6f93390ce98eb7adf50ae0e4a3ec",
+      "identity_read_sha256": "898d9148adf9df296c9460077a704ab49ffcaf5b83fc4a3d2cb7ae880cc6bebb"
+    },
+    {
+      "role_id": "wang_zhi",
+      "stage_id": "prime",
+      "display_name": "汪直",
+      "prompt_chars": 1484,
+      "negative_chars": 402,
+      "prompt_sha256": "c4863a63434e34a54697f2ee924cbea8f75ccaf65fc9f66e7a6ad609f059a7ba",
+      "identity_read_sha256": "e25da639e765f301fdcf46381ad1b9b3e5fc7692770b2320172cb146b65aebdd"
+    },
+    {
+      "role_id": "xu_hai",
+      "stage_id": "prime",
+      "display_name": "徐海",
+      "prompt_chars": 1553,
+      "negative_chars": 386,
+      "prompt_sha256": "2a0c9e6e3b63ec5c0c77ecaaef52e64b62cb5cde81b23974289e8d975243cb76",
+      "identity_read_sha256": "d7100a0ee80c0c2e435800f5e47b99abea2bf4ff0ef4c0f716e09364ca42e433"
+    },
+    {
+      "role_id": "xu_weixue",
+      "stage_id": "prime",
+      "display_name": "徐惟学",
+      "prompt_chars": 1472,
+      "negative_chars": 406,
+      "prompt_sha256": "33021afecd93483c16adb542f8a1ee07ab541fba73b4ac7ef4ff50883b6fd099",
+      "identity_read_sha256": "0ba48390b685e26d1da22fb8ffeed984e6cfc884df60df7aa644dd7a231b759a"
+    },
+    {
+      "role_id": "ma_ye",
+      "stage_id": "prime",
+      "display_name": "麻叶",
+      "prompt_chars": 1425,
+      "negative_chars": 376,
+      "prompt_sha256": "a16894aa27cd7c1f8749809371e1a978548007f8dc598fc2e7e7460fd9e82710",
+      "identity_read_sha256": "221a608636ce40a433d0d399ac901660e1d7207d75ab86c031048aa06d973795"
+    },
+    {
+      "role_id": "wang_cuiqiao",
+      "stage_id": "prime",
+      "display_name": "王翠翘",
+      "prompt_chars": 1494,
+      "negative_chars": 401,
+      "prompt_sha256": "8c64bf861b4d7d2bd764458909d967a8a9a23329727886ba42638d91696e2490",
+      "identity_read_sha256": "1de2ba512862a0836f599ce3dad4dfc589592366ca5af6d08b2274af86b8b851"
+    },
+    {
+      "role_id": "mao_haifeng",
+      "stage_id": "prime",
+      "display_name": "毛海峰",
+      "prompt_chars": 1428,
+      "negative_chars": 388,
+      "prompt_sha256": "03fe1c4ccbf7a4279f2d4c4cb70bc072f51781dadd80d16f5414365d8e7fdcd7",
+      "identity_read_sha256": "f4447bf29b899b5fa02953ba77a14d65f8eb1f49b8c89844f662685078d6669a"
+    },
+    {
+      "role_id": "xu_hong",
+      "stage_id": "prime",
+      "display_name": "徐洪",
+      "prompt_chars": 1455,
+      "negative_chars": 389,
+      "prompt_sha256": "bd913f66d8e809b10bf7d5230e6158620976bd1fd11f55798944add05eff42c7",
+      "identity_read_sha256": "23ba100e4f801a3164f7cf789ca25c5dad8a3e3bb3546fba2e08e1d548812ba9"
+    },
+    {
+      "role_id": "wang_bengu",
+      "stage_id": "prime",
+      "display_name": "王本固",
+      "prompt_chars": 1408,
+      "negative_chars": 401,
+      "prompt_sha256": "7dc94721ae91f6d110c520d17fa76fb2b6dd4d369f178eb32be9d440235db5d0",
+      "identity_read_sha256": "82a471dd0b1c04d600ddd35e4f8ffce803fdc23c391937f68e41ede9ece96f15"
+    },
+    {
+      "role_id": "wang_furen",
+      "stage_id": "prime",
+      "display_name": "王夫人",
+      "prompt_chars": 1475,
+      "negative_chars": 383,
+      "prompt_sha256": "aa3240b44a5269395395b05418d973db0871681aff185f9b8eeeb1263482ab3d",
+      "identity_read_sha256": "bd257d33d951885dbcece8943df5e9d868a650e2577d20460fc8372b02be99f2"
+    },
+    {
+      "role_id": "zou_yinglong",
+      "stage_id": "prime",
+      "display_name": "邹应龙",
+      "prompt_chars": 1398,
+      "negative_chars": 379,
+      "prompt_sha256": "d4c13c8ea78668ddd257d448ce1e94cf556e5c6ab0c4ea43fc757050cab96e70",
+      "identity_read_sha256": "f90750cf46c96d4a1baf3d3e74ad24bf4f26c214d6741a8374789471dff61299"
+    },
+    {
+      "role_id": "he_xinyi",
+      "stage_id": "prime",
+      "display_name": "何心隐",
+      "prompt_chars": 1458,
+      "negative_chars": 385,
+      "prompt_sha256": "09cfdca47858369a7f128f0ce567d57ace2aba5fb6a1bde67d6047b94f3a8a61",
+      "identity_read_sha256": "ff658a593fd7a7b0ab41b84a1be40af66dc2fb407103a482067cbf57f1914048"
+    },
+    {
+      "role_id": "lin_run",
+      "stage_id": "prime",
+      "display_name": "林润",
+      "prompt_chars": 1408,
+      "negative_chars": 389,
+      "prompt_sha256": "a1005d56fc4b8b4bf029c0929fe352355ea72aac90a5bbdecce1d71e0fc3efad",
+      "identity_read_sha256": "ffb65821d4ec1d84f65d08809e7c6a4318202cd76ea2ac517b42af1a0756a9f3"
+    },
+    {
+      "role_id": "yin_shidan",
+      "stage_id": "prime",
+      "display_name": "殷士儋",
+      "prompt_chars": 1406,
+      "negative_chars": 388,
+      "prompt_sha256": "81ab6f4a07c879a5d742937d17b665559ea02e104e89891eab6bcbc1da516ee0",
+      "identity_read_sha256": "0278f0d1967c42ca23bc3abdac6186e8315b30dda7ccb2f7d0c44e84dd11e502"
+    },
+    {
+      "role_id": "shao_daxia",
+      "stage_id": "prime",
+      "display_name": "邵大侠",
+      "prompt_chars": 1524,
+      "negative_chars": 384,
+      "prompt_sha256": "edad75c47ef6707525944d730ff432642f602d04065c748035e46b8fbfba8a4c",
+      "identity_read_sha256": "2c0431682da2a92c29dadf430086bc88b659d791decbca887568a1d9bffb9456"
+    },
+    {
+      "role_id": "wang_chonggu",
+      "stage_id": "prime",
+      "display_name": "王崇古",
+      "prompt_chars": 1486,
+      "negative_chars": 400,
+      "prompt_sha256": "06056433ee86135a8970fa8dd9466cc549385776742996b45dccd1cabe0c20b2",
+      "identity_read_sha256": "0302c3893f7fe30aff06fc1318d355365f457a100c84c2c09557a2d1b80e19af"
+    },
+    {
+      "role_id": "wang_xijue",
+      "stage_id": "prime",
+      "display_name": "王锡爵",
+      "prompt_chars": 1431,
+      "negative_chars": 393,
+      "prompt_sha256": "2f0e60fe1ea3dcb3bf8458c981743c3823788c557b060e4748df35942cb0ce03",
+      "identity_read_sha256": "2555b622e60cfcea6cbe8308f79a48ef8322f08f82acef31b59a13efa258ba50"
+    },
+    {
+      "role_id": "shi_xing",
+      "stage_id": "prime",
+      "display_name": "石星",
+      "prompt_chars": 1400,
+      "negative_chars": 383,
+      "prompt_sha256": "4e8a9ba94aeb282f1ab4afaf6545b8aa6d231a2c5f9da85ea5361881c3b083b2",
+      "identity_read_sha256": "523c3890de250770cf749443f7d7e5fad6ba758a13de90058ac6911b39402e9c"
+    },
+    {
+      "role_id": "zu_chengxun",
+      "stage_id": "prime",
+      "display_name": "祖承训",
+      "prompt_chars": 1417,
+      "negative_chars": 393,
+      "prompt_sha256": "3db6037ad8e6b93c10163611d4bee56130b356228195f2d3bb730e2b361da6c2",
+      "identity_read_sha256": "e036f92d447ff261989edda36b59cf876c156eb87e468b8a0e70bc92707b97be"
+    },
+    {
+      "role_id": "shen_weijing",
+      "stage_id": "prime",
+      "display_name": "沈惟敬",
+      "prompt_chars": 1483,
+      "negative_chars": 400,
+      "prompt_sha256": "d6a90f0be8cdef746f3aed8beb7ebb597fda6b9988279706bc142d1220d47262",
+      "identity_read_sha256": "f259ea414a789f93fd2858889996442b92d7421e02bbabf35011117b67f98075"
+    },
+    {
+      "role_id": "ma_gui",
+      "stage_id": "prime",
+      "display_name": "麻贵",
+      "prompt_chars": 1423,
+      "negative_chars": 384,
+      "prompt_sha256": "064cd4282715e70bf91b6bde64c824fda1b530f6ebf354f4deb6b268e0b008f3",
+      "identity_read_sha256": "312e572c113c4573a267b0f3be1788ad037626fb3d686e7e0d272eb03e0383cc"
+    },
+    {
+      "role_id": "deng_zilong",
+      "stage_id": "prime",
+      "display_name": "邓子龙",
+      "prompt_chars": 1408,
+      "negative_chars": 377,
+      "prompt_sha256": "9ffbdb5e612f426c237efed7b76f4d8d62fe7bf6e2a0b58f6f725fd54ab48074",
+      "identity_read_sha256": "f1322afa7fc50b3e196501028efd26674f133b82a39302776b0504939a86fdab"
+    },
+    {
+      "role_id": "zheng_guifei",
+      "stage_id": "prime",
+      "display_name": "郑贵妃",
+      "prompt_chars": 1497,
+      "negative_chars": 384,
+      "prompt_sha256": "c354d80ccdabd294aaf9c6ebf478bcbb43d5e117608699c5328b0f1603e0b769",
+      "identity_read_sha256": "ef9a3c0a64ed2336a6171c71a5a17d193c16c3866b9f0e4102a70d0a289bd9da"
+    },
+    {
+      "role_id": "jiao_shengguang",
+      "stage_id": "prime",
+      "display_name": "皦生光",
+      "prompt_chars": 1370,
+      "negative_chars": 377,
+      "prompt_sha256": "211c2373a484a3a55c69b5b0f39aa600f0fd903b97a39f16347786607cf49f82",
+      "identity_read_sha256": "70f6e17b856654bcaff889a2c4e33938048ad19d6814e5e69676486d2cedd8d8"
+    },
+    {
+      "role_id": "li_sancai",
+      "stage_id": "prime",
+      "display_name": "李三才",
+      "prompt_chars": 1471,
+      "negative_chars": 395,
+      "prompt_sha256": "2e528cc0768b6bb40ea73bd600e7da401abbf58230f4b45bbf7b849abed0d4a5",
+      "identity_read_sha256": "90cba4640a5438745a15e272281136900c876c2fb857054ebf882b9b2109ef47"
+    },
+    {
+      "role_id": "zhang_cha",
+      "stage_id": "prime",
+      "display_name": "张差",
+      "prompt_chars": 1390,
+      "negative_chars": 362,
+      "prompt_sha256": "57f69db9fd28f797bb0000b8f68da3f038933ef1e5a9f147361d45d601b7b088",
+      "identity_read_sha256": "afd5aff8c20f05022efe4dee0cf51bb9463ef269c38a979b2138e98830749be4"
+    },
+    {
+      "role_id": "wang_gao",
+      "stage_id": "prime",
+      "display_name": "王杲",
+      "prompt_chars": 1395,
+      "negative_chars": 396,
+      "prompt_sha256": "fc3cb6d856a023df054d1dc1fe814690ba9cc8231f1e0bcebeec60579ea55fab",
+      "identity_read_sha256": "3134f10230b02a0f0fca1957e58da06d9edfd136e12d4d80cf2e0cf3a999afdb"
+    },
+    {
+      "role_id": "atai",
+      "stage_id": "prime",
+      "display_name": "阿台",
+      "prompt_chars": 1373,
+      "negative_chars": 379,
+      "prompt_sha256": "5038827aa6c83c332a1e2c5be5ab04c9a3b94cd342e24bdd214e35ed4b07b58e",
+      "identity_read_sha256": "b9359b4a5a4ba7e9de68a237ff3ce3733d4961d63568c87d193113d9fe0b3be9"
+    },
+    {
+      "role_id": "giocangga",
+      "stage_id": "prime",
+      "display_name": "觉昌安",
+      "prompt_chars": 1395,
+      "negative_chars": 383,
+      "prompt_sha256": "87f58d34279ac1d22f90885ba79df3b011c1014abd6c0d96a6fe20cbaa89450c",
+      "identity_read_sha256": "4c862157e0e133e823cf089043a8713c895f1c6dd7d71e4e8ed67aceb37ecdd7"
+    },
+    {
+      "role_id": "nikan_wailan",
+      "stage_id": "prime",
+      "display_name": "尼堪外兰",
+      "prompt_chars": 1434,
+      "negative_chars": 402,
+      "prompt_sha256": "6f2d04e5550388a74ecc7c46bbb468afe4d3d34e1f3ecc8f5994e232051c0208",
+      "identity_read_sha256": "1650bb087e98e730d90d7ec86f1fe34442a9c50d68f0132090b42a8d9bd6678d"
+    },
+    {
+      "role_id": "du_song",
+      "stage_id": "prime",
+      "display_name": "杜松",
+      "prompt_chars": 1418,
+      "negative_chars": 383,
+      "prompt_sha256": "9d987e47d20bf93a6936af01f6af30f189cbfd0a38f8e82ca37cefa9054f57a8",
+      "identity_read_sha256": "d0f7b69713c527a16197d34e7d794c069ce247cff5266c3285d13b97a33a8bf0"
+    },
+    {
+      "role_id": "yang_hao",
+      "stage_id": "prime",
+      "display_name": "杨镐",
+      "prompt_chars": 1479,
+      "negative_chars": 380,
+      "prompt_sha256": "0fa100ca4778e5dbf28e2abfada8447f4d88bd7a1c96449848c3cd54c18b0c94",
+      "identity_read_sha256": "0bf10d544b13df46d66d205298002a9c494bac0a023bd46063866f8195a0d3b4"
+    },
+    {
+      "role_id": "ma_lin",
+      "stage_id": "prime",
+      "display_name": "马林",
+      "prompt_chars": 1468,
+      "negative_chars": 388,
+      "prompt_sha256": "44693d13833a3d8a03ad86aab60ab58260ddfba83e986ef98721bd58ed62dd59",
+      "identity_read_sha256": "0425e361a05f24fbfc1a56f1e292635b0fea87f928be87dd08287ff4387e22bf"
+    },
+    {
+      "role_id": "wang_an",
+      "stage_id": "prime",
+      "display_name": "王安",
+      "prompt_chars": 1474,
+      "negative_chars": 391,
+      "prompt_sha256": "d6994e95246e07fc339c3cdfc65a61193a317e76f48676142f3e21c28dbf0483",
+      "identity_read_sha256": "06ede7229af80ddeac9197b13c43ae1e9fbec177e3b91fcf073f01ac0d6daeba"
+    },
+    {
+      "role_id": "wang_huazhen",
+      "stage_id": "prime",
+      "display_name": "王化贞",
+      "prompt_chars": 1498,
+      "negative_chars": 389,
+      "prompt_sha256": "29e3471b89728e00466926966a1c7de08a456bee010ce5999720e5caf6e55566",
+      "identity_read_sha256": "cfd2cb07f742e1e84208238044a5addd3aba43cac4836ead51fe9b7605db4bf1"
+    },
+    {
+      "role_id": "ke_shi",
+      "stage_id": "prime",
+      "display_name": "客氏",
+      "prompt_chars": 1478,
+      "negative_chars": 384,
+      "prompt_sha256": "05d90cc5d3e93ed63f911da3398096d849b46963606865526c8f73c59d4f7578",
+      "identity_read_sha256": "8a65d05df3c4fb8ca5d8fc6dd049f17fadbf57c43e2d8b27a6382bd32a135373"
+    },
+    {
+      "role_id": "cui_chengxiu",
+      "stage_id": "prime",
+      "display_name": "崔呈秀",
+      "prompt_chars": 1403,
+      "negative_chars": 363,
+      "prompt_sha256": "533a3eff69ef24df48a7bebbb381ef97d12da33860b17294a90757ec3a3e9355",
+      "identity_read_sha256": "8d8f775382bafa33c5993bd2440eade6c2f6abfd37772cf54374a1ed0c4bce93"
+    },
+    {
+      "role_id": "kong_youde",
+      "stage_id": "prime",
+      "display_name": "孔有德",
+      "prompt_chars": 1441,
+      "negative_chars": 394,
+      "prompt_sha256": "72ede19143358d1ba4eb87c491ae97fb60200205606509c724da08e83ea606c3",
+      "identity_read_sha256": "a5714c9318f4f23c9a5700af7575bcd08ffa3d9072a938322757eee1ad97d3da"
+    },
+    {
+      "role_id": "zhang_xianzhong",
+      "stage_id": "prime",
+      "display_name": "张献忠",
+      "prompt_chars": 1474,
+      "negative_chars": 413,
+      "prompt_sha256": "9bb89b16429169cd9eb4620f4020ad5e2c19440efa9766529d5e6e648b460f94",
+      "identity_read_sha256": "f4a5d4f155fba79f36105cb2eadb00625d985ca019f5e5d3751760483e625e6b"
+    },
+    {
+      "role_id": "cao_wenzhao",
+      "stage_id": "prime",
+      "display_name": "曹文诏",
+      "prompt_chars": 1411,
+      "negative_chars": 374,
+      "prompt_sha256": "7b9d02b58166a195c0499f02b4d813d0be241b304b0acb317e055677168490cc",
+      "identity_read_sha256": "6ee71c95bde2519378e3f4024308d28fb2e623bc9a7a0935978b2991579bff81"
+    },
+    {
+      "role_id": "chen_qiyu",
+      "stage_id": "prime",
+      "display_name": "陈奇瑜",
+      "prompt_chars": 1380,
+      "negative_chars": 372,
+      "prompt_sha256": "609f7eeb903962721d9f65b9c7a33012fbbf65e1df2768827fdc859feca70640",
+      "identity_read_sha256": "bff2bf55c53787d941fef10ff2f4457cf51def0364f455a2c9913757905590dc"
+    },
+    {
+      "role_id": "gao_yingxiang",
+      "stage_id": "prime",
+      "display_name": "高迎祥",
+      "prompt_chars": 1451,
+      "negative_chars": 378,
+      "prompt_sha256": "d4b6205fc5a8958205413b2c58fda18038177fea1805d8f58e88cbbffa9d36dc",
+      "identity_read_sha256": "7cdabc218b6bac3bce3eec177a7acd2a52a482b4189ee9e9d0e559628c5f62e8"
+    },
+    {
+      "role_id": "zhou_yanru",
+      "stage_id": "prime",
+      "display_name": "周延儒",
+      "prompt_chars": 1464,
+      "negative_chars": 388,
+      "prompt_sha256": "806f99092e27ca450ccb06a512dd991c6562f7fc62856c606eeaf186fc2a9edf",
+      "identity_read_sha256": "da99f377958d109e419f2599f56e1d1b157a7b3863d576608476bfa36bec9caa"
+    },
+    {
+      "role_id": "xiong_wencan",
+      "stage_id": "prime",
+      "display_name": "熊文灿",
+      "prompt_chars": 1469,
+      "negative_chars": 367,
+      "prompt_sha256": "603e5d6d9cb3f3112548632731cd4cda5dbb908f088af4fc65dec980d0c03b07",
+      "identity_read_sha256": "3f5452a4b888b9b2fce6a7300f1e7ee445b172580de92b8a1d44fd40fb8744a9"
+    },
+    {
+      "role_id": "jingwen",
+      "stage_id": "prime",
+      "display_name": "静闻",
+      "prompt_chars": 1353,
+      "negative_chars": 376,
+      "prompt_sha256": "0a474cfd4bb19aee1c1537852292e2ddb9c72b1d2fb91728c476c8d9826a0f05",
+      "identity_read_sha256": "56792249d9b657bdf832f41431af853b5a31d0fd6b019274a34e6341c15d6330"
+    }
+  ]
+}

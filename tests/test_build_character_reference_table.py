@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import tempfile
 import unittest
 import copy
@@ -138,6 +139,62 @@ class CharacterReferenceTableTests(unittest.TestCase):
         self.assertTrue(all(row["reference_image"] == "" for row in rows))
         self.assertTrue(all("想象" in row["appearance"] for row in rows))
 
+    def test_no_reference_row_uses_structured_identity_card(self) -> None:
+        bibles = [{"roles": {"role_a": role("角色甲", 610)}}]
+        card = {
+            "basis": {
+                "kind": "project_inference",
+                "historical_claim": False,
+                "confidence": "project_design_only",
+                "historical_appearance_evidence": "none_verified",
+                "source_fields": [
+                    "identity_dna",
+                    "stage_prompts",
+                    "costume",
+                    "archetype",
+                ],
+                "inference_rules": [
+                    "function_shapes_build_and_posture",
+                    "climate_and_service_shape_skin_and_weathering",
+                    "stage_age_controls_soft_tissue_and_grooming",
+                    "costume_silhouette_supports_recognition",
+                    "avoid_ethnic_religious_and_moral_physiognomy",
+                    "avoid_actor_and_film_likeness",
+                ],
+            },
+            "identity_read": (
+                "A rigid young official reads first through a narrow watchful face "
+                "and squared shoulders, with a black cap and plain robe making the "
+                "bureaucratic pressure visible in his silhouette."
+            ),
+            "face": {
+                "silhouette_jaw": "square jaw silhouette",
+                "forehead_cheekbones": "flat forehead cheeks",
+                "brows": "heavy level brows",
+                "eyes": "small watchful eyes",
+                "nose": "broad straight nose",
+                "mouth": "thin hard mouth",
+                "chin_facial_hair": "clean chin moustache",
+                "skin_age": "weathered middle age",
+                "build_neck_posture": "rigid official neck",
+                "costume_cues": "black gauze cap",
+            },
+            "distinctive_traits": ["small watchful eyes"],
+            "visual_conflicts": [],
+        }
+
+        rows = module.build_table_rows(
+            bibles,
+            {"roles": []},
+            identity_cards={"role_a": card},
+        )
+
+        for value in card["face"].values():
+            self.assertIn(value, rows[0]["appearance"])
+        self.assertIn(card["identity_read"], rows[0]["appearance"])
+        self.assertIn("视觉依据", rows[0]["notes"])
+        self.assertTrue(rows[0]["appearance"].startswith("未见可靠单人画像"))
+
     def test_historical_text_and_explicit_portrait_are_classified(self) -> None:
         bibles = [
             {
@@ -173,6 +230,35 @@ class CharacterReferenceTableTests(unittest.TestCase):
         self.assertIn("姿貌雄杰", by_id["zhu_yuanzhang"]["appearance"])
         self.assertEqual(by_id["xu_youzhen"]["reference_type"], "历史画像／雕塑")
         self.assertEqual(by_id["xu_youzhen"]["reference_image"], "xuyouzheng.jpg")
+
+    def test_historical_text_row_retains_structured_identity_read(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        card = json.loads(
+            (root / "character_refs" / "_identity_cards.json").read_text(
+                encoding="utf-8"
+            )
+        )["cards"]["zhang_xianzhong"]
+        bibles = [{"roles": {"zhang_xianzhong": role("zhang_xianzhong", 865)}}]
+        manifest = {
+            "roles": [
+                manifest_record(
+                    "zhang_xianzhong",
+                    "zhang_xianzhong",
+                    source_kind="wikidata-p18",
+                    local_file="museum.jpg",
+                )
+            ]
+        }
+
+        rows = module.build_table_rows(
+            bibles,
+            manifest,
+            identity_cards={"zhang_xianzhong": card},
+        )
+
+        self.assertIn(card["identity_read"], rows[0]["appearance"])
+        self.assertTrue(rows[0]["historical_basis"])
+        self.assertIn("视觉依据", rows[0]["notes"])
 
     def test_preferred_wikimedia_image_replaces_lower_tier_source(self) -> None:
         bibles = [{"roles": {"zhu_yuanzhang": role("朱元璋", 1)}}]

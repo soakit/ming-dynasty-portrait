@@ -1,0 +1,2798 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "scope": "roles using description mode because no usable identity crop exists",
+    "historical_claim": false,
+    "required_face_fields": [
+      "silhouette_jaw",
+      "forehead_cheekbones",
+      "brows",
+      "eyes",
+      "nose",
+      "mouth",
+      "chin_facial_hair",
+      "skin_age",
+      "build_neck_posture",
+      "costume_cues"
+    ],
+    "minimum_distinct_visual_conflicts": 3,
+    "basis_rules": {
+      "no_reference_rule": "No reliable individual portrait is not evidence of a historical face. Treat every anatomical detail as project inference.",
+      "required_source_fields": [
+        "identity_dna",
+        "stage_prompts",
+        "costume",
+        "archetype"
+      ],
+      "required_inference_rules": [
+        "function_shapes_build_and_posture",
+        "climate_and_service_shape_skin_and_weathering",
+        "stage_age_controls_soft_tissue_and_grooming",
+        "costume_silhouette_supports_recognition",
+        "avoid_ethnic_religious_and_moral_physiognomy",
+        "avoid_actor_and_film_likeness"
+      ],
+      "minimum_identity_read_chars": 180,
+      "minimum_identity_read_words": 28,
+      "historical_claim": false
+    }
+  },
+  "cards": {
+    "atai": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "narrow hard diamond face with a long pointed jaw",
+        "forehead_cheekbones": "low weathered forehead and blade-like cheekbones",
+        "brows": "straight black brows set close above the eyes",
+        "eyes": "small narrowed brown eyes under taut lids",
+        "nose": "sharp straight bridge and pinched tip",
+        "mouth": "narrow tightly compressed lips",
+        "chin_facial_hair": "pointed chin and a thin black braided beard",
+        "skin_age": "late-thirties sun-scorched leathery skin",
+        "build_neck_posture": "wiry shoulders and a forward raider's neck",
+        "costume_cues": "wolf-fur collar over red cloth and battered Jurchen lamellar"
+      },
+      "distinctive_traits": [
+        "long pointed jaw",
+        "tight braided beard",
+        "wolf-fur asymmetry"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "qi_jiguang",
+          "reserved_traits": "bold straight brows, broad oval face and short pointed beard"
+        },
+        {
+          "role_id": "lu_xiangsheng",
+          "reserved_traits": "strong open cheekbones, clear heroic eyes and short black beard"
+        },
+        {
+          "role_id": "shimazu_yoshihiro",
+          "reserved_traits": "flattened nose, massive scarred face and thick grey-black beard"
+        }
+      ],
+      "identity_read": "Atai reads as a knife-thin frontier survivor: a long pointed jaw and blade-sharp cheekbones frame close-set, narrowed eyes and a pinched nose. His braided beard, sun-blackened skin, forward neck and asymmetric wolf-fur collar make him look ready to lunge from the saddle."
+    },
+    "cao_wenzhao": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "lean wedge face with a forward chin",
+        "forehead_cheekbones": "high flat forehead and sharp lateral cheekbones",
+        "brows": "thin brows sweeping upward like wings",
+        "eyes": "bright narrow eyes with vigilant upper lids",
+        "nose": "long hooked nose with a sharp downturned tip",
+        "mouth": "thin level lips and tense corners",
+        "chin_facial_hair": "clean chin with a pencil-thin moustache",
+        "skin_age": "late-thirties windburned complexion",
+        "build_neck_posture": "lean coiled torso and thrust-forward neck",
+        "costume_cues": "dark red cavalry armor, black cloak and weather-stained lance belt"
+      },
+      "distinctive_traits": [
+        "hawk-like hooked nose",
+        "winged brows",
+        "predatory forward lean"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "lu_xiangsheng",
+          "reserved_traits": "broad heroic cheekbones, clear frontal gaze and short black beard"
+        },
+        {
+          "role_id": "zou_yinglong",
+          "reserved_traits": "short arched brows, pointed moustache and narrower censor's face"
+        },
+        {
+          "role_id": "li_taihou",
+          "reserved_traits": "oval female face, high brows and firmly closed mouth"
+        }
+      ],
+      "identity_read": "Cao Wenzhao has the hooked profile of a hunter who expects the enemy to run. Winged brows, vigilant narrow eyes, a forward-thrust chin and a lean coiled neck create momentum even in a still portrait. The windburned skin, black cloak and lance belt sharpen the silhouette into a pursuit weapon."
+    },
+    "chen_qiyu": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "narrow oval face with a soft receding jaw",
+        "forehead_cheekbones": "high anxious forehead and flat cheeks",
+        "brows": "thin brows tilted inward",
+        "eyes": "small worried eyes with heavy inner lids",
+        "nose": "pinched narrow nose and low bridge",
+        "mouth": "small pursed mouth with downturned corners",
+        "chin_facial_hair": "weak chin under a sparse black beard",
+        "skin_age": "mid-forties sallow indoor complexion",
+        "build_neck_posture": "thin shoulders and rigid bureaucratic neck",
+        "costume_cues": "black gauze cap and dark green governor's robe with plain belt"
+      },
+      "distinctive_traits": [
+        "inward-tilted brows",
+        "pinched low nose",
+        "weak chin beneath sparse beard"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "ma_lin",
+          "reserved_traits": "long scholarly general face, high brow and sparse beard"
+        },
+        {
+          "role_id": "yang_hao",
+          "reserved_traits": "soft eyes, weak chin and careful moustache under commander armor"
+        },
+        {
+          "role_id": "ryu_seong_ryong",
+          "reserved_traits": "calm Korean scholar gaze, high forehead and thin black beard"
+        }
+      ],
+      "identity_read": "Chen Qiyu reads as a governor visibly crushed by bad options: an anxious forehead, inward-tilted brows and a pinched low nose dominate his narrow face. His weak chin, sparse beard, rigid neck and narrow dark-green robe suggest protocol holding together a man who trusts procedure more than men."
+    },
+    "cui_chengxiu": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long narrow face with a tucked chin",
+        "forehead_cheekbones": "smooth sloping forehead and hollow temples",
+        "brows": "high arched brows with unequal elevation",
+        "eyes": "shifting narrow eyes and lifted outer lids",
+        "nose": "sharp thin nose with a narrow tip",
+        "mouth": "thin mobile mouth curved into a false half-smile",
+        "chin_facial_hair": "smooth chin and a thin black moustache",
+        "skin_age": "late-forties pale unweathered skin",
+        "build_neck_posture": "slim shoulders and a conciliatory side-lean",
+        "costume_cues": "black cap, dark purple official robe and ornate faction-broker trim"
+      },
+      "distinctive_traits": [
+        "uneven arched brows",
+        "false half-smile",
+        "sideways faction-broker posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_xijue",
+          "reserved_traits": "long square jaw, heavy brows and obstinate clear eyes"
+        },
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined oval face, elegant high nose and composed mouth"
+        },
+        {
+          "role_id": "zhao_quan",
+          "reserved_traits": "receding hairline, pointed moustache and darting frontier eyes"
+        }
+      ],
+      "identity_read": "Cui Chengxiu is built from sideways motion: uneven arched brows, a false half-smile and hollow temples make his gaze slide toward whoever currently holds power. The tucked chin, slim shoulders, purple brocade and ornate cap turn courtly polish into an unmistakable survival strategy."
+    },
+    "deng_zilong": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "lean long face with a bony square jaw",
+        "forehead_cheekbones": "weathered brow and prominent lower cheekbones",
+        "brows": "white wiry brows angled downward",
+        "eyes": "small fierce eyes set in deep creases",
+        "nose": "long bony nose with a slightly hooked tip",
+        "mouth": "thin grim mouth sunk between deep wrinkles",
+        "chin_facial_hair": "long narrow white beard and moustache",
+        "skin_age": "early-seventies deeply lined sea-weathered skin",
+        "build_neck_posture": "gaunt upright frame and forward naval stance",
+        "costume_cues": "dark steel naval armor, faded crimson cloth and plain iron helmet"
+      },
+      "distinctive_traits": [
+        "white wiry brows",
+        "long thin white beard",
+        "fatalistic veteran stare"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "hong_chengchou",
+          "reserved_traits": "grey-black beard, high cheekbones and severe middle-aged authority"
+        },
+        {
+          "role_id": "daishan",
+          "reserved_traits": "thick braided beard, broad mature cheeks and calm noble eyes"
+        },
+        {
+          "role_id": "sun_chuanting",
+          "reserved_traits": "square jaw, dense black beard and focused commander's gaze"
+        }
+      ],
+      "identity_read": "Deng Zilong looks like a veteran admiral carved by salt and command: white wiry brows, fierce eyes set in deep creases and a long thin white beard frame a gaunt but upright frame. Faded crimson cloth over dark naval armor gives him the fatal calm of a man who has already accepted the cost."
+    },
+    "du_song": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "hard square face with a broad thrusting jaw",
+        "forehead_cheekbones": "low broad forehead and heavy flat cheekbones",
+        "brows": "dense straight brows meeting near the bridge",
+        "eyes": "blazing round eyes with exposed upper lids",
+        "nose": "short broad nose with flared wings",
+        "mouth": "wide mouth clamped into an impatient line",
+        "chin_facial_hair": "heavy chin swallowed by a dense black beard",
+        "skin_age": "late-forties sun-cracked skin",
+        "build_neck_posture": "bull-necked powerful body leaning toward attack",
+        "costume_cues": "heavy black field armor, crimson underlayer and crossed battle axes"
+      },
+      "distinctive_traits": [
+        "brows meeting near the bridge",
+        "flared short nose",
+        "bull-necked assault posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "liu_ting",
+          "reserved_traits": "massive scarred face, flattened fearless eyes and huge black beard"
+        },
+        {
+          "role_id": "kong_youde",
+          "reserved_traits": "rough aggrieved cheeks, suspicious eyes and thick moustache"
+        },
+        {
+          "role_id": "wang_gao",
+          "reserved_traits": "arrogant Jurchen chief face, wide nose and fur-trimmed silhouette"
+        }
+      ],
+      "identity_read": "Du Song is a blunt instrument made visible. Dense brows meet over blazing eyes, the short nose flares above a clamped mouth, and a heavy beard merges into a thrusting jaw. His bull neck, forward lean, black field armor and crossed axes announce violence arriving before strategy has caught up."
+    },
+    "gao_yingxiang": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "rebel-leader visual contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad weathered face with a heavy under-jaw",
+        "forehead_cheekbones": "low lined forehead and broad windburned cheeks",
+        "brows": "thick black brows lifted at the outer ends",
+        "eyes": "bold wide-set eyes with crow's-feet",
+        "nose": "large straight nose with blunt wings",
+        "mouth": "wide open smile with a hard lower lip",
+        "chin_facial_hair": "thick black beard split at the chin",
+        "skin_age": "late-forties ravaged field-weathering",
+        "build_neck_posture": "barrel-chested body and challenging raised chin",
+        "costume_cues": "patchwork rebel armor, brown peasant coat and knotted red headband"
+      },
+      "distinctive_traits": [
+        "split black beard",
+        "challenging raised chin",
+        "patchwork rebel silhouette"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "li_zicheng",
+          "reserved_traits": "square peasant skull, heavy deep eyes and dense untrimmed beard"
+        },
+        {
+          "role_id": "zhang_xianzhong",
+          "reserved_traits": "round cunning cheeks, bright sharp eyes and tiger-fur trim"
+        },
+        {
+          "role_id": "nurhaci",
+          "reserved_traits": "long mature Jurchen ruler face, high brows and imperial severity"
+        }
+      ],
+      "identity_read": "Gao Yingxiang radiates dangerous popular charisma through a broad windburned face, lifted outer brows and a wide smile restrained by a hard lower lip. The split black beard, barrel chest and raised chin make him feel like a man addressing a crowd, while patchwork armor and a red headband keep the silhouette proudly improvised."
+    },
+    "giocangga": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad elderly face with a soft blunt jaw",
+        "forehead_cheekbones": "deep horizontal brow and rounded high cheeks",
+        "brows": "sparse grey brows with mild arches",
+        "eyes": "calm narrow eyes almost hidden by heavy lids",
+        "nose": "broad low nose with thick wings",
+        "mouth": "small lined mouth held behind a long moustache",
+        "chin_facial_hair": "long grey moustache and a thin chin beard",
+        "skin_age": "early-sixties weathered papery skin",
+        "build_neck_posture": "layered shoulders and cautious tucked chin",
+        "costume_cues": "grey fur-lined Jurchen robe, old lamellar pieces and simple fur hat"
+      },
+      "distinctive_traits": [
+        "soft blunt elder jaw",
+        "long grey moustache",
+        "cautious tucked chin"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "ye_xianggao",
+          "reserved_traits": "tall narrow dignified face, long nose and thin grey-black beard"
+        },
+        {
+          "role_id": "zhang_jing",
+          "reserved_traits": "rectangular sun-lined face, decisive deep eyes and grey-streaked moustache"
+        },
+        {
+          "role_id": "wang_xijue",
+          "reserved_traits": "long square jaw, hard clear eyes and short dark beard"
+        }
+      ],
+      "identity_read": "Giocangga reads as a clan elder trying to keep a dangerous family alive. Heavy lids almost hide calm narrow eyes beneath sparse grey brows, while a soft blunt jaw and long moustache suggest patience rather than softness. Layered furs, old lamellar plates and a tucked chin complete the diplomacy."
+    },
+    "he_xinyi": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad angular face with an asymmetrical jaw",
+        "forehead_cheekbones": "massive forehead and sharp flaring cheekbones",
+        "brows": "thick uneven brows scattered above restless eyes",
+        "eyes": "bright penetrating eyes that look past the viewer",
+        "nose": "strong straight nose with uneven wings",
+        "mouth": "wide mobile mouth caught in a half-smile",
+        "chin_facial_hair": "untidy short black beard and rough sideburns",
+        "skin_age": "early-fifties road-worn skin",
+        "build_neck_posture": "broad bony shoulders and argumentative forward stance",
+        "costume_cues": "worn brown scholar robe, black cloth cap and travel staff"
+      },
+      "distinctive_traits": [
+        "massive forehead",
+        "asymmetrical jaw",
+        "argumentative forward stance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "sun_chuanting",
+          "reserved_traits": "disciplined square face, focused gaze and dense black beard"
+        },
+        {
+          "role_id": "gao_gong",
+          "reserved_traits": "compact powerful build, heavy straight brows and imperious alert eyes"
+        },
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined symmetrical oval face, elegant nose and controlled mouth"
+        }
+      ],
+      "identity_read": "He Xinyi has the unbalanced intensity of a teacher who argues with the state. A massive forehead, asymmetric jaw and flaring cheekbones overwhelm the face; restless eyes and a mobile half-smile interrupt any attempt at composure. His broad shoulders, travel staff and worn brown scholar robe make thought itself look combative."
+    },
+    "hu_zongxian": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "narrow vertical face with a long tapered jaw",
+        "forehead_cheekbones": "high forehead and sunken lower cheeks",
+        "brows": "thin brows drawn low over heavy lids",
+        "eyes": "appraising half-hooded eyes with tired lower lids",
+        "nose": "long straight nose with a narrow tip",
+        "mouth": "thin guarded mouth and slightly uneven corners",
+        "chin_facial_hair": "thin moustache and short pointed goatee",
+        "skin_age": "early-forties fatigued campaign complexion",
+        "build_neck_posture": "lean shoulders and carefully controlled upright neck",
+        "costume_cues": "black winged gauze cap, dark blue official-military robe and leather belt"
+      },
+      "distinctive_traits": [
+        "sunken lower cheeks",
+        "tired hooded appraisal",
+        "short pointed goatee"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "qian_qianyi",
+          "reserved_traits": "cultured long face, elegant brows and calm scholarly gaze"
+        },
+        {
+          "role_id": "wen_tiren",
+          "reserved_traits": "smooth narrow official face, soft hooded eyes and neat moustache"
+        },
+        {
+          "role_id": "wang_shizhen",
+          "reserved_traits": "refined high brow, bright observant eyes and thin elegant moustache"
+        }
+      ],
+      "identity_read": "Hu Zongxian looks like a strategist operating on too little sleep: a long tapered face, sunken lower cheeks and heavy-lidded appraising eyes give him a guarded, calculating fatigue. The thin moustache and pointed goatee, controlled neck and blue official-military robe preserve authority despite the visible strain."
+    },
+    "jiao_shengguang": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "thin triangular face with a receding jaw",
+        "forehead_cheekbones": "high dome forehead and hollow cheeks",
+        "brows": "uneven brows with a nervous left lift",
+        "eyes": "small darting eyes surrounded by dark rings",
+        "nose": "sharp bent nose with a red tip",
+        "mouth": "small loose mouth with cracked corners",
+        "chin_facial_hair": "patchy beard and uneven sideburns",
+        "skin_age": "late-thirties malnourished sallow skin",
+        "build_neck_posture": "bony stooped shoulders and defensive neck",
+        "costume_cues": "soiled grey scholar robe, torn black cap and worn cloth shoes"
+      },
+      "distinctive_traits": [
+        "receding jaw",
+        "left brow tic",
+        "patchy malnourished beard"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "ye_xianggao",
+          "reserved_traits": "tall dignified frame, calm hooded eyes and long formal beard"
+        },
+        {
+          "role_id": "shen_weijing",
+          "reserved_traits": "confident schemer's smile, mobile brows and unarmed envoy swagger"
+        },
+        {
+          "role_id": "xu_qianxue",
+          "reserved_traits": "anxious scholar face, receding hair and straggly weak beard"
+        }
+      ],
+      "identity_read": "Jiao Shengguang reads as a man cornered by his own schemes. A receding triangular face, nervous lifted brow, darting ringed eyes and cracked mouth make every glance seem temporary. Patchy facial hair, stooped shoulders, soiled grey robes and a torn cap place him at the edge of respectable society."
+    },
+    "jingwen": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "thin gentle oval face with a small rounded jaw",
+        "forehead_cheekbones": "high smooth forehead and soft flat cheeks",
+        "brows": "fine brows naturally lowered",
+        "eyes": "calm downcast eyes with long lower lids",
+        "nose": "small modest nose with a straight bridge",
+        "mouth": "small serene mouth with slightly closed corners",
+        "chin_facial_hair": "clean shaven head with no facial hair",
+        "skin_age": "late-thirties pale travel-worn skin",
+        "build_neck_posture": "frail narrow shoulders and patient bowed neck",
+        "costume_cues": "worn grey monk robe, prayer beads and simple cloth satchel"
+      },
+      "distinctive_traits": [
+        "shaved head",
+        "naturally lowered brows",
+        "patient bowed neck"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhu_changluo",
+          "reserved_traits": "narrow anxious imperial face, thin hesitant moustache and prince's tension"
+        },
+        {
+          "role_id": "gao_panlong",
+          "reserved_traits": "long scholar face, meditative eyes and thin moustache"
+        },
+        {
+          "role_id": "jiajing",
+          "reserved_traits": "thin severe imperial face, sharp eyes and pointed goatee"
+        }
+      ],
+      "identity_read": "Jingwen's identity comes from stillness rather than ornament: a smooth high forehead, naturally lowered fine brows and calm downcast eyes sit above a small serene mouth. His shaved head, frail bowed neck, faded grey robe and prayer beads suggest endurance carried without complaint."
+    },
+    "ke_shi": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "sharp oval face with a narrow elegant jaw",
+        "forehead_cheekbones": "high glossy forehead and high sharp cheeks",
+        "brows": "high plucked brows with dominant arches",
+        "eyes": "forceful almond eyes with heavy outer lids",
+        "nose": "straight narrow nose with a fine tip",
+        "mouth": "small hard mouth with reddened centered lips",
+        "chin_facial_hair": "pointed bare chin with no facial hair",
+        "skin_age": "early-fifties well-kept mature complexion",
+        "build_neck_posture": "erect neck and possessive squared shoulders",
+        "costume_cues": "lavish dark plum palace robe, gold embroidery, fur collar and elaborate pins"
+      },
+      "distinctive_traits": [
+        "high plucked brows",
+        "possessive almond stare",
+        "plum-and-gold palace silhouette"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_furen",
+          "reserved_traits": "plain armor over blue robe, military stare and practical helmet"
+        },
+        {
+          "role_id": "li_xuanshi",
+          "reserved_traits": "pale sharp face, willful narrowed eyes and tight small mouth"
+        },
+        {
+          "role_id": "zheng_guifei",
+          "reserved_traits": "calculating almond eyes, softer oval face and crimson imperial favor"
+        }
+      ],
+      "identity_read": "Ke Shi reads as possessive authority in palace dress: high plucked brows, heavy-lidded almond eyes and a hard centered mouth dominate a sharp oval face. Her squared shoulders and erect neck give the plum-and-gold robe an aggressive symmetry, while the fur collar and elaborate pins add weight rather than mere decoration."
+    },
+    "kong_youde": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad hard face with an uneven lower jaw",
+        "forehead_cheekbones": "rough low forehead and thick weathered cheeks",
+        "brows": "heavy black brows pinched at the centers",
+        "eyes": "suspicious eyes with exposed lower whites",
+        "nose": "wide blunt nose with a crooked bridge",
+        "mouth": "thick mouth held in an aggrieved scowl",
+        "chin_facial_hair": "stubbled chin and a dense black moustache",
+        "skin_age": "late-thirties coal-and-wind grime",
+        "build_neck_posture": "thick short neck and braced soldier's shoulders",
+        "costume_cues": "soiled red field armor over miner's brown clothes and battered helmet"
+      },
+      "distinctive_traits": [
+        "uneven lower jaw",
+        "exposed lower-eye whites",
+        "aggrieved soldier scowl"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "sun_chuanting",
+          "reserved_traits": "square determined face, focused eyes and disciplined neat beard"
+        },
+        {
+          "role_id": "zu_chengxun",
+          "reserved_traits": "proud narrow eyes, heavy curled moustache and overconfident cavalry bearing"
+        },
+        {
+          "role_id": "taksi",
+          "reserved_traits": "bold direct eyes, broad Jurchen leader nose and black moustache"
+        }
+      ],
+      "identity_read": "Kong Youde looks permanently aggrieved. An uneven jaw, pinched heavy brows, suspicious eyes exposing the lower whites and a thick scowling mouth make betrayal feel imminent. Coal-and-wind grime, a dense moustache, battered armor and miner's clothing identify a soldier promoted by hardship rather than courtly trust."
+    },
+    "li_sancai": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "official visual contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad round-cornered face with a strong jaw",
+        "forehead_cheekbones": "wide forehead and high projecting cheekbones",
+        "brows": "bold mobile brows raised at the centers",
+        "eyes": "bright wide-set eyes that invite an audience",
+        "nose": "thick straight nose with broad wings",
+        "mouth": "full mouth trained into a public smile",
+        "chin_facial_hair": "strong chin under a thick black moustache",
+        "skin_age": "late-forties robust patrician complexion",
+        "build_neck_posture": "big-chested body and expansive chin lift",
+        "costume_cues": "black gauze cap, dark crimson governor's robe and heavy leather belt"
+      },
+      "distinctive_traits": [
+        "public performing smile",
+        "expansive chest",
+        "high projecting cheekbones"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_chonggu",
+          "reserved_traits": "weathered frontier-official face, calm deep eyes and practical cloak"
+        },
+        {
+          "role_id": "wang_bengu",
+          "reserved_traits": "pale broad face, unblinking rigid stare and oversized ceremonial belt"
+        },
+        {
+          "role_id": "yang_bo",
+          "reserved_traits": "angular reserved face, unreadable courtier gaze and compact beard"
+        }
+      ],
+      "identity_read": "Li Sancai reads as a politician who performs strength for an audience. Bold center-raised brows, wide-set bright eyes, projecting cheekbones and a trained public smile dominate his broad face. The large chest, lifted chin, heavy leather belt and crimson governor's robe make the performance at once persuasive and too large to trust."
+    },
+    "lin_run": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long clean face with a narrow level jaw",
+        "forehead_cheekbones": "high smooth forehead and shallow flat cheeks",
+        "brows": "sharply level brows without an arch",
+        "eyes": "lucid still eyes with straight upper lids",
+        "nose": "straight narrow nose with a precise tip",
+        "mouth": "small narrow mouth closed with exact pressure",
+        "chin_facial_hair": "completely clean-shaven chin and lip",
+        "skin_age": "mid-thirties clear indoor complexion",
+        "build_neck_posture": "slender erect figure with a still investigator's head",
+        "costume_cues": "black censor cap and dark blue investigator robe with restrained silver trim"
+      },
+      "distinctive_traits": [
+        "unarched level brows",
+        "clean-shaven long face",
+        "still investigator posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhu_youjian",
+          "reserved_traits": "anxious resolute imperial eyes, thin moustache and high-strung bearing"
+        },
+        {
+          "role_id": "xu_hong",
+          "reserved_traits": "young hostage tension, faint moustache and narrow anxious face"
+        },
+        {
+          "role_id": "zhou_yanru",
+          "reserved_traits": "handsome operator's arched brows, clever eyes and thin moustache"
+        }
+      ],
+      "identity_read": "Lin Run's authority is precise and unnerving. A long clean face is divided by sharply level brows, lucid still eyes and a narrow mouth closed with exact pressure. His clean-shaven lip, erect investigator's neck, blue censor robe and restrained silver trim suggest evidence gathered before accusation."
+    },
+    "ma_gui": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "frontier-commander visual contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad square face with a heavy grizzled jaw",
+        "forehead_cheekbones": "weathered low forehead and flat strong cheekbones",
+        "brows": "thick grey-streaked brows over narrowed eyes",
+        "eyes": "sharp patient eyes with deep outer creases",
+        "nose": "broad straight nose with thickened wings",
+        "mouth": "wide restrained mouth beneath a grey-streaked moustache",
+        "chin_facial_hair": "square jaw with close grey stubble",
+        "skin_age": "late-fifties dry highland weathering",
+        "build_neck_posture": "thick compact torso and settled defensive posture",
+        "costume_cues": "dark indigo field armor, crimson sash and plain iron helmet"
+      },
+      "distinctive_traits": [
+        "grizzled heavy jaw",
+        "patient narrowed eyes",
+        "settled defensive posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "ma_lin",
+          "reserved_traits": "long scholarly general face, high brow and hesitant weak chin"
+        },
+        {
+          "role_id": "liu_ting",
+          "reserved_traits": "massive scarred face, flattened nose and huge beard"
+        },
+        {
+          "role_id": "chen_lin",
+          "reserved_traits": "round Cantonese admiral face, bright commanding eyes and short grey-black beard"
+        }
+      ],
+      "identity_read": "Ma Gui reads as a highland veteran who has learned to wait. A broad square face, grizzled jaw, grey-streaked brows and narrowed patient eyes sit above a broad nose and restrained moustache. The compact torso, defensive stance and plain indigo campaign armor make experience look heavier than rank."
+    },
+    "ma_lin": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long narrow scholar-general face with a soft under-jaw",
+        "forehead_cheekbones": "very high exposed forehead and shallow worried cheeks",
+        "brows": "thin brows lifted at the inner ends",
+        "eyes": "small indecisive eyes with lowered outer lids",
+        "nose": "thin narrow nose and slightly pinched tip",
+        "mouth": "small hesitant mouth with a weak lower lip",
+        "chin_facial_hair": "weak receding chin under a sparse black beard",
+        "skin_age": "mid-fifties dry administrative complexion",
+        "build_neck_posture": "narrow sloping shoulders and overburdened commander stance",
+        "costume_cues": "black official cap, dark layered robe and practical field armor"
+      },
+      "distinctive_traits": [
+        "very high exposed forehead",
+        "weak receding chin",
+        "narrow overburdened shoulders"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "chen_qiyu",
+          "reserved_traits": "narrow cautious face, inward-tilted brows and rigid governor posture"
+        },
+        {
+          "role_id": "yang_hao",
+          "reserved_traits": "soft worried eyes, careful moustache and burdened campaign cloak"
+        },
+        {
+          "role_id": "ryu_seong_ryong",
+          "reserved_traits": "calm Korean scholar gaze, refined forehead and thin black beard"
+        }
+      ],
+      "identity_read": "Ma Lin is an administrator wearing war he never fully controls. A very high forehead, inward-lifted brows, indecisive eyes and a weak receding chin dominate a narrow face. The thin beard, layered scholar robe and practical armor sit awkwardly together, while sloping shoulders carry visible indecision."
+    },
+    "ma_ye": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long gaunt face with a pointed wary jaw",
+        "forehead_cheekbones": "narrow forehead and hollow pock-scarred cheeks",
+        "brows": "sparse uneven brows rising suspiciously",
+        "eyes": "small guarded eyes shifting sideways",
+        "nose": "hooked nose with a downturned tip",
+        "mouth": "thin tight mouth beneath a drooping moustache",
+        "chin_facial_hair": "pointed chin with a straggling moustache",
+        "skin_age": "late-thirties pitted sea-weathered skin",
+        "build_neck_posture": "thin shoulders held in a defensive hunch",
+        "costume_cues": "patched brown sea coat, mismatched plates and faded crimson headband"
+      },
+      "distinctive_traits": [
+        "hollow pock-scarred cheeks",
+        "sideways guarded eyes",
+        "defensive hunched shoulders"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "xu_qianxue",
+          "reserved_traits": "receding hairline, straggly weak beard and anxious scholar posture"
+        },
+        {
+          "role_id": "gu_lin",
+          "reserved_traits": "calm elder gaze, high cheekbones and thin grey beard"
+        },
+        {
+          "role_id": "zhao_quan",
+          "reserved_traits": "receding hair, pointed moustache and shifty frontier schemer look"
+        }
+      ],
+      "identity_read": "Ma Ye looks like a pirate calculating which exit remains unguarded. Hollow pock-scarred cheeks, uneven brows, sideways eyes and a hooked nose give the gaunt face a suspicious asymmetry. His straggling moustache, mismatched plates and hunched shoulders keep the body visibly poised for retreat."
+    },
+    "mao_haifeng": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "young hard oval face with a sharp tucked jaw",
+        "forehead_cheekbones": "flat brow and high tense cheekbones",
+        "brows": "severe black brows drawn close",
+        "eyes": "intense dark eyes with narrowed outer corners",
+        "nose": "short sharp nose with a straight bridge",
+        "mouth": "tight defiant mouth and compressed lips",
+        "chin_facial_hair": "clean chin, thin moustache and temple scar",
+        "skin_age": "late-twenties sea-salt taut skin",
+        "build_neck_posture": "lean cable-tight shoulders and combative neck",
+        "costume_cues": "black-crimson coastal armor, waterproof cloak and matchlock holster"
+      },
+      "distinctive_traits": [
+        "temple scar",
+        "cable-tight shoulders",
+        "defiant compressed mouth"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "lu_xiangsheng",
+          "reserved_traits": "broad heroic cheekbones, calm loyal gaze and short beard"
+        },
+        {
+          "role_id": "qi_jiguang",
+          "reserved_traits": "focused straight brows, broader oval face and disciplined commander calm"
+        },
+        {
+          "role_id": "wu_weizhong",
+          "reserved_traits": "weathered southern general face, calm narrowed eyes and short beard"
+        }
+      ],
+      "identity_read": "Mao Haifeng reads as young pride pulled cable-tight. Severe close brows, intense narrowed eyes and a compressed defiant mouth dominate a hard oval face, while a temple scar cuts across otherwise taut sea-salt skin. The black-crimson armor and matchlock holster make his courage feel impatient and combustible."
+    },
+    "nikan_wailan": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "narrow triangular face with a pointed jaw",
+        "forehead_cheekbones": "high narrow forehead and pinched cheekbones",
+        "brows": "thin brows lifted in permanent calculation",
+        "eyes": "shifty narrow eyes looking toward the stronger side",
+        "nose": "pointed nose with a sharp downward tip",
+        "mouth": "small thin mouth tucked at one corner",
+        "chin_facial_hair": "pointed chin with a thin black moustache",
+        "skin_age": "late-thirties dry frontier skin",
+        "build_neck_posture": "narrow shoulders and nervous side-turned neck",
+        "costume_cues": "dark green riding robe, light leather armor and fur-edged cap"
+      },
+      "distinctive_traits": [
+        "pointed triangular skull",
+        "one-sided tucked mouth",
+        "nervous side-turned neck"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhao_quan",
+          "reserved_traits": "receding hairline, pointed moustache and openly shifty frontier manner"
+        },
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined oval face, composed mouth and supreme administrative confidence"
+        },
+        {
+          "role_id": "hong_taiji",
+          "reserved_traits": "long Jurchen ruler face, deep calculating eyes and braided moustache"
+        }
+      ],
+      "identity_read": "Nikan Wailan looks permanently turned toward the stronger side. A pointed triangular face, pinched cheeks, calculating narrow eyes and a mouth tucked at one corner create a profile designed to avoid blame. The fur-edged cap, light leather armor and nervous side-turned neck keep his opportunism visible."
+    },
+    "shen_weijing": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long expressive face with a narrow lively jaw",
+        "forehead_cheekbones": "mobile forehead and hollow quick cheeks",
+        "brows": "long brows that jump at irregular angles",
+        "eyes": "bright cunning eyes set wide apart",
+        "nose": "pointed nose with a mobile tip",
+        "mouth": "wide persuasive mouth beneath a drooping moustache",
+        "chin_facial_hair": "small chin with a thin uneven moustache",
+        "skin_age": "late-forties road-worn persuasive complexion",
+        "build_neck_posture": "loose shoulders and theatrical forward presentation",
+        "costume_cues": "plain grey merchant robe, black cap, worn boots and travel satchel"
+      },
+      "distinctive_traits": [
+        "irregularly jumping brows",
+        "wide persuasive mouth",
+        "theatrical unarmed swagger"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "toyotomi_hideyoshi",
+          "reserved_traits": "monkey-like alert eyes, prominent Sengoku cheekbones and shrewd grin"
+        },
+        {
+          "role_id": "luo_longwen",
+          "reserved_traits": "low hairline, smooth ingratiating brows and permanent sycophantic smile"
+        },
+        {
+          "role_id": "shen_shixing",
+          "reserved_traits": "gentle high forehead, soft hooded eyes and restrained statesman calm"
+        }
+      ],
+      "identity_read": "Shen Weijing looks like a dangerous story already in progress. Long irregular brows jump above wide cunning eyes, while a pointed mobile nose and broad persuasive mouth animate his expressive face. The drooping moustache, loose merchant robe and unarmed forward swagger make him feel both charming and impossible to guarantee."
+    },
+    "shao_daxia": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "sly triangular face with a receding narrow jaw",
+        "forehead_cheekbones": "high receding hairline and sharp flat cheekbones",
+        "brows": "thin brows arched in mocking calculation",
+        "eyes": "small glittering narrow eyes set close together",
+        "nose": "thin pointed nose with a curved tip",
+        "mouth": "small smiling mouth under a sparse curling moustache",
+        "chin_facial_hair": "weak pointed chin and a sparse curling moustache",
+        "skin_age": "early-forties polished streetwise complexion",
+        "build_neck_posture": "light shoulders and theatrical sideways presentation",
+        "costume_cues": "flashy dark purple travelling coat, black cap and folded fan"
+      },
+      "distinctive_traits": [
+        "glittering close-set eyes",
+        "sparse curling moustache",
+        "folded-fan theatrical presentation"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "luo_longwen",
+          "reserved_traits": "low hairline, pliant face and permanent ingratiating smile"
+        },
+        {
+          "role_id": "shen_weijing",
+          "reserved_traits": "long expressive face, wide persuasive mouth and unarmed envoy swagger"
+        },
+        {
+          "role_id": "zhao_wenhua",
+          "reserved_traits": "sycophantic stoop, pointed receding jaw and ornate official robe"
+        }
+      ],
+      "identity_read": "Shao Daxia reads as a streetwise performance in a flashy coat. A receding hairline, glittering close-set eyes, mocking arched brows and a sparse curling moustache make his triangular face difficult to pin down. The folded fan, purple travelling coat and theatrical side presentation turn social improvisation into his primary weapon."
+    },
+    "shi_xing": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "full oval official face with a broad soft jaw",
+        "forehead_cheekbones": "high rounded forehead and fleshy cheeks",
+        "brows": "heavy brows pinched by constant worry",
+        "eyes": "troubled dark eyes with sagging lower lids",
+        "nose": "broad straight nose with rounded tip",
+        "mouth": "full mouth with downward strained corners",
+        "chin_facial_hair": "soft broad chin under a short dense beard",
+        "skin_age": "mid-fifties tired ministerial complexion",
+        "build_neck_posture": "thick shoulders bowed by responsibility",
+        "costume_cues": "black cap, dark red minister's robe and plain jade belt"
+      },
+      "distinctive_traits": [
+        "worried pinched brows",
+        "fleshy full oval face",
+        "responsibility-bowed shoulders"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_jiabing",
+          "reserved_traits": "long upright official face, steady eyes and disciplined dense beard"
+        },
+        {
+          "role_id": "wang_chonggu",
+          "reserved_traits": "weathered frontier cheeks, calm deep eyes and confident cloak"
+        },
+        {
+          "role_id": "daishan",
+          "reserved_traits": "mature Jurchen noble cheeks, calm eyes and thick braided beard"
+        }
+      ],
+      "identity_read": "Shi Xing reads as responsibility physically bearing down on a minister. Heavy pinched brows, troubled eyes with sagging lower lids, a broad nose and a strained full mouth dominate a fleshy oval face. The short dense beard, bowed thick shoulders and plain jade belt show urgency without tactical calm."
+    },
+    "wang_an": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "round elderly eunuch face with soft double jaw",
+        "forehead_cheekbones": "smooth high forehead and low soft cheeks",
+        "brows": "thin short brows raised in careful attention",
+        "eyes": "shrewd calm eyes nearly closed by soft lids",
+        "nose": "small rounded nose with smooth wings",
+        "mouth": "small neat mouth with faint smile lines",
+        "chin_facial_hair": "soft beardless chin and upper lip",
+        "skin_age": "early-sixties smooth palace-kept skin",
+        "build_neck_posture": "rounded shoulders and still kingmaking posture",
+        "costume_cues": "dark blue senior eunuch robe, restrained silver trim and black palace hat"
+      },
+      "distinctive_traits": [
+        "soft double jaw",
+        "almost closed shrewd eyes",
+        "beardless calm authority"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "longqing",
+          "reserved_traits": "hesitant imperial mouth, thin moustache and pale royal indecision"
+        },
+        {
+          "role_id": "shen_weijing",
+          "reserved_traits": "mobile cunning brows, drooping moustache and theatrical merchant swagger"
+        },
+        {
+          "role_id": "shen_shixing",
+          "reserved_traits": "long gentle scholar face, elegant moustache and high forehead"
+        }
+      ],
+      "identity_read": "Wang An reads as quiet institutional power rather than visible threat. A soft double jaw, almost closed shrewd eyes and a small neat mouth make his round face seem placid until the careful brow lift registers. The beardless calm, rounded shoulders and restrained blue-and-silver senior eunuch dress suggest a man who moves others without raising his voice."
+    },
+    "wang_bengu": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "pale broad face with a stubborn square jaw",
+        "forehead_cheekbones": "flat high forehead and broad unyielding cheeks",
+        "brows": "blunt straight brows set low",
+        "eyes": "small unblinking eyes with rigid focus",
+        "nose": "short blunt nose with narrow wings",
+        "mouth": "thin self-satisfied mouth",
+        "chin_facial_hair": "hard square chin and thin black moustache",
+        "skin_age": "late-forties pale immobile complexion",
+        "build_neck_posture": "stiff torso and aggressively straight neck",
+        "costume_cues": "black censor cap, blue-black robe and oversized ceremonial belt"
+      },
+      "distinctive_traits": [
+        "unblinking rigid focus",
+        "short blunt nose",
+        "oversized ceremonial belt"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_jiabing",
+          "reserved_traits": "long upright face, steady thoughtful eyes and disciplined beard"
+        },
+        {
+          "role_id": "shen_yiguan",
+          "reserved_traits": "smooth heavy-cheeked official face, calculating eyes and neat moustache"
+        },
+        {
+          "role_id": "wang_huazhen",
+          "reserved_traits": "polished confident smile, narrow arched brows and brittle political vanity"
+        }
+      ],
+      "identity_read": "Wang Bengu is bureaucratic certainty hardened into a face. Blunt low brows, small unblinking eyes, a short nose and a thin self-satisfied mouth sit on a pale broad face with an aggressively straight neck. The square jaw, rigid blue-black robe and oversized ceremonial belt make rigidity look ceremonial."
+    },
+    "wang_chonggu": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad weathered face with a practical square jaw",
+        "forehead_cheekbones": "lined wide forehead and deep frontier cheekbones",
+        "brows": "heavy brows angled in patient calculation",
+        "eyes": "calm deep eyes with steady long-distance focus",
+        "nose": "strong straight nose with practical broad wings",
+        "mouth": "firm mouth held without ceremony",
+        "chin_facial_hair": "short dense black beard and compact moustache",
+        "skin_age": "mid-fifties border-wind weathered skin",
+        "build_neck_posture": "solid shoulders and grounded negotiating stance",
+        "costume_cues": "black cap, indigo governor robe, leather belt and heavy travelling cloak"
+      },
+      "distinctive_traits": [
+        "patient calculating brows",
+        "grounded frontier stance",
+        "short practical dense beard"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "shi_xing",
+          "reserved_traits": "worried pinched brows, fleshy oval face and bowed ministerial shoulders"
+        },
+        {
+          "role_id": "zhang_jing",
+          "reserved_traits": "long rectangular face, deep decisive eyes and grey-streaked moustache"
+        },
+        {
+          "role_id": "wang_jiabing",
+          "reserved_traits": "long upright official face, steady eyes and disciplined dense beard"
+        }
+      ],
+      "identity_read": "Wang Chonggu reads as a frontier governor who thinks in practical distances. A lined wide forehead, deep cheekbones, heavy angled brows and calm long-focus eyes give him a grounded patience. The short dense beard, strong shoulders, indigo robe and heavy travelling cloak make negotiation look like a field craft."
+    },
+    "wang_cuiqiao": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "elegant oval face with a fine pointed chin",
+        "forehead_cheekbones": "widow's-peak forehead and softly high cheeks",
+        "brows": "softly arched brows with sorrowful inner ends",
+        "eyes": "lucid almond eyes holding quiet grief",
+        "nose": "delicate straight nose with a fine tip",
+        "mouth": "small rosebud mouth held composed",
+        "chin_facial_hair": "smooth pointed chin with no facial hair",
+        "skin_age": "late-twenties refined pale complexion",
+        "build_neck_posture": "slender neck and restrained survivor's posture",
+        "costume_cues": "sea-green embroidered robe, pearl pins and dark travelling cloak"
+      },
+      "distinctive_traits": [
+        "widow's-peak forehead",
+        "sorrowful inner brows",
+        "restrained survivor posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zheng_guifei",
+          "reserved_traits": "ambitious calculating eyes, imperious crimson ornament and political recklessness"
+        },
+        {
+          "role_id": "li_xuanshi",
+          "reserved_traits": "pale willful face, narrowed eyes and tight uncompromising mouth"
+        },
+        {
+          "role_id": "wang_furen",
+          "reserved_traits": "armored city-defender shoulders, stern gaze and practical helmet"
+        }
+      ],
+      "identity_read": "Wang Cuiqiao's identity is composed grief under pressure. A widow's-peak forehead, sorrowful inner brows, lucid almond eyes and a small composed mouth make restraint the dominant expression. The sea-green embroidered robe, pearl pins and dark travelling cloak add elegance without disguising a survivor's watchfulness."
+    },
+    "wang_furen": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "strong oval face with a resolute square chin",
+        "forehead_cheekbones": "clear broad forehead and firm high cheeks",
+        "brows": "firm straight brows drawn low",
+        "eyes": "clear commanding eyes with steady outer corners",
+        "nose": "straight practical nose with a solid bridge",
+        "mouth": "resolute mouth with compressed lower lip",
+        "chin_facial_hair": "clean strong chin with no facial hair",
+        "skin_age": "early-thirties weather-flushed complexion",
+        "build_neck_posture": "armored straight shoulders and defensive vigilance",
+        "costume_cues": "dark blue padded robe over light armor, red sash and simple steel helmet"
+      },
+      "distinctive_traits": [
+        "resolute square female chin",
+        "commanding clear eyes",
+        "armored defensive vigilance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "li_taihou",
+          "reserved_traits": "oval composed court face, high brows and firmly closed regal mouth"
+        },
+        {
+          "role_id": "ke_shi",
+          "reserved_traits": "sharp beauty, high plucked brows and possessive palace ornament"
+        },
+        {
+          "role_id": "li_xuanshi",
+          "reserved_traits": "pale willful palace face, narrowed eyes and small tight mouth"
+        }
+      ],
+      "identity_read": "Wang Furen reads as a defensive commander in household clothes made martial. Firm low brows, clear commanding eyes and a compressed lower lip give her oval face its decisive line. The weather-flushed skin, straight shoulders, padded civil robe over light armor and red sash make defense feel immediate rather than ceremonial."
+    },
+    "wang_gao": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad face with a heavy defiant jaw",
+        "forehead_cheekbones": "flat low forehead and wide fleshy cheeks",
+        "brows": "thick black brows lifted in challenge",
+        "eyes": "bold protruding eyes with direct stare",
+        "nose": "wide straight nose with fleshy wings",
+        "mouth": "large mouth with a proud lower lip",
+        "chin_facial_hair": "broad chin under a thick black beard",
+        "skin_age": "mid-forties cold-frontier weathered skin",
+        "build_neck_posture": "heavy chest and chin-up chieftain posture",
+        "costume_cues": "brown fur-trimmed chief coat, leather armor pieces and fur hat"
+      },
+      "distinctive_traits": [
+        "bold protruding eyes",
+        "chin-up chieftain posture",
+        "fleshy wide-nosed challenge"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "liu_ting",
+          "reserved_traits": "massive scarred face, flattened fearful eyes and huge untrimmed beard"
+        },
+        {
+          "role_id": "zu_chengxun",
+          "reserved_traits": "proud narrow eyes, curled moustache and Ming cavalry armor"
+        },
+        {
+          "role_id": "chen_lin",
+          "reserved_traits": "round Cantonese admiral face, bright command eyes and short grey-black beard"
+        }
+      ],
+      "identity_read": "Wang Gao projects frontier chieftain pride through the chin before anything else. Wide fleshy cheeks, bold protruding eyes, lifted thick brows and a broad proud lower lip make challenge his resting expression. The heavy beard, fur chief's coat and chin-up chest stance turn diplomacy into a contest of nerve."
+    },
+    "wang_huazhen": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "smooth oval face with a narrow polished jaw",
+        "forehead_cheekbones": "high glossy forehead and soft high cheekbones",
+        "brows": "arched brows with practiced confidence",
+        "eyes": "clear confident eyes placed slightly close",
+        "nose": "narrow straight nose with a refined tip",
+        "mouth": "neat mouth with a brittle self-assured smile",
+        "chin_facial_hair": "smooth chin and a precisely trimmed moustache",
+        "skin_age": "late-forties pampered political complexion",
+        "build_neck_posture": "slim shoulders held in polished display",
+        "costume_cues": "black cap, dark blue governor robe and decorative silver trim"
+      },
+      "distinctive_traits": [
+        "practiced confident brows",
+        "precisely trimmed moustache",
+        "polished brittle smile"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhang_siwei",
+          "reserved_traits": "cautious bright eyes, neat moustache and senior-minister reserve"
+        },
+        {
+          "role_id": "zhou_yanru",
+          "reserved_traits": "clever political gaze, risk-taking posture and grand-secretary polish"
+        },
+        {
+          "role_id": "zhang_cong",
+          "reserved_traits": "long severe face, thin straight brows and cold ritual authority"
+        }
+      ],
+      "identity_read": "Wang Huazhen is polished confidence with nothing solid behind it. Practiced arched brows, clear close-set eyes and a brittle self-assured smile control a smooth oval face, while the precisely trimmed moustache repeats the theme of administration. The glossy forehead, narrow shoulders and decorative robe make his authority look carefully staged."
+    },
+    "wang_xijue": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long square scholar face with a broad hard jaw",
+        "forehead_cheekbones": "high flat forehead and heavy lateral cheekbones",
+        "brows": "heavy straight brows set wide",
+        "eyes": "clear hard eyes with fixed frontal focus",
+        "nose": "strong straight nose with squared wings",
+        "mouth": "short mouth compressed with obstinate pressure",
+        "chin_facial_hair": "square chin under a short black beard",
+        "skin_age": "late-fifties dry senior-official skin",
+        "build_neck_posture": "rigid senior-minister shoulders and unyielding neck",
+        "costume_cues": "black gauze cap and dark blue senior robe with plain round collar"
+      },
+      "distinctive_traits": [
+        "long square scholar jaw",
+        "obstinate fixed gaze",
+        "unyielding senior-minister neck"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined oval face, elegant high nose and controlled grand-secretary mouth"
+        },
+        {
+          "role_id": "yang_lian",
+          "reserved_traits": "lean intense face, burning eyes and thick straight brows"
+        },
+        {
+          "role_id": "yang_bo",
+          "reserved_traits": "angular reserved face, unreadable court survivor gaze and compact beard"
+        }
+      ],
+      "identity_read": "Wang Xijue reads as an argument that refuses to move. A long square jaw, wide heavy brows, clear hard eyes and a short compressed mouth create frontal, obstinate pressure. The rigid neck, square beard and plain blue senior robe make political isolation look like a matter of personal architecture."
+    },
+    "wang_zhi": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad heavy face with wide jaw and thick neck",
+        "forehead_cheekbones": "broad lined forehead and high sea-weathered cheekbones",
+        "brows": "thick level brows with calm authority",
+        "eyes": "shrewd narrow eyes that calculate profit",
+        "nose": "broad nose with full rounded wings",
+        "mouth": "full mouth with a controlled calculating half-smile",
+        "chin_facial_hair": "heavy chin under a short dense black beard",
+        "skin_age": "mid-forties salt-darkened skin",
+        "build_neck_posture": "heavy torso and commanding sea-captain stance",
+        "costume_cues": "dark teal merchant robe, red underlayer, silver ring and waterproof cloak"
+      },
+      "distinctive_traits": [
+        "calculating profit gaze",
+        "broad sea-captain nose",
+        "rich merchant-pirate silhouette"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "chen_lin",
+          "reserved_traits": "round Cantonese admiral face, bright command eyes and short grey-black beard"
+        },
+        {
+          "role_id": "kong_youde",
+          "reserved_traits": "rough aggrieved soldier cheeks, suspicious eyes and battered armor"
+        },
+        {
+          "role_id": "yang_jisheng",
+          "reserved_traits": "broad morally stern face, thick arched brows and unyielding posture"
+        }
+      ],
+      "identity_read": "Wang Zhi looks like a merchant captain who has already priced everyone in the room. Shrewd narrowed eyes, thick level brows, a broad rounded nose and a controlled half-smile dominate his heavy, sea-darkened face. The broad neck, teal robe, silver ring and waterproof cloak turn wealth into physical mass."
+    },
+    "xiong_wencan": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad relaxed face with heavy hanging cheeks",
+        "forehead_cheekbones": "short high forehead and soft bulging cheekbones",
+        "brows": "thin brows resting unevenly",
+        "eyes": "sleepy half-closed eyes with complacent creases",
+        "nose": "thick soft nose with broad low wings",
+        "mouth": "full mouth relaxed into careless authority",
+        "chin_facial_hair": "soft double chin under a full moustache",
+        "skin_age": "late-fifties comfortable pampered complexion",
+        "build_neck_posture": "heavy sloping shoulders and overconfident recline",
+        "costume_cues": "black cap and loose dark blue governor robe with worn belt"
+      },
+      "distinctive_traits": [
+        "sleepy complacent eyes",
+        "heavy hanging cheeks",
+        "overconfident reclined posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zheng_guotai",
+          "reserved_traits": "frightened noble softness, anxious eyes and high ornamental collar"
+        },
+        {
+          "role_id": "yan_shifan",
+          "reserved_traits": "one blind eye, extreme obesity and cruel curling lips"
+        },
+        {
+          "role_id": "chen_dong",
+          "reserved_traits": "coarse miner-leader face, angry brows and rough stubble"
+        }
+      ],
+      "identity_read": "Xiong Wencan reads as complacency wearing official rank. Sleepy half-closed eyes, uneven resting brows, heavy hanging cheeks and a full careless mouth make his face look unfinished by worry. The soft double chin, sloping shoulders and loose blue robe give him the dangerous ease of a man who believes the crisis is beneath him."
+    },
+    "xu_hai": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "sibling and rival contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "rugged diamond face with a strong tapering jaw",
+        "forehead_cheekbones": "broad wind-scoured forehead and high sharp cheeks",
+        "brows": "black brows rising into bold points",
+        "eyes": "open dark strategist eyes with fearless focus",
+        "nose": "straight strong nose with a narrow bridge",
+        "mouth": "firm mouth above a braided chin beard",
+        "chin_facial_hair": "clean upper lip and short braided black chin beard",
+        "skin_age": "early-thirties sea-salt and sun exposure",
+        "build_neck_posture": "boxer-like shoulders and controlled monk-trained stance",
+        "costume_cues": "faded monk robe beneath dark red lamellar armor and salt-stained cloak"
+      },
+      "distinctive_traits": [
+        "braided chin beard",
+        "monk-trained controlled stance",
+        "bold rising black brows"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "xu_hong",
+          "reserved_traits": "younger anxious brother, faint moustache and hostage timidity"
+        },
+        {
+          "role_id": "mao_haifeng",
+          "reserved_traits": "young hard oval face, temple scar and volatile adopted-heir intensity"
+        },
+        {
+          "role_id": "luo_longwen",
+          "reserved_traits": "slim pliant face, low hairline and perpetual ingratiating smile"
+        }
+      ],
+      "identity_read": "Xu Hai fuses monk discipline with pirate ambition. Black brows rising into bold points, open dark strategist eyes and a strong tapering jaw hold the face in controlled alertness. The shaved upper lip, braided chin beard, faded monk robe beneath red lamellar armor and boxer-like shoulders make the contradiction his signature."
+    },
+    "xu_hong": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "sibling and rival contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "young narrow face with a soft retreating jaw",
+        "forehead_cheekbones": "high anxious forehead and flat narrow cheeks",
+        "brows": "straight brows pulled upward at the inner ends",
+        "eyes": "large anxious dark eyes that watch exits",
+        "nose": "straight small nose with a narrow tip",
+        "mouth": "small guarded mouth with tense corners",
+        "chin_facial_hair": "soft chin and a faint black moustache",
+        "skin_age": "mid-twenties sheltered pale skin",
+        "build_neck_posture": "narrow shoulders and rigid hostage posture",
+        "costume_cues": "plain dark blue hostage robe, no armor and simple black cap"
+      },
+      "distinctive_traits": [
+        "exit-watching anxious eyes",
+        "faint young moustache",
+        "rigid unarmored hostage posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhu_youjian",
+          "reserved_traits": "imperial high-strung resolve, long thin face and sparse moustache"
+        },
+        {
+          "role_id": "zhang_siwei",
+          "reserved_traits": "cautious adult official eyes, neat moustache and senior bearing"
+        },
+        {
+          "role_id": "zhou_yanru",
+          "reserved_traits": "clever political operator gaze, arched brows and polished confidence"
+        }
+      ],
+      "identity_read": "Xu Hong reads as a younger brother watching every possible exit. Straight inward-lifted brows, large anxious eyes and a guarded mouth dominate a narrow soft-jawed face with only a faint moustache. The rigid shoulders, unarmored blue hostage robe and simple cap make his resemblance to Xu Hai feel like a burden rather than protection."
+    },
+    "xu_wei": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "artist-strategist visual contrast",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "lean angular face with a narrow unstable jaw",
+        "forehead_cheekbones": "very high exposed forehead and sharp hollow cheeks",
+        "brows": "sharply peaked brows with asymmetric tension",
+        "eyes": "bright restless eyes too large for the gaunt face",
+        "nose": "long prominent nose with a pointed bridge",
+        "mouth": "thin expressive mouth pulled by nervous energy",
+        "chin_facial_hair": "sparse pointed beard with unkempt ends",
+        "skin_age": "age-scaled from lean late thirties to hollow late fifties",
+        "build_neck_posture": "bony shoulders and volatile writer's crouch",
+        "costume_cues": "black scholar cap, worn blue-black robe, dark sash and ink-stained sleeve"
+      },
+      "distinctive_traits": [
+        "very high exposed forehead",
+        "asymmetric peaked brows",
+        "ink-stained volatile writer crouch"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "he_xinyi",
+          "reserved_traits": "massive broad forehead, thick untidy brows and combative public stance"
+        },
+        {
+          "role_id": "shen_weijing",
+          "reserved_traits": "wide persuasive mouth, mobile brows and theatrical merchant swagger"
+        },
+        {
+          "role_id": "zhao_wenhua",
+          "reserved_traits": "sycophantic narrow face, stooped shoulders and insincere smile"
+        }
+      ],
+      "identity_read": "Xu Wei looks like a brilliant nervous system without a protective shell. A very high forehead, asymmetric peaked brows, over-bright restless eyes and a pointed expressive mouth create unstable intensity. The narrow jaw, ink-stained sleeve, bony writer's crouch and unkempt beard make inspiration and self-destruction share one silhouette."
+    },
+    "xu_weixue": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "square face with an uneven scar-pulled jaw",
+        "forehead_cheekbones": "low rough forehead and flat broad cheeks",
+        "brows": "thick chaotic brows with broken line",
+        "eyes": "hard narrow eyes under scar-tensed lids",
+        "nose": "flattened broad nose with uneven wings",
+        "mouth": "wide hard mouth nearly hidden by beard",
+        "chin_facial_hair": "coarse sideburns and grey-flecked beard",
+        "skin_age": "early-fifties salt-cracked weathered skin",
+        "build_neck_posture": "thick neck and shoulder-first smuggler stance",
+        "costume_cues": "dark brown smuggler coat, rope belt, waterproof boots and dented hat"
+      },
+      "distinctive_traits": [
+        "scar-pulled uneven jaw",
+        "chaotic broken brows",
+        "shoulder-first smuggler stance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "shimazu_yoshihiro",
+          "reserved_traits": "massive Japanese warrior face, heavy brows and thick grey-black beard"
+        },
+        {
+          "role_id": "chen_lin",
+          "reserved_traits": "round Cantonese admiral face, bright command eyes and clean naval bearing"
+        },
+        {
+          "role_id": "sun_chengzong",
+          "reserved_traits": "determined artillery commander face, focused eyes and disciplined armor"
+        }
+      ],
+      "identity_read": "Xu Weixue reads as rough trade hardened by salt and bad weather. Broken uneven brows, scar-tensed narrow eyes, a flattened broad nose and a scar-pulled jaw give his square face no polished resting point. The thick neck, shoulder-first stance, rope belt and dented smuggler's hat make every movement look practical."
+    },
+    "yang_bo": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "angular broad face with a compact square jaw",
+        "forehead_cheekbones": "flat high forehead and prominent cornered cheekbones",
+        "brows": "thick straight brows set in a level line",
+        "eyes": "resolute dark eyes with unreadable calm",
+        "nose": "broad straight nose with substantial wings",
+        "mouth": "firm neutral mouth with controlled corners",
+        "chin_facial_hair": "square chin under a short compact black beard",
+        "skin_age": "early-forties practical court complexion",
+        "build_neck_posture": "sturdy shoulders and immovable administrative stance",
+        "costume_cues": "black gauze cap and dark blue senior-official robe"
+      },
+      "distinctive_traits": [
+        "cornered angular cheekbones",
+        "compact square beard",
+        "immovable administrative stance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "yang_lian",
+          "reserved_traits": "lean burning intensity, thick brows and morally inflamed gaze"
+        },
+        {
+          "role_id": "wang_xijue",
+          "reserved_traits": "long square jaw, wider senior face and obstinate hard eyes"
+        },
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined oval face, elegant nose and supreme grand-secretary confidence"
+        }
+      ],
+      "identity_read": "Yang Bo looks like administrative stone: an angular broad face, cornered cheekbones, level heavy brows and calm unreadable eyes resist easy interpretation. The compact square beard and neutral controlled mouth support that reserve. His sturdy shoulders, dark blue senior robe and immovable stance suggest a man who survives courts by giving away nothing."
+    },
+    "yang_hao": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long bureaucrat face with a weak pointed chin",
+        "forehead_cheekbones": "high receding forehead and flat narrow cheeks",
+        "brows": "soft brows raised by chronic indecision",
+        "eyes": "soft worried eyes with drooping outer lids",
+        "nose": "thin nose with a small deflated tip",
+        "mouth": "small hesitant mouth and weak lower lip",
+        "chin_facial_hair": "weak chin under a thin careful moustache",
+        "skin_age": "late-fifties tired administrative complexion",
+        "build_neck_posture": "narrow sloping shoulders and burdened commander stance",
+        "costume_cues": "black cap, dark blue robe over field armor and heavy campaign cloak"
+      },
+      "distinctive_traits": [
+        "receding worried forehead",
+        "weak pointed chin",
+        "burdened indecisive commander stance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "chen_qiyu",
+          "reserved_traits": "narrow inward-tilted brows, pinched nose and rigid governor bearing"
+        },
+        {
+          "role_id": "zhu_changluo",
+          "reserved_traits": "imperial hesitation, gentle anxious eyes and thin moustache"
+        },
+        {
+          "role_id": "ma_lin",
+          "reserved_traits": "long scholarly general face, high brow and sparse black beard"
+        }
+      ],
+      "identity_read": "Yang Hao reads as fatigue dressed in commander's layers. A high receding forehead, indecisive lifted brows, soft worried eyes and a weak pointed chin make uncertainty the dominant structure. The careful moustache, thin nose, sloping shoulders and field armor worn over civil robes show authority without conviction."
+    },
+    "yang_jisheng": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad full oval face with a strong moral jaw",
+        "forehead_cheekbones": "clear high forehead and powerful full cheeks",
+        "brows": "thick brows arched horizontally",
+        "eyes": "clear dark eyes with direct unyielding focus",
+        "nose": "broad straight nose with firm wings",
+        "mouth": "wide firm mouth with disciplined corners",
+        "chin_facial_hair": "full goatee and dense blue-black moustache",
+        "skin_age": "mid-thirties weather-toughened complexion",
+        "build_neck_posture": "upright shoulders and morally frontal posture",
+        "costume_cues": "black cap and red official robe with dark embroidered collar"
+      },
+      "distinctive_traits": [
+        "horizontally arched moral brows",
+        "full blue-black goatee",
+        "morally frontal upright posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "yang_lian",
+          "reserved_traits": "lean intense face, burning accusing eyes and thinner beard"
+        },
+        {
+          "role_id": "wang_jiabing",
+          "reserved_traits": "long upright face, steady senior eyes and denser compact beard"
+        },
+        {
+          "role_id": "wang_zhi",
+          "reserved_traits": "broad merchant-pirate face, calculating smile and sea-weathering"
+        }
+      ],
+      "identity_read": "Yang Jisheng's presence is frontal and moral. Horizontally arched thick brows, clear dark eyes, full powerful cheeks and a wide disciplined mouth create an almost architectural sense of refusal. The dense blue-black goatee, red official robe and square upright shoulders make compromise look physically unavailable."
+    },
+    "yin_shidan": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "square pale face with a broad combative jaw",
+        "forehead_cheekbones": "flat broad forehead and heavy front cheekbones",
+        "brows": "heavy straight brows pulled into a scowl",
+        "eyes": "wide intense eyes with exposed upper whites",
+        "nose": "broad prominent nose with thick wings",
+        "mouth": "wide offended mouth with dropped corners",
+        "chin_facial_hair": "large chin beneath a dense black moustache",
+        "skin_age": "late-forties flushed proud complexion",
+        "build_neck_posture": "broad shoulders squared for argument",
+        "costume_cues": "black cap and dark green senior robe with plain round collar"
+      },
+      "distinctive_traits": [
+        "wide offended eyes",
+        "broad argumentative shoulders",
+        "dense offended moustache"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "yang_bo",
+          "reserved_traits": "angular reserved face, unreadable eyes and compact beard"
+        },
+        {
+          "role_id": "wang_xijue",
+          "reserved_traits": "long square severely disciplined face and obstinate senior stare"
+        },
+        {
+          "role_id": "yang_lian",
+          "reserved_traits": "lean burning censor face, thick straight brows and intense moral accusation"
+        }
+      ],
+      "identity_read": "Yin Shidan reads as dignity permanently one insult away from explosion. Wide exposed eyes, heavy scowling brows, a broad nose and a dropped-cornered mouth dominate a pale square face. The dense moustache, large jaw and broad shoulders squared for argument turn injured pride into a full-body stance."
+    },
+    "zhang_cha": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "coarse square peasant face with a slack hinge",
+        "forehead_cheekbones": "low flat forehead and broad rough cheeks",
+        "brows": "low uneven brows pressed close",
+        "eyes": "dull suspicious eyes that shift without focus",
+        "nose": "flat broad nose with a broken bridge",
+        "mouth": "loose small mouth hanging open",
+        "chin_facial_hair": "rough stubble and patchy neck beard",
+        "skin_age": "mid-thirties underfed dirty complexion",
+        "build_neck_posture": "thin arms and collapsed captive posture",
+        "costume_cues": "ragged brown peasant clothes, rope belt and crude wooden staff"
+      },
+      "distinctive_traits": [
+        "slack square peasant face",
+        "broken flat nose",
+        "collapsed captive posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_xijue",
+          "reserved_traits": "long disciplined senior face, hard eyes and black beard"
+        },
+        {
+          "role_id": "xu_weixue",
+          "reserved_traits": "scarred smuggler jaw, chaotic brows and shoulder-first stance"
+        },
+        {
+          "role_id": "xu_qianxue",
+          "reserved_traits": "receding anxious scholar face and straggly weak beard"
+        }
+      ],
+      "identity_read": "Zhang Cha reads as a man reduced to confusion and hunger. A slack square jaw, low uneven brows, dull shifting eyes and a loose open mouth give the face no fixed focus. The broken flat nose, rough stubble, collapsed captive posture and ragged peasant clothes make him look used by forces he cannot name."
+    },
+    "zhang_jing": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "long rectangular face with a heavy practical jaw",
+        "forehead_cheekbones": "broad sun-lined forehead and straight high cheeks",
+        "brows": "heavy firm brows held level",
+        "eyes": "deep-set decisive eyes with patient creases",
+        "nose": "strong straight nose with broad firm wings",
+        "mouth": "tight mouth with controlled impatience",
+        "chin_facial_hair": "short dense beard and grey-streaked moustache",
+        "skin_age": "late-fifties sun-lined campaign complexion",
+        "build_neck_posture": "massive steady shoulders and veteran governor stance",
+        "costume_cues": "black cap, dark crimson governor robe, plain collar and leather belt"
+      },
+      "distinctive_traits": [
+        "long rectangular campaign jaw",
+        "deep decisive eyes",
+        "controlled impatient mouth"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhao_nanxing",
+          "reserved_traits": "lean severe censor face, high bony cheeks and sharper moral glare"
+        },
+        {
+          "role_id": "wang_chonggu",
+          "reserved_traits": "broad frontier negotiator cheeks, calm eyes and heavier cloak"
+        },
+        {
+          "role_id": "gao_gong",
+          "reserved_traits": "compact powerful build, heavy brows and imperious intellectual force"
+        }
+      ],
+      "identity_read": "Zhang Jing looks like a veteran governor holding impatience behind stone. A long rectangular face, sun-lined forehead, heavy level brows and deep decisive eyes convey long experience rather than speed. The grey-streaked moustache, tight mouth, massive steady shoulders and crimson robe make command feel deliberate."
+    },
+    "zhang_xianzhong": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "broad round-cheeked face with a deceptively soft jaw",
+        "forehead_cheekbones": "wide low forehead and round high cheek masses",
+        "brows": "arched black brows with mocking lift",
+        "eyes": "sharp bright eyes darting with volatile amusement",
+        "nose": "broad short nose with upturned tip",
+        "mouth": "wide mouth with a cruel asymmetrical smile",
+        "chin_facial_hair": "soft chin under a thick upturned moustache",
+        "skin_age": "late-thirties field-flushed complexion",
+        "build_neck_posture": "thick torso and flamboyant swaggering stance",
+        "costume_cues": "dark yellow rebel armor, tiger-fur trim and curved sword"
+      },
+      "distinctive_traits": [
+        "deceptively round cheekbones",
+        "cruel asymmetrical smile",
+        "flamboyant tiger-fur swagger"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "chen_lin",
+          "reserved_traits": "rounded Cantonese admiral face, disciplined command gaze and naval armor"
+        },
+        {
+          "role_id": "wei_zhongxian",
+          "reserved_traits": "hard eunuch administrator face, narrowed authority and severe palace dress"
+        },
+        {
+          "role_id": "zhu_changxun",
+          "reserved_traits": "pampered imperial prince face, arrogant soft cheeks and luxurious ornament"
+        }
+      ],
+      "identity_read": "Zhang Xianzhong's round cheeks make his cruelty arrive as a surprise. Arched mocking brows, brightly darting eyes, a short upturned nose and an asymmetric smile create unstable amusement across a broad face. The thick moustache, tiger-fur trim, yellow armor and swaggering torso turn volatility into spectacle."
+    },
+    "zhao_wenhua": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "narrow pale face with a pointed receding jaw",
+        "forehead_cheekbones": "high anxious forehead and hollow narrow cheeks",
+        "brows": "thin brows lifted at the inner ends",
+        "eyes": "shallow calculating eyes that avoid direct contact",
+        "nose": "sharp narrow nose with a pinched bridge",
+        "mouth": "thin ingratiating smile with uneven corners",
+        "chin_facial_hair": "pointed chin and sparse black moustache",
+        "skin_age": "mid-forties pale indoor complexion",
+        "build_neck_posture": "stooped shoulders and deferential forward neck",
+        "costume_cues": "black cap and ornate red-purple official robe"
+      },
+      "distinctive_traits": [
+        "deferential stoop",
+        "insincere uneven smile",
+        "pointed receding jaw"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wanli",
+          "reserved_traits": "imperial centralized gaze, formal dragon robe and remote authority"
+        },
+        {
+          "role_id": "zhao_quan",
+          "reserved_traits": "receding frontier schemer hairline, pointed moustache and darting eyes"
+        },
+        {
+          "role_id": "zhang_juzheng",
+          "reserved_traits": "refined symmetrical face, controlled mouth and grand-secretary confidence"
+        }
+      ],
+      "identity_read": "Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic."
+    },
+    "zheng_guifei": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "sharp elegant oval face with a tiny firm jaw",
+        "forehead_cheekbones": "high bright forehead and fine high cheekbones",
+        "brows": "high crescent brows with assertive arch",
+        "eyes": "calculating almond eyes with focused outer corners",
+        "nose": "delicate straight nose with a fine sharp tip",
+        "mouth": "small firm mouth with a stubborn lower lip",
+        "chin_facial_hair": "small bare chin with no facial hair",
+        "skin_age": "mid-thirties luminous mature beauty",
+        "build_neck_posture": "poised neck and commanding imperial-favorite posture",
+        "costume_cues": "deep crimson gold-embroidered palace robe, elaborate pins and pearl ornaments"
+      },
+      "distinctive_traits": [
+        "assertive crescent brows",
+        "stubborn lower lip",
+        "commanding imperial-favorite poise"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_cuiqiao",
+          "reserved_traits": "widow's peak, sorrowful restraint and sea-green travelling elegance"
+        },
+        {
+          "role_id": "li_xuanshi",
+          "reserved_traits": "pale willful face, narrowed eyes and sharp small mouth"
+        },
+        {
+          "role_id": "ke_shi",
+          "reserved_traits": "older possessive beauty, high plucked brows and dark plum fur ornament"
+        }
+      ],
+      "identity_read": "Zheng Guifei's beauty is organized around decision. High crescent brows, calculating almond eyes, a fine sharp nose and a stubborn lower lip give her elegant face its tension. The poised neck, squared imperial-favorite shoulders and crimson-and-gold palace silhouette make charm, ambition and refusal share the same expression."
+    },
+    "zhou_yanru": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "handsome narrow face with a trim pointed jaw",
+        "forehead_cheekbones": "high clear forehead and smooth restrained cheeks",
+        "brows": "arched brows with effortless political lift",
+        "eyes": "clever bright eyes that test the room",
+        "nose": "refined narrow nose with an elegant bridge",
+        "mouth": "thin moustache over a guarded persuasive mouth",
+        "chin_facial_hair": "pointed clean chin and a thin black moustache",
+        "skin_age": "late-forties polished public complexion",
+        "build_neck_posture": "slender elegant carriage with risk-taking ease",
+        "costume_cues": "black cap, dark blue grand-secretary robe and simple jade belt"
+      },
+      "distinctive_traits": [
+        "effortless political brow lift",
+        "trim pointed operator jaw",
+        "risk-taking elegant carriage"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "zhang_siwei",
+          "reserved_traits": "cautious senior eyes, neat moustache and restrained minister posture"
+        },
+        {
+          "role_id": "zhu_youjian",
+          "reserved_traits": "anxious imperial resolve, visible strain and high-strung severity"
+        },
+        {
+          "role_id": "tang_xianzu",
+          "reserved_traits": "dreamy literary scholar face, soft eyes and romantic looseness"
+        }
+      ],
+      "identity_read": "Zhou Yanru reads as a political operator enjoying the risk. Effortlessly lifted brows, clever room-testing eyes and a refined narrow nose animate a handsome face with a trim pointed jaw. The thin moustache, guarded persuasive mouth, simple jade belt and easy carriage make flexibility look aristocratic."
+    },
+    "zou_yinglong": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "lean alert face with a narrow pointed jaw",
+        "forehead_cheekbones": "high narrow forehead and sharp upper cheeks",
+        "brows": "arched brows lifting in accusation",
+        "eyes": "quick bright eyes with aggressive focus",
+        "nose": "thin nose with a pointed bridge",
+        "mouth": "narrow mouth pulled beneath a pointed moustache",
+        "chin_facial_hair": "pointed chin and a narrow upcurled moustache",
+        "skin_age": "late-thirties tense censorial complexion",
+        "build_neck_posture": "lean body pitched forward to attack",
+        "costume_cues": "black censor cap and dark crimson robe with a plain belt"
+      },
+      "distinctive_traits": [
+        "accusatory arched brows",
+        "upcurled pointed moustache",
+        "forward censorial pitch"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "tang_xianzu",
+          "reserved_traits": "dreamy literati softness, loosened posture and romantic gaze"
+        },
+        {
+          "role_id": "wang_shizhen",
+          "reserved_traits": "refined observant scholar face, elegant moustache and literary calm"
+        },
+        {
+          "role_id": "zhang_siwei",
+          "reserved_traits": "cautious minister eyes, neat moustache and senior restraint"
+        }
+      ],
+      "identity_read": "Zou Yinglong looks built to deliver an accusation. Arched rising brows, quick aggressive eyes, a thin pointed nose and an upcurled narrow moustache create forward attack in the upper face. The tense pointed jaw, pitched-forward body and plain crimson censor robe make restraint feel like a held-back indictment."
+    },
+    "zu_chengxun": {
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype",
+          "visual_conflict_similarity"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ]
+      },
+      "face": {
+        "silhouette_jaw": "square frontier face with a blocky proud jaw",
+        "forehead_cheekbones": "low flat forehead and broad forward cheeks",
+        "brows": "thick brows raised in pride",
+        "eyes": "narrow eyes with a confident upward outer line",
+        "nose": "broad straight nose with strong bridge",
+        "mouth": "wide mouth under a heavy curled moustache",
+        "chin_facial_hair": "square chin and thick upturned moustache",
+        "skin_age": "late-thirties dry cavalry-weathering",
+        "build_neck_posture": "thick chest and chest-out horseman posture",
+        "costume_cues": "dark steel Ming armor, crimson cloth and plain cavalry helmet"
+      },
+      "distinctive_traits": [
+        "heavy upturned moustache",
+        "chest-out horseman posture",
+        "blocky proud frontier jaw"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "taksi",
+          "reserved_traits": "Jurchen leader face, direct bold eyes and fur-edged clan silhouette"
+        },
+        {
+          "role_id": "mao_wenlong",
+          "reserved_traits": "round naval general face, blunt command eyes and practical armor"
+        },
+        {
+          "role_id": "sun_chuanting",
+          "reserved_traits": "square disciplined organizer face, focused eyes and dense black beard"
+        }
+      ],
+      "identity_read": "Zu Chengxun projects confidence through the chest before the face. Thick lifted brows, narrow eyes with upward outer lines and a heavy upturned moustache sit on a broad blocky jaw. The dry cavalry weathering, chest-out horseman stance and steel armor make tactical overconfidence look physically natural."
+    }
+  }
+}

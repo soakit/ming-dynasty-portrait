@@ -18,6 +18,11 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
 from PIL import Image, ImageOps, UnidentifiedImageError
 
+try:
+    from scripts import identity_cards as identity_card_module
+except ImportError:  # Direct CLI execution.
+    import identity_cards as identity_card_module  # type: ignore[no-redef]
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_BIBLES = (
@@ -31,6 +36,7 @@ DEFAULT_PREFERRED_MANIFEST = (
     ROOT / "character_refs" / "preferred_refs" / "_manifest.json"
 )
 DEFAULT_REFERENCE_AUDIT = ROOT / "character_refs" / "_reference_audit.json"
+DEFAULT_IDENTITY_CARDS = ROOT / "character_refs" / "_identity_cards.json"
 DEFAULT_CSV = ROOT / "character_refs" / "人物造型参考总表.csv"
 DEFAULT_XLSX = ROOT / "character_refs" / "人物造型参考总表.xlsx"
 DEFAULT_THUMB_DIR = ROOT / "character_refs" / "web_source" / "_table_thumbs"
@@ -419,6 +425,7 @@ def build_table_rows(
     *,
     preferred_manifest: Mapping[str, Any] | None = None,
     reference_audit: Mapping[str, Any] | None = None,
+    identity_cards: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     roles, order = _merge_role_maps(bibles)
     records = {
@@ -485,9 +492,18 @@ def build_table_rows(
                 )
                 break
         record, image, ref_type, confidence, is_imagined = approved
-        identity = "；".join(
-            _unique(role.get("identity_dna") for role in group_roles)
-        )
+        identity_descriptions: list[str] = []
+        for role_id, group_role in zip(group, group_roles):
+            card = (identity_cards or {}).get(role_id)
+            if isinstance(card, Mapping):
+                identity_descriptions.append(
+                    identity_card_module.face_summary(card)
+                )
+            else:
+                identity_descriptions.append(
+                    str(group_role.get("identity_dna") or "")
+                )
+        identity = "；".join(_unique(identity_descriptions))
         costume = "；".join(_unique(role.get("costume") for role in group_roles))
         stages = "；".join(
             _unique(_role_stage_summary(role) for role in group_roles)
@@ -496,7 +512,8 @@ def build_table_rows(
             reference_type = f"{ref_type} + 史书描述"
             appearance = (
                 f"史载：{history['description']} "
-                "造型补充：以核准历史图像为面部与服饰基准，细节按剧情年龄调整。"
+                "造型补充：以核准历史图像为面部与服饰基准，细节按剧情年龄调整；"
+                f"项目身份卡补充：{identity}"
             )
             is_imagined = "部分"
         elif history:
@@ -505,7 +522,8 @@ def build_table_rows(
             )
             appearance = (
                 f"史载：{history['description']} "
-                f"未见可用于本项目的可靠单人画像，面部造型据此及人物身份补全。"
+                f"未见可用于本项目的可靠单人画像；以下项目身份卡仅补充史载未覆盖的"
+                f"骨相、体态、风化和服饰细节：{identity}"
             )
             confidence = "D-史书文字"
             is_imagined = "部分"
@@ -517,10 +535,30 @@ def build_table_rows(
             )
         else:
             reference_type = "无参考图" if rejected_reason else "人物想象"
+            conflict_notes: list[str] = []
+            for role_id in group:
+                card = (identity_cards or {}).get(role_id)
+                if not isinstance(card, Mapping):
+                    continue
+                for conflict in card.get("visual_conflicts", []):
+                    if not isinstance(conflict, Mapping):
+                        continue
+                    conflict_role = str(
+                        conflict.get("role_id") or ""
+                    ).strip()
+                    reserved = str(
+                        conflict.get("reserved_traits") or ""
+                    ).strip()
+                    if conflict_role and reserved:
+                        conflict_notes.append(f"{conflict_role}：{reserved}")
             appearance = (
                 "未见可靠单人画像或可核实正史外貌记载。"
                 f"以下为根据人物身份、性格、年龄和服饰特点设计的想象形象：{identity}"
             )
+            if conflict_notes:
+                appearance += "；差异化约束：" + "；".join(
+                    _unique(conflict_notes)
+                )
             confidence = "E-想象设定"
             is_imagined = "是"
         source = ""
@@ -539,6 +577,11 @@ def build_table_rows(
                 source = history["source"]
                 source_url = history["url"]
         notes = "不得参考影视剧形象；百科/搜索图仅作内部研究。"
+        basis_notes: list[str] = []
+        for role_id in group:
+            card = (identity_cards or {}).get(role_id)
+            if isinstance(card, Mapping):
+                basis_notes.append(identity_card_module.basis_note(card))
         if not image:
             notes = (
                 "无可靠画像；想象部分已在长相描述中明确标注。"
@@ -548,6 +591,8 @@ def build_table_rows(
                     "已按无参考图处理，想象部分已在长相描述中明确标注。"
                 )
             )
+        if basis_notes:
+            notes += "；" + "；".join(_unique(basis_notes))
         row = {
             "person": labels[group],
             "role_ids": group,
@@ -1015,6 +1060,7 @@ def build_character_reference_table(
     manifest_path: Path = DEFAULT_MANIFEST,
     preferred_manifest_path: Path = DEFAULT_PREFERRED_MANIFEST,
     reference_audit_path: Path = DEFAULT_REFERENCE_AUDIT,
+    identity_cards_path: Path = DEFAULT_IDENTITY_CARDS,
     csv_path: Path = DEFAULT_CSV,
     xlsx_path: Path = DEFAULT_XLSX,
     thumbnail_dir: Path = DEFAULT_THUMB_DIR,
@@ -1032,11 +1078,17 @@ def build_character_reference_table(
             f"reference audit manifest is required: {reference_audit_path}"
         )
     reference_audit = _load_json(reference_audit_path)
+    identity_card_map = (
+        identity_card_module.load_document(identity_cards_path)
+        if identity_cards_path.is_file()
+        else {}
+    )
     rows = build_table_rows(
         bibles,
         manifest,
         preferred_manifest=preferred,
         reference_audit=reference_audit,
+        identity_cards=identity_card_map,
     )
     generated_rows = build_generated_stage_rows(
         bibles, sources=generated_sources
@@ -1099,6 +1151,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument(
         "--reference-audit", type=Path, default=DEFAULT_REFERENCE_AUDIT
     )
+    parser.add_argument(
+        "--identity-cards", type=Path, default=DEFAULT_IDENTITY_CARDS
+    )
     parser.add_argument("--csv", type=Path, default=DEFAULT_CSV)
     parser.add_argument("--xlsx", type=Path, default=DEFAULT_XLSX)
     parser.add_argument("--thumbnail-dir", type=Path, default=DEFAULT_THUMB_DIR)
@@ -1108,6 +1163,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         manifest_path=args.manifest,
         preferred_manifest_path=args.preferred_manifest,
         reference_audit_path=args.reference_audit,
+        identity_cards_path=args.identity_cards,
         csv_path=args.csv,
         xlsx_path=args.xlsx,
         thumbnail_dir=args.thumbnail_dir,
