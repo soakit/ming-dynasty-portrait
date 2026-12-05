@@ -1,0 +1,4415 @@
+{
+  "image_count": 245,
+  "images": [
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\anda_reference.webp",
+      "bytes": 403682,
+      "sha256": "ae18b74c19dfdac5cf923814ab6f1c3e7a4c9ed0f53080c309463cd5148805ce",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 720,
+      "height": 1038,
+      "aspect_ratio": 0.693642,
+      "border_background": {
+        "median_rgb": [
+          147,
+          132,
+          109
+        ],
+        "near_white_fraction": 0.0003
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\atai_reference.jpg",
+      "bytes": 46777,
+      "sha256": "ed4bfd1330e905dec6dfa020837353780da51d16a18b43c936dbcdebe59113f0",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 638,
+      "height": 352,
+      "aspect_ratio": 1.8125,
+      "border_background": {
+        "median_rgb": [
+          192,
+          246,
+          198
+        ],
+        "near_white_fraction": 0.0033
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\cao_jixiang_reference.webp",
+      "bytes": 21670,
+      "sha256": "015fe7277cac01d55b210e0b378109d269f6e729c5a7f7b9a857c8cefe4e9d54",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 330,
+      "height": 339,
+      "aspect_ratio": 0.973451,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 1.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\cao_wenzhao_reference.jpg",
+      "bytes": 72124,
+      "sha256": "da66c416a1f809adbfc13c36d3ca4887d95ecdb0ac153a2c59af0b5f162e72a3",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 500,
+      "height": 722,
+      "aspect_ratio": 0.692521,
+      "border_background": {
+        "median_rgb": [
+          172,
+          156,
+          124
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chang_yuchun_reference.jpg",
+      "bytes": 924475,
+      "sha256": "81de9641cf83dc4558c21ecd10d07dfb3cb0b6111d2c4e96c0915b93d0d8a051",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1612,
+      "aspect_ratio": 0.930521,
+      "border_background": {
+        "median_rgb": [
+          195,
+          182,
+          131
+        ],
+        "near_white_fraction": 0.0096
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_dong_reference.jpg",
+      "bytes": 24897,
+      "sha256": "11e0c1c31614725d516d429fea1be7c5d4c96ddb0cc62ac25688b711e0679f58",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 600,
+      "height": 309,
+      "aspect_ratio": 1.941748,
+      "border_background": {
+        "median_rgb": [
+          123,
+          119,
+          117
+        ],
+        "near_white_fraction": 0.0051
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_lin_reference.webp",
+      "bytes": 27584,
+      "sha256": "b7012409cdf28274bbd21ad92eeffad6f0264d4936e4970dde5d136aeae7bf31",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 461,
+      "height": 600,
+      "aspect_ratio": 0.768333,
+      "border_background": {
+        "median_rgb": [
+          232,
+          191,
+          156
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_qiyu_reference.jpg",
+      "bytes": 30614,
+      "sha256": "05ff5a8a012f696df96d26e9587d97a67bbbdf04470af9985b9cadd9672b7b83",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 270,
+      "height": 360,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          211,
+          204,
+          213
+        ],
+        "near_white_fraction": 0.0029
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_youliang_reference.webp",
+      "bytes": 80344,
+      "sha256": "b34db222f42c984afa8389ce4a9433c08e9b3db97503d719f68583d8e40c36c6",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 549,
+      "height": 789,
+      "aspect_ratio": 0.695817,
+      "border_background": {
+        "median_rgb": [
+          90,
+          142,
+          200
+        ],
+        "near_white_fraction": 0.0021
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_zuyi_reference.webp",
+      "bytes": 22394,
+      "sha256": "7904ebef3a1c5c54d3c5da38ba7a35270d8f0f814ee45425899a6b20809389f0",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 250,
+      "height": 425,
+      "aspect_ratio": 0.588235,
+      "border_background": {
+        "median_rgb": [
+          246,
+          245,
+          246
+        ],
+        "near_white_fraction": 0.4996
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chou_luan_reference.webp",
+      "bytes": 44040,
+      "sha256": "c230e22d1d1f0bfc7cb7ff1b0a3b0c3638cf726734ba4dff8a7518f814465eb3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 604,
+      "height": 395,
+      "aspect_ratio": 1.529114,
+      "border_background": {
+        "median_rgb": [
+          77,
+          72,
+          63
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\cui_chengxiu_reference.jpg",
+      "bytes": 11261,
+      "sha256": "be1e82cdf0039f279479d78911158153f534c238def1c86aa9b74e6fe58aedda",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 400,
+      "height": 330,
+      "aspect_ratio": 1.212121,
+      "border_background": {
+        "median_rgb": [
+          64,
+          64,
+          59
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\daishan_reference.webp",
+      "bytes": 880382,
+      "sha256": "3243f1b18194d2f046d3a0f6c6996b3ba53d5166a09f927c0d0cd7acebd779ec",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1100,
+      "height": 1763,
+      "aspect_ratio": 0.623936,
+      "border_background": {
+        "median_rgb": [
+          157,
+          121,
+          78
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\deng_zilong_reference.webp",
+      "bytes": 40988,
+      "sha256": "0364d62853b8fa3b46460998fd02d4b1c117b395729d56ca01d62c5551ddf52b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 540,
+      "height": 720,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          95,
+          134,
+          149
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\dong_yiyuan_reference.webp",
+      "bytes": 24884,
+      "sha256": "98503a9946e9a4e9120592c8ffe19fdd15e8072e9d57e90e91284792469d2d35",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 300,
+      "height": 444,
+      "aspect_ratio": 0.675676,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9223
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\dorgon_reference.webp",
+      "bytes": 250780,
+      "sha256": "4cb3f546b9c042911dc7afcebdb0695a9dafb7d707ee197e4e97948c7491dbe5",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 995,
+      "height": 1267,
+      "aspect_ratio": 0.78532,
+      "border_background": {
+        "median_rgb": [
+          137,
+          102,
+          77
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\du_song_reference.webp",
+      "bytes": 42358,
+      "sha256": "896eab4db9c9067357474b99d6c7a0303861a74a4691058f692df2abbe8f19ee",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 454,
+      "height": 256,
+      "aspect_ratio": 1.773438,
+      "border_background": {
+        "median_rgb": [
+          121,
+          87,
+          105
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\fang_xiaoru_reference.jpg",
+      "bytes": 920316,
+      "sha256": "58f4f7fd0ce6b3df6a1c089f7e450bf5aec261c977f5a3f7fb871160ad86456b",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1757,
+      "aspect_ratio": 0.853728,
+      "border_background": {
+        "median_rgb": [
+          225,
+          197,
+          107
+        ],
+        "near_white_fraction": 0.0031
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\feng_bao_reference.webp",
+      "bytes": 10058,
+      "sha256": "f520fa8f46c945ab16c839bfcc3a5a14eedcb85a460447676bf7e1b7d779a586",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 350,
+      "height": 308,
+      "aspect_ratio": 1.136364,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9974
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\feng_sheng_reference.webp",
+      "bytes": 82918,
+      "sha256": "7de461b5d72e27e10244ef3a09968041025aeb6f6e5055c3f055e9b66eadf4cb",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 400,
+      "height": 605,
+      "aspect_ratio": 0.661157,
+      "border_background": {
+        "median_rgb": [
+          246,
+          232,
+          212
+        ],
+        "near_white_fraction": 0.1876
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\fu_youde_reference.webp",
+      "bytes": 108966,
+      "sha256": "855e69008481bf4f52d3cb62686508382d67be76dfc0ba64f1f438887681aaef",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 450,
+      "height": 693,
+      "aspect_ratio": 0.649351,
+      "border_background": {
+        "median_rgb": [
+          254,
+          248,
+          222
+        ],
+        "near_white_fraction": 0.5582
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gao_gong_reference.webp",
+      "bytes": 150002,
+      "sha256": "07079d78a93dd41722367c5a355b7a0983a19f315f13f7eb677e019e990b54a1",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 450,
+      "height": 724,
+      "aspect_ratio": 0.621547,
+      "border_background": {
+        "median_rgb": [
+          169,
+          83,
+          75
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gao_panlong_reference.webp",
+      "bytes": 10614,
+      "sha256": "29bf45f78dcf447ebd0d20ede5490e749ee83f399d1fca60a7d2d3084a5065c6",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 341,
+      "height": 450,
+      "aspect_ratio": 0.757778,
+      "border_background": {
+        "median_rgb": [
+          226,
+          200,
+          82
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gao_yingxiang_reference.webp",
+      "bytes": 33854,
+      "sha256": "1dcee2a1277a9157aa502ed640079aebf2619fd052457e67eaa2c69330c0035c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 800,
+      "height": 1442,
+      "aspect_ratio": 0.554785,
+      "border_background": {
+        "median_rgb": [
+          1,
+          1,
+          1
+        ],
+        "near_white_fraction": 0.0258
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\giocangga_reference.jpg",
+      "bytes": 10701,
+      "sha256": "520df7796f9ca6ed1b9ed35c0eac038239e81dfb7d2f235ad484b78dacd3b2ec",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 210,
+      "height": 210,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          216,
+          190,
+          131
+        ],
+        "near_white_fraction": 0.0037
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gu_dayong_reference.jpg",
+      "bytes": 23838,
+      "sha256": "3251038b1642ad67fb6259d737f4d856b4937775c2a4d6c60e7ac5116e9034e2",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 270,
+      "height": 313,
+      "aspect_ratio": 0.86262,
+      "border_background": {
+        "median_rgb": [
+          109,
+          133,
+          147
+        ],
+        "near_white_fraction": 0.0007
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gu_lin_reference.webp",
+      "bytes": 49276,
+      "sha256": "18d6b5bf2dd1685573b20ff4f7a26b2d5c272c46453253b79601642937dd8554",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 506,
+      "height": 684,
+      "aspect_ratio": 0.739766,
+      "border_background": {
+        "median_rgb": [
+          248,
+          241,
+          227
+        ],
+        "near_white_fraction": 0.0527
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gu_xiancheng_reference.webp",
+      "bytes": 61572,
+      "sha256": "77d0d51d7ec5d9201ee82198eb1c4e3d8808b83980dc52251e16cf27ec755654",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 791,
+      "aspect_ratio": 0.758534,
+      "border_background": {
+        "median_rgb": [
+          197,
+          204,
+          188
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gui_e_reference.webp",
+      "bytes": 26826,
+      "sha256": "bf410ac9bbef2bd9ca60aa5b6261447b263410f143a5732c360de10833ef20a4",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 409,
+      "height": 409,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9988
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_xun_reference.jpg",
+      "bytes": 48219,
+      "sha256": "52d8c0b9e7ceda23f0d8f5d4ceebdc58bbd5efc8e5baa2e9b9ff6037aa9321bc",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 476,
+      "height": 600,
+      "aspect_ratio": 0.793333,
+      "border_background": {
+        "median_rgb": [
+          164,
+          158,
+          152
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_zixing_reference.webp",
+      "bytes": 171398,
+      "sha256": "9f55be37980f057fc382d7513eb261b4c0af05af9db88ad12bdeb20f383370b3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 873,
+      "height": 799,
+      "aspect_ratio": 1.092616,
+      "border_background": {
+        "median_rgb": [
+          240,
+          243,
+          251
+        ],
+        "near_white_fraction": 0.0111
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hai_rui_reference.webp",
+      "bytes": 265700,
+      "sha256": "c29e93217300aafb76485c2d8ad2cd4e41f0a739e1c3322239d253d430aa4575",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 707,
+      "height": 993,
+      "aspect_ratio": 0.711984,
+      "border_background": {
+        "median_rgb": [
+          163,
+          152,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\han_lin_er_reference.webp",
+      "bytes": 317556,
+      "sha256": "8e8342674cff75f79a788dae1e5b3c088fae09baa4e87a346e438528d8fc6f5c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 958,
+      "height": 1481,
+      "aspect_ratio": 0.64686,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.7404
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\he_xinyi_reference.jpg",
+      "bytes": 153600,
+      "sha256": "725847f7d797bfdfd881186813daaeb3b1ee8c7b66d12cc0ff81662d31dbaf78",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1080,
+      "height": 1440,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          78,
+          71,
+          64
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hong_chengchou_reference.webp",
+      "bytes": 20508,
+      "sha256": "0b437d1ce15572d9ef5ffeddf72efc6dddc3e9e539df9815fea519d9349c70d2",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 360,
+      "height": 446,
+      "aspect_ratio": 0.807175,
+      "border_background": {
+        "median_rgb": [
+          210,
+          193,
+          164
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hong_taiji_reference.webp",
+      "bytes": 2357970,
+      "sha256": "1f14cac553592f446defabbd16f4d967c391ad52aa1fdac8383d1cd4f4899d96",
+      "format": "WEBP",
+      "mode": "RGBA",
+      "width": 1800,
+      "height": 3105,
+      "aspect_ratio": 0.57971,
+      "border_background": {
+        "median_rgb": [
+          214,
+          191,
+          149
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hu_guang_reference.webp",
+      "bytes": 30126,
+      "sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 520,
+      "height": 520,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9989
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hu_weiyong_reference.webp",
+      "bytes": 40964,
+      "sha256": "bb80ac12eda413026b4d8d15f242c8173c9340b43abb78c3869dceb6267c1f79",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1052,
+      "aspect_ratio": 0.973384,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9843
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hu_zongxian_reference.jpg",
+      "bytes": 441813,
+      "sha256": "6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 717,
+      "height": 1314,
+      "aspect_ratio": 0.545662,
+      "border_background": {
+        "median_rgb": [
+          237,
+          218,
+          180
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huai_en_reference.webp",
+      "bytes": 23118,
+      "sha256": "d836654c25ab33f5a54eed9f76acc6c770f44418e7f2e7c41a972f3fae716932",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 399,
+      "height": 361,
+      "aspect_ratio": 1.105263,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 1.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huang_daozhou_reference.webp",
+      "bytes": 329338,
+      "sha256": "5753d80ac1c4595a80d220b7b872434d8c17e1b17cb40fcd17a235b1cae23d4b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1375,
+      "height": 1917,
+      "aspect_ratio": 0.717267,
+      "border_background": {
+        "median_rgb": [
+          110,
+          108,
+          78
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huang_zicheng_reference.webp",
+      "bytes": 83116,
+      "sha256": "52904725e45f15ee6b899653912f03d7ec2796834878adcbcd607e7f1e2c1f72",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 649,
+      "aspect_ratio": 0.770416,
+      "border_background": {
+        "median_rgb": [
+          212,
+          217,
+          227
+        ],
+        "near_white_fraction": 0.0564
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huo_tao_reference.webp",
+      "bytes": 58376,
+      "sha256": "6a6d286aa3bf22aee6372cdf74079d6d67f1724304b951553238a3f39709f8c1",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 505,
+      "height": 701,
+      "aspect_ratio": 0.720399,
+      "border_background": {
+        "median_rgb": [
+          229,
+          233,
+          239
+        ],
+        "near_white_fraction": 0.2968
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ji_fei_reference.jpg",
+      "bytes": 33063,
+      "sha256": "31982902444bce1645ebaf45199b165fd9c57cd37e0093e47d232bf7a61d3c33",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 660,
+      "height": 370,
+      "aspect_ratio": 1.783784,
+      "border_background": {
+        "median_rgb": [
+          49,
+          53,
+          69
+        ],
+        "near_white_fraction": 0.0006
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ji_gang_reference.jpg",
+      "bytes": 66556,
+      "sha256": "4d36f5f2cc9e2cded687b1af4e2b115fb76586033259d2ab35d269778538fa54",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 867,
+      "aspect_ratio": 0.738178,
+      "border_background": {
+        "median_rgb": [
+          216,
+          224,
+          218
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiajing_reference.webp",
+      "bytes": 1227912,
+      "sha256": "190e8005d557edea0e574b01a0f71fd7178658f5ea1e400e8e5fcc58b1fbdb10",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2182,
+      "height": 2960,
+      "aspect_ratio": 0.737162,
+      "border_background": {
+        "median_rgb": [
+          177,
+          148,
+          92
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiang_bin_reference.png",
+      "bytes": 313786,
+      "sha256": "6a8ae7f72e612f5cc3e950d66b94f99e88f055291401eef15288f1cdab820315",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 411,
+      "height": 396,
+      "aspect_ratio": 1.037879,
+      "border_background": {
+        "median_rgb": [
+          72,
+          58,
+          58
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiang_taihou_reference.jpg",
+      "bytes": 11842246,
+      "sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 3033,
+      "height": 3784,
+      "aspect_ratio": 0.801533,
+      "border_background": {
+        "median_rgb": [
+          202,
+          181,
+          120
+        ],
+        "near_white_fraction": 0.0006
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiao_fang_reference.webp",
+      "bytes": 27196,
+      "sha256": "ded9dbc383e2606eeccda5dab8c7e706b7b082bc2a2c5d63aa7ea99f4f26c311",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 400,
+      "height": 617,
+      "aspect_ratio": 0.648298,
+      "border_background": {
+        "median_rgb": [
+          197,
+          173,
+          137
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiao_shengguang_reference.jpg",
+      "bytes": 36744,
+      "sha256": "5b8bd105428ea80da18c174d93f27dffdcf9d3be5ff98404c9b71c4a20925a4c",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 296,
+      "aspect_ratio": 2.162162,
+      "border_background": {
+        "median_rgb": [
+          54,
+          44,
+          33
+        ],
+        "near_white_fraction": 0.0024
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jingwen_reference.webp",
+      "bytes": 168476,
+      "sha256": "c96f680fc96f4facebda3c6510f514e67686892ef7441d69b8eda54e74ee7040",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 960,
+      "height": 1280,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          81,
+          139,
+          152
+        ],
+        "near_white_fraction": 0.0115
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\kang_maocai_reference.webp",
+      "bytes": 40632,
+      "sha256": "878151ff2e29f9dc923cee0445b55c29ba7fe5fb740ab9bf6a54f429f81d78fa",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 693,
+      "aspect_ratio": 0.721501,
+      "border_background": {
+        "median_rgb": [
+          254,
+          253,
+          253
+        ],
+        "near_white_fraction": 0.6752
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\kato_kiyomasa_reference.webp",
+      "bytes": 74324,
+      "sha256": "c13bab2a8ba58ca4aaf8934965bebff7a1b528bb7ab62045b000adf0c6b27c1b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 629,
+      "height": 658,
+      "aspect_ratio": 0.955927,
+      "border_background": {
+        "median_rgb": [
+          216,
+          203,
+          180
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ke_shi_reference.png",
+      "bytes": 155380,
+      "sha256": "9ef3ff09b9dcec2a46727db039af1d5cfa384dcb6cc35152e76c6ec902df815d",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1954,
+      "height": 2794,
+      "aspect_ratio": 0.699356,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 1.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\kong_youde_reference.webp",
+      "bytes": 144412,
+      "sha256": "d6650de4da195e911dac8f40169d62e7400b00eeecdade0b0323bbd3e7a9d7f6",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 705,
+      "aspect_ratio": 0.70922,
+      "border_background": {
+        "median_rgb": [
+          205,
+          176,
+          172
+        ],
+        "near_white_fraction": 0.1033
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\konishi_yukinaga_reference.webp",
+      "bytes": 245632,
+      "sha256": "a9c35ea06b447943a9ccf1ec4cb674eb32a12542c3017695ffdb55fc5e016724",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 800,
+      "height": 1101,
+      "aspect_ratio": 0.726612,
+      "border_background": {
+        "median_rgb": [
+          214,
+          189,
+          139
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lan_yu_reference.webp",
+      "bytes": 90234,
+      "sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1226,
+      "aspect_ratio": 0.835237,
+      "border_background": {
+        "median_rgb": [
+          114,
+          112,
+          102
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_chengliang_reference.webp",
+      "bytes": 100666,
+      "sha256": "968f328e24e8fb2f5e447e772724808bc399abe598f572935928c31c2ba43f82",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 400,
+      "height": 647,
+      "aspect_ratio": 0.618238,
+      "border_background": {
+        "median_rgb": [
+          120,
+          81,
+          57
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_dongyang_reference.jpg",
+      "bytes": 22881,
+      "sha256": "79ebe633f859ede5463a2fb5d5a6d22b798d38c065e3d54cfc25e09ddd45936a",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 527,
+      "height": 486,
+      "aspect_ratio": 1.084362,
+      "border_background": {
+        "median_rgb": [
+          225,
+          188,
+          170
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_jinglong_reference.webp",
+      "bytes": 113168,
+      "sha256": "4175093f1b6479698afa52a1b9f8adf7888657f0057767bcf07bd05e54e03bac",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1634,
+      "aspect_ratio": 0.626683,
+      "border_background": {
+        "median_rgb": [
+          237,
+          221,
+          203
+        ],
+        "near_white_fraction": 0.0402
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_menyang_reference.jpg",
+      "bytes": 589628,
+      "sha256": "3f04284f814bc1296586b1573e4d825d122347e2b41411801050a82c25935adc",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 800,
+      "height": 533,
+      "aspect_ratio": 1.500938,
+      "border_background": {
+        "median_rgb": [
+          230,
+          213,
+          207
+        ],
+        "near_white_fraction": 0.3572
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_rubai_reference.webp",
+      "bytes": 171824,
+      "sha256": "6997ba6fc4197bab2625e517789ee425944f0ec285dba101bfb9a570cc9ae12a",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 490,
+      "height": 899,
+      "aspect_ratio": 0.54505,
+      "border_background": {
+        "median_rgb": [
+          192,
+          198,
+          141
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_rusong_reference.webp",
+      "bytes": 43772,
+      "sha256": "5cab2488fee45ab417f00bb648356c7441af8c0b4dcff272928a9934e702801c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 563,
+      "height": 690,
+      "aspect_ratio": 0.815942,
+      "border_background": {
+        "median_rgb": [
+          214,
+          187,
+          153
+        ],
+        "near_white_fraction": 0.0032
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_sancai_reference.jpg",
+      "bytes": 48385,
+      "sha256": "e515f5e7bcac54f052c2270a84224b1fa9ef2fcdf9c80d2a3bba70206ccaf0e7",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 443,
+      "height": 604,
+      "aspect_ratio": 0.733444,
+      "border_background": {
+        "median_rgb": [
+          193,
+          190,
+          193
+        ],
+        "near_white_fraction": 0.2274
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_shanzhang_reference.webp",
+      "bytes": 87688,
+      "sha256": "9628835c3d90b9729052f94d660fdd7443ac3a968ae5f475839d9744ea0df04b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1626,
+      "aspect_ratio": 0.629766,
+      "border_background": {
+        "median_rgb": [
+          221,
+          189,
+          192
+        ],
+        "near_white_fraction": 0.0995
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_shishi_reference.jpg",
+      "bytes": 45966,
+      "sha256": "2342597622223b1cbd0dac68141633282a05bea049b9d8d99c5d626536253ddb",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 728,
+      "height": 399,
+      "aspect_ratio": 1.824561,
+      "border_background": {
+        "median_rgb": [
+          65,
+          34,
+          20
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_shizhen_reference.jpg",
+      "bytes": 51699,
+      "sha256": "61ed9fae5a63f8c340a3e5b0df0892546f2081c1fd3b0e3b99f777dc4d512287",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 500,
+      "height": 760,
+      "aspect_ratio": 0.657895,
+      "border_background": {
+        "median_rgb": [
+          249,
+          212,
+          160
+        ],
+        "near_white_fraction": 0.0003
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_taihou_reference.webp",
+      "bytes": 93018,
+      "sha256": "bea7d1fe510146583d3ba1c1804b481cc1c3ed1345658c41112603edaf0f0477",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 360,
+      "height": 532,
+      "aspect_ratio": 0.676692,
+      "border_background": {
+        "median_rgb": [
+          205,
+          205,
+          205
+        ],
+        "near_white_fraction": 0.2046
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_tianchong_reference.jpg",
+      "bytes": 30355,
+      "sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 643,
+      "height": 405,
+      "aspect_ratio": 1.587654,
+      "border_background": {
+        "median_rgb": [
+          199,
+          183,
+          161
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_xian_reference.webp",
+      "bytes": 1108108,
+      "sha256": "68797dd30ead32a9ae862d2a13b945efff86db4848782b56c8f6b46b07803233",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2015,
+      "height": 2106,
+      "aspect_ratio": 0.95679,
+      "border_background": {
+        "median_rgb": [
+          242,
+          240,
+          231
+        ],
+        "near_white_fraction": 0.1405
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_xuanshi_reference.webp",
+      "bytes": 199722,
+      "sha256": "3a515a531d6d5dcb1ea463f4778954556ea651d7077553f043d8b4dad2d59d14",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 900,
+      "height": 825,
+      "aspect_ratio": 1.090909,
+      "border_background": {
+        "median_rgb": [
+          74,
+          46,
+          56
+        ],
+        "near_white_fraction": 0.0011
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_zicheng_reference.webp",
+      "bytes": 387416,
+      "sha256": "3c40627cd8ff8c6e65ae31a5834af0dbdd52e26b2b55b341321e411e83d9301b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 777,
+      "height": 1205,
+      "aspect_ratio": 0.644813,
+      "border_background": {
+        "median_rgb": [
+          70,
+          76,
+          55
+        ],
+        "near_white_fraction": 0.0046
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liang_fang_reference.jpg",
+      "bytes": 51259,
+      "sha256": "42071ffa7d3893ea50e68b0df6ee3ce6edfaa2ce18c4e7157c773bfcfa0433f9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 450,
+      "height": 783,
+      "aspect_ratio": 0.574713,
+      "border_background": {
+        "median_rgb": [
+          196,
+          132,
+          112
+        ],
+        "near_white_fraction": 0.0247
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lin_run_reference.webp",
+      "bytes": 58274,
+      "sha256": "7752afa405657d4ad0b280e0488bd013bc28570e6579006cdb4bc7b5bf2ebcc3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 800,
+      "height": 1200,
+      "aspect_ratio": 0.666667,
+      "border_background": {
+        "median_rgb": [
+          150,
+          150,
+          150
+        ],
+        "near_white_fraction": 0.024
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_daxia_reference.jpg",
+      "bytes": 57593,
+      "sha256": "98da734b2efdbf612ed2df95a0f2c03a10c6571c5cd5a589ee2fe2d69329bdb7",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 851,
+      "aspect_ratio": 0.752056,
+      "border_background": {
+        "median_rgb": [
+          189,
+          174,
+          148
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_ji_reference.webp",
+      "bytes": 839130,
+      "sha256": "05995946789c81f7e4663be055921eef793eff1f8d5ca9c7b148fe55268a32ef",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 963,
+      "height": 1545,
+      "aspect_ratio": 0.623301,
+      "border_background": {
+        "median_rgb": [
+          209,
+          173,
+          144
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_jian_minister_reference.webp",
+      "bytes": 70400,
+      "sha256": "c92808e4ecca55531108e72a34a1919b07d58aec3858f028b1b2e64abd7a1d73",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 418,
+      "height": 427,
+      "aspect_ratio": 0.978923,
+      "border_background": {
+        "median_rgb": [
+          207,
+          214,
+          223
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_jin_reference.webp",
+      "bytes": 39392,
+      "sha256": "48f6a4cbc2ac709dc23e1a59463df8a7f2661b127e57ca5673b68922ef2e0e50",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 321,
+      "height": 572,
+      "aspect_ratio": 0.561189,
+      "border_background": {
+        "median_rgb": [
+          254,
+          254,
+          254
+        ],
+        "near_white_fraction": 1.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_qiu_reference.jpg",
+      "bytes": 166070,
+      "sha256": "2d6f8d074f7b1d01c8d8499ed8578f3b46e28abd97d69e5ff2370bd1f9f1176b",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 500,
+      "height": 640,
+      "aspect_ratio": 0.78125,
+      "border_background": {
+        "median_rgb": [
+          194,
+          200,
+          210
+        ],
+        "near_white_fraction": 0.0012
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_ting_reference.webp",
+      "bytes": 96680,
+      "sha256": "8bed966836f86fd3442f3e703185f2d56cf93634c448c73956fcf586b25da33a",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 957,
+      "height": 1280,
+      "aspect_ratio": 0.747656,
+      "border_background": {
+        "median_rgb": [
+          181,
+          178,
+          182
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_yangzheng_reference.jpg",
+      "bytes": 75224,
+      "sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 728,
+      "height": 359,
+      "aspect_ratio": 2.027855,
+      "border_background": {
+        "median_rgb": [
+          65,
+          35,
+          23
+        ],
+        "near_white_fraction": 0.0076
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\longqing_reference.webp",
+      "bytes": 625040,
+      "sha256": "237cfaa79fa994c559e5dd5c1b9672c844153d2efbd32f06e8f182924ef4e234",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 960,
+      "height": 1217,
+      "aspect_ratio": 0.788825,
+      "border_background": {
+        "median_rgb": [
+          183,
+          167,
+          118
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lu_bing_reference.webp",
+      "bytes": 86548,
+      "sha256": "4886a759a017be5415aaf8473d1a1f0c36e08023c189629d6e283849f6054866",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 581,
+      "aspect_ratio": 0.860585,
+      "border_background": {
+        "median_rgb": [
+          253,
+          253,
+          253
+        ],
+        "near_white_fraction": 0.6021
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lu_xiangsheng_reference.webp",
+      "bytes": 58522,
+      "sha256": "5378eb51890351ca33eba253aec7d13ad43a12399cf652f7b22911b49c94a796",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 714,
+      "aspect_ratio": 0.70028,
+      "border_background": {
+        "median_rgb": [
+          242,
+          233,
+          212
+        ],
+        "near_white_fraction": 0.1078
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\luo_longwen_reference.webp",
+      "bytes": 77170,
+      "sha256": "6658ab661c73e740ff90be877c1e9bd08d7bd6376a0b8586b2579d8f970b4a99",
+      "format": "WEBP",
+      "mode": "RGBA",
+      "width": 400,
+      "height": 400,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.5876
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_gui_reference.webp",
+      "bytes": 46816,
+      "sha256": "561e7cc6df862f51d7f830d42d91abf63e0e6660423337f311fb16340186d5f7",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 320,
+      "height": 483,
+      "aspect_ratio": 0.662526,
+      "border_background": {
+        "median_rgb": [
+          223,
+          219,
+          198
+        ],
+        "near_white_fraction": 0.0311
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_huanghou_reference.webp",
+      "bytes": 143114,
+      "sha256": "4422d7c74e6dc9f9e04f853fa3e4a55c1eb952d3915df491d48bc84097065b75",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 619,
+      "height": 773,
+      "aspect_ratio": 0.800776,
+      "border_background": {
+        "median_rgb": [
+          189,
+          160,
+          108
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_lin_reference.jpg",
+      "bytes": 809469,
+      "sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2100,
+      "height": 2782,
+      "aspect_ratio": 0.754853,
+      "border_background": {
+        "median_rgb": [
+          230,
+          230,
+          228
+        ],
+        "near_white_fraction": 0.0009
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_shun_reference.webp",
+      "bytes": 24322,
+      "sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 348,
+      "height": 380,
+      "aspect_ratio": 0.915789,
+      "border_background": {
+        "median_rgb": [
+          52,
+          42,
+          47
+        ],
+        "near_white_fraction": 0.0428
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_ye_reference.webp",
+      "bytes": 66222,
+      "sha256": "8e177fb6768a635330eded380163c433f929e0532b96adefd7d3509b16cc7e44",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 800,
+      "height": 1043,
+      "aspect_ratio": 0.767018,
+      "border_background": {
+        "median_rgb": [
+          152,
+          197,
+          135
+        ],
+        "near_white_fraction": 0.0005
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\man_gui_reference.webp",
+      "bytes": 213928,
+      "sha256": "17ecab0ceacd62d2808b9cdd545d83ffe5e844ac0402f5f234f7f73435ace298",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 700,
+      "height": 886,
+      "aspect_ratio": 0.790068,
+      "border_background": {
+        "median_rgb": [
+          80,
+          90,
+          68
+        ],
+        "near_white_fraction": 0.0142
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\mao_haifeng_reference.jpg",
+      "bytes": 123059,
+      "sha256": "5c8efd5c3165b6a0c27946e514286751f43393651e5081a3b6927f36bc0b670f",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1000,
+      "height": 641,
+      "aspect_ratio": 1.560062,
+      "border_background": {
+        "median_rgb": [
+          54,
+          31,
+          11
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\mao_wenlong_reference.webp",
+      "bytes": 94680,
+      "sha256": "85e7cb7d07dbde3ed5bdef0a0f7ad80e0c547644b93b8be901d3a8b27ea3470e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 800,
+      "aspect_ratio": 0.625,
+      "border_background": {
+        "median_rgb": [
+          208,
+          182,
+          145
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\nikan_wailan_reference.webp",
+      "bytes": 19928,
+      "sha256": "1ba5ae28334248b0d33d0fccbf1a3a12cb821ec3e5c574084adc123be28ba231",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 268,
+      "height": 454,
+      "aspect_ratio": 0.590308,
+      "border_background": {
+        "median_rgb": [
+          200,
+          178,
+          151
+        ],
+        "near_white_fraction": 0.0003
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\nurhaci_reference.webp",
+      "bytes": 1383408,
+      "sha256": "e4dffc35506be404c823c22ce7df5d76dcbcb83c531068c334a2654f3054feaa",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1361,
+      "height": 2393,
+      "aspect_ratio": 0.568742,
+      "border_background": {
+        "median_rgb": [
+          203,
+          177,
+          139
+        ],
+        "near_white_fraction": 0.0032
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qi_jiguang_reference.jpg",
+      "bytes": 184330,
+      "sha256": "cae57470ff74cfb363671482054fb36bd435f3286536b2d87f6aaf214717a3ee",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1080,
+      "height": 2019,
+      "aspect_ratio": 0.534918,
+      "border_background": {
+        "median_rgb": [
+          177,
+          165,
+          138
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qi_tai_reference.png",
+      "bytes": 208010,
+      "sha256": "34c24aff3476b1e4ee7d3e9e7e0faa34f7e44a83333275a607f81260d3347833",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 400,
+      "height": 325,
+      "aspect_ratio": 1.230769,
+      "border_background": {
+        "median_rgb": [
+          55,
+          24,
+          21
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qian_huanghou_reference.webp",
+      "bytes": 1590236,
+      "sha256": "186f0ab97a09f9d127bbc63c66ef4841f4ecc68a3cc35a7384d699d4bcc96674",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2887,
+      "height": 3530,
+      "aspect_ratio": 0.817847,
+      "border_background": {
+        "median_rgb": [
+          197,
+          173,
+          113
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qian_ning_reference.jpg",
+      "bytes": 25983,
+      "sha256": "d11848aa225d9515df357aa33a5b4abe88e4c03eec6d113695c90f8df530f251",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 900,
+      "height": 383,
+      "aspect_ratio": 2.349869,
+      "border_background": {
+        "median_rgb": [
+          222,
+          241,
+          231
+        ],
+        "near_white_fraction": 0.1577
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qian_qianyi_reference.webp",
+      "bytes": 975376,
+      "sha256": "45bf122fa0a7cd9441822c59f26f5e429e8eaa3e70076aff818ffeb215e6ffb0",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 2125,
+      "aspect_ratio": 0.705882,
+      "border_background": {
+        "median_rgb": [
+          233,
+          229,
+          220
+        ],
+        "near_white_fraction": 0.001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\qiu_fu_reference.webp",
+      "bytes": 59640,
+      "sha256": "d01b3aae6942dd68ee203eb5d9f9bc6495e04d2df934569783b514e950a94268",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 560,
+      "height": 768,
+      "aspect_ratio": 0.729167,
+      "border_background": {
+        "median_rgb": [
+          80,
+          28,
+          21
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ryu_seong_ryong_reference.webp",
+      "bytes": 102836,
+      "sha256": "1acafba9f61bf13106e813b97758c1e5f46a07e07dc6ef0b3f7a9743489ac5f9",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1152,
+      "aspect_ratio": 0.888889,
+      "border_background": {
+        "median_rgb": [
+          182,
+          143,
+          93
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\seonjo_reference.webp",
+      "bytes": 164730,
+      "sha256": "52427f55946cba5bfb2326b95a9c2e603d42c5eb841835a707c48abdd40d2d77",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 810,
+      "height": 1080,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          185,
+          177,
+          174
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shang_lu_reference.webp",
+      "bytes": 275820,
+      "sha256": "6b32f9c2bf41faa4488fe244a2251c4e39550dd409589c8e498891ed1f47584b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 684,
+      "height": 958,
+      "aspect_ratio": 0.713987,
+      "border_background": {
+        "median_rgb": [
+          160,
+          121,
+          74
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shang_ming_reference.jpg",
+      "bytes": 167412,
+      "sha256": "c5b409f0ae3970037a6ec05abf41f317cf33b211a601ce6beedb3c770bd158fd",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1200,
+      "height": 900,
+      "aspect_ratio": 1.333333,
+      "border_background": {
+        "median_rgb": [
+          75,
+          75,
+          83
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shao_daxia_reference.webp",
+      "bytes": 32730,
+      "sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 538,
+      "height": 466,
+      "aspect_ratio": 1.154506,
+      "border_background": {
+        "median_rgb": [
+          77,
+          65,
+          64
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shen_lian_reference.webp",
+      "bytes": 97638,
+      "sha256": "c7dcc3c542192087843caedfa73831357ad85daa3223a7b73553acfc438f523f",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 644,
+      "aspect_ratio": 0.776398,
+      "border_background": {
+        "median_rgb": [
+          194,
+          199,
+          208
+        ],
+        "near_white_fraction": 0.0059
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shen_shixing_reference.webp",
+      "bytes": 81716,
+      "sha256": "72b32d492aa829a6ba778b28c9140adee869f445e440df3d25520ec5d25cf000",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 423,
+      "height": 608,
+      "aspect_ratio": 0.695724,
+      "border_background": {
+        "median_rgb": [
+          254,
+          244,
+          215
+        ],
+        "near_white_fraction": 0.1751
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shen_weijing_reference.webp",
+      "bytes": 39982,
+      "sha256": "a39106a93f86686bf3ef91a5ff5fa2619aae98bd458336ca17d7243bb1d24baf",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 393,
+      "aspect_ratio": 1.526718,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.7162
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shen_yiguan_reference.webp",
+      "bytes": 17710,
+      "sha256": "bb0dffc10219613251a70d4281013a38521035cd087e9af9e44b8ae3613f7677",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 400,
+      "height": 372,
+      "aspect_ratio": 1.075269,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9157
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\sheng_yong_reference.jpg",
+      "bytes": 119030,
+      "sha256": "7fa410f98a6032dd371dfed35c937c848228696725930bb60958dda74020a0e4",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 944,
+      "height": 741,
+      "aspect_ratio": 1.273954,
+      "border_background": {
+        "median_rgb": [
+          242,
+          242,
+          238
+        ],
+        "near_white_fraction": 0.0473
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shi_heng_reference.webp",
+      "bytes": 202006,
+      "sha256": "bd0b1147ad30974dfe0d0e27f6f0bb7c2e559b77e5a322e5bfb1acdb75359570",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 706,
+      "height": 825,
+      "aspect_ratio": 0.855758,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.8056
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shi_xing_reference.jpg",
+      "bytes": 36602,
+      "sha256": "c5099d2b18e09a1420cb89ddb603fa148d08f4c366879c07170ae6a0af6551f0",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 480,
+      "height": 640,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          159,
+          152,
+          128
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\shimazu_yoshihiro_reference.webp",
+      "bytes": 33638,
+      "sha256": "4e73b31be7de601184fba744543b0fc48eaabe110a8c8e4a52301aaf8684662d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 601,
+      "height": 592,
+      "aspect_ratio": 1.015203,
+      "border_background": {
+        "median_rgb": [
+          202,
+          156,
+          98
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\song_yingchang_reference.webp",
+      "bytes": 156606,
+      "sha256": "6dee6e0459c49ec807e302fb06401fc1aa56d6e6e498af4088698c7b853f6f66",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 411,
+      "height": 754,
+      "aspect_ratio": 0.545093,
+      "border_background": {
+        "median_rgb": [
+          228,
+          145,
+          94
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\sun_chengzong_reference.webp",
+      "bytes": 127640,
+      "sha256": "c8abde65ee70c4683e7d2220c853fb3ff41e1a482eaeadc99ea03073ec3fe195",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          244,
+          217,
+          160
+        ],
+        "near_white_fraction": 0.0395
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\sun_chuanting_reference.webp",
+      "bytes": 36076,
+      "sha256": "74734f29a24a814d4de84f1f1fb4163a3eeb3ed1dc33c81508cabea517631046",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 569,
+      "height": 808,
+      "aspect_ratio": 0.704208,
+      "border_background": {
+        "median_rgb": [
+          209,
+          213,
+          210
+        ],
+        "near_white_fraction": 0.0002
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\sun_sui_reference.webp",
+      "bytes": 85794,
+      "sha256": "fe24a63594c75e7d8de461613b85f4d3078fbef0b4f84105e259488773c88b6d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 493,
+      "height": 611,
+      "aspect_ratio": 0.806874,
+      "border_background": {
+        "median_rgb": [
+          251,
+          246,
+          219
+        ],
+        "near_white_fraction": 0.5006
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\sun_taihou_reference.jpg",
+      "bytes": 59314,
+      "sha256": "a663b1f37910d003631fd82f1b0e60892dbb6b2f5c4ba24a2b44994aa6753d1a",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 400,
+      "height": 305,
+      "aspect_ratio": 1.311475,
+      "border_background": {
+        "median_rgb": [
+          74,
+          70,
+          51
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\taksi_reference.png",
+      "bytes": 321064,
+      "sha256": "a47d97e398d791d83a0e84c0248d670a96fc30bb512c14c7c383952db1f54274",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 457,
+      "height": 536,
+      "aspect_ratio": 0.852612,
+      "border_background": {
+        "median_rgb": [
+          218,
+          195,
+          160
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\tan_lun_reference.webp",
+      "bytes": 30794,
+      "sha256": "22b5edd9bb758328b78b9c33f8bc093f6abc8e29f12660f2fadb933a9db2d3d0",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 717,
+      "aspect_ratio": 0.69735,
+      "border_background": {
+        "median_rgb": [
+          186,
+          197,
+          222
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\tang_shunzhi_reference.webp",
+      "bytes": 100270,
+      "sha256": "64ec3a5fb626d2217912c76b5c09c725a01bf3fc855f21ffb7750e6039288567",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 583,
+      "height": 674,
+      "aspect_ratio": 0.864985,
+      "border_background": {
+        "median_rgb": [
+          253,
+          244,
+          219
+        ],
+        "near_white_fraction": 0.4024
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\tang_xianzu_reference.webp",
+      "bytes": 112084,
+      "sha256": "489bc590a8c1cac485f7957b281dfc9f1445816712e33e6b10f1b2dc57051759",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 433,
+      "height": 519,
+      "aspect_ratio": 0.834297,
+      "border_background": {
+        "median_rgb": [
+          236,
+          228,
+          207
+        ],
+        "near_white_fraction": 0.1122
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\tang_yin_reference.jpg",
+      "bytes": 198082,
+      "sha256": "3855bb42c8f73716f5f399773a805ca6d1973e82a6dd3c0bc508aafd7b1c4703",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 500,
+      "height": 1101,
+      "aspect_ratio": 0.454133,
+      "border_background": {
+        "median_rgb": [
+          156,
+          115,
+          94
+        ],
+        "near_white_fraction": 0.0133
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\tie_xuan_reference.webp",
+      "bytes": 56864,
+      "sha256": "134e7dc3f58f1450a4880d8a00b4659eab642eddeb2b46ab79a456da5c771d50",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 879,
+      "height": 738,
+      "aspect_ratio": 1.191057,
+      "border_background": {
+        "median_rgb": [
+          239,
+          222,
+          219
+        ],
+        "near_white_fraction": 0.1436
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\toyotomi_hideyoshi_reference.webp",
+      "bytes": 922190,
+      "sha256": "8453d7a74746c153280ded3f5286ea88a03a42c2c440b00826d82b6ffaffe1f3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1000,
+      "height": 1806,
+      "aspect_ratio": 0.55371,
+      "border_background": {
+        "median_rgb": [
+          159,
+          109,
+          63
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wan_guifei_reference.webp",
+      "bytes": 133668,
+      "sha256": "4ce3c7dfdfd81be7df6102a16f257b4da79793b611be76443780e5129599ab31",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 602,
+      "aspect_ratio": 0.996678,
+      "border_background": {
+        "median_rgb": [
+          226,
+          181,
+          163
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_an_reference.jpg",
+      "bytes": 8326,
+      "sha256": "d9209ce732ebe06e141f4ba7fd8757956201f1b431c1870416678a3f99f7382f",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 240,
+      "height": 240,
+      "aspect_ratio": 1.0,
+      "border_background": {
+        "median_rgb": [
+          65,
+          80,
+          92
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_ao_reference.webp",
+      "bytes": 65588,
+      "sha256": "fd1ed4f79ad7b7e34c3940803034c7e2d589ae6ba3abc4ee9f3dacfc4d154ec4",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 635,
+      "aspect_ratio": 0.787402,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9515
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_baobao_reference.webp",
+      "bytes": 2093332,
+      "sha256": "828e0b372370e21ad949c19f9ed862a1f85b970aa338757e31a1eab3563f91a5",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2976,
+      "height": 3968,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          165,
+          153,
+          146
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_bengu_reference.jpg",
+      "bytes": 13018,
+      "sha256": "badc41dbbacffe9329df2a6def9ac37b4bda194699f9cd9b580fce01c930fafa",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 225,
+      "height": 300,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          35,
+          25,
+          23
+        ],
+        "near_white_fraction": 0.002
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_chonggu_reference.jpg",
+      "bytes": 142211,
+      "sha256": "015f74e87c71b8e617c417b172913c420b4c7d9ccc2fd2afd55929823d7a9225",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 268,
+      "height": 302,
+      "aspect_ratio": 0.887417,
+      "border_background": {
+        "median_rgb": [
+          202,
+          192,
+          176
+        ],
+        "near_white_fraction": 0.0555
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_cuiqiao_reference.jpg",
+      "bytes": 24485,
+      "sha256": "195415917111db2e06766afa16815e311dd989d03c08f22f17aa33c0f2915d5a",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 601,
+      "height": 400,
+      "aspect_ratio": 1.5025,
+      "border_background": {
+        "median_rgb": [
+          195,
+          159,
+          125
+        ],
+        "near_white_fraction": 0.0678
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_dachen_reference.jpg",
+      "bytes": 130392,
+      "sha256": "88df8a704c65b6bf3ae9f4a1069e31c7a1f947ea651dc346dcda73e604c719d9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 623,
+      "height": 987,
+      "aspect_ratio": 0.631206,
+      "border_background": {
+        "median_rgb": [
+          204,
+          154,
+          105
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_furen_reference.jpg",
+      "bytes": 58140,
+      "sha256": "cc3cf81bcaced0117890e962cbc7c2533287e13cbc300b376b5bef8bf5c106b0",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 444,
+      "aspect_ratio": 1.441441,
+      "border_background": {
+        "median_rgb": [
+          101,
+          100,
+          157
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_gao_reference.webp",
+      "bytes": 455174,
+      "sha256": "12d87198834283d975331742e23f9c9e17dd00becbf532b4de54ceee78800a31",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1263,
+      "height": 948,
+      "aspect_ratio": 1.332278,
+      "border_background": {
+        "median_rgb": [
+          147,
+          131,
+          109
+        ],
+        "near_white_fraction": 0.0048
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_hua_reference.jpg",
+      "bytes": 34155,
+      "sha256": "a18917604a1661a0de97ff7b2d29f0f588d57f937335db0a5d516c320c83bbb2",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 660,
+      "height": 430,
+      "aspect_ratio": 1.534884,
+      "border_background": {
+        "median_rgb": [
+          202,
+          201,
+          197
+        ],
+        "near_white_fraction": 0.2709
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_huazhen_reference.jpg",
+      "bytes": 11398,
+      "sha256": "13792a19a2343405d6d1880acbfd267c51f816ca531f8efe3ac77d97826645cb",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 397,
+      "height": 262,
+      "aspect_ratio": 1.515267,
+      "border_background": {
+        "median_rgb": [
+          41,
+          37,
+          32
+        ],
+        "near_white_fraction": 0.0385
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_jiabing_reference.webp",
+      "bytes": 39056,
+      "sha256": "901021306d5c88a010883238fbe740063d164c67c18012c0e5ab73cf68190b2e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 559,
+      "height": 871,
+      "aspect_ratio": 0.641791,
+      "border_background": {
+        "median_rgb": [
+          179,
+          159,
+          88
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_qiong_reference.webp",
+      "bytes": 410130,
+      "sha256": "391f547ab525acda1ac144abdd39e36f33bdce4811d0158f0f7b7a372322f8ed",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1087,
+      "height": 1475,
+      "aspect_ratio": 0.736949,
+      "border_background": {
+        "median_rgb": [
+          253,
+          253,
+          253
+        ],
+        "near_white_fraction": 0.5814
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_shizhen_reference.webp",
+      "bytes": 85250,
+      "sha256": "1d86da3fb1a546ffa6ad4c37bdef082f149422996b7fd8f3dbf7ae03b407c758",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 516,
+      "height": 711,
+      "aspect_ratio": 0.725738,
+      "border_background": {
+        "median_rgb": [
+          209,
+          208,
+          196
+        ],
+        "near_white_fraction": 0.0558
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_shouren_reference.webp",
+      "bytes": 75180,
+      "sha256": "9f3cad1eb2f4efd6151bcaa83a3bd604206c47361b392b224aa59ead19357e91",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 786,
+      "aspect_ratio": 0.763359,
+      "border_background": {
+        "median_rgb": [
+          211,
+          210,
+          199
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_xijue_reference.webp",
+      "bytes": 18338,
+      "sha256": "e0ec13df1d9f3cb860057babecc08ae95eb8f619add492aa95d51bc3fc6be899",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 640,
+      "height": 560,
+      "aspect_ratio": 1.142857,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.7351
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_yue_reference.jpg",
+      "bytes": 14797,
+      "sha256": "1b0c5e8d52c93adb46bf079f26a81294ed21441093ba880162bd09b99f3d6fad",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 426,
+      "height": 240,
+      "aspect_ratio": 1.775,
+      "border_background": {
+        "median_rgb": [
+          53,
+          46,
+          35
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_zhen_reference.jpg",
+      "bytes": 277996,
+      "sha256": "19a6338f68d4f73a0a23f019e5a1d3993622235b51b327d4b199d3b02bb6fa87",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2213,
+      "height": 1142,
+      "aspect_ratio": 1.937828,
+      "border_background": {
+        "median_rgb": [
+          20,
+          17,
+          20
+        ],
+        "near_white_fraction": 0.0477
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_zhi_eunuch_reference.webp",
+      "bytes": 45554,
+      "sha256": "039ecd304b253f4b9e8106167e19572b43ab1c75e5e706de12ac68024a2ecd9c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1305,
+      "height": 1280,
+      "aspect_ratio": 1.019531,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9799
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_zhi_reference.jpg",
+      "bytes": 90596,
+      "sha256": "7c7090d524ccf0d8b15565ebbbe3af8348abcfbc4a8aa2688091c2158865e828",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 660,
+      "height": 860,
+      "aspect_ratio": 0.767442,
+      "border_background": {
+        "median_rgb": [
+          252,
+          253,
+          255
+        ],
+        "near_white_fraction": 0.8376
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_zhicai_reference.webp",
+      "bytes": 9796,
+      "sha256": "5ca82794f8ef1afa2f121b6c54149eb1596e6e9174c5335f755581dcead7ee98",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 235,
+      "height": 300,
+      "aspect_ratio": 0.783333,
+      "border_background": {
+        "median_rgb": [
+          235,
+          226,
+          206
+        ],
+        "near_white_fraction": 0.0465
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wanli_reference.webp",
+      "bytes": 1893686,
+      "sha256": "740eb658217ce852b224d6958b23def8729a29c4a6628a9fa4fcdcb3154803fa",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2893,
+      "height": 3659,
+      "aspect_ratio": 0.790653,
+      "border_background": {
+        "median_rgb": [
+          185,
+          173,
+          133
+        ],
+        "near_white_fraction": 0.0003
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wei_zhongxian_reference.webp",
+      "bytes": 44144,
+      "sha256": "3d7b98ce4aeb9afcf2f9c66e56743e8e821a6d8d61d2bb593dcacb8a6714047c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1384,
+      "aspect_ratio": 0.739884,
+      "border_background": {
+        "median_rgb": [
+          248,
+          223,
+          173
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wen_tiren_reference.webp",
+      "bytes": 44584,
+      "sha256": "503190fd2bfcab715eeb2ae2d333090adb8de1bef8a36e4b0c158f89c28e7295",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 527,
+      "height": 712,
+      "aspect_ratio": 0.740169,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9853
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wu_weizhong_reference.webp",
+      "bytes": 150216,
+      "sha256": "7580fe6fc797f1b243a771acc0d07b34122742157ac31ef114cb3d31f4f5b01e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 566,
+      "height": 774,
+      "aspect_ratio": 0.731266,
+      "border_background": {
+        "median_rgb": [
+          197,
+          177,
+          137
+        ],
+        "near_white_fraction": 0.0493
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xi_shu_reference.webp",
+      "bytes": 31398,
+      "sha256": "6fe01075377f899fbb52a2792b22be6cee6d67616bfe1811643f2b6f53e8a00d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 300,
+      "height": 526,
+      "aspect_ratio": 0.570342,
+      "border_background": {
+        "median_rgb": [
+          210,
+          227,
+          200
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xia_yan_reference.webp",
+      "bytes": 354634,
+      "sha256": "f1dbd161b2e3ed96c4ee121f9e14b449a941f181009fec5ce86b9991d78ec38f",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 911,
+      "height": 1256,
+      "aspect_ratio": 0.725318,
+      "border_background": {
+        "median_rgb": [
+          143,
+          132,
+          108
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xia_yuanji_reference.webp",
+      "bytes": 83110,
+      "sha256": "0f5fc8659279daa77605e13d6b716578194226f284cba34a461599c93831d09c",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 648,
+      "aspect_ratio": 0.771605,
+      "border_background": {
+        "median_rgb": [
+          222,
+          226,
+          236
+        ],
+        "near_white_fraction": 0.1429
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xia_zheng_reference.jpg",
+      "bytes": 45859,
+      "sha256": "f8b43cbd2a5cca5c5d2a277b6de847797ee55bf09dc258d30dae599f9a10932b",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 360,
+      "aspect_ratio": 1.777778,
+      "border_background": {
+        "median_rgb": [
+          114,
+          136,
+          139
+        ],
+        "near_white_fraction": 0.0695
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xie_jin_reference.jpg",
+      "bytes": 470349,
+      "sha256": "9e3d07ddd0f9107b0d0a2de35c70a0710eeb52845293afbf51fc1ea4c6bfbf4e",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1280,
+      "height": 1477,
+      "aspect_ratio": 0.866622,
+      "border_background": {
+        "median_rgb": [
+          209,
+          176,
+          126
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xie_qian_reference.webp",
+      "bytes": 113356,
+      "sha256": "f288a7c88ca4c7df90079d2f0066b93a6c12ef781f1b9982920397e4aa286469",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 842,
+      "aspect_ratio": 0.593824,
+      "border_background": {
+        "median_rgb": [
+          222,
+          213,
+          202
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xingxian_wang_reference.webp",
+      "bytes": 64936,
+      "sha256": "98189f02df1c57afc03b67dd7e2183400f1ae052200b97e4abcf90dfd6f7ac51",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 640,
+      "height": 825,
+      "aspect_ratio": 0.775758,
+      "border_background": {
+        "median_rgb": [
+          204,
+          170,
+          63
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xiong_tingbi_reference.webp",
+      "bytes": 571772,
+      "sha256": "2b25b98df48f3f937bd6679544e81b2c903dd35b9a4d387fc8907e00d7d566cf",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1280,
+      "height": 1856,
+      "aspect_ratio": 0.689655,
+      "border_background": {
+        "median_rgb": [
+          219,
+          204,
+          200
+        ],
+        "near_white_fraction": 0.156
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xiong_wencan_reference.webp",
+      "bytes": 29076,
+      "sha256": "04043e61719f75565f52ade6dbb67bbd43e5b28ed7d836a6c01e25d1916bd616",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 300,
+      "height": 428,
+      "aspect_ratio": 0.700935,
+      "border_background": {
+        "median_rgb": [
+          195,
+          182,
+          68
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_da_reference.jpg",
+      "bytes": 1048501,
+      "sha256": "38d84833d8f02d1ecd01f2af9aee24f131c923d55e7194f8f9b8d10b8142e296",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1758,
+      "aspect_ratio": 0.853242,
+      "border_background": {
+        "median_rgb": [
+          225,
+          188,
+          119
+        ],
+        "near_white_fraction": 0.002
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_hai_reference.jpg",
+      "bytes": 103609,
+      "sha256": "949cd380eb20ae119ad6443c91ec850c7da2d636c5913082046860b6685dddf9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 568,
+      "height": 377,
+      "aspect_ratio": 1.506631,
+      "border_background": {
+        "median_rgb": [
+          196,
+          128,
+          63
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_hong_reference.jpg",
+      "bytes": 8191,
+      "sha256": "534688a07d9328ae20c3c515f90f070080e90ed09a29e55bcc442f3377cd6074",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 239,
+      "height": 322,
+      "aspect_ratio": 0.742236,
+      "border_background": {
+        "median_rgb": [
+          198,
+          180,
+          154
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_huizu_reference.webp",
+      "bytes": 317538,
+      "sha256": "f8947981f97c341edb69fd69482c0d805e180962d53dcb99b2ce2fd09c7d4b72",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 554,
+      "height": 865,
+      "aspect_ratio": 0.640462,
+      "border_background": {
+        "median_rgb": [
+          219,
+          170,
+          133
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_jie_reference.jpg",
+      "bytes": 50539,
+      "sha256": "afa6d629cee2b94fec83e9bc7fdf2107aafd41def2fe9088b285471bb2513a90",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 330,
+      "height": 440,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          248,
+          247,
+          242
+        ],
+        "near_white_fraction": 0.6695
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_qianxue_reference.webp",
+      "bytes": 289430,
+      "sha256": "a02b48bcf094289dd399a0ccec02a96c5b7fc4442e4fcce2961a1760e4b13f60",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 1033,
+      "aspect_ratio": 0.580833,
+      "border_background": {
+        "median_rgb": [
+          224,
+          210,
+          196
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_shouhui_reference.webp",
+      "bytes": 56402,
+      "sha256": "a7fef35586adbe69a6e57d7a422abba1d3019d8574e93ed10aac600693b799ca",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 495,
+      "height": 664,
+      "aspect_ratio": 0.745482,
+      "border_background": {
+        "median_rgb": [
+          236,
+          223,
+          197
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_tai_reference.jpg",
+      "bytes": 20176,
+      "sha256": "2fd7f48e5359b3799ed75a4288ebdee51f397c37ef3697eb94882ac274d216a0",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 268,
+      "height": 354,
+      "aspect_ratio": 0.757062,
+      "border_background": {
+        "median_rgb": [
+          243,
+          231,
+          208
+        ],
+        "near_white_fraction": 0.2235
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_wei_reference.jpg",
+      "bytes": 120099,
+      "sha256": "d72f14aa3baef134bee09a55de9caa795773ff1ac3720a87ccbeedee96b1a4da",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1080,
+      "height": 1621,
+      "aspect_ratio": 0.666255,
+      "border_background": {
+        "median_rgb": [
+          106,
+          78,
+          43
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_weixue_reference.jpg",
+      "bytes": 61442,
+      "sha256": "e82f28957b0b9b6793d541df4d3d4af7225d5b8b344ee2439b5dc25460d086e1",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 907,
+      "aspect_ratio": 0.705623,
+      "border_background": {
+        "median_rgb": [
+          65,
+          67,
+          77
+        ],
+        "near_white_fraction": 0.0016
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_xiake_reference.webp",
+      "bytes": 63476,
+      "sha256": "d126be4d99db2b9c17e183a5c64e9a0efaaa877bfdb6681556e8a87d0751253e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 538,
+      "aspect_ratio": 0.929368,
+      "border_background": {
+        "median_rgb": [
+          237,
+          232,
+          208
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\xu_youzhen_reference.jpg",
+      "bytes": 215855,
+      "sha256": "f969fe1e493302f76ceca77c16c00f1985040bb2670b7448bc00345a241c814f",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 700,
+      "height": 1078,
+      "aspect_ratio": 0.649351,
+      "border_background": {
+        "median_rgb": [
+          128,
+          106,
+          102
+        ],
+        "near_white_fraction": 0.2439
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yan_shifan_reference.webp",
+      "bytes": 95438,
+      "sha256": "38b0c064391d5e76bb397803bebf09190b32bec5c6633e56c1c9ab9cb35e8929",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 902,
+      "height": 698,
+      "aspect_ratio": 1.292264,
+      "border_background": {
+        "median_rgb": [
+          240,
+          240,
+          236
+        ],
+        "near_white_fraction": 0.0012
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yan_song_reference.jpg",
+      "bytes": 545368,
+      "sha256": "02bd9da225e2607e95c3fa803e6da0ffdb3ae1537cad4e2ee9ed1c84d28c3b9e",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1925,
+      "aspect_ratio": 0.779221,
+      "border_background": {
+        "median_rgb": [
+          242,
+          217,
+          130
+        ],
+        "near_white_fraction": 0.0044
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_bo_reference.jpg",
+      "bytes": 36131,
+      "sha256": "0b7eeffc1f6863dad114c66f65747264ad0139d05122a5cfc952cd9899aa6478",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 404,
+      "height": 409,
+      "aspect_ratio": 0.987775,
+      "border_background": {
+        "median_rgb": [
+          211,
+          229,
+          236
+        ],
+        "near_white_fraction": 0.1664
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_hao_reference.webp",
+      "bytes": 40298,
+      "sha256": "4eb6b1f7494f6dec10e2591ce934af53e55c07517ae8fb3f9a4c595429a66d63",
+      "format": "WEBP",
+      "mode": "RGBA",
+      "width": 1366,
+      "height": 700,
+      "aspect_ratio": 1.951429,
+      "border_background": {
+        "median_rgb": [
+          0,
+          0,
+          0
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_hong_reference.jpg",
+      "bytes": 22806,
+      "sha256": "be0b4810f59d73c12459255c21f3dbe1ed357a8cbc1a516b03e24b62a2016eb5",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 400,
+      "height": 280,
+      "aspect_ratio": 1.428571,
+      "border_background": {
+        "median_rgb": [
+          53,
+          54,
+          52
+        ],
+        "near_white_fraction": 0.0015
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_jisheng_reference.jpg",
+      "bytes": 922761,
+      "sha256": "c6f5b6f34d0cf0a48c05f7548560e70bfb49998c6c1e666741cf7f0bfa16cad8",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1837,
+      "aspect_ratio": 0.816549,
+      "border_background": {
+        "median_rgb": [
+          221,
+          202,
+          179
+        ],
+        "near_white_fraction": 0.0048
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_lian_reference.webp",
+      "bytes": 50664,
+      "sha256": "3e2445b50e9797f7b341fbdb91034bb90353eeea78c5e430d7c682e0b15e3a1e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 712,
+      "aspect_ratio": 0.702247,
+      "border_background": {
+        "median_rgb": [
+          243,
+          235,
+          214
+        ],
+        "near_white_fraction": 0.0408
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_pu_reference.jpg",
+      "bytes": 149997,
+      "sha256": "a6323d183f7274bdb91c5aa1db576b86d6311e9ad358cfc2e94dc24535758ff2",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 518,
+      "height": 729,
+      "aspect_ratio": 0.710562,
+      "border_background": {
+        "median_rgb": [
+          250,
+          249,
+          250
+        ],
+        "near_white_fraction": 0.6117
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_rong_reference.webp",
+      "bytes": 183008,
+      "sha256": "dc8aa5973706489c11e9d70f44724b9a67d0ac0b5c430b3aa52476fbd03cc662",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1623,
+      "height": 2279,
+      "aspect_ratio": 0.712154,
+      "border_background": {
+        "median_rgb": [
+          164,
+          131,
+          66
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_shen_reference.webp",
+      "bytes": 182630,
+      "sha256": "f910c97bd9eafa83ba3ef8aa2100cf4ece03884023790856048974406be0d685",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1400,
+      "height": 2126,
+      "aspect_ratio": 0.658514,
+      "border_background": {
+        "median_rgb": [
+          218,
+          206,
+          210
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_shiqi_reference.webp",
+      "bytes": 241516,
+      "sha256": "d1f92a677df5fcc0fd8b52d92717ccc131bdf64756714a324694e72fae57886f",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 574,
+      "height": 998,
+      "aspect_ratio": 0.57515,
+      "border_background": {
+        "median_rgb": [
+          121,
+          97,
+          74
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_sichang_reference.webp",
+      "bytes": 37518,
+      "sha256": "5cdc70a9ea838d067d596881aae1bf9d89a9d351bbf65589d4e199f0a6210ac3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 358,
+      "height": 583,
+      "aspect_ratio": 0.614065,
+      "border_background": {
+        "median_rgb": [
+          254,
+          254,
+          254
+        ],
+        "near_white_fraction": 0.7306
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_tinghe_reference.webp",
+      "bytes": 49542,
+      "sha256": "0253e1415b7eceda66342b4dd81626b299a6a1776c9e3502eb035038a6cc7caf",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1502,
+      "aspect_ratio": 0.681758,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 1.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_xian_reference.jpg",
+      "bytes": 88399,
+      "sha256": "482be74a5d6466abd53459a028c3e4e13f83d28c5488b2daffa23156d2f45f9a",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 720,
+      "height": 1280,
+      "aspect_ratio": 0.5625,
+      "border_background": {
+        "median_rgb": [
+          99,
+          71,
+          97
+        ],
+        "near_white_fraction": 0.0799
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_yiqing_reference.webp",
+      "bytes": 181428,
+      "sha256": "d009dcb018033d6dcf182af3f3e51eccc60e2852e3a23ab05fd0c2cb9ff029a6",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 640,
+      "height": 894,
+      "aspect_ratio": 0.715884,
+      "border_background": {
+        "median_rgb": [
+          243,
+          198,
+          108
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yao_guangxiao_reference.webp",
+      "bytes": 1425382,
+      "sha256": "8c8047b4414dbcc403c901e9bbe88876cf7c42d60e66bfa7962dc56092ed8e80",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1299,
+      "height": 2000,
+      "aspect_ratio": 0.6495,
+      "border_background": {
+        "median_rgb": [
+          148,
+          109,
+          81
+        ],
+        "near_white_fraction": 0.0004
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ye_xian_reference.webp",
+      "bytes": 19126,
+      "sha256": "5d26f65afc4ea334659c7ff5f1350853734e38eb3067e098d042513a48a1ebb3",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 496,
+      "height": 658,
+      "aspect_ratio": 0.753799,
+      "border_background": {
+        "median_rgb": [
+          181,
+          133,
+          120
+        ],
+        "near_white_fraction": 0.0061
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ye_xianggao_reference.webp",
+      "bytes": 119978,
+      "sha256": "fea2c8b3643996becb2ab6077ab744fa012b3164311a650e6eb7d24a519faf51",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 767,
+      "height": 1056,
+      "aspect_ratio": 0.726326,
+      "border_background": {
+        "median_rgb": [
+          192,
+          189,
+          176
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yi_sun_sin_reference.webp",
+      "bytes": 113266,
+      "sha256": "2967d885693bde5781bfb6661bb71e2426585b31346f3f4af4daa83f6068f335",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 377,
+      "height": 600,
+      "aspect_ratio": 0.628333,
+      "border_background": {
+        "median_rgb": [
+          179,
+          153,
+          142
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yin_shidan_reference.webp",
+      "bytes": 8028,
+      "sha256": "65256f6dbd88ed796747a5bafd85f778b0dce1f432853b6aafd103998f9545fb",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 202,
+      "height": 204,
+      "aspect_ratio": 0.990196,
+      "border_background": {
+        "median_rgb": [
+          200,
+          172,
+          145
+        ],
+        "near_white_fraction": 0.1639
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yu_dayou_reference.webp",
+      "bytes": 133448,
+      "sha256": "410b2933bef99b2ff447df11a92539d5fe1161fb03a6c45b53aed6c26a58fea1",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 542,
+      "height": 624,
+      "aspect_ratio": 0.86859,
+      "border_background": {
+        "median_rgb": [
+          138,
+          132,
+          129
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yu_qian_reference.jpg",
+      "bytes": 190194,
+      "sha256": "bfaaa39f81267fe67365ea078eec7e2ceda0a61e0b309f5395aba5b766c31e9d",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1080,
+      "height": 1410,
+      "aspect_ratio": 0.765957,
+      "border_background": {
+        "median_rgb": [
+          233,
+          232,
+          234
+        ],
+        "near_white_fraction": 0.2184
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yuan_bin_reference.jpg",
+      "bytes": 69378,
+      "sha256": "c250e75ce10c7d106e053b751a6dfe752a3a5c3dc9bd4c58250f5145ad852f6e",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 600,
+      "height": 415,
+      "aspect_ratio": 1.445783,
+      "border_background": {
+        "median_rgb": [
+          142,
+          125,
+          118
+        ],
+        "near_white_fraction": 0.0891
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yuan_chonghuan_reference.webp",
+      "bytes": 757802,
+      "sha256": "21c9702581f718b253999f1820c5acb94ff39c36db9b5e15fa66d3057b5381db",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1500,
+      "height": 1857,
+      "aspect_ratio": 0.807754,
+      "border_background": {
+        "median_rgb": [
+          216,
+          214,
+          215
+        ],
+        "near_white_fraction": 0.0107
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yuan_shundi_reference.webp",
+      "bytes": 66878,
+      "sha256": "ca03d7c7ff4235eaed7554f89c56bb981544183b19320ba432d05e5345419b7f",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 492,
+      "height": 650,
+      "aspect_ratio": 0.756923,
+      "border_background": {
+        "median_rgb": [
+          185,
+          128,
+          111
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zeng_xian_reference.jpg",
+      "bytes": 426727,
+      "sha256": "cbb4ee96062f34379560178338811adec38956374340419045577942ad8a15ef",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1123,
+      "height": 1280,
+      "aspect_ratio": 0.877344,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.8155
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_cai_reference.webp",
+      "bytes": 5678,
+      "sha256": "85df0328819849aac6644ff34f110745832f097b9427113bd7e11a2bf144f2d5",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 450,
+      "height": 222,
+      "aspect_ratio": 2.027027,
+      "border_background": {
+        "median_rgb": [
+          202,
+          184,
+          144
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_cha_reference.jpg",
+      "bytes": 80067,
+      "sha256": "a3e0b5ee45f9b8f92e7e024bd76146250b5626fb7b30795733fa7975ff18a730",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 950,
+      "height": 599,
+      "aspect_ratio": 1.585977,
+      "border_background": {
+        "median_rgb": [
+          93,
+          68,
+          54
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_cong_reference.jpg",
+      "bytes": 30996,
+      "sha256": "8dfb2394d27cd658446cc77e8a6bb98ca163bb6102bf0774e9778746504ddc5a",
+      "format": "JPEG",
+      "mode": "L",
+      "width": 350,
+      "height": 467,
+      "aspect_ratio": 0.749465,
+      "border_background": {
+        "median_rgb": [
+          134,
+          134,
+          134
+        ],
+        "near_white_fraction": 0.0003
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_dingbian_reference.webp",
+      "bytes": 252788,
+      "sha256": "594139fbeb679c35ae1dc4fe146e1f4421921ffb03bbdceff4623a929dc61e14",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 880,
+      "height": 1012,
+      "aspect_ratio": 0.869565,
+      "border_background": {
+        "median_rgb": [
+          72,
+          58,
+          59
+        ],
+        "near_white_fraction": 0.001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_fu_reference.webp",
+      "bytes": 49348,
+      "sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 469,
+      "height": 599,
+      "aspect_ratio": 0.782972,
+      "border_background": {
+        "median_rgb": [
+          209,
+          214,
+          225
+        ],
+        "near_white_fraction": 0.0778
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_huanghou_reference.jpg",
+      "bytes": 72063,
+      "sha256": "0f9a75012e0cd6aa849352389af19fba6c50fb7195cfbde6e0e68a07585b0c5c",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 679,
+      "aspect_ratio": 0.942563,
+      "border_background": {
+        "median_rgb": [
+          226,
+          162,
+          78
+        ],
+        "near_white_fraction": 0.0008
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_jing_reference.jpg",
+      "bytes": 64673,
+      "sha256": "09a897e2ca3422413caec911a6f79678cf99ff997d961458fe3634dd5e1881d3",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 700,
+      "height": 1152,
+      "aspect_ratio": 0.607639,
+      "border_background": {
+        "median_rgb": [
+          202,
+          153,
+          103
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_juzheng_reference.webp",
+      "bytes": 116616,
+      "sha256": "cf952db36dabc48d815b3b1be66d92a46669ae31dfeb4fb1dcb4e829dbf15b6a",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 539,
+      "height": 800,
+      "aspect_ratio": 0.67375,
+      "border_background": {
+        "median_rgb": [
+          110,
+          114,
+          115
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_shicheng_reference.webp",
+      "bytes": 69236,
+      "sha256": "b094bc5122158fd6ad3dceab71108278221ede31896b8e3a93126aa2adcf0132",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 715,
+      "aspect_ratio": 0.699301,
+      "border_background": {
+        "median_rgb": [
+          223,
+          216,
+          197
+        ],
+        "near_white_fraction": 0.1535
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_siwei_reference.webp",
+      "bytes": 235578,
+      "sha256": "08942616781a33e83f8ee8d9a60c63a317b46c84c0bb56f48aa84cd8103e9be6",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 567,
+      "height": 1006,
+      "aspect_ratio": 0.563618,
+      "border_background": {
+        "median_rgb": [
+          228,
+          170,
+          123
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_wenda_reference.webp",
+      "bytes": 13364,
+      "sha256": "8d4a8c64410196146d89826adfd06993d80b17c7c076f51f0647576bf52f83ac",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 158,
+      "height": 205,
+      "aspect_ratio": 0.770732,
+      "border_background": {
+        "median_rgb": [
+          221,
+          221,
+          221
+        ],
+        "near_white_fraction": 0.3875
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_xianzhong_reference.webp",
+      "bytes": 61714,
+      "sha256": "2945f5e1b29019f6f9b1c022615a476cc6684829251849079749e7777be8b2dc",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 933,
+      "height": 1394,
+      "aspect_ratio": 0.669297,
+      "border_background": {
+        "median_rgb": [
+          100,
+          19,
+          6
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_yong_reference.jpg",
+      "bytes": 387244,
+      "sha256": "a7cf45dbecbbe234cd70d3909dcdb2bc4d8f9c1465c001fa5d77d3ed5df3f1b6",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 960,
+      "height": 1280,
+      "aspect_ratio": 0.75,
+      "border_background": {
+        "median_rgb": [
+          121,
+          120,
+          113
+        ],
+        "near_white_fraction": 0.0827
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_yu_reference.jpg",
+      "bytes": 782977,
+      "sha256": "da981a5bf22ab1ac3327e73b42d2bb4a85ab9b0f817f6125247065abd72031f9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1146,
+      "height": 1370,
+      "aspect_ratio": 0.836496,
+      "border_background": {
+        "median_rgb": [
+          205,
+          212,
+          226
+        ],
+        "near_white_fraction": 0.0063
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_zhong_reference.jpg",
+      "bytes": 3290045,
+      "sha256": "5f8ff893a14a9e928bb3401192cf2516de57632546f41bb2e54b8e0def9661d9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 3648,
+      "height": 2056,
+      "aspect_ratio": 1.774319,
+      "border_background": {
+        "median_rgb": [
+          159,
+          133,
+          103
+        ],
+        "near_white_fraction": 0.0001
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhao_nanxing_reference.webp",
+      "bytes": 33430,
+      "sha256": "3d80a5dad8dd5e79a0ab119d516fd359b83014703719c1395070c5529876b119",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 444,
+      "height": 800,
+      "aspect_ratio": 0.555,
+      "border_background": {
+        "median_rgb": [
+          254,
+          254,
+          254
+        ],
+        "near_white_fraction": 0.694
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhao_quan_reference.jpg",
+      "bytes": 49965,
+      "sha256": "c943d9deb384cf6e3e9ecb35614ebac3ff4267a192399f599f32c6c48d417e80",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 640,
+      "height": 438,
+      "aspect_ratio": 1.461187,
+      "border_background": {
+        "median_rgb": [
+          85,
+          49,
+          33
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhao_wenhua_reference.jpg",
+      "bytes": 31277,
+      "sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 580,
+      "height": 294,
+      "aspect_ratio": 1.972789,
+      "border_background": {
+        "median_rgb": [
+          71,
+          46,
+          41
+        ],
+        "near_white_fraction": 0.0009
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhao_zhenji_reference.webp",
+      "bytes": 175582,
+      "sha256": "437d786f83ca1579d485fb0d00a3f246142b639015c35b69d63f8dae53b35097",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 650,
+      "height": 434,
+      "aspect_ratio": 1.497696,
+      "border_background": {
+        "median_rgb": [
+          100,
+          102,
+          112
+        ],
+        "near_white_fraction": 0.0487
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zheng_guifei_reference.webp",
+      "bytes": 155494,
+      "sha256": "f15a5bdf612c5e10766cf7afdde51b83a1d05801adbc6a8569697446943b4ba1",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 601,
+      "aspect_ratio": 0.998336,
+      "border_background": {
+        "median_rgb": [
+          147,
+          104,
+          74
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zheng_guotai_reference.jpg",
+      "bytes": 53091,
+      "sha256": "16fecb4e2cfc63e8b245b4c6882b3524b2e8df732dd113522d78aa2a138ff9a8",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 600,
+      "height": 414,
+      "aspect_ratio": 1.449275,
+      "border_background": {
+        "median_rgb": [
+          70,
+          35,
+          34
+        ],
+        "near_white_fraction": 0.0019
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zheng_he_reference.webp",
+      "bytes": 63826,
+      "sha256": "7df8936adc218a4e3dc3890f19b325e51bdfe6ea364e311a6913d71ae32c3f2d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 500,
+      "height": 330,
+      "aspect_ratio": 1.515152,
+      "border_background": {
+        "median_rgb": [
+          215,
+          176,
+          103
+        ],
+        "near_white_fraction": 0.0022
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhou_yanru_reference.webp",
+      "bytes": 128326,
+      "sha256": "5286f00dcfee07dc4d92bd434fe4e1b4ce078e71e08cf26b75bae91d9587c932",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1280,
+      "height": 1707,
+      "aspect_ratio": 0.749854,
+      "border_background": {
+        "median_rgb": [
+          155,
+          129,
+          116
+        ],
+        "near_white_fraction": 0.0272
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_biao_reference.webp",
+      "bytes": 71788,
+      "sha256": "c7e669f2371886901c992b6fd03ca63767e4c6d58bc69eaf2e56c8cfdddbd91e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 490,
+      "height": 367,
+      "aspect_ratio": 1.33515,
+      "border_background": {
+        "median_rgb": [
+          88,
+          103,
+          57
+        ],
+        "near_white_fraction": 0.0004
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_changluo_reference.webp",
+      "bytes": 1381896,
+      "sha256": "bd57f4930dad15f7ed1474c02de6d768db5cde1c8a825af24537d12a8e5cfc3b",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2554,
+      "height": 4337,
+      "aspect_ratio": 0.588886,
+      "border_background": {
+        "median_rgb": [
+          223,
+          213,
+          178
+        ],
+        "near_white_fraction": 0.0009
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_changxun_reference.webp",
+      "bytes": 289058,
+      "sha256": "89e4a59186edf8286e70da57a9e377be360a809869c677d386edaf42ace28f32",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1280,
+      "height": 2512,
+      "aspect_ratio": 0.509554,
+      "border_background": {
+        "median_rgb": [
+          255,
+          255,
+          255
+        ],
+        "near_white_fraction": 0.9974
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_chenhao_reference.jpg",
+      "bytes": 31581,
+      "sha256": "25e5340fc056cc3aeb1d9260672ad58a16c184450f687f3f1f2eccc665a8c2d9",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 268,
+      "height": 371,
+      "aspect_ratio": 0.722372,
+      "border_background": {
+        "median_rgb": [
+          237,
+          228,
+          207
+        ],
+        "near_white_fraction": 0.0761
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_di_reference.webp",
+      "bytes": 41782,
+      "sha256": "ae1700ae679bc890e0906b27b28debb26468a8e6dee13f734420b5381653141e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 472,
+      "height": 600,
+      "aspect_ratio": 0.786667,
+      "border_background": {
+        "median_rgb": [
+          203,
+          183,
+          130
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_gaochi_reference.webp",
+      "bytes": 949042,
+      "sha256": "2ddde8ec9194fed6296b70b2cdb19e333d8b86c586d3c2514b4db2b37fa90cbd",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2912,
+      "height": 3750,
+      "aspect_ratio": 0.776533,
+      "border_background": {
+        "median_rgb": [
+          204,
+          183,
+          129
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_gaoxu_reference.jpg",
+      "bytes": 43556,
+      "sha256": "21e5eb5feb1894f0c4492dab3b91ccc3e05950e1909d0676eade790e4845e70f",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 540,
+      "height": 960,
+      "aspect_ratio": 0.5625,
+      "border_background": {
+        "median_rgb": [
+          123,
+          92,
+          85
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_houcong_reference.webp",
+      "bytes": 1227912,
+      "sha256": "190e8005d557edea0e574b01a0f71fd7178658f5ea1e400e8e5fcc58b1fbdb10",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2182,
+      "height": 2960,
+      "aspect_ratio": 0.737162,
+      "border_background": {
+        "median_rgb": [
+          177,
+          148,
+          92
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_houzhao_reference.webp",
+      "bytes": 966422,
+      "sha256": "bad58ff136e2281234500b384b5225d692c4ad730a4e75886358b696ce256f33",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2914,
+      "height": 3648,
+      "aspect_ratio": 0.798794,
+      "border_background": {
+        "median_rgb": [
+          194,
+          180,
+          128
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_jianshen_reference.webp",
+      "bytes": 1636962,
+      "sha256": "c329361888e79178f7f05514792aaa39d888afa63876a824b7ffda55e3f94cb0",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2889,
+      "height": 3576,
+      "aspect_ratio": 0.807886,
+      "border_background": {
+        "median_rgb": [
+          184,
+          154,
+          91
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_liangzu_reference.webp",
+      "bytes": 53068,
+      "sha256": "7efbc1de5ae64080ec497969bd4a0759447e4c6027f89636c2f63b1eac7bdc9e",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 640,
+      "height": 439,
+      "aspect_ratio": 1.457859,
+      "border_background": {
+        "median_rgb": [
+          235,
+          230,
+          202
+        ],
+        "near_white_fraction": 0.0042
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_neng_reference.webp",
+      "bytes": 91314,
+      "sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 800,
+      "height": 600,
+      "aspect_ratio": 1.333333,
+      "border_background": {
+        "median_rgb": [
+          199,
+          207,
+          204
+        ],
+        "near_white_fraction": 0.2576
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_qizhen_reference.webp",
+      "bytes": 348396,
+      "sha256": "4e5eef44917072da508be3ba36a2e50c96c10000f81b844894c4c8e64a44cc00",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1286,
+      "aspect_ratio": 0.796267,
+      "border_background": {
+        "median_rgb": [
+          187,
+          162,
+          110
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_wenzheng_reference.webp",
+      "bytes": 140664,
+      "sha256": "4a86b9248c6c4a22d82cb15620e2c9685c244a100eb95167e2214b65a8c69e40",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 888,
+      "height": 624,
+      "aspect_ratio": 1.423077,
+      "border_background": {
+        "median_rgb": [
+          235,
+          234,
+          236
+        ],
+        "near_white_fraction": 0.4679
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_youtang_reference.webp",
+      "bytes": 488156,
+      "sha256": "ab9f2cc5d85178284bb2fd8421c48f303bc2ebf381eb0bac8804b10b0ac40253",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1100,
+      "height": 1363,
+      "aspect_ratio": 0.807043,
+      "border_background": {
+        "median_rgb": [
+          181,
+          154,
+          103
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_youxiao_reference.jpg",
+      "bytes": 498022,
+      "sha256": "e56acbfd49c3d84704fd03f5d9c4e9e7c8ee52719c19586ca3144aaf5e86cb9c",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 1024,
+      "height": 1314,
+      "aspect_ratio": 0.7793,
+      "border_background": {
+        "median_rgb": [
+          171,
+          163,
+          122
+        ],
+        "near_white_fraction": 0.0013
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_yuanzhang_reference.webp",
+      "bytes": 75704,
+      "sha256": "b0b7d959636f9a4acd07cfc55af907b1042a89d86a061e178d425512c8bcc55d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 780,
+      "height": 992,
+      "aspect_ratio": 0.78629,
+      "border_background": {
+        "median_rgb": [
+          196,
+          180,
+          136
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_yunwen_reference.webp",
+      "bytes": 264612,
+      "sha256": "4bcf4f285abd2f6a76f1a9e136ac1507b5374a09781baccd1bfb3ed2fa01323d",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 1000,
+      "height": 894,
+      "aspect_ratio": 1.118568,
+      "border_background": {
+        "median_rgb": [
+          85,
+          50,
+          24
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_zhanji_reference.webp",
+      "bytes": 1021028,
+      "sha256": "a7ab5ed8ed9a4ef76544757f38ab538dc3fbbe0ef3c8804141b3c785107e7378",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2784,
+      "height": 3537,
+      "aspect_ratio": 0.787108,
+      "border_background": {
+        "median_rgb": [
+          203,
+          183,
+          131
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zou_yinglong_reference.jpg",
+      "bytes": 14154,
+      "sha256": "73e02254fb554304396a08c6ef1c14ffccfca0f5e9a24baa17ad604b3fcbc8d7",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 280,
+      "height": 400,
+      "aspect_ratio": 0.7,
+      "border_background": {
+        "median_rgb": [
+          218,
+          236,
+          229
+        ],
+        "near_white_fraction": 0.3898
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zu_chengxun_reference.webp",
+      "bytes": 59788,
+      "sha256": "df366346f610344413653bc8584bfd87de18fa907c5f32adc8a5f1ad9d21b5eb",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 600,
+      "height": 365,
+      "aspect_ratio": 1.643836,
+      "border_background": {
+        "median_rgb": [
+          114,
+          79,
+          65
+        ],
+        "near_white_fraction": 0.0011
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zu_dashou_reference.webp",
+      "bytes": 166064,
+      "sha256": "16a17f841bccfcddf5c823c7d7a1a1d8bc355fba8522d6a5294b2bd6d8413e87",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 700,
+      "height": 887,
+      "aspect_ratio": 0.789177,
+      "border_background": {
+        "median_rgb": [
+          74,
+          84,
+          61
+        ],
+        "near_white_fraction": 0.0023
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zuo_guangdou_reference.webp",
+      "bytes": 570216,
+      "sha256": "ca912dd908cd0d13451a2555922123446b2494b72879656066c47c52e22a9c07",
+      "format": "WEBP",
+      "mode": "RGB",
+      "width": 2560,
+      "height": 2104,
+      "aspect_ratio": 1.21673,
+      "border_background": {
+        "median_rgb": [
+          227,
+          208,
+          183
+        ],
+        "near_white_fraction": 0.0
+      }
+    }
+  ]
+}

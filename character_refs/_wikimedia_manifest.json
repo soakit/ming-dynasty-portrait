@@ -1,0 +1,77 @@
+[
+    {
+        "role": "xu_jie",
+        "title": "xu_jie historical portrait",
+        "description_url": "",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E5%BE%90%E9%9A%8E_%28cropped%29.jpg",
+        "license": "Public domain via Wikimedia Commons",
+        "local_file": "character_refs\\xu_jie_portrait.jpg"
+    },
+    {
+        "role": "yan_song",
+        "title": "yan_song historical portrait",
+        "description_url": "",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Yansong2.jpg",
+        "license": "Public domain via Wikimedia Commons",
+        "local_file": "character_refs\\yan_song_portrait.jpg",
+        "reference_crop": "character_refs/yan_song_headref.jpg",
+        "crop_box": [0, 225, 1500, 1068],
+        "crop_width": 960,
+        "crop_height": 540,
+        "crop_bytes": 184128,
+        "crop_sha256": "B6C359A0560B1AFB1495E2EC7590171F41C52D3A85441A11C279A38DAE445044"
+    },
+    {
+        "role": "yang_jisheng",
+        "title": "yang_jisheng historical portrait",
+        "description_url": "",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Yang_Jisheng.jpg",
+        "license": "Public domain via Wikimedia Commons",
+        "local_file": "character_refs\\yang_jisheng_portrait.jpg"
+    },
+    {
+        "role": "hu_zongxian",
+        "title": "hu_zongxian historical portrait",
+        "description_url": "",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E8%83%A1%E5%AE%97%E6%86%B2.jpg",
+        "license": "Public domain via Wikimedia Commons",
+        "local_file": "character_refs\\hu_zongxian_portrait.jpg"
+    },
+    {
+        "role": "zhang_cong",
+        "title": "zhang_cong historical portrait",
+        "description_url": "https://commons.wikimedia.org/wiki/File:Zhang_Cong_(cropped).jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Zhang_Cong_%28cropped%29.jpg",
+        "license": "Public domain via Wikimedia Commons",
+        "local_file": "character_refs/zhang_cong_portrait.jpg",
+        "reference_crop": "character_refs/zhang_cong_headref.jpg",
+        "crop_box": [0, 0, 350, 197],
+        "crop_width": 960,
+        "crop_height": 540,
+        "crop_bytes": 109036,
+        "crop_sha256": "FC2261536AAAA57C613C223968C7A569BB9F7EE422DE7207A75F114BD2A16A39",
+        "width": 350,
+        "height": 467,
+        "bytes": 30996,
+        "sha256": "8dfb2394d27cd658446cc77e8a6bb98ca163bb6102bf0774e9778746504ddc5a"
+    },
+    {
+        "role": "jiajing",
+        "title": "明世宗朱厚熜朝服坐像",
+        "description_url": "https://www.dpm.org.cn/court/lineage/226241.html",
+        "image_url": "https://www.dpm.org.cn/Uploads/Picture/2019/06/14/s5d02fbd043007.jpg",
+        "retrieval_url": "https://ts3.mm.bing.net/th?id=OIP.4-tAJ7n1i1clQVRqI4-zuwHaKU&pid=15.1&w=1200&h=1600&c=7",
+        "license": "The underlying 16th-century painting is public domain; this official museum-site reproduction is retained only as a private historical reference. Reuse or redistribution requires a separate review of the National Palace Museum's terms.",
+        "local_file": "character_refs/jiajing_portrait.jpg",
+        "reference_crop": "character_refs/jiajing_headref.jpg",
+        "crop_box": [0, 0, 480, 270],
+        "crop_width": 960,
+        "crop_height": 540,
+        "crop_bytes": 231373,
+        "crop_sha256": "FA94EE151AF150A08A735CB1299FB9162545840F54E38C62F9C8CEB7070311CE",
+        "width": 480,
+        "height": 640,
+        "bytes": 209568,
+        "sha256": "6A354C8E68B200A969CA881F55000C3C908AC8BE38B6BCF44BCAFCA1DBE9F5B9"
+    }
+]

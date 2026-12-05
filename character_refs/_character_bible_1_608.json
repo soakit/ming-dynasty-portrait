@@ -1,0 +1,3231 @@
+{
+  "schema_version": 2,
+  "batch": {
+    "start_episode": 1,
+    "end_episode": 608,
+    "policy": "named narrative roles with fixed identity DNA, alias discovery, and stage-specific grooming across 1-608"
+  },
+  "style": {
+    "label": "381-inspired ink-cel historical animation",
+    "positive": "sophisticated two-dimensional Ming-dynasty historical animation, Chinese educational-cartoon influence, hand-inked tapered outlines, flat gouache and cel-painted color blocks, restrained aged-paper grain, expressive adult satirical caricature, individualized facial anatomy, strong silhouettes, layered palace architecture with restrained perspective, cinematic medium or medium-wide staging, rich cinnabar red, jade green, ochre and muted cobalt palette, historically informed official costume",
+    "negative": "chibi, kawaii, giant glossy eyes, identical ball-shaped faces, cute childlike proportions, modern anime, generic vector mascot, 3D render, photorealistic, plastic skin, modern clothing, text, captions, watermark, logo, border, extra people, duplicate faces, malformed hands"
+  },
+  "roles": {
+    "zhu_yuanzhang": {
+      "display_name": "朱元璋",
+      "first_episode": 1,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_yuanzhang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/1690/7140248.htm",
+      "identity_dna": "long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth",
+      "costume": "worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage",
+      "archetype": "survivor turned empire-builder, ruthless, patient and personally magnetic",
+      "aliases": [
+        "朱重八",
+        "朱国瑞",
+        "洪武帝",
+        "明太祖"
+      ],
+      "stages": {
+        "monk": {
+          "label": "游僧",
+          "age": "early 20s",
+          "prompt": "early 20s, shaved novice head, gaunt hungry face, wary eyes, coarse patched monk robe"
+        },
+        "rebel": {
+          "label": "红巾",
+          "age": "late 20s",
+          "prompt": "late 20s, short black beard, hard campaign gaze, red rebel scarf and dusty armor"
+        },
+        "emperor": {
+          "label": "洪武",
+          "age": "early 40s",
+          "prompt": "early 40s, dense black beard, sovereign confidence, imperial dragon robe and black cap"
+        },
+        "elder": {
+          "label": "晚年",
+          "age": "late 60s",
+          "prompt": "late 60s, grey beard, suspicious hooded eyes, deep lines and heavy imperial authority"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb30f247762416fdf95d143ac4ba688?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "b0b7d959636f9a4acd07cfc55af907b1042a89d86a061e178d425512c8bcc55d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "ma_huanghou": {
+      "display_name": "马皇后",
+      "first_episode": 34,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/ma_huanghou_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/172862/5168378.htm",
+      "identity_dna": "round kind face with clear steady eyes, broad forehead and an intelligent compassionate expression",
+      "costume": "simple deep-red Ming palace robe with restrained gold trim and a plain phoenix hairpin",
+      "archetype": "resolute empress and moral anchor, warm, practical and fearless",
+      "aliases": [
+        "马秀英",
+        "孝慈高皇后"
+      ],
+      "stages": {
+        "prime": {
+          "label": "皇后",
+          "age": "early 40s",
+          "prompt": "early 40s, calm compassionate gaze, unadorned palace dignity and firm mouth"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/1ad5ad6eddc451daff856944bcfd5266d0163229?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4422d7c74e6dc9f9e04f853fa3e4a55c1eb952d3915df491d48bc84097065b75",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "guo_zixing": {
+      "display_name": "郭子兴",
+      "first_episode": 3,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/guo_zixing_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/324534/20385603.htm",
+      "identity_dna": "broad weathered face, thick beard, quick suspicious eyes and a heavy pugnacious jaw",
+      "costume": "red rebel commander's coat, simple lamellar armor and a dark cloth head wrap",
+      "archetype": "fractious rebel patron, courageous, jealous and politically volatile",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "元帅",
+          "age": "late 40s",
+          "prompt": "late 40s, thick dark beard, proud suspicious stare, seasoned rebel commander"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/0df3d7ca7bcb0a46f21fc874df35e1246b600c33017d?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "9f55be37980f057fc382d7513eb261b4c0af05af9db88ad12bdeb20f383370b3",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_da": {
+      "display_name": "徐达",
+      "first_episode": 5,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xu_da_reference.jpg",
+      "reference_url": "http://baike.baidu.com/subview/3069/13225897.htm",
+      "identity_dna": "long calm face with strong cheekbones, level brows, clear disciplined eyes and a neat black beard",
+      "costume": "dark steel Ming field armor over deep red robe, plain helmet and commander's sword",
+      "archetype": "supreme disciplined general, calm, exacting and incorruptibly loyal",
+      "aliases": [
+        "徐天德"
+      ],
+      "stages": {
+        "prime": {
+          "label": "统帅",
+          "age": "late 30s",
+          "prompt": "late 30s, neat black beard, serene strategic gaze, upright armored commander"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cb39dbf8d32031c7160924ab189b2c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "38d84833d8f02d1ecd01f2af9aee24f131c923d55e7194f8f9b8d10b8142e296",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "chang_yuchun": {
+      "display_name": "常遇春",
+      "first_episode": 10,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/chang_yuchun_reference.jpg",
+      "reference_url": "http://baike.baidu.com/subview/16615/16615.htm",
+      "identity_dna": "square aggressive face with heavy brows, glaring eyes, broad nose and a thick black beard",
+      "costume": "black iron assault armor, red sash and a heavy broadsword",
+      "archetype": "ferocious shock commander, fearless, impatient and devastating in attack",
+      "aliases": [
+        "常十万"
+      ],
+      "stages": {
+        "prime": {
+          "label": "先锋",
+          "age": "early 30s",
+          "prompt": "early 30s, thick black beard, eager predatory stare, massive charging stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb307ce94c6d133c895d0430c8f?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "81de9641cf83dc4558c21ecd10d07dfb3cb0b6111d2c4e96c0915b93d0d8a051",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_shanzhang": {
+      "display_name": "李善长",
+      "first_episode": 6,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/li_shanzhang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/109699/109699.htm",
+      "identity_dna": "long refined official face with narrow observant eyes, thin moustache and a controlled mouth",
+      "costume": "black Ming gauze cap and dark crimson grand-secretary robe with a jade belt",
+      "archetype": "administrative architect, meticulous, ambitious and quietly dangerous",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "首辅",
+          "age": "late 40s",
+          "prompt": "late 40s, thin black moustache, patient calculating gaze, polished founding minister"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/77c6a7efce1b9d16fdfad16a0484a38f8c5494eece3f?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "9628835c3d90b9729052f94d660fdd7443ac3a968ae5f475839d9744ea0df04b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liu_ji": {
+      "display_name": "刘基",
+      "first_episode": 12,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/liu_ji_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/4833/5066295.htm",
+      "identity_dna": "lean scholarly face with a high forehead, sharp brows, penetrating eyes and a thin pointed beard",
+      "costume": "black scholar cap, dark blue strategist robe and a plain dark sash",
+      "archetype": "celebrated strategist, brilliant, sardonic and politically pessimistic",
+      "aliases": [
+        "刘伯温",
+        "刘青田"
+      ],
+      "stages": {
+        "prime": {
+          "label": "军师",
+          "age": "late 40s",
+          "prompt": "late 40s, thin pointed beard, piercing appraising eyes, austere strategist bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/359b033b5bb5c9ea15ce90ff4d64a1003af33a871523?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "05995946789c81f7e4663be055921eef793eff1f8d5ca9c7b148fe55268a32ef",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "hu_weiyong": {
+      "display_name": "胡惟庸",
+      "first_episode": 42,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/hu_weiyong_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/63744/63744.htm",
+      "identity_dna": "narrow handsome face with arched brows, restless ambitious eyes and a neat black moustache",
+      "costume": "black gauze cap and dark purple prime-minister robe with ornate gold trim",
+      "archetype": "overreaching chief minister, smooth, conspiratorial and intoxicated by power",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "丞相",
+          "age": "mid 40s",
+          "prompt": "mid 40s, neat moustache, veiled triumphant smile, overconfident minister stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/500fd9f9d72a6059252d9417df6e239b033b5bb50c31?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "bb80ac12eda413026b4d8d15f242c8173c9340b43abb78c3869dceb6267c1f79",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_xian": {
+      "display_name": "杨宪",
+      "first_episode": 42,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yang_xian_reference.jpg",
+      "reference_url": "http://quanmin.baidu.com/sv?source=share-h5&pd=qm_share_search&vid=4441454320424162775",
+      "identity_dna": "sharp narrow face with quick suspicious eyes, high brows and a thin tense mouth",
+      "costume": "black censor's cap and dark blue official robe with a narrow belt",
+      "archetype": "abrasive political investigator, clever, harsh and self-destructive",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "御史",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, aggressive suspicious gaze, rigid censor bearing"
+        }
+      },
+      "reference_image_url": "https://pic.rmb.bdstatic.com/bjh/ef5cdbc71b25123a597a2f5380a97ea5.jpeg?for=bg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "482be74a5d6466abd53459a028c3e4e13f83d28c5488b2daffa23156d2f45f9a",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_biao": {
+      "display_name": "朱标",
+      "first_episode": 51,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_biao_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/133347/133347.htm",
+      "identity_dna": "gentle broad face with mild eyes, high forehead and a restrained thoughtful mouth",
+      "costume": "imperial yellow crown-prince robe with dark trim and a simple black cap",
+      "archetype": "humane heir, scholarly, conciliatory and burdened by expectations",
+      "aliases": [
+        "懿文太子"
+      ],
+      "stages": {
+        "prime": {
+          "label": "太子",
+          "age": "mid 20s",
+          "prompt": "mid 20s, clean-shaven gentle face, patient humane gaze, composed crown-prince stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c87017c6eb6f3227f9e2f0608ffcf?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "c7e669f2371886901c992b6fd03ca63767e4c6d58bc69eaf2e56c8cfdddbd91e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_wenzheng": {
+      "display_name": "朱文正",
+      "first_episode": 6,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_wenzheng_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/211761.htm",
+      "identity_dna": "bold square young face, heavy brows, fearless eyes and a short black beard",
+      "costume": "dark red Ming commander armor, black cloak and a practical iron helmet",
+      "archetype": "gifted defensive commander, proud, daring and dangerously resentful",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "大都督",
+          "age": "late 20s",
+          "prompt": "late 20s, short black beard, defiant defensive gaze, battle-worn commander"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258d109d23bb6dbc658ccbf6d81e097?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4a86b9248c6c4a22d82cb15620e2c9685c244a100eb95167e2214b65a8c69e40",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_liangzu": {
+      "display_name": "朱亮祖",
+      "first_episode": 51,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_liangzu_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/717313.htm",
+      "identity_dna": "broad scarred face, fierce brows, hard eyes and a coarse black beard",
+      "costume": "dark iron field armor over red military robe and a battered helmet",
+      "archetype": "violent frontier general, brave, arrogant and lawless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "悍将",
+          "age": "early 40s",
+          "prompt": "early 40s, coarse black beard, contemptuous fierce gaze, heavy armored stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5625d067181f01190ef76c6c739?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "7efbc1de5ae64080ec497969bd4a0759447e4c6027f89636c2f63b1eac7bdc9e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "lan_yu": {
+      "display_name": "蓝玉",
+      "first_episode": 34,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/lan_yu_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/84565/7548585.htm",
+      "identity_dna": "long arrogant face with sharp brows, bright aggressive eyes and a thick black moustache",
+      "costume": "ornate dark-steel cavalry armor, crimson cloak and a plumed commander helmet",
+      "archetype": "brilliant arrogant general, audacious, cruel and politically reckless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "大将军",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thick moustache, swaggering victorious gaze, flamboyant commander armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/1f178a82b9014a90f603853a5c2d2e12b31bb15140ba?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "fu_youde": {
+      "display_name": "傅友德",
+      "first_episode": 71,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/fu_youde_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/471280.htm",
+      "identity_dna": "weathered rectangular face, level brows, calm eyes and a dense grey-black beard",
+      "costume": "dark indigo field armor over red robe and a plain iron helmet",
+      "archetype": "reliable veteran commander, stoic, methodical and tireless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "宿将",
+          "age": "late 40s",
+          "prompt": "late 40s, dense grey-black beard, calm veteran stare, disciplined armored stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f603c367ee9a3712b31bb151ed1c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "855e69008481bf4f52d3cb62686508382d67be76dfc0ba64f1f438887681aaef",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "feng_sheng": {
+      "display_name": "冯胜",
+      "first_episode": 6,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/feng_sheng_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/471281/18634325.htm",
+      "identity_dna": "broad square face, heavy brows, confident eyes and a full black beard",
+      "costume": "dark red marshal armor, black cloak and a ceremonial commander helmet",
+      "archetype": "proud conquering marshal, bold, capable and politically careless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "宋国公",
+          "age": "late 40s",
+          "prompt": "late 40s, full black beard, imperious campaign gaze, heavyweight marshal bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b7fd5266d0160924ab1859ad235122fae6cd7b899e74?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "7de461b5d72e27e10244ef3a09968041025aeb6f6e5055c3f055e9b66eadf4cb",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_shouhui": {
+      "display_name": "徐寿辉",
+      "first_episode": 7,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xu_shouhui_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/40638.htm",
+      "identity_dna": "handsome round face with soft brows, bright eyes and a short tidy beard",
+      "costume": "red rebel king's robe over light armor, gold headband and a broad sash",
+      "archetype": "charismatic rebel ruler, amiable, vain and manipulated by stronger men",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "天完帝",
+          "age": "late 30s",
+          "prompt": "late 30s, short beard, trusting bright gaze, decorative rebel-king bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800a22f1ea67a63533fa828bea2b?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "a7fef35586adbe69a6e57d7a422abba1d3019d8574e93ed10aac600693b799ca",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "chen_youliang": {
+      "display_name": "陈友谅",
+      "first_episode": 7,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/chen_youliang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/24701/5074719.htm",
+      "identity_dna": "long hard face with high cheekbones, heavy brows, narrow ruthless eyes and a strong jaw",
+      "costume": "dark iron river-fleet armor, black cloak and a heavy commander sword",
+      "archetype": "ruthless river warlord, ambitious, patient and willing to destroy any obstacle",
+      "aliases": [
+        "陈友谅",
+        "汉王"
+      ],
+      "stages": {
+        "prime": {
+          "label": "汉王",
+          "age": "late 30s",
+          "prompt": "late 30s, dark beard, predatory river-command gaze, imposing fleet commander armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/d1160924ab18972bd407ed5b099b6c899e510fb39c51?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "b34db222f42c984afa8389ce4a9433c08e9b3db97503d719f68583d8e40c36c6",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_shicheng": {
+      "display_name": "张士诚",
+      "first_episode": 7,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhang_shicheng_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/109922/6173282.htm",
+      "identity_dna": "round fleshy face with mild brows, cautious eyes, broad nose and a short neat beard",
+      "costume": "rich dark blue salt-merchant robe over light armor and a decorated commander cap",
+      "archetype": "cautious merchant-warlord, comfortable, proud and strategically defensive",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "吴王",
+          "age": "late 30s",
+          "prompt": "late 30s, short neat beard, guarded comfortable gaze, wealthy warlord bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fd671a841dc188d43f87948ad8?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "b094bc5122158fd6ad3dceab71108278221ede31896b8e3a93126aa2adcf0132",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_baobao": {
+      "display_name": "王保保",
+      "first_episode": 28,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wang_baobao_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/82017/82017.htm",
+      "identity_dna": "long Mongol warrior face with high cheekbones, narrow fierce eyes, broad nose and a thin black moustache",
+      "costume": "Mongol lamellar cavalry armor, fur-trimmed helmet and dark blue campaign coat",
+      "archetype": "formidable Yuan cavalry commander, disciplined, elusive and personally brave",
+      "aliases": [
+        "扩廓帖木儿"
+      ],
+      "stages": {
+        "prime": {
+          "label": "名将",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, cold cavalry stare, ready mounted-command bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/29381f30e924b899a9011129c8510a950a7b020858d0?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "828e0b372370e21ad949c19f9ed862a1f85b970aa338757e31a1eab3563f91a5",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_dingbian": {
+      "display_name": "张定边",
+      "first_episode": 23,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhang_dingbian_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/1078278.htm",
+      "identity_dna": "broad ferocious face, heavy brows, wide intense eyes and a thick black moustache",
+      "costume": "dark red fleet armor, black head wrap and a heavy polearm",
+      "archetype": "legendary loyal warrior, fearless, relentless and physically dominant",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "猛将",
+          "age": "early 40s",
+          "prompt": "early 40s, thick moustache, battlefield fury, powerful naval warrior stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb938fed34b9ec2628535e5ddc276?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "594139fbeb679c35ae1dc4fe146e1f4421921ffb03bbdceff4623a929dc61e14",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "han_lin_er": {
+      "display_name": "韩林儿",
+      "first_episode": 15,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/han_lin_er_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/124920/124920.htm",
+      "identity_dna": "soft young round face with weak brows, uncertain eyes and a small mouth",
+      "costume": "red rebel imperial robe with gold trim and a tall symbolic crown",
+      "archetype": "figurehead rebel emperor, passive, sheltered and politically weightless",
+      "aliases": [
+        "小明王"
+      ],
+      "stages": {
+        "prime": {
+          "label": "小明王",
+          "age": "late teens",
+          "prompt": "late teens, faint moustache, anxious passive gaze, ceremonial rebel-emperor robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fa513dfbe963b52a6d55fbb2fb6c73?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "8e8342674cff75f79a788dae1e5b3c088fae09baa4e87a346e438528d8fc6f5c",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "kang_maocai": {
+      "display_name": "康茂才",
+      "first_episode": 17,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/kang_maocai_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/827320.htm",
+      "identity_dna": "lean alert face with narrow eyes, thin moustache and a controlled expression",
+      "costume": "dark blue field armor over red robe and a simple helmet",
+      "archetype": "resourceful double-agent commander, patient, persuasive and daring",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "守将",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, discreet calculating gaze, light commander armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b17eca8065380cd735a65466a344ad3458828185?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "878151ff2e29f9dc923cee0445b55c29ba7fe5fb740ab9bf6a54f429f81d78fa",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yuan_shundi": {
+      "display_name": "元顺帝",
+      "first_episode": 28,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yuan_shundi_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/3255551.htm",
+      "identity_dna": "long pale Mongol imperial face with tired eyes, thin brows and a sparse moustache",
+      "costume": "Mongol imperial dark-gold robe, fur-trimmed hat and heavy ceremonial collar",
+      "archetype": "exhausted late-Yuan emperor, fatalistic, detached and politically overwhelmed",
+      "aliases": [
+        "妥懽帖睦尔",
+        "元惠宗"
+      ],
+      "stages": {
+        "prime": {
+          "label": "元帝",
+          "age": "early 40s",
+          "prompt": "early 40s, sparse moustache, weary distant gaze, burdened Mongol imperial bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f31fbe096b63f6246b6085412213fcf81a4c510f0563?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "ca03d7c7ff4235eaed7554f89c56bb981544183b19320ba432d05e5345419b7f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_yunwen": {
+      "display_name": "朱允炆",
+      "first_episode": 75,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_yunwen_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/72718/72718.htm",
+      "identity_dna": "soft oval face with a high forehead, gentle brows, worried eyes and a hesitant mouth",
+      "costume": "imperial pale-yellow robe with dark trim and a formal black crown",
+      "archetype": "idealistic young emperor, humane, indecisive and fatally trusting",
+      "aliases": [
+        "建文帝",
+        "朱允炆"
+      ],
+      "stages": {
+        "prime": {
+          "label": "建文",
+          "age": "early 20s",
+          "prompt": "early 20s, clean-shaven gentle face, anxious conscience, formal young-emperor stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a136327d2869658868fa0ec08fa6a1b?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4bcf4f285abd2f6a76f1a9e136ac1507b5374a09781baccd1bfb3ed2fa01323d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "fang_xiaoru": {
+      "display_name": "方孝孺",
+      "first_episode": 76,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/fang_xiaoru_reference.jpg",
+      "reference_url": "http://baike.baidu.com/view/80471.htm",
+      "identity_dna": "long austere scholar face with high forehead, severe brows, clear eyes and a thin black beard",
+      "costume": "black scholar cap, plain dark blue Confucian robe and a white inner collar",
+      "archetype": "unyielding Confucian moralist, learned, rigid and fearless before death",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "大儒",
+          "age": "late 40s",
+          "prompt": "late 40s, thin black beard, unbreakable severe gaze, ascetic scholar stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffcb867c1e5b6014a90f603ea1c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "58f4f7fd0ce6b3df6a1c089f7e450bf5aec261c977f5a3f7fb871160ad86456b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "huang_zicheng": {
+      "display_name": "黄子澄",
+      "first_episode": 80,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/huang_zicheng_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/295634/295634.htm",
+      "identity_dna": "narrow scholarly face with arched brows, bright cautious eyes and a thin moustache",
+      "costume": "black gauze cap and dark green scholar-official robe",
+      "archetype": "idealistic political strategist, loyal, clever and disastrously unrealistic",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "翰林",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, nervous intellectual gaze, dutiful courtier stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/d089b9863d21cd7467096ea6?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "52904725e45f15ee6b899653912f03d7ec2796834878adcbcd607e7f1e2c1f72",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "qi_tai": {
+      "display_name": "齐泰",
+      "first_episode": 76,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/qi_tai_reference.png",
+      "reference_url": "https://www.456gushi.com/lishi/73023.html",
+      "identity_dna": "square pale face, straight heavy brows, clear eyes and a compact black beard",
+      "costume": "black Ming gauze cap and dark blue senior-official robe",
+      "archetype": "principled centralizer, loyal, direct and tactically rigid",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "兵部尚书",
+          "age": "early 40s",
+          "prompt": "early 40s, compact beard, severe loyal gaze, disciplined minister posture"
+        }
+      },
+      "reference_image_url": "https://www.456gushi.com/img/in/95628f518649e74e.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "34c24aff3476b1e4ee7d3e9e7e0faa34f7e44a83333275a607f81260d3347833",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "tie_xuan": {
+      "display_name": "铁铉",
+      "first_episode": 116,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/tie_xuan_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/168762/6817736.htm",
+      "identity_dna": "broad defiant face with heavy brows, hot eyes, broad nose and a thick black beard",
+      "costume": "dark iron defensive armor over red official robe and a plain helmet",
+      "archetype": "implacable loyalist commander, ingenious, defiant and impossible to intimidate",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "守城",
+          "age": "early 40s",
+          "prompt": "early 40s, thick black beard, burning defiant stare, unyielding defensive posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b8014a90f603738d95e8fe46b01bb051f819ec30?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "134e7dc3f58f1450a4880d8a00b4659eab642eddeb2b46ab79a456da5c771d50",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "sheng_yong": {
+      "display_name": "盛庸",
+      "first_episode": 99,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/sheng_yong_reference.jpg",
+      "reference_url": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid",
+      "identity_dna": "long weathered face with level brows, steady eyes and a compact black beard",
+      "costume": "dark red field armor over blue military robe and a plain commander helmet",
+      "archetype": "steady loyalist general, patient, organized and dangerous on defense",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "平燕将军",
+          "age": "mid 40s",
+          "prompt": "mid 40s, compact beard, sober tactical gaze, disciplined defensive commander"
+        }
+      },
+      "reference_image_url": "https://gips1.baidu.com/it/u=922705381,1313054873&fm=3074&app=3074&f=JPEG",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "7fa410f98a6032dd371dfed35c937c848228696725930bb60958dda74020a0e4",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_di": {
+      "display_name": "朱棣",
+      "first_episode": 75,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_di_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/5916/19262867.htm",
+      "identity_dna": "long hard imperial face with high cheekbones, heavy brows, piercing eyes and a strong jaw",
+      "costume": "northern prince armor, black imperial robe, or yellow dragon robe according to the stage",
+      "archetype": "ruthless visionary usurper, energetic, strategic and incapable of accepting second place",
+      "aliases": [
+        "燕王",
+        "永乐帝",
+        "明成祖"
+      ],
+      "stages": {
+        "prince": {
+          "label": "燕王",
+          "age": "late 30s",
+          "prompt": "late 30s, short black beard, northern commander stare, dark red prince armor"
+        },
+        "emperor": {
+          "label": "永乐",
+          "age": "early 40s",
+          "prompt": "early 40s, dense black beard, triumphant imperial severity, yellow dragon robe"
+        },
+        "elder": {
+          "label": "晚年",
+          "age": "mid 60s",
+          "prompt": "mid 60s, grey beard, harsh tired eyes, heavy aging emperor bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/4d086e061d950a7b0208096d9c8975d9f2d3572c635b?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "ae1700ae679bc890e0906b27b28debb26468a8e6dee13f734420b5381653141e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_gaochi": {
+      "display_name": "朱高炽",
+      "first_episode": 77,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_gaochi_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/3269231/3269231.htm",
+      "identity_dna": "round heavy face with mild intelligent eyes, soft brows and a short black moustache",
+      "costume": "imperial pale-yellow robe with dark trim and a formal black cap",
+      "archetype": "humane administrative emperor, patient, cautious and underestimated",
+      "aliases": [
+        "明仁宗"
+      ],
+      "stages": {
+        "prime": {
+          "label": "仁宗",
+          "age": "mid 40s",
+          "prompt": "mid 40s, short moustache, thoughtful mild gaze, heavy restrained imperial posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfbca4b0c33144f78f0f736b354?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "2ddde8ec9194fed6296b70b2cdb19e333d8b86c586d3c2514b4db2b37fa90cbd",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_gaoxu": {
+      "display_name": "朱高煦",
+      "first_episode": 77,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhu_gaoxu_reference.jpg",
+      "reference_url": "http://www.douyin.com/zhuanti/7204326946434467898",
+      "identity_dna": "square aggressive face with heavy brows, glaring eyes, broad nose and a thick black beard",
+      "costume": "ornate red prince armor, black cloak and a plumed helmet",
+      "archetype": "violent ambitious prince, brave, entitled and politically clumsy",
+      "aliases": [],
+      "stages": {
+        "prince": {
+          "label": "汉王",
+          "age": "mid 30s",
+          "prompt": "mid 30s, thick black beard, arrogant martial glare, heavy armored prince stance"
+        },
+        "rebel": {
+          "label": "叛王",
+          "age": "late 40s",
+          "prompt": "late 40s, grey-streaked beard, cornered fury and disheveled rebel armor"
+        }
+      },
+      "reference_image_url": "https://p3-pc-sign.douyinpic.com/obj/tos-cn-p-0015/49e2ae84e1ad4e1296ec030dc2b2a31b_1629524212?x-expires=2027847600&x-signature=OjVFFJH%2F6SokySdYal2dq6XzVqQ%3D&from=1516005123",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "21e5eb5feb1894f0c4492dab3b91ccc3e05950e1909d0676eade790e4845e70f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xie_jin": {
+      "display_name": "解缙",
+      "first_episode": 139,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xie_jin_reference.jpg",
+      "reference_url": "http://baike.baidu.com/view/130090.htm",
+      "identity_dna": "bright wide face with animated brows, quick eyes and a short neat beard",
+      "costume": "black scholar cap and pale blue-green literary official robe",
+      "archetype": "brilliant impulsive scholar, witty, ambitious and dangerously tactless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "翰林学士",
+          "age": "mid 30s",
+          "prompt": "mid 30s, neat black beard, lively overconfident gaze, animated scholar-official stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/1f178a82b9014a90214659a2aa773912b31beeb1?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "9e3d07ddd0f9107b0d0a2de35c70a0710eeb52845293afbf51fc1ea4c6bfbf4e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yao_guangxiao": {
+      "display_name": "姚广孝",
+      "first_episode": 86,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yao_guangxiao_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/100542/100542.htm",
+      "identity_dna": "narrow ascetic monk's face with a high forehead, hooded calculating eyes and a thin goatee",
+      "costume": "black Buddhist monk robe with dark ceremonial stole and prayer beads",
+      "archetype": "monk-strategist and political incendiary, calm, brilliant and morally detached",
+      "aliases": [
+        "道衍",
+        "黑衣宰相"
+      ],
+      "stages": {
+        "prime": {
+          "label": "道衍",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey goatee, serene conspiratorial gaze, austere monk bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/7acb0a46f21fbe096b6380dedd371b338744eaf807fb?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "8c8047b4414dbcc403c901e9bbe88876cf7c42d60e66bfa7962dc56092ed8e80",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_yu": {
+      "display_name": "张玉",
+      "first_episode": 78,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_yu_reference.jpg",
+      "reference_url": "https://m.sohu.com/coo/hsdt/539768181_120348456",
+      "identity_dna": "lean hard face with high cheekbones, fierce brows and a short black beard",
+      "costume": "dark red Yan field armor over black campaign coat and a simple iron helmet",
+      "archetype": "elite Yan commander, loyal, decisive and relentlessly aggressive",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "燕将",
+          "age": "mid 40s",
+          "prompt": "mid 40s, short black beard, cold assault gaze, disciplined veteran armor"
+        }
+      },
+      "reference_image_url": "https://p5.itc.cn/images01/20220421/ab8b21d30cbf4a0c867facbae6dc2daa.jpeg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "da981a5bf22ab1ac3327e73b42d2bb4a85ab9b0f817f6125247065abd72031f9",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_neng": {
+      "display_name": "朱能",
+      "first_episode": 78,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_neng_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/168753/6586244.htm",
+      "identity_dna": "broad young martial face, heavy brows, bold eyes and a short moustache",
+      "costume": "dark red Yan assault armor, crimson sash and a plain helmet",
+      "archetype": "fearless Yan strike commander, loyal, direct and physically overwhelming",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "燕将",
+          "age": "late 30s",
+          "prompt": "late 30s, short moustache, aggressive loyal stare, heavy assault stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/aa18972bd40735fa736832049a510fb30e2408f6?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "qiu_fu": {
+      "display_name": "丘福",
+      "first_episode": 85,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/qiu_fu_reference.webp",
+      "reference_url": "http://news.sohu.com/a/853612989_121136706",
+      "identity_dna": "square weathered face with thick brows, hard eyes and a dense grey-black beard",
+      "costume": "dark iron northern-campaign armor, heavy cloak and a commander helmet",
+      "archetype": "veteran cavalry commander, brave, blunt and overconfident in pursuit",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总兵",
+          "age": "late 40s",
+          "prompt": "late 40s, dense grey-black beard, hardened cavalry gaze, heavy campaign armor"
+        }
+      },
+      "reference_image_url": "https://q7.itc.cn/q_70/images01/20250126/e89a2d93bc814e7e93fdcf3db0ad6321.jpeg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "d01b3aae6942dd68ee203eb5d9f9bc6495e04d2df934569783b514e950a94268",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "ji_gang": {
+      "display_name": "纪纲",
+      "first_episode": 79,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/ji_gang_reference.jpg",
+      "reference_url": "http://baijiahao.baidu.com/s?id=1816316389854810987&wfr=spider&for=pc",
+      "identity_dna": "long cruel face with narrow cold eyes, high brows and a thin moustache",
+      "costume": "black Jinyiwei brocade uniform, dark embroidered cap and a narrow metal belt",
+      "archetype": "dreaded secret-police chief, elegant, watchful and sadistic",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, smiling predatory gaze, immaculate secret-police uniform"
+        }
+      },
+      "reference_image_url": "https://pic.rmb.bdstatic.com/bjh/cms/241121/1bb7c9130cfc4d57719cc30ed88f37f7_1732174257.3327_455.jpeg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "4d36f5f2cc9e2cded687b1af4e2b115fb76586033259d2ab35d269778538fa54",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zheng_he": {
+      "display_name": "郑和",
+      "first_episode": 78,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zheng_he_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/1988/16935833.htm",
+      "identity_dna": "broad calm face with high cheekbones, steady dark eyes, strong jaw and a compact black beard",
+      "costume": "admiral's dark blue sea robe over light armor, gold belt and a formal eunuch-admiral cap",
+      "archetype": "commanding ocean diplomat, composed, curious and formidably organized",
+      "aliases": [
+        "马三保",
+        "三宝太监"
+      ],
+      "stages": {
+        "prime": {
+          "label": "正使",
+          "age": "early 40s",
+          "prompt": "early 40s, compact black beard, oceanic command gaze, ceremonial admiral bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/023b5bb5c9ea15ce4d5800a9be003af33b87b2d8?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "7df8936adc218a4e3dc3890f19b325e51bdfe6ea364e311a6913d71ae32c3f2d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xia_yuanji": {
+      "display_name": "夏原吉",
+      "first_episode": 137,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xia_yuanji_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/109103/109103.htm",
+      "identity_dna": "long tired official face with high forehead, level brows, clear eyes and a thin grey beard",
+      "costume": "black gauze cap and dark blue financial-minister robe with a plain belt",
+      "archetype": "indispensable fiscal administrator, sober, stubborn and incorruptible",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "户部尚书",
+          "age": "late 40s",
+          "prompt": "late 40s, thin grey beard, weary exacting gaze, austere administrative bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/060828381f30e9244e76b21b46086e061c95f7ce?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "0f5fc8659279daa77605e13d6b716578194226f284cba34a461599c93831d09c",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "chen_zuyi": {
+      "display_name": "陈祖义",
+      "first_episode": 164,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/chen_zuyi_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/947746/12975803.htm",
+      "identity_dna": "broad pirate face with sun-darkened cheeks, thick brows, hard eyes and a coarse black beard",
+      "costume": "dark brown sea-raider coat over mismatched armor and a red head wrap",
+      "archetype": "predatory maritime warlord, bold, greedy and locally dominant",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "海盗",
+          "age": "mid 40s",
+          "prompt": "mid 40s, coarse black beard, defiant sea-raider stare, weathered pirate captain gear"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/838ba61ea8d3fd1f06b4f2b6374e251f94ca5ff8?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "7904ebef3a1c5c54d3c5da38ba7a35270d8f0f814ee45425899a6b20809389f0",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_zhanji": {
+      "display_name": "朱瞻基",
+      "first_episode": 191,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_zhanji_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/3334151/3334151.htm",
+      "identity_dna": "handsome square imperial face with bold brows, bright alert eyes and a short black moustache",
+      "costume": "red prince armor in youth and imperial yellow dragon robe after accession",
+      "archetype": "energetic warrior emperor, quick, decisive and politically shrewd",
+      "aliases": [
+        "明宣宗",
+        "宣德帝"
+      ],
+      "stages": {
+        "prince": {
+          "label": "皇太孙",
+          "age": "late teens",
+          "prompt": "late teens, faint moustache, confident martial gaze, red prince robe"
+        },
+        "emperor": {
+          "label": "宣德",
+          "age": "late 20s",
+          "prompt": "late 20s, short black moustache, sharp imperial confidence, yellow dragon robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df536593e72ab315c6034a8d656?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "a7ab5ed8ed9a4ef76544757f38ab538dc3fbbe0ef3c8804141b3c785107e7378",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_shiqi": {
+      "display_name": "杨士奇",
+      "first_episode": 147,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yang_shiqi_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/72680.htm",
+      "identity_dna": "long refined face with calm brows, patient eyes and a thin grey-black beard",
+      "costume": "black gauze cap and dark blue grand-secretary robe with restrained silver trim",
+      "archetype": "patient political survivor, tactful, learned and institutionally shrewd",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey-black beard, calm calculating gaze, senior cabinet bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709a1384b982cc79f3df8dcf8f5?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "d1f92a677df5fcc0fd8b52d92717ccc131bdf64756714a324694e72fae57886f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_rong": {
+      "display_name": "杨荣",
+      "first_episode": 147,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yang_rong_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/95302/6022174.htm",
+      "identity_dna": "lean sharp face with high brow, quick eyes and a compact black beard",
+      "costume": "black gauze cap and dark crimson senior-official robe",
+      "archetype": "rapid strategic adviser, energetic, incisive and opportunistically loyal",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "mid 50s",
+          "prompt": "mid 50s, compact beard, alert strategic gaze, brisk cabinet posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e7bec640c0386382eb9389a503eeb?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "dc8aa5973706489c11e9d70f44724b9a67d0ac0b5c430b3aa52476fbd03cc662",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_pu": {
+      "display_name": "杨溥",
+      "first_episode": 75,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yang_pu_reference.jpg",
+      "reference_url": "https://www.360kuai.com/pc/9448451491a83e60e?cota=3&kuai_so=1",
+      "identity_dna": "quiet broad face with mild brows, calm eyes and a thin grey beard",
+      "costume": "black gauze cap and dark green grand-secretary robe",
+      "archetype": "principled patient minister, restrained, humane and politically durable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey beard, quiet moral gaze, composed cabinet stance"
+        }
+      },
+      "reference_image_url": "https://p0.ssl.img.360kuai.com/t019c7fbb40de6029fc.jpg?size=518x729",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "a6323d183f7274bdb91c5aa1db576b86d6311e9ad358cfc2e94dc24535758ff2",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "hu_guang": {
+      "display_name": "胡广",
+      "first_episode": 145,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/hu_guang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/195355/6500208.htm",
+      "identity_dna": "long scholarly face with elegant brows, observant eyes and a thin moustache",
+      "costume": "black scholar cap and pale blue literary-official robe",
+      "archetype": "cautious literary courtier, intelligent, adaptable and conflict-averse",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "学士",
+          "age": "early 40s",
+          "prompt": "early 40s, thin moustache, guarded scholarly gaze, refined court posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786c91775b2f051de3d70cf3bc7fa4d?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_jinglong": {
+      "display_name": "李景隆",
+      "first_episode": 76,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/li_jinglong_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/882038/882038.htm",
+      "identity_dna": "handsome long face with soft brows, anxious eyes and a thin moustache",
+      "costume": "ornate light cavalry armor, blue commander cloak and a decorated helmet",
+      "archetype": "privileged failed commander, polished, vain and easily shaken",
+      "aliases": [
+        "李景龙"
+      ],
+      "stages": {
+        "prime": {
+          "label": "大将军",
+          "age": "mid 30s",
+          "prompt": "mid 30s, thin moustache, anxious aristocratic gaze, decorative commander armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/3812b31bb051f8198618cd5d2dee5ded2e738bd4492a?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4175093f1b6479698afa52a1b9f8adf7888657f0057767bcf07bd05e54e03bac",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_huizu": {
+      "display_name": "徐辉祖",
+      "first_episode": 78,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xu_huizu_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/1122240/1122240.htm",
+      "identity_dna": "stern square face with heavy straight brows, loyal eyes and a dense black beard",
+      "costume": "dark steel loyalist armor over crimson robe and a plain commander helmet",
+      "archetype": "unyielding hereditary general, loyal, disciplined and inflexible",
+      "aliases": [
+        "徐允恭"
+      ],
+      "stages": {
+        "prime": {
+          "label": "魏国公",
+          "age": "late 30s",
+          "prompt": "late 30s, dense black beard, severe loyal stare, disciplined armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b999a9014c086e061d95dbff375f6cf40ad162d95d75?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "f8947981f97c341edb69fd69482c0d805e180962d53dcb99b2ce2fd09c7d4b72",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_fu": {
+      "display_name": "张辅",
+      "first_episode": 194,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhang_fu_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/221502/6586272.htm",
+      "identity_dna": "long aristocratic commander face with strong brows, calm eyes and a short black beard",
+      "costume": "ornate dark-red marshal armor, black cloak and a formal helmet",
+      "archetype": "confident expeditionary general, competent, proud and politically seasoned",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "英国公",
+          "age": "mid 40s",
+          "prompt": "mid 40s, short black beard, confident veteran gaze, ceremonial marshal armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258506892699e82d158cdbf4edc?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "sun_taihou": {
+      "display_name": "孙太后",
+      "first_episode": 310,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/sun_taihou_reference.jpg",
+      "reference_url": "http://www.yidianzixun.com/article/0OPkOUAG",
+      "identity_dna": "strong oval palace face with sharp brows, forceful eyes and a controlled mouth",
+      "costume": "dark crimson Ming empress-dowager robe with gold phoenix embroidery and formal hairpins",
+      "archetype": "protective political matriarch, decisive, suspicious and dynastically ruthless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太后",
+          "age": "late 40s",
+          "prompt": "late 40s, forceful guarded gaze, heavy palace authority, ornate dowager bearing"
+        }
+      },
+      "reference_image_url": "http://i1.go2yd.com/image.php?url=0OPkOUhA0L",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "a663b1f37910d003631fd82f1b0e60892dbb6b2f5c4ba24a2b44994aa6753d1a",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_qizhen": {
+      "display_name": "朱祁镇",
+      "first_episode": 213,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_qizhen_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/3276981/19532349.htm",
+      "identity_dna": "long imperial face with mild brows, restless eyes and a thin moustache",
+      "costume": "imperial yellow dragon robe; later plain captive robes and restored imperial dress",
+      "archetype": "impulsive emperor tempered by captivity, trusting, stubborn and resilient",
+      "aliases": [
+        "明英宗",
+        "正统帝",
+        "天顺帝"
+      ],
+      "stages": {
+        "young_emperor": {
+          "label": "正统",
+          "age": "late teens",
+          "prompt": "late teens, faint moustache, eager immature imperial gaze, yellow dragon robe"
+        },
+        "captive": {
+          "label": "俘虏",
+          "age": "early 20s",
+          "prompt": "early 20s, unkempt short beard, exhausted wary eyes, plain Mongol-worn captive coat"
+        },
+        "restored": {
+          "label": "天顺",
+          "age": "early 30s",
+          "prompt": "early 30s, short black beard, guarded restored gaze, imperial dragon robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93d70cf4b4daa66efdcd100baa1fe4c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4e5eef44917072da508be3ba36a2e50c96c10000f81b844894c4c8e64a44cc00",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_qiyu": {
+      "display_name": "朱祁钰",
+      "first_episode": 238,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_qiyu_reference.gif",
+      "reference_url": "http://baike.baidu.com/subview/3272897/19532798.htm",
+      "identity_dna": "narrow cautious imperial face with high forehead, worried brows and a thin moustache",
+      "costume": "imperial yellow robe with restrained trim and formal black cap",
+      "archetype": "reluctant emergency emperor, anxious, defensive and increasingly isolated",
+      "aliases": [
+        "景泰帝",
+        "明代宗"
+      ],
+      "stages": {
+        "regent": {
+          "label": "监国",
+          "age": "early 20s",
+          "prompt": "early 20s, faint moustache, nervous reluctant gaze, prince-regent robe"
+        },
+        "emperor": {
+          "label": "景泰",
+          "age": "mid 20s",
+          "prompt": "mid 20s, thin moustache, defensive imperial severity, yellow dragon robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31b7df9da449118367adbb444af?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4cd92cd498274a90b3a552666681c15ba897f3f9350a3b7059c1014b3af6a909",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_zhen": {
+      "display_name": "王振",
+      "first_episode": 207,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/wang_zhen_reference.jpg",
+      "reference_url": "http://www.360kuai.com/pc/92aa80c89b48b83a2?cota=3&kuai_so=1",
+      "identity_dna": "soft pale eunuch face with narrow eyes, plucked brows and a deceptively mild mouth",
+      "costume": "black eunuch cap and dark purple embroidered ceremonial robe with gold trim",
+      "archetype": "vainglorious court eunuch, domineering, insecure and catastrophically ambitious",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "司礼监",
+          "age": "mid 40s",
+          "prompt": "mid 40s, soft face, veiled contemptuous gaze, ornate chief-eunuch robe"
+        }
+      },
+      "reference_image_url": "http://p0.qhimgs4.com/t01202554613a583808.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "19a6338f68d4f73a0a23f019e5a1d3993622235b51b327d4b199d3b02bb6fa87",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yu_qian": {
+      "display_name": "于谦",
+      "first_episode": 204,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yu_qian_reference.jpg",
+      "reference_url": "https://finance.sina.com.cn/jjxw/2023-11-01/doc-imztansu2113637.shtml",
+      "identity_dna": "long severe face with high forehead, straight brows, clear eyes and a thin black beard",
+      "costume": "plain dark blue minister's robe over defensive armor during the siege",
+      "archetype": "incorruptible crisis leader, decisive, austere and morally fearless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "兵部尚书",
+          "age": "late 40s",
+          "prompt": "late 40s, thin black beard, unwavering defensive gaze, austere minister-armor stance"
+        }
+      },
+      "reference_image_url": "https://n.sinaimg.cn/sinakd20231101s/90/w1080h1410/20231101/1812-9de400f5e27541732fb58938078cf119.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "bfaaa39f81267fe67365ea078eec7e2ceda0a61e0b309f5395aba5b766c31e9d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_hong": {
+      "display_name": "杨洪",
+      "first_episode": 269,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yang_hong_reference.jpg",
+      "reference_url": "https://www.qqlqq.com/mingren/%D1%EE%BA%E9.htm",
+      "identity_dna": "weathered broad frontier face with heavy brows, calm eyes and a dense grey-black beard",
+      "costume": "dark steel frontier armor, red commander cloak and a battered helmet",
+      "archetype": "veteran border defender, stoic, experienced and strategically dependable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "边将",
+          "age": "late 50s",
+          "prompt": "late 50s, dense grey-black beard, weathered calm gaze, veteran frontier armor"
+        }
+      },
+      "reference_image_url": "https://www.qqlqq.com/UploadFiles/common/mingren/200642414010.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "be0b4810f59d73c12459255c21f3dbe1ed357a8cbc1a516b03e24b62a2016eb5",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "shi_heng": {
+      "display_name": "石亨",
+      "first_episode": 239,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/shi_heng_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/148466/148466.htm",
+      "identity_dna": "broad brutal face with heavy brows, small ruthless eyes and a thick black beard",
+      "costume": "ornate dark-red noble armor, black cloak and a plumed helmet",
+      "archetype": "opportunistic coup general, courageous, greedy and politically reckless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "武清侯",
+          "age": "late 40s",
+          "prompt": "late 40s, thick black beard, arrogant conspiratorial gaze, heavy noble armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/caef76094b36acaf2edd6a8ce8859a1001e939013634?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "bd0b1147ad30974dfe0d0e27f6f0bb7c2e559b77e5a322e5bfb1acdb75359570",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_youzhen": {
+      "display_name": "徐有贞",
+      "first_episode": 312,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/xu_youzhen_reference.jpg",
+      "reference_url": "http://sucai.redocn.com/yishuwenhua_7187521.html",
+      "identity_dna": "long narrow face with arched brows, calculating eyes and a thin black goatee",
+      "costume": "black scholar cap and dark blue senior-official robe",
+      "archetype": "brilliant resentful politician, astrologer, opportunist and coup strategist",
+      "aliases": [
+        "徐珵"
+      ],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 40s",
+          "prompt": "late 40s, thin goatee, cold calculating gaze, tense scholar-minister stance"
+        }
+      },
+      "reference_image_url": "https://img.redocn.com/sheying/20160930/xuyouzhensuxiang_7187521.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "f969fe1e493302f76ceca77c16c00f1985040bb2670b7448bc00345a241c814f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "cao_jixiang": {
+      "display_name": "曹吉祥",
+      "first_episode": 315,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/cao_jixiang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/788525/788525.htm",
+      "identity_dna": "round eunuch face with heavy brows, hard eyes and a thick black moustache",
+      "costume": "black eunuch cap and dark red embroidered commander robe over light armor",
+      "archetype": "military eunuch conspirator, bold, greedy and dangerously overconfident",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "司礼监",
+          "age": "late 40s",
+          "prompt": "late 40s, thick moustache, aggressive eunuch-general gaze, ornate armor-robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbefb447dc6ebbaf2edda3cc320e?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "015fe7277cac01d55b210e0b378109d269f6e729c5a7f7b9a857c8cefe4e9d54",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_zhi_eunuch": {
+      "display_name": "汪直",
+      "first_episode": 319,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wang_zhi_eunuch_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/148356/5121785.htm",
+      "identity_dna": "young narrow face with clever cold eyes, high brows and a faint moustache",
+      "costume": "black eunuch cap and dark blue Western-Depot commander robe with metal trim",
+      "archetype": "young intelligence chief, charming, ruthless and intoxicated by secret power",
+      "aliases": [
+        "汪直",
+        "西厂提督"
+      ],
+      "stages": {
+        "prime": {
+          "label": "西厂",
+          "age": "early 30s",
+          "prompt": "early 30s, faint moustache, cold playful gaze, youthful secret-police eunuch gear"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/caef76094b36acaf2edd6bf4e9859a1001e93901363c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "039ecd304b253f4b9e8106167e19572b43ab1c75e5e706de12ac68024a2ecd9c",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "shang_ming": {
+      "display_name": "尚铭",
+      "first_episode": 319,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/shang_ming_reference.jpg",
+      "reference_url": "http://mbook.kongfz.com/151391/868113029/",
+      "identity_dna": "smooth broad eunuch face with narrow eyes, soft brows and a thin moustache",
+      "costume": "black eunuch cap and dark green embroidered palace robe",
+      "archetype": "patient palace operator, ingratiating, watchful and quietly vindictive",
+      "aliases": [
+        "尚铭"
+      ],
+      "stages": {
+        "prime": {
+          "label": "东厂",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thin moustache, bland watchful gaze, polished eunuch-administrator bearing"
+        }
+      },
+      "reference_image_url": "http://www.kfzimg.com/G06/M00/AD/87/p4YBAFqwixGARu2XAANOCjzFgCU226_b.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "c5b409f0ae3970037a6ec05abf41f317cf33b211a601ce6beedb3c770bd158fd",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wan_guifei": {
+      "display_name": "万贵妃",
+      "first_episode": 342,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wan_guifei_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/29946/29946.htm",
+      "identity_dna": "handsome mature palace face with bold brows, possessive eyes and a small hard mouth",
+      "costume": "lavish dark plum palace robe with gold embroidery, elaborate hairpins and a fur collar",
+      "archetype": "possessive imperial favorite, charismatic, insecure and politically dangerous",
+      "aliases": [
+        "万贞儿"
+      ],
+      "stages": {
+        "prime": {
+          "label": "贵妃",
+          "age": "late 30s",
+          "prompt": "late 30s, possessive sharp gaze, lavish mature beauty, heavily ornamented palace dress"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b2de9c82d158ccbf6c81f4c1058eab3eb13532faeb88?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4ce3c7dfdfd81be7df6102a16f257b4da79793b611be76443780e5129599ab31",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_jianshen": {
+      "display_name": "朱见深",
+      "first_episode": 339,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_jianshen_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/3206989/3206989.htm",
+      "identity_dna": "soft round imperial face with mild brows, cautious eyes and a short moustache",
+      "costume": "imperial pale-yellow robe with dark trim and a formal black cap",
+      "archetype": "inward sensitive emperor, nostalgic, indulgent and politically inconsistent",
+      "aliases": [
+        "明宪宗",
+        "成化帝"
+      ],
+      "stages": {
+        "emperor": {
+          "label": "成化",
+          "age": "early 20s",
+          "prompt": "early 20s, faint moustache, hesitant gentle gaze, young imperial dragon robe"
+        },
+        "elder": {
+          "label": "晚年",
+          "age": "late 30s",
+          "prompt": "late 30s, short soft beard, tired withdrawn gaze, heavy imperial robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/29381f30e924b899a90110a2c9510a950a7b030858ab?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "c329361888e79178f7f05514792aaa39d888afa63876a824b7ffda55e3f94cb0",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "ji_fei": {
+      "display_name": "纪妃",
+      "first_episode": 344,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/ji_fei_reference.jpg",
+      "reference_url": "https://www.163.com/dy/article/DV4IS7V30523OLU1.html",
+      "identity_dna": "quiet oval palace face with gentle brows, watchful eyes and a reserved mouth",
+      "costume": "plain dark blue palace robe with minimal silver hairpins",
+      "archetype": "guarded palace mother, gentle, resourceful and forced into survival",
+      "aliases": [
+        "纪姑娘"
+      ],
+      "stages": {
+        "prime": {
+          "label": "淑妃",
+          "age": "mid 20s",
+          "prompt": "mid 20s, quiet fearful intelligence, unadorned palace dress, protective stance"
+        }
+      },
+      "reference_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2FOs2Zpdz7OTmC4srTAwYtMqtSHzTQdHtB5qa9LwSDJJBgf1540616610523.jpeg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "31982902444bce1645ebaf45199b165fd9c57cd37e0093e47d232bf7a61d3c33",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "huai_en": {
+      "display_name": "怀恩",
+      "first_episode": 350,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/huai_en_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/675245/5745465.htm",
+      "identity_dna": "long grave eunuch face with calm brows, clear eyes and a thin grey beard",
+      "costume": "black eunuch cap and plain dark blue palace robe",
+      "archetype": "principled senior eunuch, restrained, humane and courageously loyal",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "司礼监",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey beard, grave moral gaze, austere senior-eunuch bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4e858d9f48126cffc1e1716be?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "d836654c25ab33f5a54eed9f76acc6c770f44418e7f2e7c41a972f3fae716932",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "qian_huanghou": {
+      "display_name": "钱皇后",
+      "first_episode": 238,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/qian_huanghou_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/6826174/6958685.htm",
+      "identity_dna": "gentle long palace face with soft brows, patient eyes and a composed mouth",
+      "costume": "plain dark red palace robe with restrained gold embroidery",
+      "archetype": "loyal patient empress, steadfast, self-effacing and emotionally resolute",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "皇后",
+          "age": "mid 20s",
+          "prompt": "mid 20s, patient loyal gaze, restrained palace dignity, simple red robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd7398a308ab644ad34588224a8?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "186f0ab97a09f9d127bbc63c66ef4841f4ecc68a3cc35a7384d699d4bcc96674",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yuan_bin": {
+      "display_name": "袁彬",
+      "first_episode": 295,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yuan_bin_reference.jpg",
+      "reference_url": "http://www.163.com/dy/article/HV0E4L050553FPHK.html",
+      "identity_dna": "lean honest face with straight brows, steady eyes and a short black beard",
+      "costume": "plain dark blue guard uniform and a worn travel cloak",
+      "archetype": "loyal bodyguard and companion, humble, practical and unshakable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "late 20s",
+          "prompt": "late 20s, short beard, plain loyal gaze, road-worn guard uniform"
+        }
+      },
+      "reference_image_url": "https://nimg.ws.126.net/?url=http://dingyue.ws.126.net/2020/1217/230945c4j00qlgvz5002dc000go00bjm.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "c250e75ce10c7d106e053b751a6dfe752a3a5c3dc9bd4c58250f5145ad852f6e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "ye_xian": {
+      "display_name": "也先",
+      "first_episode": 233,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/ye_xian_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/1446576/1446576.htm",
+      "identity_dna": "broad Mongol warrior face with high cheekbones, narrow calculating eyes and a thick moustache",
+      "costume": "Mongol lamellar armor, dark blue khan's coat, fur-trimmed helmet and leather belt",
+      "archetype": "ambitious steppe warlord, bold, pragmatic and dangerously opportunistic",
+      "aliases": [
+        "也先太师"
+      ],
+      "stages": {
+        "prime": {
+          "label": "瓦剌太师",
+          "age": "late 30s",
+          "prompt": "late 30s, thick moustache, calculating khan-like gaze, heavy Mongol campaign armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3db06a8e5dada1cd11738bfcba?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "5d26f65afc4ea334659c7ff5f1350853734e38eb3067e098d042513a48a1ebb3",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "ma_shun": {
+      "display_name": "马顺",
+      "first_episode": 221,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/ma_shun_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/2330102/2330102.htm",
+      "identity_dna": "narrow arrogant face with thin brows, small eyes and a sparse moustache",
+      "costume": "black eunuch guard cap and dark brocade palace uniform",
+      "archetype": "abrasive eunuch enforcer, imperious, contemptuous and politically clumsy",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "early 40s",
+          "prompt": "early 40s, sparse moustache, arrogant sneer, ornate palace guard uniform"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c526f4d8afbf2b21192138ae4?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_min": {
+      "display_name": "张敏",
+      "first_episode": 345,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_min_reference.gif",
+      "reference_url": "https://max.book118.com/html/2021/0420/6124031110003143.shtm",
+      "identity_dna": "round cautious eunuch face with soft brows, worried eyes and a faint moustache",
+      "costume": "black eunuch cap and plain dark green palace robe",
+      "archetype": "frightened palace secret-keeper, compassionate, cautious and morally burdened",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太监",
+          "age": "late 30s",
+          "prompt": "late 30s, worried quiet gaze, plain palace robe, guarded protective posture"
+        }
+      },
+      "reference_image_url": "https://view-cache.book118.com/view18/M03/08/01/wKh2D2CGpLqASWZpAADh4o2N9t0880.png",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "2e4e5e06c8dbacdd4b9766c3e326c1e4eab4474afb02439748218f0695da0870",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_xian": {
+      "display_name": "李贤",
+      "first_episode": 319,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/li_xian_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/217062/5080272.htm",
+      "identity_dna": "long balanced official face with calm brows, clear eyes and a thin grey beard",
+      "costume": "black gauze cap and dark blue grand-secretary robe",
+      "archetype": "pragmatic stabilizing minister, patient, discreet and institutionally skilled",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 40s",
+          "prompt": "late 40s, thin grey beard, calm pragmatic gaze, composed cabinet stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf416ebfba261094b36acaf2c3a?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "68797dd30ead32a9ae862d2a13b945efff86db4848782b56c8f6b46b07803233",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "shang_lu": {
+      "display_name": "商辂",
+      "first_episode": 235,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/shang_lu_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/310914.htm",
+      "identity_dna": "broad scholarly face with high forehead, level brows and a neat black beard",
+      "costume": "black gauze cap and dark green senior-official robe",
+      "archetype": "principled scholar-minister, lucid, brave and institutionally loyal",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "mid 50s",
+          "prompt": "mid 50s, neat black beard, steady moral gaze, senior scholar-minister posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/77094b36acaf2edde8b761f7821001e93901936d?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "6b32f9c2bf41faa4488fe244a2251c4e39550dd409589c8e498891ed1f47584b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "han_yong": {
+      "display_name": "韩雍",
+      "first_episode": 235,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/han_yong_reference.gif",
+      "reference_url": "https://max.book118.com/html/2021/0319/8037012042003062.shtm",
+      "identity_dna": "lean hard official-general face, sharp brows, clear eyes and a short black beard",
+      "costume": "dark blue official robe over light field armor and a plain commander cap",
+      "archetype": "decisive civil-military administrator, exacting, bold and strategically harsh",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总督",
+          "age": "mid 40s",
+          "prompt": "mid 40s, short beard, incisive command gaze, disciplined official-general bearing"
+        }
+      },
+      "reference_image_url": "https://view-cache.book118.com/view18/M03/3B/31/wKh2D2BVb9-AdQf3AADOiiEdmlw510.png",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "d38cbce631fa64ed751ab0e4be4bbc101b94b558006120bf3cccb3b80dc79b71",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_yue": {
+      "display_name": "王岳",
+      "first_episode": 235,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/wang_yue_reference.jpg",
+      "reference_url": "http://www.meipian.cn/1rf3bfww",
+      "identity_dna": "upright narrow eunuch face with straight brows, honest eyes and a thin black beard",
+      "costume": "black eunuch cap and austere dark blue palace robe",
+      "archetype": "honest senior eunuch, forthright, loyal and politically exposed",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "司礼监",
+          "age": "late 40s",
+          "prompt": "late 40s, thin beard, severe honest gaze, austere eunuch-minister stance"
+        }
+      },
+      "reference_image_url": "https://ss2.meipian.me/user/22371620/c83b382813a00001751623c77e105b20.jpg-mobile",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "1b0c5e8d52c93adb46bf079f26a81294ed21441093ba880162bd09b99f3d6fad",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liu_qiu": {
+      "display_name": "刘球",
+      "first_episode": 211,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/liu_qiu_reference.jpg",
+      "reference_url": "http://m.pinshiwen.com/liwen/lsrw/20190801179316.html",
+      "identity_dna": "narrow severe scholar face with high brow, sharp eyes and a thin black beard",
+      "costume": "black censor's cap and dark blue censor robe",
+      "archetype": "fearless censorial critic, learned, exacting and morally inflexible",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "侍讲",
+          "age": "early 40s",
+          "prompt": "early 40s, thin black beard, unyielding censorial stare, austere scholar stance"
+        }
+      },
+      "reference_image_url": "https://m.pinshiwen.com/skin/pppic/2006216133516.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "2d6f8d074f7b1d01c8d8499ed8578f3b46e28abd97d69e5ff2370bd1f9f1176b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liang_fang": {
+      "display_name": "梁芳",
+      "first_episode": 349,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/liang_fang_reference.jpg",
+      "reference_url": "https://m.gerenjianli.com/Mingren/65/db9p47rs7s.html",
+      "identity_dna": "round soft eunuch face with narrow eyes, smooth brows and a thin moustache",
+      "costume": "black eunuch cap and dark gold-trimmed palace robe",
+      "archetype": "acquisitive palace fixer, ingratiating, greedy and quietly manipulative",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太监",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thin moustache, smooth calculating gaze, wealthy eunuch-administrator dress"
+        }
+      },
+      "reference_image_url": "https://pic.gerenjianli.com/mingren_larger/2495/56183414.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "42071ffa7d3893ea50e68b0df6ee3ce6edfaa2ce18c4e7157c773bfcfa0433f9",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_youtang": {
+      "display_name": "朱祐樘",
+      "first_episode": 375,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_youtang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/177011/177011.htm",
+      "identity_dna": "gentle oval imperial face with calm brows, thoughtful eyes and a thin moustache",
+      "costume": "imperial pale-yellow dragon robe with restrained trim and a formal black cap",
+      "archetype": "conciliatory reform emperor, humane, disciplined and politically forgiving",
+      "aliases": [
+        "明孝宗",
+        "弘治帝"
+      ],
+      "stages": {
+        "prime": {
+          "label": "弘治",
+          "age": "mid 20s",
+          "prompt": "mid 20s, thin moustache, gentle conscientious gaze, restrained imperial dragon robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/42a98226cffc1e178a82f0d6d5c8e103738da8774399?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "ab9f2cc5d85178284bb2fd8421c48f303bc2ebf381eb0bac8804b10b0ac40253",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_huanghou": {
+      "display_name": "张皇后",
+      "first_episode": 364,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_huanghou_reference.jpg",
+      "reference_url": "https://baijiahao.baidu.com/s?id=1665092953806925190",
+      "identity_dna": "handsome strong palace face with bold brows, direct eyes and a firm mouth",
+      "costume": "dark red palace robe with gold phoenix embroidery and formal hairpins",
+      "archetype": "assertive empress and protective mother, proud, direct and politically forceful",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "皇后",
+          "age": "mid 20s",
+          "prompt": "mid 20s, bold direct gaze, confident palace beauty, formal empress dress"
+        }
+      },
+      "reference_image_url": "https://pics0.baidu.com/feed/d31b0ef41bd5ad6e344138e77087aaddb7fd3cd2.jpeg?token=ec82f6a407fab50f9404a8ab4de9ee4a",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "0f9a75012e0cd6aa849352389af19fba6c50fb7195cfbde6e0e68a07585b0c5c",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liu_jin": {
+      "display_name": "刘瑾",
+      "first_episode": 350,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/liu_jin_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/28371/5111717.htm",
+      "identity_dna": "long pale eunuch face with narrow eyes, thin brows and a thin moustache",
+      "costume": "black eunuch cap and dark purple embroidered chief-eunuch robe with heavy gold trim",
+      "archetype": "domineering court eunuch, audacious, acquisitive and intellectually underestimated",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "司礼监",
+          "age": "mid 50s",
+          "prompt": "mid 50s, thin moustache, cold imperious gaze, lavish chief-eunuch dress"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a2c714b724443fbf2b2111ed1?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "48f6a4cbc2ac709dc23e1a59463df8a7f2661b127e57ca5673b68922ef2e0e50",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liu_jian_minister": {
+      "display_name": "刘健",
+      "first_episode": 369,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/liu_jian_minister_reference.webp",
+      "reference_url": "https://zhidao.baidu.com/question/1762284046499483628.html",
+      "identity_dna": "long senior scholar face with high brow, severe brows and a thin grey beard",
+      "costume": "black gauze cap and dark green grand-secretary robe",
+      "archetype": "rigid senior statesman, learned, decisive and hostile to palace encroachment",
+      "aliases": [
+        "刘健"
+      ],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 60s",
+          "prompt": "late 60s, thin grey beard, unbending senior gaze, austere cabinet posture"
+        }
+      },
+      "reference_image_url": "https://iknow-pic.cdn.bcebos.com/3801213fb80e7becb9b7b49f3f2eb9389b506b5b?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_600%2Ch_800%2Climit_1%2Fquality%2Cq_85%2Fformat%2Cf_auto",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "c92808e4ecca55531108e72a34a1919b07d58aec3858f028b1b2e64abd7a1d73",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_yong": {
+      "display_name": "张永",
+      "first_episode": 378,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_yong_reference.jpg",
+      "reference_url": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_3966515144567799215",
+      "identity_dna": "broad eunuch face with heavy brows, shrewd eyes and a thick black moustache",
+      "costume": "black eunuch cap and dark red military-eunuch robe over light armor",
+      "archetype": "rival palace operator, bold, pragmatic and useful in a crisis",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "御马监",
+          "age": "late 40s",
+          "prompt": "late 40s, thick moustache, calculating practical gaze, military eunuch bearing"
+        }
+      },
+      "reference_image_url": "https://pic.rmb.bdstatic.com/bjh/events/dc76c4ac2586b47df6d72e50903b8a061394.jpeg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "a7cf45dbecbbe234cd70d3909dcdb2bc4d8f9c1465c001fa5d77d3ed5df3f1b6",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_tinghe": {
+      "display_name": "杨廷和",
+      "first_episode": 369,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yang_tinghe_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/133704.htm",
+      "identity_dna": "long severe official face with high forehead, direct brows and a thin black beard",
+      "costume": "black gauze cap and dark crimson grand-secretary robe",
+      "archetype": "formidable institutional guardian, brilliant, unbending and politically dominant",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "首辅",
+          "age": "late 40s",
+          "prompt": "late 40s, thin black beard, formidable institutional gaze, senior cabinet stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/adaf2edda3cc7cd98d105c2d3a5a363fb80e7aec3bb6?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "0253e1415b7eceda66342b4dd81626b299a6a1776c9e3502eb035038a6cc7caf",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_dongyang": {
+      "display_name": "李东阳",
+      "first_episode": 369,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/li_dongyang_reference.jpg",
+      "reference_url": "https://baijiahao.baidu.com/s?id=1674643277745520606",
+      "identity_dna": "long sensitive literary face with thoughtful brows, observant eyes and a thin grey-black beard",
+      "costume": "black gauze cap and dark blue grand-secretary robe",
+      "archetype": "subtle literary survivor, tactful, morally conflicted and quietly resilient",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey-black beard, weary subtle gaze, refined cabinet posture"
+        }
+      },
+      "reference_image_url": "https://pics6.baidu.com/feed/1c950a7b02087bf469dbb28a27d74c2b11dfcfae.jpeg?token=7378d12acfe1eee1f61768e8f7b44913",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "79ebe633f859ede5463a2fb5d5a6d22b798d38c065e3d54cfc25e09ddd45936a",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "jiao_fang": {
+      "display_name": "焦芳",
+      "first_episode": 382,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/jiao_fang_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/406991/9931520.htm",
+      "identity_dna": "narrow cunning official face with arched brows, shifty eyes and a thin moustache",
+      "costume": "black gauze cap and dark purple grand-secretary robe with ornate trim",
+      "archetype": "eunuch-aligned political opportunist, jealous, smooth and vindictive",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "mid 50s",
+          "prompt": "mid 50s, thin moustache, ingratiating cunning gaze, ornate senior-official robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/3801213fb80e7bec34232ebd282eb9389a506bf4?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "ded9dbc383e2606eeccda5dab8c7e706b7b082bc2a2c5d63aa7ea99f4f26c311",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_cai": {
+      "display_name": "张彩",
+      "first_episode": 396,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_cai_reference.webp",
+      "reference_url": "https://www.zupu.cn/renwu/20191014/155602.html",
+      "identity_dna": "handsome narrow face with smooth brows, calculating eyes and a neat moustache",
+      "costume": "black gauze cap and dark red official robe with expensive trim",
+      "archetype": "ambitious administrative schemer, charming, corrupt and tactically intelligent",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "吏部",
+          "age": "late 30s",
+          "prompt": "late 30s, neat moustache, charming calculating gaze, polished official bearing"
+        }
+      },
+      "reference_image_url": "https://imgs0.zupu.cn/zupuls/p551/f6de7186-0694-4429-99c2-835df01fb181.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "85df0328819849aac6644ff34f110745832f097b9427113bd7e11a2bf144f2d5",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_houzhao": {
+      "display_name": "朱厚照",
+      "first_episode": 374,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_houzhao_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/48211/19541551.htm",
+      "identity_dna": "long restless imperial face with bright mischievous eyes, high brows and a thin moustache",
+      "costume": "imperial yellow robe, black travel armor, or flamboyant general's dress according to the stage",
+      "archetype": "restless anti-bureaucratic emperor, energetic, impulsive and theatrical",
+      "aliases": [
+        "明武宗",
+        "正德帝"
+      ],
+      "stages": {
+        "emperor": {
+          "label": "正德",
+          "age": "late teens",
+          "prompt": "late teens, faint moustache, mischievous impatient gaze, informal imperial dress"
+        },
+        "general": {
+          "label": "亲征",
+          "age": "mid 20s",
+          "prompt": "mid 20s, thin moustache, excited martial glare, black campaign armor"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/377adab44aed2e738bd4e3b22056b68b87d6267f4caf?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "bad58ff136e2281234500b384b5225d692c4ad730a4e75886358b696ce256f33",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "jiang_bin": {
+      "display_name": "江彬",
+      "first_episode": 374,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/jiang_bin_reference.png",
+      "reference_url": "https://www.qulishi.com/mingxing/a652213.html",
+      "identity_dna": "broad hard military face with fierce brows, bold eyes and a thick black moustache",
+      "costume": "dark red frontier armor, black cloak and a practical helmet",
+      "archetype": "ruthless imperial favorite, brave, coercive and politically reckless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "边将",
+          "age": "late 30s",
+          "prompt": "late 30s, thick moustache, armored predatory gaze, forceful frontier commander stance"
+        }
+      },
+      "reference_image_url": "https://imgres.qulishi.com/qulishi/131/652213-202511261730026926c89acbd95.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "6a8ae7f72e612f5cc3e950d66b94f99e88f055291401eef15288f1cdab820315",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "qian_ning": {
+      "display_name": "钱宁",
+      "first_episode": 408,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/qian_ning_reference.jpg",
+      "reference_url": "https://www.dadaojiayuan.com/lishitanjiu/78820.html",
+      "identity_dna": "handsome soft face with narrow eyes, smooth brows and a thin moustache",
+      "costume": "black Jinyiwei brocade uniform and an ornate embroidered cap",
+      "archetype": "sybaritic secret-police favorite, charming, corrupt and dangerously insecure",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, conceited half-smile, luxurious secret-police uniform"
+        }
+      },
+      "reference_image_url": "https://img.dadaojiayuan.com/aiimage/明朝锦衣卫钱宁简介,因开左右弓射箭之技,深为明武宗所喜.png",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "d11848aa225d9515df357aa33a5b4abe88e4c03eec6d113695c90f8df530f251",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_zhong": {
+      "display_name": "张忠",
+      "first_episode": 414,
+      "reference_status": "verified-public-source",
+      "reference_file": "character_refs/web_source/zhang_zhong_reference.jpg",
+      "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg",
+      "identity_dna": "square eunuch face with heavy brows, hard eyes and a thick moustache",
+      "costume": "black eunuch cap and dark red military-eunuch robe",
+      "archetype": "thuggish palace enforcer, bold, greedy and eager for violence",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "御马监",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thick moustache, brutish command stare, heavy military-eunuch dress"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "reference_license": "CC BY-SA 3.0",
+      "reference_source_kind": "commons-search",
+      "reference_sha256": "5f8ff893a14a9e928bb3401192cf2516de57632546f41bb2e54b8e0def9661d9",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "gu_dayong": {
+      "display_name": "谷大用",
+      "first_episode": 402,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/gu_dayong_reference.jpg",
+      "reference_url": "https://baike.so.com/doc/297921-315384.html",
+      "identity_dna": "round humorous eunuch face with lively eyes, arched brows and a thin moustache",
+      "costume": "black eunuch cap and dark blue embroidered palace robe",
+      "archetype": "playful palace fixer, energetic, corrupt and adaptable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太监",
+          "age": "late 30s",
+          "prompt": "late 30s, thin moustache, lively scheming gaze, comfortable palace-eunuch dress"
+        }
+      },
+      "reference_image_url": "https://so1.360tres.com/dr/270_500_/t01d02dcfad1bbfcc0e.jpg?size=507x588",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "3251038b1642ad67fb6259d737f4d856b4937775c2a4d6c60e7ac5116e9034e2",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_qiong": {
+      "display_name": "王琼",
+      "first_episode": 417,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wang_qiong_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/21994/5118237.htm",
+      "identity_dna": "broad capable official face with heavy brows, decisive eyes and a dense black beard",
+      "costume": "black gauze cap and dark red war-ministry robe with a broad belt",
+      "archetype": "bold talent-spotting minister, confident, practical and politically daring",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "兵部",
+          "age": "late 50s",
+          "prompt": "late 50s, dense black beard, decisive command gaze, heavyweight minister stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/8b13632762d0f703918fd2c0aaa2463d269759ee6f2c?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "391f547ab525acda1ac144abdd39e36f33bdce4811d0158f0f7b7a372322f8ed",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_yiqing": {
+      "display_name": "杨一清",
+      "first_episode": 374,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yang_yiqing_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/153687/153687.htm",
+      "identity_dna": "long frontier-official face with high cheekbones, sharp eyes and a thin grey beard",
+      "costume": "black gauze cap and dark blue governor's robe over light travel armor",
+      "archetype": "strategic political operator, experienced, patient and ruthlessly effective",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总制",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey beard, frontier-strategist gaze, seasoned official bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786c91723d02251de3d70cf3ac7faef?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "d009dcb018033d6dcf182af3f3e51eccc60e2852e3a23ab05fd0c2cb9ff029a6",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_shouren": {
+      "display_name": "王守仁",
+      "first_episode": 385,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wang_shouren_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/26649/19131821.htm",
+      "identity_dna": "long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard",
+      "costume": "black scholar cap, pale grey-blue literati robe, and light field armor during campaigns",
+      "archetype": "philosopher-general, original, calm and capable of astonishing improvisation",
+      "aliases": [
+        "王阳明",
+        "阳明先生"
+      ],
+      "stages": {
+        "philosopher": {
+          "label": "悟道",
+          "age": "mid 30s",
+          "prompt": "mid 30s, thin black beard, serene penetrating gaze, travel-worn scholar robe"
+        },
+        "general": {
+          "label": "平叛",
+          "age": "late 40s",
+          "prompt": "late 40s, composed strategic stare, light armor over scholar robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f9dcd100baa1cd11728b8f175d5bdffcc3cec3fd87f8?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "9f3cad1eb2f4efd6151bcaa83a3bd604206c47361b392b224aa59ead19357e91",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "tang_yin": {
+      "display_name": "唐寅",
+      "first_episode": 339,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/tang_yin_reference.jpg",
+      "reference_url": "https://www.121xx.cn/cnmr/info/3770-TANG_YIN",
+      "identity_dna": "handsome refined face with expressive brows, bright melancholy eyes and a thin moustache",
+      "costume": "black scholar cap and pale blue literati robe with ink-stained sleeves",
+      "archetype": "brilliant wounded artist, proud, witty and self-destructive",
+      "aliases": [
+        "唐伯虎",
+        "唐寅"
+      ],
+      "stages": {
+        "prime": {
+          "label": "才子",
+          "age": "early 30s",
+          "prompt": "early 30s, thin moustache, proud melancholy gaze, elegant ink-stained scholar dress"
+        }
+      },
+      "reference_image_url": "https://www.121xx.cn/fs/cnmr/f3a45aa4bb9617947f6d93f4381b3736.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "3855bb42c8f73716f5f399773a805ca6d1973e82a6dd3c0bc508aafd7b1c4703",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_chenhao": {
+      "display_name": "朱宸濠",
+      "first_episode": 416,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhu_chenhao_reference.jpg",
+      "reference_url": "http://baike.baidu.com/link?url=PQrqwS2JsMa_bKJHfDUnNPsIBG8F27nR2MQagURlNfG1VlQ_vFsQZ7U8fFWXidzY",
+      "identity_dna": "broad arrogant prince face with heavy brows, restless eyes and a thick black moustache",
+      "costume": "ornate red prince armor over dark noble robe and a plumed helmet",
+      "archetype": "entitled rebel prince, ambitious, theatrical and strategically mediocre",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "宁王",
+          "age": "late 40s",
+          "prompt": "late 40s, thick moustache, arrogant rebel gaze, lavish prince armor"
+        }
+      },
+      "reference_image_url": "http://d.hiphotos.baidu.com/baike/w%3D268%3Bg%3D0/sign=ca27fb870bfa513d51aa6bd8055632c6/314e251f95cad1c8fc2e927c7c3e6709c83d51d7.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "25e5340fc056cc3aeb1d9260672ad58a16c184450f687f3f1f2eccc665a8c2d9",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_shishi": {
+      "display_name": "李士实",
+      "first_episode": 416,
+      "reference_status": "contextual-reference-needs-review",
+      "reference_file": "character_refs/web_source/li_shishi_reference.jpg",
+      "reference_url": "https://www.toutiao.com/article/6940931517786964493/",
+      "identity_dna": "long elderly scholar face with high brow, narrow eyes and a thin white beard",
+      "costume": "black scholar cap and dark purple rebel-court official robe",
+      "archetype": "disillusioned rebel strategist, learned, resentful and fatalistic",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "军师",
+          "age": "late 60s",
+          "prompt": "late 60s, thin white beard, weary calculating gaze, ornate rebel-court robe"
+        }
+      },
+      "reference_image_url": "https://p26-sign.toutiaoimg.com/pgc-image/44d5a980646f4f88a9b511a65d66e349~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1780274938&x-signature=S65A8JtIKfNA3gEleHx%2F2clAWEg%3D",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "2342597622223b1cbd0dac68141633282a05bea049b9d8d99c5d626536253ddb",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "contextual"
+    },
+    "liu_yangzheng": {
+      "display_name": "刘养正",
+      "first_episode": 420,
+      "reference_status": "contextual-reference-needs-review",
+      "reference_file": "character_refs/web_source/liu_yangzheng_reference.jpg",
+      "reference_url": "https://www.360kuai.com/pc/98aa714b99135f630?cota=3&kuai_so=1",
+      "identity_dna": "lean intense scholar face with arched brows, bright eyes and a thin black beard",
+      "costume": "black scholar cap and dark red rebel adviser robe",
+      "archetype": "fervent rebel ideologue, clever, ambitious and convinced of his own prophecy",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "谋士",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thin black beard, intense prophetic gaze, tense rebel-adviser stance"
+        }
+      },
+      "reference_image_url": "https://p0.ssl.img.360kuai.com/t012e9acdcf667a8781.jpg?size=728x359",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "contextual"
+    },
+    "sun_sui": {
+      "display_name": "孙燧",
+      "first_episode": 419,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/sun_sui_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/1690884.htm",
+      "identity_dna": "long upright official face with high brow, firm eyes and a neat black beard",
+      "costume": "black gauze cap and dark blue governor's robe",
+      "archetype": "fearless provincial loyalist, methodical, principled and prepared to die",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "巡抚",
+          "age": "late 40s",
+          "prompt": "late 40s, neat black beard, unyielding loyal gaze, austere governor bearing"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b211931dd42bca8065380cd78ea7?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "fe24a63594c75e7d8de461613b85f4d3078fbef0b4f84105e259488773c88b6d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_tai": {
+      "display_name": "许泰",
+      "first_episode": 430,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/xu_tai_reference.jpg",
+      "reference_url": "http://baike.baidu.com/subview/1402612/1402612.htm",
+      "identity_dna": "broad aristocratic military face with bold brows, proud eyes and a thick moustache",
+      "costume": "ornate dark-red noble armor, black cloak and a decorated helmet",
+      "archetype": "privileged imperial general, boastful, aggressive and politically protected",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总兵",
+          "age": "late 30s",
+          "prompt": "late 30s, thick moustache, arrogant martial stare, ornate noble commander armor"
+        }
+      },
+      "reference_image_url": "https://ss1.baidu.com/9vo3dSag_xI4khGko9WTAnF6hhy/baike/w=268/sign=aa1db9f0cffc1e17fdbf8b377291f67c/0b7b02087bf40ad18b6dc905572c11dfa8ecce4f.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "2fd7f48e5359b3799ed75a4288ebdee51f397c37ef3697eb94882ac274d216a0",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "liu_daxia": {
+      "display_name": "刘大夏",
+      "first_episode": 374,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/liu_daxia_reference.jpg",
+      "reference_url": "http://baijiahao.baidu.com/s?id=1667224951482087363&wfr=spider&for=pc",
+      "identity_dna": "long weathered minister face with high brow, grave eyes and a thin grey beard",
+      "costume": "black gauze cap and dark blue senior-official robe",
+      "archetype": "principled veteran administrator, cautious, loyal and deeply institutional",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "兵部",
+          "age": "late 60s",
+          "prompt": "late 60s, thin grey beard, grave institutional gaze, austere senior-minister posture"
+        }
+      },
+      "reference_image_url": "https://pics2.baidu.com/feed/b90e7bec54e736d1ed896731abc9fec4d4626995.jpeg?token=db698548c7f99011c42ac5a6c7c9a900",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "98da734b2efdbf612ed2df95a0f2c03a10c6571c5cd5a589ee2fe2d69329bdb7",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xie_qian": {
+      "display_name": "谢迁",
+      "first_episode": 369,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xie_qian_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/314364/12007546.htm",
+      "identity_dna": "broad scholarly face with high forehead, clear eyes and a neat grey-black beard",
+      "costume": "black gauze cap and dark green grand-secretary robe",
+      "archetype": "senior scholar-minister, articulate, principled and politically combative",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "内阁",
+          "age": "late 50s",
+          "prompt": "late 50s, neat grey-black beard, firm scholarly gaze, senior cabinet stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/c83d70cf3bc79f3df8dcd67b1bf7da11728b47108378?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "f288a7c88ca4c7df90079d2f0066b93a6c12ef781f1b9982920397e4aa286469",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_menyang": {
+      "display_name": "李梦阳",
+      "first_episode": 370,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/li_menyang_reference.jpg",
+      "reference_url": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4820004758030748218",
+      "identity_dna": "lean passionate scholar face with sharp brows, bright eyes and a thin black beard",
+      "costume": "black censor's cap and dark blue literary-official robe",
+      "archetype": "impetuous literary critic, courageous, eloquent and politically reckless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "户部",
+          "age": "early 30s",
+          "prompt": "early 30s, thin black beard, fiery literary gaze, tense censorial stance"
+        }
+      },
+      "reference_image_url": "https://pic.rmb.bdstatic.com/5f49be449e54334b7b006da8ea041bc6@c_1,w_800,h_533,x_0,y_341",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "3f04284f814bc1296586b1573e4d825d122347e2b41411801050a82c25935adc",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_hua": {
+      "display_name": "王华",
+      "first_episode": 385,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/wang_hua_reference.jpg",
+      "reference_url": "http://www.163.com/dy/article/HUU0IS850514I5RL.html",
+      "identity_dna": "calm oval scholar face with high forehead, lucid eyes and a neat black beard",
+      "costume": "black scholar cap and pale blue-green official robe",
+      "archetype": "disciplined scholar-official and father, exacting, honorable and reserved",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "翰林",
+          "age": "late 40s",
+          "prompt": "late 40s, neat black beard, calm moral gaze, refined scholar-official posture"
+        }
+      },
+      "reference_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2023%2F0303%2Fb6416d44j00rqxtsu001bd200m600efg007e004t.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "a18917604a1661a0de97ff7b2d29f0f588d57f937335db0a5d516c320c83bbb2",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "wang_ao": {
+      "display_name": "王翱",
+      "first_episode": 364,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/wang_ao_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/827371/827371.htm",
+      "identity_dna": "broad stern official face with heavy brows, clear eyes and a dense grey beard",
+      "costume": "black gauze cap and dark crimson senior-official robe",
+      "archetype": "incorruptible veteran minister, blunt, disciplined and unyielding",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "吏部",
+          "age": "late 60s",
+          "prompt": "late 60s, dense grey beard, severe incorruptible gaze, heavyweight official stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/73ca5910fe7ca4b6c3ce799d?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "fd1ed4f79ad7b7e34c3940803034c7e2d589ae6ba3abc4ee9f3dacfc4d154ec4",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xingxian_wang": {
+      "display_name": "兴献王",
+      "first_episode": 519,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/xingxian_wang_reference.webp",
+      "reference_url": "http://baijiahao.baidu.com/s?id",
+      "identity_dna": "soft aristocratic face with mild brows, reserved eyes and a short moustache",
+      "costume": "dark red princely robe with restrained gold trim and a formal black cap",
+      "archetype": "minor prince and posthumous political catalyst, dignified, cautious and distant",
+      "aliases": [
+        "朱祐杬"
+      ],
+      "stages": {
+        "prime": {
+          "label": "藩王",
+          "age": "late 30s",
+          "prompt": "late 30s, short moustache, reserved princely gaze, formal dark-red robe"
+        }
+      },
+      "reference_image_url": "https://pics2.baidu.com/feed/b999a9014c086e06f67a7f59de6898fa0bd1cb46.jpeg@f_auto?token=583dd160f9bde3b9d7bffb4929fa889e",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "98189f02df1c57afc03b67dd7e2183400f1ae052200b97e4abcf90dfd6f7ac51",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "jiang_taihou": {
+      "display_name": "蒋太后",
+      "first_episode": 519,
+      "reference_status": "verified-public-source",
+      "reference_file": "character_refs/web_source/jiang_taihou_reference.jpg",
+      "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg",
+      "identity_dna": "strong oval palace face with arched brows, proud eyes and a firm mouth",
+      "costume": "dark blue palace-dowager robe with silver phoenix embroidery and formal hairpins",
+      "archetype": "proud defensive dowager, status-conscious, tenacious and politically inconvenient",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太后",
+          "age": "late 40s",
+          "prompt": "late 40s, proud guarded gaze, formal dowager bearing, silver-embroidered blue robe"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "reference_license": "Public domain",
+      "reference_source_kind": "zhwiki-page-image",
+      "reference_sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhu_houcong": {
+      "display_name": "朱厚熜",
+      "first_episode": 519,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhu_houcong_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/133712/19539749.htm",
+      "identity_dna": "thin long imperial face with high forehead, sharp narrow eyes and a thin moustache",
+      "costume": "imperial yellow dragon robe with dark trim and a formal black imperial cap",
+      "archetype": "aloof doctrinal autocrat, intelligent, suspicious and relentlessly self-certain",
+      "aliases": [
+        "嘉靖帝",
+        "明世宗"
+      ],
+      "stages": {
+        "young": {
+          "label": "入京",
+          "age": "mid teens",
+          "prompt": "mid teens, clean-shaven youthful face, wary brilliant gaze, plain prince travel robe"
+        },
+        "emperor": {
+          "label": "嘉靖",
+          "age": "mid 20s",
+          "prompt": "mid 20s, thin moustache, cold doctrinal stare, formal yellow dragon robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b999a9014c086e061d9555cba55f6cf40ad163d95da1?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "190e8005d557edea0e574b01a0f71fd7178658f5ea1e400e8e5fcc58b1fbdb10",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_cong": {
+      "display_name": "张璁",
+      "first_episode": 521,
+      "reference_status": "confirmed portrait",
+      "reference_file": "character_refs/zhang_cong_portrait.jpg",
+      "identity_dna": "long narrow scholar face with high forehead, sharp brows, intense eyes and a thin black moustache",
+      "costume": "black gauze cap and dark blue senior-official robe",
+      "archetype": "doctrinal political climber, brilliant, combative and personally unpopular",
+      "aliases": [
+        "张孚敬",
+        "张璁"
+      ],
+      "stages": {
+        "prime": {
+          "label": "大礼议",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thin black moustache, aggressive doctrinal gaze, austere scholar-minister stance"
+        }
+      },
+      "reference_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Zhang_Cong_%28cropped%29.jpg"
+    },
+    "gui_e": {
+      "display_name": "桂萼",
+      "first_episode": 526,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/gui_e_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/133689.htm",
+      "identity_dna": "lean sharp official face with arched brows, hard eyes and a thin moustache",
+      "costume": "black gauze cap and dark green official robe",
+      "archetype": "opportunistic doctrinal ally, clever, abrasive and politically fearless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "礼部",
+          "age": "late 40s",
+          "prompt": "late 40s, thin moustache, combative calculating gaze, austere official robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f2deb48f8c5494eef01fe2608ea3f7fe9925bc31d009?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "bf410ac9bbef2bd9ca60aa5b6261447b263410f143a5732c360de10833ef20a4",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xia_yan": {
+      "display_name": "夏言",
+      "first_episode": 548,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xia_yan_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/236342/236342.htm",
+      "identity_dna": "long dignified face with strong brow ridge, direct eyes, prominent nose and a trim grey beard",
+      "costume": "black gauze cap and dark red grand-secretary robe",
+      "archetype": "austere senior minister, proud, capable and dangerously contemptuous of enemies",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "首辅",
+          "age": "late 50s",
+          "prompt": "late 50s, trim grey beard, severe straight-backed dignity, senior cabinet robe"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/1b4c510fd9f9d72a6059af0e78623f34349b033b0dc5?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "f1dbd161b2e3ed96c4ee121f9e14b449a941f181009fec5ce86b9991d78ec38f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yan_song": {
+      "display_name": "严嵩",
+      "first_episode": 577,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yan_song_reference.jpg",
+      "reference_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Yansong2.jpg",
+      "identity_dna": "very long narrow face with hollow temples, high thin brows, calculating eyes and a pointed jaw",
+      "costume": "high black-and-gold ceremonial cap and cinnabar-red grand-secretary robe",
+      "archetype": "patient court predator, ceremonious, ingratiating and quietly menacing",
+      "aliases": [],
+      "stages": {
+        "minister": {
+          "label": "礼部",
+          "age": "mid 50s",
+          "prompt": "mid 50s, thin grey beard, cautious ingratiating gaze, formal ritual-official robe"
+        },
+        "elder": {
+          "label": "首辅",
+          "age": "late 60s",
+          "prompt": "late 60s, sparse grey beard, commanding hostile gaze, high ceremonial cap and red robe"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Yansong2.jpg",
+      "reference_license": "Existing project reference; verify before redistribution",
+      "reference_source_kind": "existing-reference",
+      "reference_sha256": "02bd9da225e2607e95c3fa803e6da0ffdb3ae1537cad4e2ee9ed1c84d28c3b9e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yan_shifan": {
+      "display_name": "严世蕃",
+      "first_episode": 598,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yan_shifan_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/724591/724591.htm",
+      "identity_dna": "short-necked heavy body, broad fleshy face, one blind clouded eye and one narrow cunning eye",
+      "costume": "black gauze cap, dark gold-trimmed robe and a jade belt",
+      "archetype": "brilliant pampered schemer, ruthless, overconfident and grotesquely indulgent",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "侍郎",
+          "age": "early 40s",
+          "prompt": "early 40s, sparse moustache, one clouded eye, arrogant heavy-bodied minister stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/d439b6003af33a87e950f0c7b90007385343faf21fe3?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "38b0c064391d5e76bb397803bebf09190b32bec5c6633e56c1c9ab9cb35e8929",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "lu_bing": {
+      "display_name": "陆炳",
+      "first_episode": 600,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/lu_bing_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/972964/972964.htm",
+      "identity_dna": "strong square face with heavy straight brows, watchful deep-set eyes and a severe jawline",
+      "costume": "black embroidered guard cap and dark brocade Jinyiwei uniform with a narrow metal belt",
+      "archetype": "imperial secret-police commander, composed, pragmatic and dangerous",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "early 40s",
+          "prompt": "early 40s, short black moustache, controlled menacing stare, dark brocade guard uniform"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/09fa513d269759ee84fe21a9b4fb43166d22df22?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "4886a759a017be5415aaf8473d1a1f0c36e08023c189629d6e283849f6054866",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "guo_xun": {
+      "display_name": "郭勋",
+      "first_episode": 533,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/guo_xun_reference.jpg",
+      "reference_url": "https://bq.kongfz.com/detail_6752429_3_12/",
+      "identity_dna": "broad noble face with heavy brows, confident eyes and a thick black beard",
+      "costume": "ornate dark-red noble armor over purple ceremonial robe and a decorated cap",
+      "archetype": "privileged military noble, bold, boastful and politically connected",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "武定侯",
+          "age": "late 40s",
+          "prompt": "late 40s, thick black beard, confident noble gaze, ornate military-court dress"
+        }
+      },
+      "reference_image_url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/4587387/c75a9e7484170a7d_n.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "52d8c0b9e7ceda23f0d8f5d4ceebdc58bbd5efc8e5baa2e9b9ff6037aa9321bc",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_shen": {
+      "display_name": "杨慎",
+      "first_episode": 529,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/yang_shen_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/41819/41819.htm",
+      "identity_dna": "handsome long scholar face with high brow, brilliant eyes and a thin black moustache",
+      "costume": "black scholar cap and pale blue-green literary robe",
+      "archetype": "brilliant uncompromising scholar, proud, eloquent and politically doomed",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "翰林",
+          "age": "late 20s",
+          "prompt": "late 20s, thin moustache, brilliant defiant gaze, refined scholar-official stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/f9dcd100baa1cd11728bffeb4d48dffcc3cec2fd87ff?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "f910c97bd9eafa83ba3ef8aa2100cf4ece03884023790856048974406be0d685",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xu_jie": {
+      "display_name": "徐阶",
+      "first_episode": 552,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/xu_jie_reference.jpg",
+      "reference_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E5%BE%90%E9%9A%8E_%28cropped%29.jpg",
+      "identity_dna": "long pale oval face with high forehead, composed jaw, high arched brows and narrow hooded eyes",
+      "costume": "black Ming gauze cap and deep blue-purple official robe with a plain round collar",
+      "archetype": "patient hidden strategist, outwardly mild and inwardly relentless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "礼部",
+          "age": "mid 40s",
+          "prompt": "mid 40s, temple grey, cautious courtly alertness, restrained blue-purple official robe"
+        },
+        "elder": {
+          "label": "首辅",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey beard, unreadable senior gaze, deep blue-purple grand-secretary robe"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E5%BE%90%E9%9A%8E_%28cropped%29.jpg",
+      "reference_license": "Existing project reference; verify before redistribution",
+      "reference_source_kind": "existing-reference",
+      "reference_sha256": "afa6d629cee2b94fec83e9bc7fdf2107aafd41def2fe9088b285471bb2513a90",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "huo_tao": {
+      "display_name": "霍韬",
+      "first_episode": 527,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/huo_tao_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/859034.htm",
+      "identity_dna": "square severe official face with heavy brows, hard eyes and a dense black beard",
+      "costume": "black gauze cap and dark blue senior-official robe",
+      "archetype": "combative doctrinal official, learned, blunt and aggressively partisan",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "礼部",
+          "age": "late 40s",
+          "prompt": "late 40s, dense black beard, combative rigid gaze, austere senior-official stance"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/b90e7bec54e736d1c4b52a1e98504fc2d5626906?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "6a6d286aa3bf22aee6372cdf74079d6d67f1724304b951553238a3f39709f8c1",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "xi_shu": {
+      "display_name": "席书",
+      "first_episode": 548,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/xi_shu_reference.webp",
+      "reference_url": "http://baike.baidu.com/view/2680316.htm",
+      "identity_dna": "long scholarly official face with high brow, calm eyes and a thin grey beard",
+      "costume": "black gauze cap and dark green ritual-official robe",
+      "archetype": "cautious doctrinal administrator, learned, pragmatic and politically adaptable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "礼部",
+          "age": "late 50s",
+          "prompt": "late 50s, thin grey beard, calm adaptive gaze, formal ritual-minister posture"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a13897f5d8ef603918fa0ecc073?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "6fe01075377f899fbb52a2792b22be6cee6d67616bfe1811643f2b6f53e8a00d",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zhang_jing": {
+      "display_name": "张经",
+      "first_episode": 606,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhang_jing_reference.jpg",
+      "reference_url": "http://www.shinatian.com/people/rZQ42.html",
+      "identity_dna": "long weathered rectangular face with heavy firm brows, deep-set decisive eyes and a grey-streaked moustache",
+      "costume": "black Ming gauze cap and dark crimson governor's robe with a leather belt",
+      "archetype": "veteran frontier governor, patient, strategically stubborn and politically exposed",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总督",
+          "age": "late 50s",
+          "prompt": "late 50s, grey-streaked moustache, sun-lined severe gaze, veteran governor bearing"
+        }
+      },
+      "reference_image_url": "https://www.shinatian.com/static/people/165/206245.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "09a897e2ca3422413caec911a6f79678cf99ff997d961458fe3634dd5e1881d3",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_tianchong": {
+      "display_name": "李天宠",
+      "first_episode": 608,
+      "reference_status": "contextual-reference-needs-review",
+      "reference_file": "character_refs/web_source/li_tianchong_reference.jpg",
+      "reference_url": "https://www.163.com/dy/article/F1T29IDS0543B6JZ.html",
+      "identity_dna": "oval cautious official face with oblique brows, bright wary eyes and a thin moustache",
+      "costume": "black Ming gauze cap and blue-green governor's robe with restrained silver trim",
+      "archetype": "prudent provincial governor, proud, watchful and politically vulnerable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "巡抚",
+          "age": "late 40s",
+          "prompt": "late 40s, thin moustache, cautious dignified gaze, blue-green governor robe"
+        }
+      },
+      "reference_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fcms-bucket.ws.126.net%2F2020%2F0102%2F0efc9372j00q3gubr000sc000hv00b9p.jpg&thumbnail=650x2147483647&quality=80&type=jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "contextual"
+    },
+    "zhao_wenhua": {
+      "display_name": "赵文华",
+      "first_episode": 597,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
+      "reference_url": "https://baijiahao.baidu.com/s?id=1610266413191442196",
+      "identity_dna": "narrow pale face with pointed jaw, thin high brows and a shallow ingratiating smile",
+      "costume": "black gauze cap and ornate red ritual-official robe with gold trim",
+      "archetype": "ambitious flatterer, theatrical, opportunistic and ultimately expendable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "祭海",
+          "age": "mid 40s",
+          "prompt": "mid 40s, sparse moustache, sycophantic smile, ornate ritual-official dress"
+        }
+      },
+      "reference_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "hu_zongxian": {
+      "display_name": "胡宗宪",
+      "first_episode": 608,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/hu_zongxian_reference.jpg",
+      "reference_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E8%83%A1%E5%AE%97%E6%86%B2.jpg",
+      "identity_dna": "narrow vertical face with high cheekbones, heavy-lidded appraising eyes and a pointed chin beard",
+      "costume": "black Ming gauze cap, dark blue official or military robe and a leather field belt",
+      "archetype": "pragmatic crisis strategist, brilliant, compromised and endlessly resourceful",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总督",
+          "age": "early 40s",
+          "prompt": "early 40s, black moustache with grey roots, tired strategic gaze, field-ready governor dress"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E8%83%A1%E5%AE%97%E6%86%B2.jpg",
+      "reference_license": "Existing project reference; verify before redistribution",
+      "reference_source_kind": "existing-reference",
+      "reference_sha256": "6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_jisheng": {
+      "display_name": "杨继盛",
+      "first_episode": 597,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yang_jisheng_reference.jpg",
+      "reference_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Yang_Jisheng.jpg",
+      "identity_dna": "broad full oval face with strong cheeks, thick arched brows and firm red lips",
+      "costume": "black Ming gauze cap and red official robe with a dark embroidered collar",
+      "archetype": "unyielding moral courage, direct, solemn and indifferent to personal cost",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "员外郎",
+          "age": "mid 30s",
+          "prompt": "mid 30s, dense blue-black moustache and full goatee, stern uncompromising gaze"
+        }
+      },
+      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Yang_Jisheng.jpg",
+      "reference_license": "Existing project reference; verify before redistribution",
+      "reference_source_kind": "existing-reference",
+      "reference_sha256": "c6f5b6f34d0cf0a48c05f7548560e70bfb49998c6c1e666741cf7f0bfa16cad8",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "shen_lian": {
+      "display_name": "沈炼",
+      "first_episode": 577,
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/shen_lian_reference.webp",
+      "reference_url": "http://baike.baidu.com/subview/709693/7611922.htm",
+      "identity_dna": "angular lean face with broad brow, sunken cheeks, strong oblique brows and bright narrowed eyes",
+      "costume": "black censor's gauze cap and dark censor robe",
+      "archetype": "fierce censorial integrity, proud, abrasive and fearless",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "锦衣卫",
+          "age": "late 30s",
+          "prompt": "late 30s, short black moustache and pointed goatee, fierce accusatory stare"
+        }
+      },
+      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/a1ec08fa513d269759eebfacc2aea5fb43166c2272be?x-bce-process=image/format,f_auto",
+      "reference_license": "Unknown; Baidu Baike private reference only",
+      "reference_source_kind": "baidu-baike",
+      "reference_sha256": "c7dcc3c542192087843caedfa73831357ad85daa3223a7b73553acfc438f523f",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "chou_luan": {
+      "display_name": "仇鸾",
+      "first_episode": 548,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/chou_luan_reference.webp",
+      "reference_url": "https://news.qq.com/rain/a/20220914A0812P00",
+      "identity_dna": "broad square face with heavy jowls, thick aggressive brows and small smug eyes",
+      "costume": "black gauze cap and dark red military-official robe with a broad leather belt",
+      "archetype": "arrogant military opportunist, boastful, cruel and strategically incompetent",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总兵",
+          "age": "mid 40s",
+          "prompt": "mid 40s, heavy black moustache, pompous contemptuous gaze, broad military-official dress"
+        }
+      },
+      "reference_image_url": "http://inews.gtimg.com/newsapp_bt/0/15247401197/641",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "c230e22d1d1f0bfc7cb7ff1b0a3b0c3638cf726734ba4dff8a7518f814465eb3",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "zeng_xian": {
+      "display_name": "曾铣",
+      "first_episode": 548,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/zeng_xian_reference.jpg",
+      "reference_url": "https://mbd.baidu.com/newspage/data/dtlandingwise?nid=dt_5420446945617174341&amp;sourceFrom=homepage",
+      "identity_dna": "lean rectangular face with straight stern brows, clear wide-set eyes and a firm mouth",
+      "costume": "black gauze cap, dark blue official-military robe and a plain leather belt",
+      "archetype": "capable border strategist, disciplined, loyal and wrongly sacrificed",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "总督",
+          "age": "late 30s",
+          "prompt": "late 30s, short black moustache and compact goatee, sun-weathered frontier command gaze"
+        }
+      },
+      "reference_image_url": "https://pic.rmb.bdstatic.com/bjh/events/c5ea9c6d31cde92bc8b0e905dc412188.png@h_1280",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "cbb4ee96062f34379560178338811adec38956374340419045577942ad8a15ef",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "yang_bo": {
+      "display_name": "杨博",
+      "first_episode": 599,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/yang_bo_reference.jpg",
+      "reference_url": "https://www.zupu.cn/renwu/20191014/113023.html",
+      "identity_dna": "angular broad face with thick straight brows, resolute eyes and a short black beard",
+      "costume": "black gauze cap and dark blue senior-official robe",
+      "archetype": "capable frontier administrator, sturdily practical and politically durable",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "兵部",
+          "age": "early 40s",
+          "prompt": "early 40s, short black beard, practical resolute gaze, seasoned minister bearing"
+        }
+      },
+      "reference_image_url": "https://imgs0.zupu.cn/zupuls/p25/132bcc57-5bbe-4833-8631-61a8488f5fe3.jpg",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "0b7eeffc1f6863dad114c66f65747264ad0139d05122a5cfc952cd9899aa6478",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    },
+    "li_shizhen": {
+      "display_name": "李时珍",
+      "first_episode": 519,
+      "reference_status": "unverified-source-metadata",
+      "reference_file": "character_refs/web_source/li_shizhen_reference.jpg",
+      "reference_url": "https://baijiahao.baidu.com/s?id=1591295997143872433",
+      "identity_dna": "long observant face with a high forehead, calm curious eyes and a thin grey beard",
+      "costume": "plain dark blue scholar's robe, black cloth cap and a travelling medicine satchel",
+      "archetype": "methodical physician and naturalist, patient, skeptical and quietly rebellious",
+      "aliases": [],
+      "stages": {
+        "prime": {
+          "label": "太医",
+          "age": "mid 40s",
+          "prompt": "mid 40s, thin grey beard, calm empirical gaze, travelling physician-scholar dress"
+        }
+      },
+      "reference_image_url": "https://f10.baidu.com/it/u=896926506,2219878521&fm=173&s=F4983DD709CC6EDE9101BC670300707B&w=500&h=760&img.JPEG&access=215967316",
+      "reference_license": "Unknown; 360 Image Search private reference only",
+      "reference_source_kind": "360-image-search",
+      "reference_sha256": "61ed9fae5a63f8c340a3e5b0df0892546f2081c1fd3b0e3b99f777dc4d512287",
+      "reference_collected_at": "2026-12-05T06:16:02+00:00",
+      "reference_scope": "identity"
+    }
+  }
+}

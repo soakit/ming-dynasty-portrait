@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "style_contract": "reference-conditioned-no-face-compositing",
+  "face_compositing": false,
+  "head_selection": {
+    "xu_jie_prime": {
+      "candidate": "head_xu_jie_prime_c03.png",
+      "identity_similarity": 0.2485748827457428,
+      "face_quality": 0.5999602311153338,
+      "reference_portrait": "D:\\workspace\\tools\\ming\\character_refs\\xu_jie_portrait.jpg",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_jie_prime.png"
+    },
+    "yan_song_elder": {
+      "candidate": "head_yan_song_elder_c01.png",
+      "identity_similarity": 0.36306998133659363,
+      "face_quality": 0.46876184324772924,
+      "reference_portrait": "D:\\workspace\\tools\\ming\\character_refs\\yan_song_portrait.jpg",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yan_song_elder.png"
+    },
+    "hu_zongxian_prime": {
+      "candidate": "head_hu_zongxian_prime_c03.png",
+      "identity_similarity": 0.20679205656051636,
+      "face_quality": 0.5099145083222982,
+      "reference_portrait": "D:\\workspace\\tools\\ming\\character_refs\\hu_zongxian_portrait.jpg",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\hu_zongxian_prime.png"
+    },
+    "yang_jisheng_prime": {
+      "candidate": "head_yang_jisheng_prime_c01.png",
+      "identity_similarity": 0.3161943554878235,
+      "face_quality": 0.8144061612123581,
+      "reference_portrait": "D:\\workspace\\tools\\ming\\character_refs\\yang_jisheng_portrait.jpg",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yang_jisheng_prime.png"
+    },
+    "zhu_yuanzhang_monk": {
+      "candidate": "head_zhu_yuanzhang_monk_c01.png",
+      "identity_similarity": null,
+      "face_quality": 0.4997152533502657,
+      "reference_portrait": null,
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\zhu_yuanzhang_monk.png"
+    },
+    "ma_huanghou_prime": {
+      "candidate": "head_ma_huanghou_prime_c01.png",
+      "identity_similarity": null,
+      "face_quality": 0.7508951554613247,
+      "reference_portrait": null,
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\ma_huanghou_prime.png"
+    },
+    "xu_da_prime": {
+      "candidate": "head_xu_da_prime_c03.png",
+      "identity_similarity": null,
+      "face_quality": 0.9159949439766006,
+      "reference_portrait": null,
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_da_prime.png"
+    },
+    "wan_guifei_prime": {
+      "candidate": "head_wan_guifei_prime_c03.png",
+      "identity_similarity": null,
+      "face_quality": 0.6818683093295109,
+      "reference_portrait": null,
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\wan_guifei_prime.png"
+    }
+  },
+  "figure_selection": {
+    "xu_jie_prime": {
+      "candidate": "figure_xu_jie_prime_c02.png",
+      "identity_similarity": 0.43312570452690125,
+      "face_quality": 0.7710293250572771,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_jie_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_jie_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_jie_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          87,
+          121,
+          701,
+          1248
+        ],
+        "subject_height_ratio": 0.858994,
+        "subject_coverage": 0.178351,
+        "top_margin": 121,
+        "bottom_margin": 64,
+        "issues": [],
+        "accepted": true,
+        "sha256": "631ca2f9f037ec0fe1ca3666eec186b79434c73eaf6bfac7b0822c23d7df2afe"
+      }
+    },
+    "yan_song_elder": {
+      "candidate": "figure_yan_song_elder_c02.png",
+      "identity_similarity": 0.33253926038742065,
+      "face_quality": 0.4395885010072148,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yan_song_elder.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yan_song_elder.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yan_song_elder.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          29,
+          162,
+          703,
+          1250
+        ],
+        "subject_height_ratio": 0.829268,
+        "subject_coverage": 0.216919,
+        "top_margin": 162,
+        "bottom_margin": 62,
+        "issues": [],
+        "accepted": true,
+        "sha256": "f7e55de8fe692d12cd2f079b2dc7cec25a6465c3cc8ff20f8f53a603cffd46fd"
+      }
+    },
+    "hu_zongxian_prime": {
+      "candidate": "figure_hu_zongxian_prime_c02.png",
+      "identity_similarity": 0.4116182327270508,
+      "face_quality": 0.8582261655428542,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\hu_zongxian_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\hu_zongxian_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\hu_zongxian_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          62,
+          92,
+          578,
+          1232
+        ],
+        "subject_height_ratio": 0.868902,
+        "subject_coverage": 0.354538,
+        "top_margin": 92,
+        "bottom_margin": 80,
+        "issues": [],
+        "accepted": true,
+        "sha256": "426181c340022dcfbc5c39ca9c7a579dde01b385880aa1a28bdda6137af870b6"
+      }
+    },
+    "yang_jisheng_prime": {
+      "candidate": "figure_yang_jisheng_prime_c01.png",
+      "identity_similarity": 0.3886568546295166,
+      "face_quality": 0.8988026606697948,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yang_jisheng_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yang_jisheng_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yang_jisheng_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          29,
+          212,
+          706,
+          1259
+        ],
+        "subject_height_ratio": 0.798018,
+        "subject_coverage": 0.495487,
+        "top_margin": 212,
+        "bottom_margin": 53,
+        "issues": [],
+        "accepted": true,
+        "sha256": "0bf733745beae96e618578b336e894193aeb6918fb4d35fc96357a0df7cea41d"
+      }
+    },
+    "zhu_yuanzhang_monk": {
+      "candidate": "figure_zhu_yuanzhang_monk_c03.png",
+      "identity_similarity": 0.3724224865436554,
+      "face_quality": 0.8925747305453544,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\zhu_yuanzhang_monk.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\zhu_yuanzhang_monk.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\zhu_yuanzhang_monk.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          29,
+          55,
+          706,
+          1259
+        ],
+        "subject_height_ratio": 0.917683,
+        "subject_coverage": 0.523866,
+        "top_margin": 55,
+        "bottom_margin": 53,
+        "issues": [],
+        "accepted": true,
+        "sha256": "2e0924fa1055e4dc6b8aacc94b4369f03fe008dfc0b5ec5809c9c4b0f61b6696"
+      }
+    },
+    "ma_huanghou_prime": {
+      "candidate": "figure_ma_huanghou_prime_c01.png",
+      "identity_similarity": 0.27922725677490234,
+      "face_quality": 0.8616232992546344,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\ma_huanghou_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\ma_huanghou_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\ma_huanghou_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          198,
+          91,
+          703,
+          1248
+        ],
+        "subject_height_ratio": 0.88186,
+        "subject_coverage": 0.286654,
+        "top_margin": 91,
+        "bottom_margin": 64,
+        "issues": [],
+        "accepted": true,
+        "sha256": "0117a32906538c049b3524fe6befbe2357cae2bd73b8eca5b9d0222f3a5628bd"
+      }
+    },
+    "xu_da_prime": {
+      "candidate": "figure_xu_da_prime_c02.png",
+      "identity_similarity": 0.4952995777130127,
+      "face_quality": 0.6398045362567351,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_da_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_da_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_da_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          97,
+          140,
+          671,
+          1230
+        ],
+        "subject_height_ratio": 0.830793,
+        "subject_coverage": 0.292331,
+        "top_margin": 140,
+        "bottom_margin": 82,
+        "issues": [],
+        "accepted": true,
+        "sha256": "6f8a05756178da563df793e1fbf0d5efaed8ba93e7fd282425f6840e0baa34d0"
+      }
+    },
+    "wan_guifei_prime": {
+      "candidate": "figure_wan_guifei_prime_c03.png",
+      "identity_similarity": 0.2559751272201538,
+      "face_quality": 0.3897432261585617,
+      "reference": "tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\wan_guifei_prime.png",
+      "selected": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\wan_guifei_prime.png",
+      "metrics": {
+        "path": "tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\wan_guifei_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          109,
+          61,
+          669,
+          1230
+        ],
+        "subject_height_ratio": 0.891006,
+        "subject_coverage": 0.291775,
+        "top_margin": 61,
+        "bottom_margin": 82,
+        "issues": [],
+        "accepted": true,
+        "sha256": "b67832aba318cc59fe57232344d2eba27f1ae69c03c6d861ca53a017619cd5a4"
+      }
+    }
+  },
+  "contacts": {
+    "heads": "D:\\workspace\\tools\\ming\\character_refs\\_reference_rebuild_sample_v2_1_608_heads_contact.jpg",
+    "figures": "D:\\workspace\\tools\\ming\\character_refs\\_reference_rebuild_sample_v2_1_608_figures_contact.jpg",
+    "head_candidates": "D:\\workspace\\tools\\ming\\character_refs\\_reference_rebuild_sample_v2_1_608_head_candidates_contact.jpg",
+    "figure_candidates": "D:\\workspace\\tools\\ming\\character_refs\\_reference_rebuild_sample_v2_1_608_figure_candidates_contact.jpg"
+  }
+}

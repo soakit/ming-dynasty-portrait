@@ -1,0 +1,293 @@
+{
+  "image_count": 16,
+  "images": [
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\hu_zongxian_prime.png",
+      "bytes": 483340,
+      "sha256": "426181c340022dcfbc5c39ca9c7a579dde01b385880aa1a28bdda6137af870b6",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\ma_huanghou_prime.png",
+      "bytes": 420053,
+      "sha256": "0117a32906538c049b3524fe6befbe2357cae2bd73b8eca5b9d0222f3a5628bd",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\wan_guifei_prime.png",
+      "bytes": 566801,
+      "sha256": "b67832aba318cc59fe57232344d2eba27f1ae69c03c6d861ca53a017619cd5a4",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_da_prime.png",
+      "bytes": 571265,
+      "sha256": "6f8a05756178da563df793e1fbf0d5efaed8ba93e7fd282425f6840e0baa34d0",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\xu_jie_prime.png",
+      "bytes": 286992,
+      "sha256": "631ca2f9f037ec0fe1ca3666eec186b79434c73eaf6bfac7b0822c23d7df2afe",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yan_song_elder.png",
+      "bytes": 407694,
+      "sha256": "f7e55de8fe692d12cd2f079b2dc7cec25a6465c3cc8ff20f8f53a603cffd46fd",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\yang_jisheng_prime.png",
+      "bytes": 443571,
+      "sha256": "0bf733745beae96e618578b336e894193aeb6918fb4d35fc96357a0df7cea41d",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\figures\\selected\\zhu_yuanzhang_monk.png",
+      "bytes": 1110149,
+      "sha256": "2e0924fa1055e4dc6b8aacc94b4369f03fe008dfc0b5ec5809c9c4b0f61b6696",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 736,
+      "height": 1312,
+      "aspect_ratio": 0.560976,
+      "border_background": {
+        "median_rgb": [
+          157,
+          156,
+          150
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\hu_zongxian_prime.png",
+      "bytes": 603172,
+      "sha256": "12201f58c1f967358bd839089e48c22110c1c0d61b3fb039711f008dc90fd84a",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          29,
+          32,
+          35
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\ma_huanghou_prime.png",
+      "bytes": 1132107,
+      "sha256": "d7d2c6b8088d9cbb35afba3e8ab3ab04b61ecd8fa2f0d82c33ae09f359e56a9e",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          208,
+          178,
+          133
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\wan_guifei_prime.png",
+      "bytes": 667896,
+      "sha256": "f8948cdd12754bd4cacf788bfffc9aed10ffc02ade84788fe73598fb584e6b4d",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          5,
+          5,
+          7
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_da_prime.png",
+      "bytes": 805327,
+      "sha256": "c011b9ca8219c8774d48907f535451899cb448255721a08810d05cc9abcf6834",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          3,
+          1,
+          6
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\xu_jie_prime.png",
+      "bytes": 417924,
+      "sha256": "745b0dfffce459693d93e5aba116dc3529e4b048b01d9721921ac0f215d576ed",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          254,
+          254,
+          254
+        ],
+        "near_white_fraction": 0.698
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yan_song_elder.png",
+      "bytes": 591335,
+      "sha256": "9588301f4024f48259bf7c5535d6bdaf03c05f8b9ec8131490df97ae6df191fb",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          41,
+          40,
+          37
+        ],
+        "near_white_fraction": 0.0
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\yang_jisheng_prime.png",
+      "bytes": 739385,
+      "sha256": "5cf7606a398344d15c4d2562faf2f48709c33703fcda8ee39c0bda4df44a8701",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          218,
+          191,
+          148
+        ],
+        "near_white_fraction": 0.0002
+      }
+    },
+    {
+      "path": "D:\\workspace\\tools\\ming\\tmp\\reference_rebuild_sample_v2_1_608\\heads\\selected\\zhu_yuanzhang_monk.png",
+      "bytes": 641061,
+      "sha256": "bc0d2651bacfd8017ec1dab70378301d3e76f9de589f63abd360035ef48bd076",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1312,
+      "height": 736,
+      "aspect_ratio": 1.782609,
+      "border_background": {
+        "median_rgb": [
+          1,
+          1,
+          1
+        ],
+        "near_white_fraction": 0.0
+      }
+    }
+  ]
+}

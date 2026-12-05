@@ -1,0 +1,26 @@
+{
+  "yan_song": {
+    "historical_source": "character_refs/yan_song_portrait.jpg",
+    "mode": "historical_reference"
+  },
+  "zhang_cong": {
+    "historical_source": "character_refs/zhang_cong_portrait.jpg",
+    "mode": "historical_reference"
+  },
+  "jiajing": {
+    "historical_source": "character_refs/jiajing_portrait.jpg",
+    "mode": "historical_reference"
+  },
+  "xia_yan": {
+    "historical_source": null,
+    "mode": "imaginative_distinctive_design"
+  },
+  "zeng_xian": {
+    "historical_source": null,
+    "mode": "imaginative_distinctive_design"
+  },
+  "lu_bing": {
+    "historical_source": null,
+    "mode": "imaginative_distinctive_design"
+  }
+}

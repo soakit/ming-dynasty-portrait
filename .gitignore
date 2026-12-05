@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.part
+*.tmp
+*.log
+.env
+.env.*

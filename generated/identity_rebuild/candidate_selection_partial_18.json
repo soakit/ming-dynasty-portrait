@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "status": "rejected",
+  "max_pair_similarity": 0.55,
+  "evaluated_combinations": 256,
+  "roles": [
+    "yan_song",
+    "zhang_cong",
+    "jiajing",
+    "xia_yan"
+  ],
+  "fixed_roles": [
+    "chou_luan",
+    "lu_bing",
+    "yan_shifan",
+    "zeng_xian"
+  ],
+  "selected": {},
+  "proposed": {
+    "yan_song": {
+      "role": "yan_song",
+      "name": "yan_song_c01",
+      "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c01.png",
+      "face_count": 1,
+      "detection_score": 0.9002211709670257,
+      "face_area": 187518,
+      "valid": true,
+      "issues": []
+    },
+    "zhang_cong": {
+      "role": "zhang_cong",
+      "name": "zhang_cong_c02",
+      "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c02.png",
+      "face_count": 1,
+      "detection_score": 0.9109533497265684,
+      "face_area": 295093,
+      "valid": true,
+      "issues": []
+    },
+    "jiajing": {
+      "role": "jiajing",
+      "name": "jiajing_c01",
+      "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c01.png",
+      "face_count": 1,
+      "detection_score": 0.9020773833157026,
+      "face_area": 128208,
+      "valid": true,
+      "issues": []
+    },
+    "xia_yan": {
+      "role": "xia_yan",
+      "name": "xia_yan_c01",
+      "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c01.png",
+      "face_count": 1,
+      "detection_score": 0.9082274383352329,
+      "face_area": 257066,
+      "valid": true,
+      "issues": []
+    }
+  },
+  "best_combination": {
+    "roles": [
+      "chou_luan",
+      "jiajing",
+      "lu_bing",
+      "xia_yan",
+      "yan_shifan",
+      "yan_song",
+      "zeng_xian",
+      "zhang_cong"
+    ],
+    "max_pair": {
+      "roles": [
+        "lu_bing",
+        "zeng_xian"
+      ],
+      "similarity": 0.6785354018211365
+    },
+    "selected": {
+      "yan_song": {
+        "role": "yan_song",
+        "name": "yan_song_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9002211709670257,
+        "face_area": 187518,
+        "valid": true,
+        "issues": []
+      },
+      "zhang_cong": {
+        "role": "zhang_cong",
+        "name": "zhang_cong_c02",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c02.png",
+        "face_count": 1,
+        "detection_score": 0.9109533497265684,
+        "face_area": 295093,
+        "valid": true,
+        "issues": []
+      },
+      "jiajing": {
+        "role": "jiajing",
+        "name": "jiajing_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9020773833157026,
+        "face_area": 128208,
+        "valid": true,
+        "issues": []
+      },
+      "xia_yan": {
+        "role": "xia_yan",
+        "name": "xia_yan_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9082274383352329,
+        "face_area": 257066,
+        "valid": true,
+        "issues": []
+      }
+    },
+    "min_detection_score": 0.9002211709670257,
+    "min_face_area": 128208,
+    "matrix": {
+      "chou_luan": {
+        "chou_luan": 1.0,
+        "jiajing": 0.15459269285202026,
+        "lu_bing": 0.4215675890445709,
+        "xia_yan": 0.3596622943878174,
+        "yan_shifan": 0.64365553855896,
+        "yan_song": 0.09067732095718384,
+        "zeng_xian": 0.3996836245059967,
+        "zhang_cong": 0.31596100330352783
+      },
+      "jiajing": {
+        "chou_luan": 0.15459269285202026,
+        "jiajing": 1.0,
+        "lu_bing": 0.32153037190437317,
+        "xia_yan": 0.2625378370285034,
+        "yan_shifan": 0.14609910547733307,
+        "yan_song": 0.501422643661499,
+        "zeng_xian": 0.34802427887916565,
+        "zhang_cong": 0.4834531545639038
+      },
+      "lu_bing": {
+        "chou_luan": 0.4215675890445709,
+        "jiajing": 0.32153037190437317,
+        "lu_bing": 1.0,
+        "xia_yan": 0.4401482343673706,
+        "yan_shifan": 0.27556920051574707,
+        "yan_song": 0.1860525757074356,
+        "zeng_xian": 0.6785354018211365,
+        "zhang_cong": 0.4524271488189697
+      },
+      "xia_yan": {
+        "chou_luan": 0.3596622943878174,
+        "jiajing": 0.2625378370285034,
+        "lu_bing": 0.4401482343673706,
+        "xia_yan": 1.0,
+        "yan_shifan": 0.31640294194221497,
+        "yan_song": 0.20822127163410187,
+        "zeng_xian": 0.5032039880752563,
+        "zhang_cong": 0.4585747718811035
+      },
+      "yan_shifan": {
+        "chou_luan": 0.64365553855896,
+        "jiajing": 0.14609910547733307,
+        "lu_bing": 0.27556920051574707,
+        "xia_yan": 0.31640294194221497,
+        "yan_shifan": 1.0,
+        "yan_song": 0.069805808365345,
+        "zeng_xian": 0.23961390554904938,
+        "zhang_cong": 0.17963528633117676
+      },
+      "yan_song": {
+        "chou_luan": 0.09067732095718384,
+        "jiajing": 0.501422643661499,
+        "lu_bing": 0.1860525757074356,
+        "xia_yan": 0.20822127163410187,
+        "yan_shifan": 0.069805808365345,
+        "yan_song": 1.0,
+        "zeng_xian": 0.24092033505439758,
+        "zhang_cong": 0.2684268653392792
+      },
+      "zeng_xian": {
+        "chou_luan": 0.3996836245059967,
+        "jiajing": 0.34802427887916565,
+        "lu_bing": 0.6785354018211365,
+        "xia_yan": 0.5032039880752563,
+        "yan_shifan": 0.23961390554904938,
+        "yan_song": 0.24092033505439758,
+        "zeng_xian": 1.0,
+        "zhang_cong": 0.497497022151947
+      },
+      "zhang_cong": {
+        "chou_luan": 0.31596100330352783,
+        "jiajing": 0.4834531545639038,
+        "lu_bing": 0.4524271488189697,
+        "xia_yan": 0.4585747718811035,
+        "yan_shifan": 0.17963528633117676,
+        "yan_song": 0.2684268653392792,
+        "zeng_xian": 0.497497022151947,
+        "zhang_cong": 1.0
+      }
+    }
+  },
+  "candidate_groups": {
+    "yan_song": [
+      {
+        "role": "yan_song",
+        "name": "yan_song_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9002211709670257,
+        "face_area": 187518,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "yan_song",
+        "name": "yan_song_c02",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c02.png",
+        "face_count": 1,
+        "detection_score": 0.8737973337038685,
+        "face_area": 233315,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "yan_song",
+        "name": "yan_song_c03",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c03.png",
+        "face_count": 1,
+        "detection_score": 0.8561989680528931,
+        "face_area": 249926,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "yan_song",
+        "name": "yan_song_c04",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\yan_song_c04.png",
+        "face_count": 1,
+        "detection_score": 0.8959353193389084,
+        "face_area": 160377,
+        "valid": true,
+        "issues": []
+      }
+    ],
+    "zhang_cong": [
+      {
+        "role": "zhang_cong",
+        "name": "zhang_cong_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c01.png",
+        "face_count": 1,
+        "detection_score": 0.8927895841383756,
+        "face_area": 276656,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "zhang_cong",
+        "name": "zhang_cong_c02",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c02.png",
+        "face_count": 1,
+        "detection_score": 0.9109533497265684,
+        "face_area": 295093,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "zhang_cong",
+        "name": "zhang_cong_c03",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c03.png",
+        "face_count": 1,
+        "detection_score": 0.8972588904134908,
+        "face_area": 311802,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "zhang_cong",
+        "name": "zhang_cong_c04",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\zhang_cong_c04.png",
+        "face_count": 1,
+        "detection_score": 0.9161999060465256,
+        "face_area": 285139,
+        "valid": true,
+        "issues": []
+      }
+    ],
+    "jiajing": [
+      {
+        "role": "jiajing",
+        "name": "jiajing_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9020773833157026,
+        "face_area": 128208,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "jiajing",
+        "name": "jiajing_c02",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c02.png",
+        "face_count": 1,
+        "detection_score": 0.8980823062513346,
+        "face_area": 140720,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "jiajing",
+        "name": "jiajing_c03",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c03.png",
+        "face_count": 1,
+        "detection_score": 0.9060904702792142,
+        "face_area": 123054,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "jiajing",
+        "name": "jiajing_c04",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\jiajing_c04.png",
+        "face_count": 1,
+        "detection_score": 0.883339123158868,
+        "face_area": 132822,
+        "valid": true,
+        "issues": []
+      }
+    ],
+    "xia_yan": [
+      {
+        "role": "xia_yan",
+        "name": "xia_yan_c01",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c01.png",
+        "face_count": 1,
+        "detection_score": 0.9082274383352329,
+        "face_area": 257066,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "xia_yan",
+        "name": "xia_yan_c02",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c02.png",
+        "face_count": 1,
+        "detection_score": 0.9060889989126951,
+        "face_area": 294174,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "xia_yan",
+        "name": "xia_yan_c03",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c03.png",
+        "face_count": 1,
+        "detection_score": 0.8978677513409483,
+        "face_area": 244350,
+        "valid": true,
+        "issues": []
+      },
+      {
+        "role": "xia_yan",
+        "name": "xia_yan_c04",
+        "path": "productions\\609_quality_v3\\identity_rebuild\\candidates\\xia_yan_c04.png",
+        "face_count": 1,
+        "detection_score": 0.8911371675544765,
+        "face_area": 227561,
+        "valid": true,
+        "issues": []
+      }
+    ]
+  },
+  "fixed": {
+    "chou_luan": {
+      "role": "chou_luan",
+      "name": "chou_luan",
+      "path": "productions\\609_quality_v3\\identity\\canonical_heads\\chou_luan.png",
+      "face_count": 1,
+      "detection_score": 0.9117355072332812,
+      "face_area": 119998,
+      "valid": true,
+      "issues": []
+    },
+    "lu_bing": {
+      "role": "lu_bing",
+      "name": "lu_bing",
+      "path": "productions\\609_quality_v3\\identity\\canonical_heads\\lu_bing.png",
+      "face_count": 1,
+      "detection_score": 0.9273500113069819,
+      "face_area": 86689,
+      "valid": true,
+      "issues": []
+    },
+    "yan_shifan": {
+      "role": "yan_shifan",
+      "name": "yan_shifan",
+      "path": "productions\\609_quality_v3\\identity\\canonical_heads\\yan_shifan.png",
+      "face_count": 1,
+      "detection_score": 0.9076867822878881,
+      "face_area": 83155,
+      "valid": true,
+      "issues": []
+    },
+    "zeng_xian": {
+      "role": "zeng_xian",
+      "name": "zeng_xian",
+      "path": "productions\\609_quality_v3\\identity\\canonical_heads\\zeng_xian.png",
+      "face_count": 1,
+      "detection_score": 0.9151604164245851,
+      "face_area": 76446,
+      "valid": true,
+      "issues": []
+    }
+  },
+  "issues": [],
+  "candidates_dir": "productions\\609_quality_v3\\identity_rebuild\\candidates",
+  "fixed_heads_dir": "productions\\609_quality_v3\\identity\\canonical_heads",
+  "threshold_report": "productions\\609_quality_v3\\identity\\identity_baseline_report.json",
+  "models": {
+    "yunet": "tmp\\identity_models\\face_detection_yunet_2023mar.onnx",
+    "sface": "tmp\\identity_models\\face_recognition_sface_2021dec.onnx"
+  },
+  "min_face_area": 4096,
+  "contact_sheets": {
+    "proposed": "productions\\609_quality_v3\\identity_rebuild\\candidate_selection_partial_best_contact.jpg",
+    "candidates": "productions\\609_quality_v3\\identity_rebuild\\candidate_candidates_partial_contact.jpg"
+  }
+}

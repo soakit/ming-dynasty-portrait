@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "style": "381-inspired ink-cel historical animation",
+  "role_count": 137,
+  "stage_count": 149,
+  "expected_figure_count": 149,
+  "rendered_figure_count": 148,
+  "missing_files": [
+    "zhang_cong_elder.png"
+  ],
+  "invalid_files": [],
+  "duplicate_files": [],
+  "near_duplicate_pairs": [],
+  "background_median_rgb": [
+    157,
+    156,
+    150
+  ],
+  "background_outliers": [],
+  "ready": false
+}

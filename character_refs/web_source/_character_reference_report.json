@@ -1,0 +1,28 @@
+{
+  "ready": true,
+  "generated_at": "2026-12-05T06:16:02+00:00",
+  "manifest": "character_refs/web_source/_character_reference_manifest.json",
+  "scope": {
+    "bibles": [
+      "character_refs/_character_bible_1_608.json",
+      "character_refs/_character_bible.json"
+    ],
+    "roles": 249,
+    "stages": 278
+  },
+  "summary": {
+    "collected": 249,
+    "missing": 0,
+    "by_source": {
+      "360-image-search": 88,
+      "baidu-baike": 153,
+      "commons-search": 1,
+      "existing-reference": 5,
+      "wikidata-p18": 1,
+      "zhwiki-page-image": 1
+    }
+  },
+  "missing": [],
+  "roles_with_errors": 0,
+  "policy": "Generation must not start from prompt DNA alone. Each role needs one locally stored web-sourced visual reference or an explicit unresolved gate failure."
+}
