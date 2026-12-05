@@ -1,0 +1,1845 @@
+{
+  "candidate_count": 91,
+  "one_face": 82,
+  "nested_duplicate_warning": 9,
+  "multi_face_rejected": 0,
+  "candidates": [
+    {
+      "name": "chang_yuchun_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\chang_yuchun_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9131590718390464,
+          "bbox": [
+            652.7129699652801,
+            215.80619196453495,
+            989.1612546975007,
+            640.0194540466085
+          ],
+          "area": 142725.8243881736
+        }
+      ]
+    },
+    {
+      "name": "chen_youliang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\chen_youliang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.8397502268547171,
+          "bbox": [
+            682.7313732967593,
+            192.23707550765684,
+            948.919191534736,
+            547.9053120075519
+          ],
+          "area": 94674.55189045575
+        }
+      ]
+    },
+    {
+      "name": "chen_zuyi_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\chen_zuyi_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9184854338534599,
+          "bbox": [
+            646.7262579881724,
+            195.38022698171952,
+            986.225537622613,
+            645.3201294235699
+          ],
+          "area": 152754.27275779872
+        }
+      ]
+    },
+    {
+      "name": "fang_xiaoru_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\fang_xiaoru_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9187568146512145,
+          "bbox": [
+            670.020636022065,
+            224.81843636555817,
+            992.7887011021635,
+            627.0324085961397
+          ],
+          "area": 129821.82556504526
+        }
+      ]
+    },
+    {
+      "name": "feng_sheng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\feng_sheng_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9124985212853046,
+          "bbox": [
+            653.2560416076072,
+            188.2659885901846,
+            973.4915377792231,
+            613.7797350591374
+          ],
+          "area": 136264.60572832823
+        }
+      ]
+    },
+    {
+      "name": "fu_youde_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\fu_youde_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9123864125713271,
+          "bbox": [
+            662.403000433792,
+            218.50423979012038,
+            982.2100395455466,
+            633.2581087601445
+          ],
+          "area": 132641.20679544803
+        }
+      ]
+    },
+    {
+      "name": "gui_e_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\gui_e_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9139897121204964,
+          "bbox": [
+            721.3002126859601,
+            216.10517320865486,
+            1030.3944994998994,
+            648.6355374406792
+          ],
+          "area": 133692.66445767097
+        }
+      ]
+    },
+    {
+      "name": "guo_xun_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\guo_xun_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.8866210895812325,
+          "bbox": [
+            675.8951423634035,
+            127.36489526485605,
+            944.0667476486223,
+            492.3548282959149
+          ],
+          "area": 97879.93625388356
+        }
+      ]
+    },
+    {
+      "name": "guo_zixing_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\guo_zixing_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.9071216811446454,
+          "bbox": [
+            693.9737317726549,
+            122.22985900372746,
+            1022.80267397607,
+            551.7773515870728
+          ],
+          "area": 141247.6476123107
+        },
+        {
+          "score": 0.5474106723901165,
+          "bbox": [
+            891.0,
+            170.6649123837524,
+            1011.557678200218,
+            440.6151810000366
+          ],
+          "area": 32544.577613904403
+        }
+      ]
+    },
+    {
+      "name": "han_yong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\han_yong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9080851755508964,
+          "bbox": [
+            700.587223584205,
+            169.60410827578022,
+            964.5367333553728,
+            521.5650182661079
+          ],
+          "area": 92899.9096505611
+        }
+      ]
+    },
+    {
+      "name": "hu_guang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\hu_guang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.927799740397612,
+          "bbox": [
+            675.4064229237597,
+            195.2303850910647,
+            988.3835033786734,
+            610.6746995189206
+          ],
+          "area": 130024.54862122353
+        }
+      ]
+    },
+    {
+      "name": "hu_zongxian_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\hu_zongxian_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.908398721339751,
+          "bbox": [
+            696.5063697151177,
+            209.02075349187837,
+            985.6040398084291,
+            603.0536667804485
+          ],
+          "area": 113913.99717180541
+        }
+      ]
+    },
+    {
+      "name": "huai_en_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\huai_en_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9190060262288976,
+          "bbox": [
+            682.0621809906663,
+            193.22858099158108,
+            962.8257419698535,
+            539.0479561688232
+          ],
+          "area": 97093.47923036004
+        }
+      ]
+    },
+    {
+      "name": "huang_zicheng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\huang_zicheng_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.9257973708812487,
+          "bbox": [
+            633.6953264044203,
+            234.20384438576696,
+            958.5655855549894,
+            669.178925839883
+          ],
+          "area": 141310.46743603863
+        },
+        {
+          "score": 0.38242482628471536,
+          "bbox": [
+            641.5856791410848,
+            282.47011130403814,
+            768.0,
+            640.2038182919091
+          ],
+          "area": 45222.66361721387
+        }
+      ]
+    },
+    {
+      "name": "jiang_taihou_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\jiang_taihou_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9258896893777133,
+          "bbox": [
+            685.9531390251709,
+            267.7425749503251,
+            974.04905138592,
+            642.2063691414718
+          ],
+          "area": 107881.4884335662
+        }
+      ]
+    },
+    {
+      "name": "jiao_fang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\jiao_fang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9316497272680486,
+          "bbox": [
+            680.5487886681772,
+            219.47543667840515,
+            969.5237960562491,
+            595.4007178303419
+          ],
+          "area": 108633.01089824397
+        }
+      ]
+    },
+    {
+      "name": "lan_yu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\lan_yu_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        0.8984667587980831
+      ],
+      "detections": [
+        {
+          "score": 0.9131826876442818,
+          "bbox": [
+            664.6517628569427,
+            165.4487318575845,
+            986.1238779704747,
+            580.2083856420952
+          ],
+          "area": 133333.6631658629
+        },
+        {
+          "score": 0.4951170029586687,
+          "bbox": [
+            891.0,
+            221.37770895034825,
+            996.8735640901461,
+            467.52504983871427
+          ],
+          "area": 26060.49627116347
+        }
+      ]
+    },
+    {
+      "name": "li_dongyang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\li_dongyang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9223211101872031,
+          "bbox": [
+            667.1636414558749,
+            245.41534985583112,
+            997.3984114973684,
+            685.7099461271551
+          ],
+          "area": 145400.58475017294
+        }
+      ]
+    },
+    {
+      "name": "li_jinglong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\li_jinglong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9282290067971288,
+          "bbox": [
+            657.9441688887765,
+            223.5751161945781,
+            965.9474694229673,
+            641.304477451362
+          ],
+          "area": 128662.02199712877
+        }
+      ]
+    },
+    {
+      "name": "li_shizhen_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\li_shizhen_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        0.9603225138196062
+      ],
+      "detections": [
+        {
+          "score": 0.9259054951351358,
+          "bbox": [
+            663.2990025236138,
+            197.14021639943368,
+            964.9192851112358,
+            598.065937126247
+          ],
+          "area": 120927.32918226745
+        },
+        {
+          "score": 0.37487638568112264,
+          "bbox": [
+            658.9730887595811,
+            232.3057447881361,
+            768.0,
+            534.2672341852526
+          ],
+          "area": 32921.928502524126
+        }
+      ]
+    },
+    {
+      "name": "li_tianchong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\li_tianchong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9272642711442769,
+          "bbox": [
+            659.5359114049444,
+            225.84931168004871,
+            996.6484378488293,
+            668.7513420464978
+          ],
+          "area": 149307.8224239599
+        }
+      ]
+    },
+    {
+      "name": "liang_fang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\liang_fang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9203665379915811,
+          "bbox": [
+            668.1470158622215,
+            202.47240834276582,
+            995.5034442975569,
+            626.6063382652804
+          ],
+          "area": 138842.96847767726
+        }
+      ]
+    },
+    {
+      "name": "liu_daxia_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\liu_daxia_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9040642118577354,
+          "bbox": [
+            647.8690061636265,
+            175.6518663800002,
+            987.7175317220392,
+            618.4600845724984
+          ],
+          "area": 150487.7200578684
+        }
+      ]
+    },
+    {
+      "name": "liu_jin_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\liu_jin_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9147134581701338,
+          "bbox": [
+            679.2009287425498,
+            218.13526428634083,
+            989.7544337815424,
+            635.7013723663711
+          ],
+          "area": 129676.61844974422
+        }
+      ]
+    },
+    {
+      "name": "liu_qiu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\liu_qiu_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9255828160127868,
+          "bbox": [
+            677.1833796697941,
+            207.54263740274249,
+            997.4358641874704,
+            623.9238276561315
+          ],
+          "area": 133347.1106850751
+        }
+      ]
+    },
+    {
+      "name": "liu_yangzheng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\liu_yangzheng_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9276469715669589,
+          "bbox": [
+            650.7423365190679,
+            238.2804917983547,
+            1011.3940547123498,
+            693.5784702137643
+          ],
+          "area": 164203.99820544524
+        }
+      ]
+    },
+    {
+      "name": "lu_bing_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\lu_bing_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9267522096363419,
+          "bbox": [
+            675.9012127308057,
+            212.31329624395423,
+            973.675319877465,
+            615.693844931863
+          ],
+          "area": 120116.28272587157
+        }
+      ]
+    },
+    {
+      "name": "ma_shun_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\ma_shun_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9164598568175588,
+          "bbox": [
+            715.0344063668883,
+            167.40141564092409,
+            996.2316331506336,
+            534.0872135594952
+          ],
+          "area": 103111.02947568703
+        }
+      ]
+    },
+    {
+      "name": "qi_tai_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\qi_tai_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.92123966184088,
+          "bbox": [
+            686.6936968929165,
+            233.56409315564392,
+            976.5620574706204,
+            608.037752820138
+          ],
+          "area": 108548.06580647996
+        }
+      ]
+    },
+    {
+      "name": "qiu_fu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\qiu_fu_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9092789860290998,
+          "bbox": [
+            672.6663554877553,
+            122.27138295452983,
+            961.674400880882,
+            536.1466509580038
+          ],
+          "area": 119613.28224224049
+        }
+      ]
+    },
+    {
+      "name": "tang_yin_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\tang_yin_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9076731040919375,
+          "bbox": [
+            583.8021415053934,
+            185.36969905484182,
+            881.2926882118849,
+            592.2877316877659
+          ],
+          "area": 121054.26799269854
+        }
+      ]
+    },
+    {
+      "name": "tie_xuan_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\tie_xuan_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9120297853787644,
+          "bbox": [
+            650.2520281423954,
+            205.70911821812103,
+            990.5892902265164,
+            636.7770940901686
+          ],
+          "area": 146708.4946804366
+        }
+      ]
+    },
+    {
+      "name": "wang_ao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\wang_ao_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.9077279771198462,
+          "bbox": [
+            656.5558214847088,
+            187.73980854773384,
+            996.5249759491443,
+            651.1852445328407
+          ],
+          "area": 157557.15301225844
+        },
+        {
+          "score": 0.5400267362541447,
+          "bbox": [
+            718.035518056487,
+            336.59191637970207,
+            768.0,
+            411.69900120757825
+          ],
+          "area": 3752.686583712316
+        }
+      ]
+    },
+    {
+      "name": "wang_baobao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\wang_baobao_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9273217875830819,
+          "bbox": [
+            650.8919989019009,
+            208.47614823547266,
+            963.9346021801855,
+            641.7248979421256
+          ],
+          "area": 135625.31647523254
+        }
+      ]
+    },
+    {
+      "name": "wang_shouren_general",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\wang_shouren_general.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9127102535146878,
+          "bbox": [
+            660.5862310616708,
+            274.1985806444343,
+            1003.7507023365758,
+            717.4294536032924
+          ],
+          "area": 152101.08817164114
+        }
+      ]
+    },
+    {
+      "name": "wang_shouren_philosopher",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\wang_shouren_philosopher.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9207022434367298,
+          "bbox": [
+            658.2488074547412,
+            253.62488022667435,
+            992.2816551768419,
+            664.8692216259927
+          ],
+          "area": 137369.11846721414
+        }
+      ]
+    },
+    {
+      "name": "wang_zhen_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\wang_zhen_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9165565733052085,
+          "bbox": [
+            700.9501649497261,
+            165.3355128399835,
+            976.0396695988068,
+            516.1415250588462
+          ],
+          "area": 96503.0521292063
+        }
+      ]
+    },
+    {
+      "name": "xia_yuanji_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xia_yuanji_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9164880568209279,
+          "bbox": [
+            668.2131001238214,
+            228.16856299710597,
+            970.4863291855467,
+            624.9740539002269
+          ],
+          "area": 119943.67704470942
+        }
+      ]
+    },
+    {
+      "name": "xie_jin_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xie_jin_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9244706279542151,
+          "bbox": [
+            671.6768571296886,
+            213.9941000133115,
+            992.3885207375331,
+            627.6828639179129
+          ],
+          "area": 132674.8116877175
+        }
+      ]
+    },
+    {
+      "name": "xu_da_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xu_da_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9155068086614655,
+          "bbox": [
+            674.5583328841058,
+            238.30125200585567,
+            993.393432602492,
+            627.4999334769825
+          ],
+          "area": 124090.20041711118
+        }
+      ]
+    },
+    {
+      "name": "xu_huizu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xu_huizu_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9266019606039047,
+          "bbox": [
+            675.5627869429907,
+            213.71437639379306,
+            976.4270023760477,
+            598.0087877737675
+          ],
+          "area": 115620.43657514446
+        }
+      ]
+    },
+    {
+      "name": "xu_jie_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xu_jie_elder.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9259859595381424,
+          "bbox": [
+            671.0184668126551,
+            223.62264969560434,
+            992.7017313626559,
+            618.4648816599565
+          ],
+          "area": 127014.13816050149
+        }
+      ]
+    },
+    {
+      "name": "xu_jie_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xu_jie_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.9222249143314957,
+          "bbox": [
+            679.2237659255419,
+            220.9542581184035,
+            1016.8703171541536,
+            670.2818818982461
+          ],
+          "area": 151713.92254101098
+        },
+        {
+          "score": 0.3942654465534739,
+          "bbox": [
+            891.0,
+            268.48450100537696,
+            1011.5119350626097,
+            569.7147780168398
+          ],
+          "area": 36301.84358209735
+        }
+      ]
+    },
+    {
+      "name": "xu_tai_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\xu_tai_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9067634642959453,
+          "bbox": [
+            716.2059814324946,
+            148.31720668413934,
+            1003.7944664189249,
+            516.3944669273609
+          ],
+          "area": 105854.78163130413
+        }
+      ]
+    },
+    {
+      "name": "yan_song_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yan_song_elder.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9173422148580935,
+          "bbox": [
+            668.4228198029471,
+            208.0530307081457,
+            989.0173625371981,
+            617.9075871077163
+          ],
+          "area": 131397.13409646964
+        }
+      ]
+    },
+    {
+      "name": "yan_song_minister",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yan_song_minister.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9092348598921047,
+          "bbox": [
+            707.349927289634,
+            232.24328628727375,
+            1012.678302051277,
+            629.4840605394984
+          ],
+          "area": 121288.87999148846
+        }
+      ]
+    },
+    {
+      "name": "yang_bo_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yang_bo_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9066090834468771,
+          "bbox": [
+            671.5352365974959,
+            185.751895787021,
+            976.1742849882069,
+            572.7688146421863
+          ],
+          "area": 117900.46587114256
+        }
+      ]
+    },
+    {
+      "name": "yang_rong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yang_rong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9210608044786714,
+          "bbox": [
+            666.7976409772582,
+            216.9731861535241,
+            993.413259171491,
+            636.2560646449358
+          ],
+          "area": 136944.3365567298
+        }
+      ]
+    },
+    {
+      "name": "yang_shen_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yang_shen_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9230168158271365,
+          "bbox": [
+            694.5877625521503,
+            260.8095756046826,
+            974.8566436771073,
+            637.0232992562374
+          ],
+          "area": 105440.99939167504
+        }
+      ]
+    },
+    {
+      "name": "yang_xian_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yang_xian_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.8873093022401294,
+          "bbox": [
+            722.5016467398665,
+            232.2858014688463,
+            952.0507094362118,
+            540.3446596142376
+          ],
+          "area": 70714.62214258098
+        }
+      ]
+    },
+    {
+      "name": "yao_guangxiao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yao_guangxiao_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9210766983355775,
+          "bbox": [
+            665.9069381047055,
+            217.6008078421785,
+            994.0960236024098,
+            640.064073004189
+          ],
+          "area": 138647.83264989438
+        }
+      ]
+    },
+    {
+      "name": "yu_qian_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yu_qian_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9249831202289676,
+          "bbox": [
+            671.7936980129513,
+            212.449632622036,
+            981.9534398554529,
+            622.3483594589026
+          ],
+          "area": 127134.08329729261
+        }
+      ]
+    },
+    {
+      "name": "yuan_shundi_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\yuan_shundi_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9241546066071616,
+          "bbox": [
+            659.9534005584852,
+            224.8077102513459,
+            1005.2360324916706,
+            672.7795355647443
+          ],
+          "area": 154676.89087612333
+        }
+      ]
+    },
+    {
+      "name": "zhang_cai_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_cai_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9070813480900753,
+          "bbox": [
+            708.2137335167206,
+            226.37012401204294,
+            1001.9401070221387,
+            594.3809586115483
+          ],
+          "area": 108094.48785761496
+        }
+      ]
+    },
+    {
+      "name": "zhang_cong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_cong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9238969714693588,
+          "bbox": [
+            666.4245356716631,
+            242.46169839557407,
+            996.7312765262604,
+            657.3488363474379
+          ],
+          "area": 137040.01835937187
+        }
+      ]
+    },
+    {
+      "name": "zhang_fu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_fu_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9121038207137812,
+          "bbox": [
+            694.7058580353939,
+            221.18597443023313,
+            972.461830656222,
+            604.7027909986539
+          ],
+          "area": 106524.0864024054
+        }
+      ]
+    },
+    {
+      "name": "zhang_min_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_min_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9260391778672898,
+          "bbox": [
+            695.9956193667429,
+            240.55322570214233,
+            965.2223709005337,
+            607.9019517300586
+          ],
+          "area": 98900.10418857244
+        }
+      ]
+    },
+    {
+      "name": "zhang_shicheng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_shicheng_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9215237345232665,
+          "bbox": [
+            657.5121617347822,
+            208.8555714779649,
+            987.9875126897468,
+            628.2634246262912
+          ],
+          "area": 138603.9574624614
+        }
+      ]
+    },
+    {
+      "name": "zhang_yong_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhang_yong_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9171437605773083,
+          "bbox": [
+            669.9653115555291,
+            199.226833689108,
+            964.9364341214654,
+            601.474802234434
+          ],
+          "area": 118651.53483168226
+        }
+      ]
+    },
+    {
+      "name": "zhao_wenhua_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhao_wenhua_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9128779217625875,
+          "bbox": [
+            696.9999693520987,
+            207.7192866938905,
+            971.9372899643458,
+            600.5766880688228
+          ],
+          "area": 108011.16131671405
+        }
+      ]
+    },
+    {
+      "name": "zheng_he_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zheng_he_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9239288627827592,
+          "bbox": [
+            677.8572418562417,
+            187.3768295836354,
+            974.6235466011519,
+            578.9596558569784
+          ],
+          "area": 116208.58835470816
+        }
+      ]
+    },
+    {
+      "name": "zhu_biao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_biao_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9259669408038546,
+          "bbox": [
+            689.3922758276914,
+            244.93613469631393,
+            968.9616104815747,
+            623.507167395691
+          ],
+          "area": 105836.85173099833
+        }
+      ]
+    },
+    {
+      "name": "zhu_chenhao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_chenhao_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9186982310713007,
+          "bbox": [
+            697.8806994070385,
+            179.21897822533668,
+            964.3994347046045,
+            513.4091114293044
+          ],
+          "area": 89067.93165044658
+        }
+      ]
+    },
+    {
+      "name": "zhu_di_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_di_elder.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9086596846759888,
+          "bbox": [
+            656.0637260454496,
+            197.23563971268942,
+            1004.762414358298,
+            638.4688087050786
+          ],
+          "area": 153857.42726776746
+        }
+      ]
+    },
+    {
+      "name": "zhu_di_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_di_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9222063382972294,
+          "bbox": [
+            664.0561254157237,
+            145.56765023346247,
+            1006.2373022170251,
+            560.4228392885021
+          ],
+          "area": 141955.63679297984
+        }
+      ]
+    },
+    {
+      "name": "zhu_di_prince",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_di_prince.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9184228360897729,
+          "bbox": [
+            685.9445401415912,
+            185.62452857945456,
+            991.0451485528858,
+            605.3108591726406
+          ],
+          "area": 128046.55480588476
+        }
+      ]
+    },
+    {
+      "name": "zhu_gaochi_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_gaochi_prime.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.91506305658338,
+          "bbox": [
+            693.4832104967311,
+            234.59798980300656,
+            1022.7768768383784,
+            670.060348024582
+          ],
+          "area": 143394.99649256235
+        },
+        {
+          "score": 0.4192054650301674,
+          "bbox": [
+            891.0,
+            261.3157217623583,
+            1009.5806387807639,
+            516.9450223324905
+          ],
+          "area": 30312.685752686175
+        }
+      ]
+    },
+    {
+      "name": "zhu_gaoxu_prince",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_gaoxu_prince.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9011119515444976,
+          "bbox": [
+            654.1732984505741,
+            138.52098152415195,
+            979.031358651057,
+            528.7310178149675
+          ],
+          "area": 126762.87546019437
+        }
+      ]
+    },
+    {
+      "name": "zhu_gaoxu_rebel",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_gaoxu_rebel.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9125243755565309,
+          "bbox": [
+            671.2889882286698,
+            207.4476353987698,
+            948.4733239928572,
+            597.8433173149933
+          ],
+          "area": 108211.5677771554
+        }
+      ]
+    },
+    {
+      "name": "zhu_houcong_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_houcong_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9319292679717165,
+          "bbox": [
+            690.4885098785774,
+            245.7457566499283,
+            972.0667297034842,
+            620.8286324481921
+          ],
+          "area": 105615.16845408175
+        }
+      ]
+    },
+    {
+      "name": "zhu_houcong_young",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_houcong_young.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9284176100073569,
+          "bbox": [
+            664.2088069294549,
+            242.2850758699913,
+            1005.3849810461544,
+            668.6793068644638
+          ],
+          "area": 145475.55239612635
+        }
+      ]
+    },
+    {
+      "name": "zhu_houzhao_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_houzhao_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9285766426212514,
+          "bbox": [
+            678.2385059259034,
+            216.74924002489774,
+            982.9662140943907,
+            627.5832090907929
+          ],
+          "area": 125192.49383121345
+        }
+      ]
+    },
+    {
+      "name": "zhu_houzhao_general",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_houzhao_general.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9282147754323581,
+          "bbox": [
+            674.4724116885211,
+            209.2506959905236,
+            964.8080210721944,
+            612.8876282780051
+          ],
+          "area": 117190.1747054424
+        }
+      ]
+    },
+    {
+      "name": "zhu_jianshen_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_jianshen_elder.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9261726196209126,
+          "bbox": [
+            670.2877702126377,
+            235.7701764334955,
+            995.8511776855116,
+            650.1508235625022
+          ],
+          "area": 134907.17547013398
+        }
+      ]
+    },
+    {
+      "name": "zhu_jianshen_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_jianshen_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.929227640513894,
+          "bbox": [
+            654.0393220577839,
+            218.4968805517534,
+            1017.6721778135295,
+            679.659241124332
+          ],
+          "area": 167693.7861420676
+        }
+      ]
+    },
+    {
+      "name": "zhu_liangzu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_liangzu_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9170138305843912,
+          "bbox": [
+            657.0096181616033,
+            218.14379265038633,
+            1001.7827252164639,
+            663.2865714893582
+          ],
+          "area": 153473.25894334697
+        }
+      ]
+    },
+    {
+      "name": "zhu_neng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_neng_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9231227281750708,
+          "bbox": [
+            657.8966591936792,
+            181.48330566495193,
+            997.3234217035327,
+            618.3954588784251
+          ],
+          "area": 148299.67766645833
+        }
+      ]
+    },
+    {
+      "name": "zhu_qiyu_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_qiyu_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9291922600491506,
+          "bbox": [
+            669.9260940093808,
+            222.0292432870694,
+            982.1418631951996,
+            646.7050748051518
+          ],
+          "area": 132590.49139204525
+        }
+      ]
+    },
+    {
+      "name": "zhu_qiyu_regent",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_qiyu_regent.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9219802374743943,
+          "bbox": [
+            666.5866680706944,
+            249.94714523970347,
+            979.2743585412298,
+            651.6583652843584
+          ],
+          "area": 125610.15363186423
+        }
+      ]
+    },
+    {
+      "name": "zhu_qizhen_captive",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_qizhen_captive.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.929153607803661,
+          "bbox": [
+            664.6596295367218,
+            217.84123394383585,
+            991.5267517854237,
+            654.0087526484413
+          ],
+          "area": 142568.82165733122
+        }
+      ]
+    },
+    {
+      "name": "zhu_qizhen_restored",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_qizhen_restored.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.929043870369779,
+          "bbox": [
+            671.4731978160946,
+            212.6198488261445,
+            997.398711467007,
+            634.4102661450788
+          ],
+          "area": 137472.25841770638
+        }
+      ]
+    },
+    {
+      "name": "zhu_qizhen_young_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_qizhen_young_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9278492770169589,
+          "bbox": [
+            674.275872328598,
+            226.3957873630884,
+            990.857340163272,
+            649.6310440918296
+          ],
+          "area": 133988.43881457002
+        }
+      ]
+    },
+    {
+      "name": "zhu_wenzheng_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_wenzheng_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9378902223852442,
+          "bbox": [
+            687.2098616057094,
+            222.7677250490677,
+            962.2889382070845,
+            599.3632553956684
+          ],
+          "area": 103593.55073994803
+        }
+      ]
+    },
+    {
+      "name": "zhu_youtang_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_youtang_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9272163551652696,
+          "bbox": [
+            672.4495307781619,
+            230.0408603391551,
+            983.5498705885485,
+            637.3874477412993
+          ],
+          "area": 126725.6617614084
+        }
+      ]
+    },
+    {
+      "name": "zhu_yuanzhang_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_yuanzhang_elder.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        1.0
+      ],
+      "detections": [
+        {
+          "score": 0.9163853445076157,
+          "bbox": [
+            662.6995354279398,
+            216.8604426900203,
+            1020.2260375813128,
+            664.2288004640363
+          ],
+          "area": 159946.04412904265
+        },
+        {
+          "score": 0.3618832635260343,
+          "bbox": [
+            891.0,
+            272.91947554235094,
+            1019.3482979009357,
+            568.5114685189283
+          ],
+          "area": 37938.72917168903
+        }
+      ]
+    },
+    {
+      "name": "zhu_yuanzhang_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_yuanzhang_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9158077338078171,
+          "bbox": [
+            641.933138517633,
+            205.50373198549983,
+            1001.74845273982,
+            646.4273639507594
+          ],
+          "area": 158651.0751835678
+        }
+      ]
+    },
+    {
+      "name": "zhu_yuanzhang_monk",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_yuanzhang_monk.png",
+      "face_count": 2,
+      "status": "nested_duplicate_warning",
+      "containment": [
+        0.8083900416535176
+      ],
+      "detections": [
+        {
+          "score": 0.93222060810792,
+          "bbox": [
+            660.6137355616282,
+            129.01475537586666,
+            1002.3641841301727,
+            572.1599346205712
+          ],
+          "area": 151445.06378786583
+        },
+        {
+          "score": 0.35161362630489357,
+          "bbox": [
+            891.0,
+            180.0,
+            1028.7604601639864,
+            520.0449143839826
+          ],
+          "area": 46844.7438819608
+        }
+      ]
+    },
+    {
+      "name": "zhu_yuanzhang_rebel",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_yuanzhang_rebel.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9234255638452911,
+          "bbox": [
+            674.451094387362,
+            222.57047566499526,
+            986.2395469443106,
+            623.629611835405
+          ],
+          "area": 125045.60745039859
+        }
+      ]
+    },
+    {
+      "name": "zhu_yunwen_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_yunwen_prime.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9273737550001886,
+          "bbox": [
+            675.5294258237524,
+            220.99669246668935,
+            987.6954371451691,
+            651.5648570483313
+          ],
+          "area": 134408.74653943445
+        }
+      ]
+    },
+    {
+      "name": "zhu_zhanji_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_zhanji_emperor.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9309492056387936,
+          "bbox": [
+            673.7211291915627,
+            245.17591102814396,
+            980.8106936090736,
+            647.5411865200438
+          ],
+          "area": 123562.1771875393
+        }
+      ]
+    },
+    {
+      "name": "zhu_zhanji_prince",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v3\\selected_candidates\\zhu_zhanji_prince.png",
+      "face_count": 1,
+      "status": "one_face",
+      "containment": [],
+      "detections": [
+        {
+          "score": 0.9323851279794463,
+          "bbox": [
+            683.583589290231,
+            255.50357463295225,
+            980.6878333880011,
+            656.2492477427362
+          ],
+          "area": 119063.24028473445
+        }
+      ]
+    }
+  ]
+}

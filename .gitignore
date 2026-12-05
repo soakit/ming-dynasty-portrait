@@ -10,3 +10,7 @@ generated/
 tmp/
 _sync_backups/
 character_refs/_quarantine_*/
+productions/**/candidates/
+productions/**/selected_candidates/
+productions/**/proposed_heads_*/
+productions/**/reference_heads/

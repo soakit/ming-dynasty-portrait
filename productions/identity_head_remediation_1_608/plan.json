@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "scope": "failed",
+  "bible": "D:\\workspace\\tools\\ming\\character_refs\\_character_bible_1_608.json",
+  "audit": "D:\\workspace\\tools\\ming\\character_refs\\_unified_head_audit_1_608.json",
+  "selected_heads": 91,
+  "skipped_presentation_only": [],
+  "batch_size": 24,
+  "batches": [
+    {
+      "batch": 1,
+      "manifest": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\manifests\\batch_01.csv",
+      "output_dir": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\candidates\\batch_01",
+      "tasks": 24,
+      "first_episode_min": 1,
+      "first_episode_max": 76
+    },
+    {
+      "batch": 2,
+      "manifest": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\manifests\\batch_02.csv",
+      "output_dir": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\candidates\\batch_02",
+      "tasks": 24,
+      "first_episode_min": 76,
+      "first_episode_max": 213
+    },
+    {
+      "batch": 3,
+      "manifest": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\manifests\\batch_03.csv",
+      "output_dir": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\candidates\\batch_03",
+      "tasks": 24,
+      "first_episode_min": 213,
+      "first_episode_max": 416
+    },
+    {
+      "batch": 4,
+      "manifest": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\manifests\\batch_04.csv",
+      "output_dir": "D:\\workspace\\tools\\ming\\productions\\identity_head_remediation_1_608\\candidates\\batch_04",
+      "tasks": 19,
+      "first_episode_min": 420,
+      "first_episode_max": 608
+    }
+  ],
+  "reference_crops": {
+    "zhu_yuanzhang": {
+      "status": "reused"
+    },
+    "guo_zixing": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_zixing_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_zixing_reference.webp"
+    },
+    "xu_da": {
+      "status": "reused"
+    },
+    "feng_sheng": {
+      "status": "reused"
+    },
+    "zhu_wenzheng": {
+      "status": "reused"
+    },
+    "chen_youliang": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_youliang_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_youliang_reference.webp"
+    },
+    "zhang_shicheng": {
+      "status": "reused"
+    },
+    "chang_yuchun": {
+      "status": "reused"
+    },
+    "wang_baobao": {
+      "status": "reused"
+    },
+    "yuan_shundi": {
+      "status": "reused"
+    },
+    "lan_yu": {
+      "status": "reused"
+    },
+    "zhu_biao": {
+      "status": "reused"
+    },
+    "zhu_liangzu": {
+      "status": "reused"
+    },
+    "fu_youde": {
+      "status": "reused"
+    },
+    "zhu_di": {
+      "status": "reused"
+    },
+    "zhu_yunwen": {
+      "status": "reused"
+    },
+    "fang_xiaoru": {
+      "status": "reused"
+    },
+    "li_jinglong": {
+      "status": "reused"
+    },
+    "zhu_gaochi": {
+      "status": "reused"
+    },
+    "xu_huizu": {
+      "status": "reused"
+    },
+    "zheng_he": {
+      "status": "reused"
+    },
+    "zhu_neng": {
+      "status": "reused"
+    },
+    "huang_zicheng": {
+      "status": "reused"
+    },
+    "yao_guangxiao": {
+      "status": "reused"
+    },
+    "tie_xuan": {
+      "status": "reused"
+    },
+    "xia_yuanji": {
+      "status": "reused"
+    },
+    "xie_jin": {
+      "status": "reused"
+    },
+    "hu_guang": {
+      "status": "reused"
+    },
+    "yang_rong": {
+      "status": "reused"
+    },
+    "chen_zuyi": {
+      "status": "reused"
+    },
+    "zhu_zhanji": {
+      "status": "reused"
+    },
+    "zhang_fu": {
+      "status": "reused"
+    },
+    "yu_qian": {
+      "status": "reused"
+    },
+    "liu_qiu": {
+      "status": "reused"
+    },
+    "zhu_qizhen": {
+      "status": "reused"
+    },
+    "ma_shun": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_shun_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_shun_reference.webp"
+    },
+    "zhu_qiyu": {
+      "status": "reused"
+    },
+    "zhu_jianshen": {
+      "status": "reused"
+    },
+    "huai_en": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huai_en_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\huai_en_reference.webp"
+    },
+    "liu_jin": {
+      "status": "reused"
+    },
+    "wang_ao": {
+      "status": "reused"
+    },
+    "li_dongyang": {
+      "status": "reused"
+    },
+    "liu_daxia": {
+      "status": "reused"
+    },
+    "zhu_houzhao": {
+      "status": "reused"
+    },
+    "zhu_youtang": {
+      "status": "reused"
+    },
+    "jiao_fang": {
+      "status": "reused"
+    },
+    "wang_shouren": {
+      "status": "reused"
+    },
+    "liu_yangzheng": {
+      "status": "reused"
+    },
+    "jiang_taihou": {
+      "status": "reused"
+    },
+    "li_shizhen": {
+      "status": "reused"
+    },
+    "zhu_houcong": {
+      "status": "reused"
+    },
+    "zhang_cong": {
+      "status": "reused"
+    },
+    "gui_e": {
+      "status": "reused"
+    },
+    "yang_shen": {
+      "status": "reused"
+    },
+    "xu_jie": {
+      "status": "reused"
+    },
+    "yan_song": {
+      "status": "reused"
+    },
+    "lu_bing": {
+      "status": "reused"
+    },
+    "li_tianchong": {
+      "status": "reused"
+    }
+  },
+  "models": {
+    "historical_reference": "gpt-image-2.6-flare",
+    "description": "gpt-image-2.6-flare"
+  }
+}

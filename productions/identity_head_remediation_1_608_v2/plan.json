@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "scope": "failed",
+  "bible": "D:\\workspace\\tools\\ming\\character_refs\\_character_bible_1_608.json",
+  "audit": "D:\\workspace\\tools\\ming\\character_refs\\_unified_head_audit_1_608.json",
+  "selected_heads": 91,
+  "skipped_presentation_only": [],
+  "batch_size": 24,
+  "batches": [
+    {
+      "batch": 1,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\manifests\\batch_01.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\candidates\\batch_01",
+      "tasks": 24,
+      "first_episode_min": 1,
+      "first_episode_max": 76
+    },
+    {
+      "batch": 2,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\manifests\\batch_02.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\candidates\\batch_02",
+      "tasks": 24,
+      "first_episode_min": 76,
+      "first_episode_max": 213
+    },
+    {
+      "batch": 3,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\manifests\\batch_03.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\candidates\\batch_03",
+      "tasks": 24,
+      "first_episode_min": 213,
+      "first_episode_max": 416
+    },
+    {
+      "batch": 4,
+      "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\manifests\\batch_04.csv",
+      "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\candidates\\batch_04",
+      "tasks": 19,
+      "first_episode_min": 420,
+      "first_episode_max": 608
+    }
+  ],
+  "reference_crops": {
+    "zhu_yuanzhang": {
+      "status": "reused"
+    },
+    "guo_zixing": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_zixing_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\guo_zixing_reference.webp"
+    },
+    "xu_da": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\xu_da_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\xu_da.png",
+      "source_sha256": "c163a454330b5020a94f8cf5ba56599ae5b6e5c3523933fea6b8b7de0adf5794",
+      "output_sha256": "47ae9013113ca44cd7d1aef3301fc161d9b2e5bbfda1718f5682d8d9b2d435a4",
+      "crop_box": [
+        564,
+        99,
+        1175,
+        710
+      ]
+    },
+    "feng_sheng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\feng_sheng_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\feng_sheng.png",
+      "source_sha256": "bc9ceadc82acf538df764b3c25b42fbc2c6968b46b40d325caccabb61a0da7cc",
+      "output_sha256": "91f55545f2ada691d58bdbf521e07699854c59e85677531400e8363014a7e299",
+      "crop_box": [
+        74,
+        117,
+        353,
+        396
+      ]
+    },
+    "zhu_wenzheng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_wenzheng_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_wenzheng.png",
+      "source_sha256": "4a86b9248c6c4a22d82cb15620e2c9685c244a100eb95167e2214b65a8c69e40",
+      "output_sha256": "7631996f55999261216e99a4cf3ba37373fd9cba75824fb77fff9bd529038a9a",
+      "crop_box": [
+        371,
+        0,
+        723,
+        352
+      ]
+    },
+    "chen_youliang": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_youliang_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_youliang_reference.webp"
+    },
+    "zhang_shicheng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zhang_shicheng_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhang_shicheng.png",
+      "source_sha256": "c9196804a338bb4aeabee350ac6e9be73aab3c35ffee39f9cb629c3e4c621329",
+      "output_sha256": "45c5aa962e1793dbb82f2f7627ec95ecef3c489052026ba0f3f6f822d0d91832",
+      "crop_box": [
+        9,
+        32,
+        247,
+        270
+      ]
+    },
+    "chang_yuchun": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\chang_yuchun_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\chang_yuchun.png",
+      "source_sha256": "1cfa01e6c9631e93d7cdd242855ee548f1d5bb541aff8a2d149afc69b8e1233d",
+      "output_sha256": "145b762bd7bb02db656ddeb295e21e2fb42fa095e1b05531bf99bb5159878660",
+      "crop_box": [
+        170,
+        0,
+        650,
+        480
+      ]
+    },
+    "wang_baobao": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\wang_baobao_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\wang_baobao.png",
+      "source_sha256": "828e0b372370e21ad949c19f9ed862a1f85b970aa338757e31a1eab3563f91a5",
+      "output_sha256": "4d23a44a3b5175e00903ae4ab62a39b959634cc7bf5387b372b5c01e1a37a393",
+      "crop_box": [
+        0,
+        0,
+        2845,
+        2845
+      ]
+    },
+    "yuan_shundi": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\yuan_shundi_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\yuan_shundi.png",
+      "source_sha256": "df4ea9414ab60bc51f28c11d05f5fd05d7f84e83258a3a663933b25fe6813d45",
+      "output_sha256": "7ce6c4c966a2c842d3959734c8fef877ab74725b57d95cb2834b0189f724bb3c",
+      "crop_box": [
+        0,
+        15,
+        511,
+        526
+      ]
+    },
+    "lan_yu": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lan_yu_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\lan_yu.png",
+      "source_sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
+      "output_sha256": "fec4e8e76966ad42ae5bd6d146e8da2213aa22d3eed5ea81b47054a6aedb6792",
+      "crop_box": [
+        43,
+        0,
+        881,
+        838
+      ]
+    },
+    "zhu_biao": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zhu_biao_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_biao.png",
+      "source_sha256": "59ee4cc1138a2ccfa00f7a0cfeeb40f2b282b30dbf92e57504d02cefbdf6b9cb",
+      "output_sha256": "1ba0edf717692fc7b55da35e3f037a4cee39c9035bd353dee82efc7195b9c2cf",
+      "crop_box": [
+        150,
+        60,
+        702,
+        612
+      ]
+    },
+    "zhu_liangzu": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_liangzu_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_liangzu.png",
+      "source_sha256": "7efbc1de5ae64080ec497969bd4a0759447e4c6027f89636c2f63b1eac7bdc9e",
+      "output_sha256": "a1283348ee80692d3b3f10befd66cddbb2fc1b87b219f9ef8043a1acb9f71599",
+      "crop_box": [
+        253,
+        10,
+        440,
+        197
+      ]
+    },
+    "fu_youde": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\fu_youde_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\fu_youde.png",
+      "source_sha256": "ebbf0c9c0da48c7d5c082f8ab8e72e0da71d0fa4e62c0173c2f92ba15099c1df",
+      "output_sha256": "44d38996ae74e41dca706a13fa4357936be6b47fdb42ff60a7966f209b4268e4",
+      "crop_box": [
+        590,
+        142,
+        1572,
+        1124
+      ]
+    },
+    "zhu_di": {
+      "status": "reused"
+    },
+    "zhu_yunwen": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zhu_yunwen_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_yunwen.png",
+      "source_sha256": "9317f46b0e1b2b91ffaf51d6a61e466a6ab65a65eaa1dbc91a3d095cd9ce0ed6",
+      "output_sha256": "69b356ece4600202bf172636b86496b24324ef99478de3ad37310706082cf116",
+      "crop_box": [
+        36,
+        87,
+        151,
+        202
+      ]
+    },
+    "fang_xiaoru": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\fang_xiaoru_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\fang_xiaoru.png",
+      "source_sha256": "635872d439494e59d92ebf2896fd8216d4d5c9028f57f671faf71609cfac6b11",
+      "output_sha256": "c19ab697fb118fffe455c0c3c741e4f5cdf0cba0a101994a0b55346b52713a84",
+      "crop_box": [
+        62,
+        103,
+        347,
+        388
+      ]
+    },
+    "li_jinglong": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\li_jinglong_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\li_jinglong.png",
+      "source_sha256": "06b9a89047ee98fab0a22c61c7f73c14997130eaf5260774efadd89e766d8d98",
+      "output_sha256": "0b3d610b983c01eed101d22065e4c631e5ef9482d8347e3d548e271e8329bde4",
+      "crop_box": [
+        188,
+        91,
+        518,
+        421
+      ]
+    },
+    "zhu_gaochi": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zhu_gaochi_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_gaochi.png",
+      "source_sha256": "d217dbb150e80397a86214529a3cdccdcdb571c7ab9d01999b4726991470118a",
+      "output_sha256": "1419c8958c37dfd3a0a7c9e94e113a5ca317dda8c2f5d9c632a3600f6e37a371",
+      "crop_box": [
+        0,
+        53,
+        403,
+        456
+      ]
+    },
+    "xu_huizu": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\xu_huizu_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\xu_huizu.png",
+      "source_sha256": "c1cf3e73e51921edb3006a66b8ff2c6e8ab5b89ecffee4ebef40c812ac8cb3db",
+      "output_sha256": "21ce9086f968ddd736f4c05204f2272e5609af19d97d60a31b285a06bbadc5f5",
+      "crop_box": [
+        10,
+        165,
+        457,
+        612
+      ]
+    },
+    "zheng_he": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zheng_he_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zheng_he.png",
+      "source_sha256": "51225845237b4ff4bb0febb2f42363101a128be48dd1acd35a70bc07c9d32990",
+      "output_sha256": "c264472338989250184b8f6946aa6ef765b61dec766bb559088e39fda34c74b7",
+      "crop_box": [
+        178,
+        96,
+        583,
+        501
+      ]
+    },
+    "zhu_neng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhu_neng_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_neng.png",
+      "source_sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
+      "output_sha256": "a1967569a4945802f8ea0fc1ee09ea8bc4c5d4393f04d480aff6d0d1b8520727",
+      "crop_box": [
+        425,
+        34,
+        579,
+        188
+      ]
+    },
+    "huang_zicheng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\huang_zicheng_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\huang_zicheng.png",
+      "source_sha256": "dda24fb451f3150238781e4c0026a65807fd4abb247e86a8c579bac0347e6866",
+      "output_sha256": "92f255fdc3e4dc860e89e0579eb1105bcec1d2f4635da223b704ab0f547d4ba9",
+      "crop_box": [
+        331,
+        521,
+        796,
+        986
+      ]
+    },
+    "yao_guangxiao": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\yao_guangxiao_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\yao_guangxiao.png",
+      "source_sha256": "952ba32deac76e7b851159904ff52877aa7c51ac7a63ca5b33ebc07ee00b4f6c",
+      "output_sha256": "1d8aef78c9f867e1979ca2674c031087124fb9da7ce2f7ad3d99570c0548e45e",
+      "crop_box": [
+        1032,
+        138,
+        2196,
+        1302
+      ]
+    },
+    "tie_xuan": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\tie_xuan_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\tie_xuan.png",
+      "source_sha256": "f25794fe00bacbadfc04db144147b5822949b7c9195adb7791131bfacd920d11",
+      "output_sha256": "b11fb01fcf73fa3b87e1d2af3b1dc7383bf032d336835623e38b1987807e11ec",
+      "crop_box": [
+        460,
+        545,
+        639,
+        724
+      ]
+    },
+    "xia_yuanji": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\xia_yuanji_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\xia_yuanji.png",
+      "source_sha256": "c9347e9b1fb2ae9df8b06ac9723dc252bdbaedbdba49fc009f8d1331b796c507",
+      "output_sha256": "87607077132416ff17c3807078af158a05ca89ce0621ef5538e71f0b3c740b0d",
+      "crop_box": [
+        35,
+        80,
+        489,
+        534
+      ]
+    },
+    "xie_jin": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\xie_jin_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\xie_jin.png",
+      "source_sha256": "34f204c3c57d338b810706d6c175f5dd35046190ac75d6e9221a210213a83312",
+      "output_sha256": "2dab2426e855a9846c3522f00cd218b47e4a744296b868896ae58c7413e07747",
+      "crop_box": [
+        0,
+        38,
+        345,
+        383
+      ]
+    },
+    "hu_guang": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\hu_guang_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\hu_guang.png",
+      "source_sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
+      "output_sha256": "49e8e0fd69bcd9ca135fb1de2f76e25abc12c3db2bf98adceb7899c4326bb4fa",
+      "crop_box": [
+        38,
+        82,
+        360,
+        404
+      ]
+    },
+    "yang_rong": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\yang_rong_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\yang_rong.png",
+      "source_sha256": "610c437e388a4bab7efb2f3fb0cfecd37551a35e85f46df7256c23aced7446e7",
+      "output_sha256": "90911c4265c9eaf0533469fee1be7a326e59914142cc5770c75a033c8cec19ca",
+      "crop_box": [
+        47,
+        128,
+        341,
+        422
+      ]
+    },
+    "chen_zuyi": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\chen_zuyi_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\chen_zuyi.png",
+      "source_sha256": "7904ebef3a1c5c54d3c5da38ba7a35270d8f0f814ee45425899a6b20809389f0",
+      "output_sha256": "aed349ab9812bd00437d9b42dfd41009b0f9ce20ed1521981a1bbf2392ab14f1",
+      "crop_box": [
+        82,
+        80,
+        152,
+        150
+      ]
+    },
+    "zhu_zhanji": {
+      "status": "reused"
+    },
+    "zhang_fu": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\zhang_fu_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhang_fu.png",
+      "source_sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
+      "output_sha256": "98950d038310a9b1c16a11fe6ece73fdf3426de52cb952995f68bd4efcdabf93",
+      "crop_box": [
+        72,
+        117,
+        401,
+        446
+      ]
+    },
+    "yu_qian": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\yu_qian_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\yu_qian.png",
+      "source_sha256": "9af4587d6d1f7f5691d4a2234a878344091aa055999f7bf1bd9a68fc49fafc93",
+      "output_sha256": "2feab8924ddfcee25ab9e5586f2893a207ec962297fe78af04aa6d0e2d11f9e1",
+      "crop_box": [
+        156,
+        61,
+        569,
+        474
+      ]
+    },
+    "liu_qiu": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\liu_qiu_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\liu_qiu.png",
+      "source_sha256": "1af9d0572a5f6626300879c1a1a5791e97b677f042e62fc535369a35bd49c6ad",
+      "output_sha256": "5877d7f2c4533905c67338cf3af2d8f007d2e3c902f069af71e09bb311ed663f",
+      "crop_box": [
+        78,
+        161,
+        375,
+        458
+      ]
+    },
+    "zhu_qizhen": {
+      "status": "reused"
+    },
+    "ma_shun": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_shun_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\ma_shun_reference.webp"
+    },
+    "zhu_qiyu": {
+      "status": "reused"
+    },
+    "zhu_jianshen": {
+      "status": "reused"
+    },
+    "huai_en": {
+      "status": "crop_failed",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\huai_en_reference.webp",
+      "error": "no face found for head reference crop: D:\\workspace\\tools\\ming\\character_refs\\web_source\\huai_en_reference.webp"
+    },
+    "liu_jin": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_jin_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\liu_jin.png",
+      "source_sha256": "48f6a4cbc2ac709dc23e1a59463df8a7f2661b127e57ca5673b68922ef2e0e50",
+      "output_sha256": "1758badf641cb914aff65f954f64e5c2afc5955484205a2050e23c5e7af2566e",
+      "crop_box": [
+        60,
+        2,
+        253,
+        195
+      ]
+    },
+    "wang_ao": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\wang_ao_reference.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\wang_ao.png",
+      "source_sha256": "8ea371b198d73f1f818b5764e72ce18e1a2998aa906c205a6ec013439adb64f0",
+      "output_sha256": "b1f41c0b5444bb8e315d88dc8e65fdf669edd9f0ea13372629d5f0bc033b6357",
+      "crop_box": [
+        41,
+        111,
+        415,
+        485
+      ]
+    },
+    "li_dongyang": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\li_dongyang_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\li_dongyang.png",
+      "source_sha256": "bb874ac3ea3b25d7fd03c792fc104d65cdc61976665b52403b4a3fc49816a38a",
+      "output_sha256": "1b79f34c2b3da0f82875e4da0f1780e21069ed3dff7d11964e796579e08e746e",
+      "crop_box": [
+        125,
+        20,
+        300,
+        195
+      ]
+    },
+    "liu_daxia": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\liu_daxia_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\liu_daxia.png",
+      "source_sha256": "2368c920b7b521f908ec62f2ee7c053d52884928287bf1beb80d45924f25308a",
+      "output_sha256": "2a45dd42cbf23f83264c09a2b559c73f00b128f473eb6662abf26f7eaf1833f9",
+      "crop_box": [
+        110,
+        3,
+        300,
+        193
+      ]
+    },
+    "zhu_houzhao": {
+      "status": "reused"
+    },
+    "zhu_youtang": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\zhu_youtang_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhu_youtang.png",
+      "source_sha256": "566eb2b31502c4c4ac4f8d457b6084fb519d06f4445d5e5f4d70359716e71285",
+      "output_sha256": "b75892e5ca4730d662c6ce092a1386e707d08b64ae9e1597cc53c069b1d0eaa1",
+      "crop_box": [
+        697,
+        620,
+        1222,
+        1145
+      ]
+    },
+    "jiao_fang": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\jiao_fang_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\jiao_fang.png",
+      "source_sha256": "b94eea43ae7163f1df3a8e3423c053469a04d580fd5c4750998d92b9059c6e52",
+      "output_sha256": "7b1185f45fccb2e63a41131e141b2ad4ab9380129758dc10b2f8fd3d7ff43541",
+      "crop_box": [
+        140,
+        8,
+        320,
+        188
+      ]
+    },
+    "wang_shouren": {
+      "status": "reused"
+    },
+    "liu_yangzheng": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\liu_yangzheng_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\liu_yangzheng.png",
+      "source_sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
+      "output_sha256": "4432aeb9496034dd7cedc2ca2777f2f0671dc5815a8531549bb6df24660a4a92",
+      "crop_box": [
+        240,
+        2,
+        495,
+        257
+      ]
+    },
+    "jiang_taihou": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\jiang_taihou_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\jiang_taihou.png",
+      "source_sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
+      "output_sha256": "fcf99086a617c0dd8b3c16af9aa92c8730a8cc6ba45d51aeb49c89da615b0d4b",
+      "crop_box": [
+        362,
+        979,
+        2642,
+        3259
+      ]
+    },
+    "li_shizhen": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\preferred_refs\\li_shizhen_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\li_shizhen.png",
+      "source_sha256": "a290652c1adff9188da1d2f1878624f6d84932e0e0a2ccbe769e9f8a6d6a6028",
+      "output_sha256": "c75ed22f9e447031394ce5582930c2422b4772d91a7fa6cdf5783291f44d3e9d",
+      "crop_box": [
+        53,
+        2,
+        191,
+        140
+      ]
+    },
+    "zhu_houcong": {
+      "status": "reused"
+    },
+    "zhang_cong": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\zhang_cong_portrait.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\zhang_cong.png",
+      "source_sha256": "8dfb2394d27cd658446cc77e8a6bb98ca163bb6102bf0774e9778746504ddc5a",
+      "output_sha256": "c305f19ffcc15177081756ffad8fed24e6d34bfc037fe5734fd020f1eb75e2db",
+      "crop_box": [
+        51,
+        0,
+        284,
+        233
+      ]
+    },
+    "gui_e": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\gui_e_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\gui_e.png",
+      "source_sha256": "bf410ac9bbef2bd9ca60aa5b6261447b263410f143a5732c360de10833ef20a4",
+      "output_sha256": "bf75db4609c52b0e720a8e9c45389a9843b762148ead5b78d0712cc2b5fb2007",
+      "crop_box": [
+        0,
+        35,
+        348,
+        383
+      ]
+    },
+    "yang_shen": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\yang_shen_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\yang_shen.png",
+      "source_sha256": "f910c97bd9eafa83ba3ef8aa2100cf4ece03884023790856048974406be0d685",
+      "output_sha256": "315d2162a283806e4385bf52726009db1992bb9a1526c9fe224fa7b95b87f572",
+      "crop_box": [
+        429,
+        245,
+        943,
+        759
+      ]
+    },
+    "xu_jie": {
+      "status": "reused"
+    },
+    "yan_song": {
+      "status": "reused"
+    },
+    "lu_bing": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\lu_bing_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\lu_bing.png",
+      "source_sha256": "4886a759a017be5415aaf8473d1a1f0c36e08023c189629d6e283849f6054866",
+      "output_sha256": "1f1a98432011d908fcb3bc00be45aeff0276d1d1ebac314fcabfb6aec292b366",
+      "crop_box": [
+        259,
+        11,
+        372,
+        124
+      ]
+    },
+    "li_tianchong": {
+      "status": "created",
+      "source": "D:\\workspace\\tools\\ming\\character_refs\\web_source\\li_tianchong_reference.jpg",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\identity_head_remediation_1_608_v2\\reference_heads\\li_tianchong.png",
+      "source_sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
+      "output_sha256": "7c2f9803582f30209f159d425886c81d059e1c9a0a36364cb4e759b5aec517cb",
+      "crop_box": [
+        219,
+        16,
+        440,
+        237
+      ]
+    }
+  },
+  "models": {
+    "historical_reference": "gpt-image-2.6-flare",
+    "description": "gpt-image-2.6-flare"
+  }
+}

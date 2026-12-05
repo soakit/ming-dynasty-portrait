@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "rejected_by_hard_gates",
+  "tasks": 24,
+  "generated": 24,
+  "failed": [],
+  "reference_tiers": {
+    "D": 5,
+    "A": 15,
+    "C": 4
+  },
+  "reference_counts": {
+    "1": 5,
+    "2": 19
+  },
+  "models": {
+    "gpt-image-2.6-flare": 24
+  },
+  "face_status": {
+    "one_face": 22,
+    "nested_duplicate_warning": 2
+  }
+}

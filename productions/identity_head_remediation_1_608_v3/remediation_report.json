@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "status": "rejected_by_hard_gates",
+  "decision": "Candidates were generated and reviewed but were not promoted to canonical assets because cross-character SFace distinctness fails.",
+  "scope": {
+    "tasks": 91,
+    "roles": 75,
+    "bible": "D:\\workspace\\tools\\ming\\character_refs\\_character_bible_1_608.json",
+    "audit_source": "D:\\workspace\\tools\\ming\\character_refs\\_unified_head_audit_1_608.json",
+    "canonical_assets_modified": false
+  },
+  "model": {
+    "historical_reference": "gpt-image-2.6-flare",
+    "description": "gpt-image-2.6-flare",
+    "style_reference": "D:\\workspace\\tools\\ming\\assets\\character_heads\\_style_boards\\609_style_reference_background_only.png",
+    "style_reference_sha256": "8adad8e7235a72995b5ad6caeb438b226b7ab4571ba94696d0b97ec409cbcec6",
+    "style_reference_faces": 0,
+    "style_reference_kind": "single-panel background-only crop"
+  },
+  "generation": {
+    "success": 91,
+    "failed": 0,
+    "failures": [],
+    "replacement": {
+      "head": "liu_daxia_prime",
+      "reason": "original candidate contained a genuine second face",
+      "selected_sha256": "303bfffe499b09d2492a6cc79424ae071626ba8107b846d4e3bbd994caa29579"
+    }
+  },
+  "artifact_validation": {
+    "metadata_image_count": 91,
+    "unique_names": 91,
+    "formats": {
+      "PNG": 91
+    },
+    "dimensions": {
+      "1660x948": 2,
+      "1659x948": 89
+    },
+    "all_sha256_present": true
+  },
+  "face_audit": {
+    "one_face": 82,
+    "nested_duplicate_warning": 9,
+    "multi_face_rejected": 0,
+    "nested_duplicate_heads": [
+      "guo_zixing_prime",
+      "huang_zicheng_prime",
+      "lan_yu_prime",
+      "li_shizhen_prime",
+      "wang_ao_prime",
+      "xu_jie_prime",
+      "zhu_gaochi_prime",
+      "zhu_yuanzhang_elder",
+      "zhu_yuanzhang_monk"
+    ]
+  },
+  "full_cast_audit": {
+    "status": "rejected",
+    "expected_heads": 143,
+    "measured_heads": 143,
+    "missing_heads": 0,
+    "detection_issues": 10,
+    "cross_role_violations": 946,
+    "cross_role_violations_involving_candidates": 946,
+    "stage_continuity_issues": 10,
+    "stage_issues_involving_candidates": 10,
+    "reference_ranking_issues": 49,
+    "candidate_reference_ranking_issues": 49,
+    "maximum_cross_role_pair": {
+      "heads": [
+        "zhu_qizhen_young_emperor",
+        "zhu_youtang_prime"
+      ],
+      "roles": [
+        "zhu_qizhen",
+        "zhu_youtang"
+      ],
+      "similarity": 0.8287754654884338,
+      "threshold": 0.55,
+      "status": "rejected"
+    },
+    "thresholds": {
+      "max_cross_role_similarity": 0.55,
+      "adjacent_stage_similarity_min": 0.6,
+      "distant_stage_similarity_min": 0.5,
+      "detector_score_min": 0.35
+    }
+  },
+  "candidate_conflict_hotspots": [
+    {
+      "head": "liu_jin_prime",
+      "violations": 46,
+      "face_status": "one_face"
+    },
+    {
+      "head": "xu_huizu_prime",
+      "violations": 42,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhu_liangzu_prime",
+      "violations": 42,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhang_fu_prime",
+      "violations": 42,
+      "face_status": "one_face"
+    },
+    {
+      "head": "xu_da_prime",
+      "violations": 41,
+      "face_status": "one_face"
+    },
+    {
+      "head": "liu_yangzheng_prime",
+      "violations": 40,
+      "face_status": "one_face"
+    },
+    {
+      "head": "lu_bing_prime",
+      "violations": 40,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhu_neng_prime",
+      "violations": 40,
+      "face_status": "one_face"
+    },
+    {
+      "head": "yang_shen_prime",
+      "violations": 40,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhu_yuanzhang_emperor",
+      "violations": 40,
+      "face_status": "one_face"
+    },
+    {
+      "head": "hu_guang_prime",
+      "violations": 39,
+      "face_status": "one_face"
+    },
+    {
+      "head": "chang_yuchun_prime",
+      "violations": 38,
+      "face_status": "one_face"
+    },
+    {
+      "head": "liu_qiu_prime",
+      "violations": 38,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhang_cong_prime",
+      "violations": 38,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhu_qiyu_emperor",
+      "violations": 38,
+      "face_status": "one_face"
+    },
+    {
+      "head": "wang_baobao_prime",
+      "violations": 37,
+      "face_status": "one_face"
+    },
+    {
+      "head": "li_tianchong_prime",
+      "violations": 37,
+      "face_status": "one_face"
+    },
+    {
+      "head": "yang_rong_prime",
+      "violations": 36,
+      "face_status": "one_face"
+    },
+    {
+      "head": "chen_zuyi_prime",
+      "violations": 35,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhu_yuanzhang_rebel",
+      "violations": 33,
+      "face_status": "one_face"
+    },
+    {
+      "head": "yuan_shundi_prime",
+      "violations": 33,
+      "face_status": "one_face"
+    },
+    {
+      "head": "fu_youde_prime",
+      "violations": 32,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zhang_shicheng_prime",
+      "violations": 32,
+      "face_status": "one_face"
+    },
+    {
+      "head": "xu_jie_prime",
+      "violations": 31,
+      "face_status": "nested_duplicate_warning"
+    },
+    {
+      "head": "jiao_fang_prime",
+      "violations": 29,
+      "face_status": "one_face"
+    },
+    {
+      "head": "xia_yuanji_prime",
+      "violations": 28,
+      "face_status": "one_face"
+    },
+    {
+      "head": "zheng_he_prime",
+      "violations": 28,
+      "face_status": "one_face"
+    },
+    {
+      "head": "han_yong_prime",
+      "violations": 27,
+      "face_status": "one_face"
+    },
+    {
+      "head": "xie_jin_prime",
+      "violations": 27,
+      "face_status": "one_face"
+    },
+    {
+      "head": "tie_xuan_prime",
+      "violations": 27,
+      "face_status": "one_face"
+    }
+  ],
+  "batches": {
+    "batch_01": {
+      "tasks": 24,
+      "generated": 24,
+      "failed": [],
+      "reference_tiers": {
+        "A": 17,
+        "C": 6,
+        "D": 1
+      },
+      "reference_counts": {
+        "2": 21,
+        "1": 3
+      },
+      "models": {
+        "gpt-image-2.6-flare": 24
+      },
+      "face_status": {
+        "nested_duplicate_warning": 4,
+        "one_face": 20
+      }
+    },
+    "batch_02": {
+      "tasks": 24,
+      "generated": 24,
+      "failed": [],
+      "reference_tiers": {
+        "D": 5,
+        "A": 15,
+        "C": 4
+      },
+      "reference_counts": {
+        "1": 5,
+        "2": 19
+      },
+      "models": {
+        "gpt-image-2.6-flare": 24
+      },
+      "face_status": {
+        "one_face": 22,
+        "nested_duplicate_warning": 2
+      }
+    },
+    "batch_03": {
+      "tasks": 24,
+      "generated": 24,
+      "failed": [],
+      "reference_tiers": {
+        "A": 14,
+        "C": 3,
+        "D": 7
+      },
+      "reference_counts": {
+        "2": 15,
+        "1": 9
+      },
+      "models": {
+        "gpt-image-2.6-flare": 24
+      },
+      "face_status": {
+        "one_face": 23,
+        "nested_duplicate_warning": 1
+      }
+    },
+    "batch_04": {
+      "tasks": 19,
+      "generated": 19,
+      "failed": [],
+      "reference_tiers": {
+        "C": 5,
+        "D": 5,
+        "B": 2,
+        "A": 7
+      },
+      "reference_counts": {
+        "2": 14,
+        "1": 5
+      },
+      "models": {
+        "gpt-image-2.6-flare": 19
+      },
+      "face_status": {
+        "one_face": 17,
+        "nested_duplicate_warning": 2
+      }
+    }
+  },
+  "review": {
+    "contact_sheets": [
+      {
+        "path": "review/batch_01_candidates.jpg",
+        "sha256": "77bc3a389eac62541589cfe7ad59a293550f5e77696355c56f53b942d9364302",
+        "bytes": 463498
+      },
+      {
+        "path": "review/batch_01_reference_pairs.jpg",
+        "sha256": "a80ef12eafcd55915c916811d3e6b4e5911ea79447ee5d97c4e821439d30efb3",
+        "bytes": 402710
+      },
+      {
+        "path": "review/batch_02_candidates.jpg",
+        "sha256": "b6419e29d9299ec19c5681b82eedc567f7037576c2f86866ec5865a8077555b9",
+        "bytes": 456758
+      },
+      {
+        "path": "review/batch_02_reference_pairs.jpg",
+        "sha256": "f3f5abdd1e242e5686be011ac49a2f2404b48d19085a024f3a88397142dd317b",
+        "bytes": 359962
+      },
+      {
+        "path": "review/batch_03_candidates.jpg",
+        "sha256": "55c60748bd38a20c8b0e0c8b716feea3278aef7d4b81cdeb35e64b5d3472b27b",
+        "bytes": 459056
+      },
+      {
+        "path": "review/batch_03_reference_pairs.jpg",
+        "sha256": "4dbf30bae132bbd2dc1379ffb4d78cdb46d60c8d1fde4c9711354c471ed8a837",
+        "bytes": 279696
+      },
+      {
+        "path": "review/batch_04_candidates.jpg",
+        "sha256": "6669c914c836659e517f4b4c1d86be87ae3ba9152cc47b4ede549df572962bad",
+        "bytes": 360503
+      },
+      {
+        "path": "review/batch_04_reference_pairs.jpg",
+        "sha256": "a3e2caa8e6763c94d13153c0a56a8b4443b28ab59362e60f8fd1033bb915f88f",
+        "bytes": 275652
+      }
+    ],
+    "pair_tiles": 69
+  },
+  "failed_gates": {
+    "cross_character_distinctness": "946 unrelated-head pairs exceed 0.55",
+    "reference_ranking": "49 candidate reference rankings require human review across the photo-to-illustration domain gap",
+    "stage_continuity": "10 stage pairs require review",
+    "face_detection": "9 candidates have nested duplicate detections; none have a confirmed second person"
+  },
+  "next_action": "Do not promote these candidates. The current image provider/model collapses unrelated identities under the requested 609 style. Change the generation architecture or provider before rerunning."
+}
