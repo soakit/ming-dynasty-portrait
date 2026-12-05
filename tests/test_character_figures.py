@@ -434,10 +434,35 @@ class CharacterFigureManifestTests(unittest.TestCase):
         self.assertEqual(len({row["name"] for row in rows}), len(rows))
         self.assertTrue(all(row["size"] == "9*16" for row in rows))
 
-    def test_every_figure_stage_uses_a_local_web_reference(self) -> None:
+    def test_each_figure_stage_uses_a_reference_or_is_audited_no_reference(
+        self,
+    ) -> None:
         rows = figure_module.build_rows(self.bible)
+        audit = json.loads(
+            (
+                figure_module.ROOT
+                / "character_refs"
+                / "_reference_audit.json"
+            ).read_text(encoding="utf-8")
+        )
+        rejected_roles = {
+            record["role_ids"][0]
+            for record in audit["references"]
+            if record["status"] == "rejected"
+        }
 
         for row in rows:
+            role_id = next(
+                (
+                    candidate
+                    for candidate in self.bible["roles"]
+                    if row["name"].startswith(f"{candidate}_")
+                ),
+                "",
+            )
+            if role_id in rejected_roles:
+                self.assertEqual(row["ref_image"], "")
+                continue
             reference = Path(row["ref_image"])
             self.assertTrue(reference.is_absolute())
             self.assertTrue(reference.is_file(), row["name"])

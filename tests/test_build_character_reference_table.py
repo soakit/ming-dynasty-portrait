@@ -205,6 +205,96 @@ class CharacterReferenceTableTests(unittest.TestCase):
         self.assertEqual(rows[0]["reference_image"], "museum.jpg")
         self.assertEqual(rows[0]["confidence"], "A-公开历史图像")
 
+    def test_reference_audit_rejects_wrong_person_source(self) -> None:
+        bibles = [{"roles": {"ma_lin": role("ma_lin", 805)}}]
+        manifest = {
+            "roles": [
+                manifest_record(
+                    "ma_lin",
+                    "ma_lin",
+                    source_kind="wikidata-p18",
+                    title="File:Wrong person.jpg",
+                    local_file="wrong.jpg",
+                )
+            ]
+        }
+        audit = {
+            "references": [
+                {
+                    "role_ids": ["ma_lin"],
+                    "local_file": "wrong.jpg",
+                    "status": "rejected",
+                    "person_or_statue": True,
+                    "reason": "source identifies a different person",
+                }
+            ]
+        }
+
+        rows = module.build_table_rows(
+            bibles, manifest, reference_audit=audit
+        )
+
+        self.assertEqual(rows[0]["reference_image"], "")
+        self.assertIn("source identifies a different person", rows[0]["notes"])
+
+    def test_reference_audit_accepts_verified_person_and_source_override(self) -> None:
+        bibles = [{"roles": {"xu_da": role("xu_da", 5)}}]
+        manifest = {
+            "roles": [
+                manifest_record(
+                    "xu_da",
+                    "xu_da",
+                    source_kind="wikidata-p18",
+                    title="File:Xu Da.jpg",
+                    local_file="xu_da.jpg",
+                )
+            ]
+        }
+        audit = {
+            "references": [
+                {
+                    "role_ids": ["xu_da"],
+                    "local_file": "xu_da.jpg",
+                    "status": "verified",
+                    "person_or_statue": True,
+                    "verified_source_page": (
+                        "https://commons.wikimedia.org/wiki/File:Xu_Da.jpg"
+                    ),
+                }
+            ]
+        }
+
+        rows = module.build_table_rows(
+            bibles, manifest, reference_audit=audit
+        )
+
+        self.assertEqual(rows[0]["reference_image"], "xu_da.jpg")
+        self.assertEqual(
+            rows[0]["source_url"],
+            "https://commons.wikimedia.org/wiki/File:Xu_Da.jpg",
+        )
+
+    def test_reference_audit_fails_closed_for_unaudited_image(self) -> None:
+        bibles = [{"roles": {"new_role": role("new_role", 1)}}]
+        manifest = {
+            "roles": [
+                manifest_record(
+                    "new_role",
+                    "new_role",
+                    source_kind="wikidata-p18",
+                    local_file="new.jpg",
+                )
+            ]
+        }
+
+        rows = module.build_table_rows(
+            bibles,
+            manifest,
+            reference_audit={"references": []},
+        )
+
+        self.assertEqual(rows[0]["reference_image"], "")
+
     def test_baike_scene_without_single_portrait_face_is_rejected(self) -> None:
         bibles = [{"roles": {"guo_zixing": role("郭子兴", 1)}}]
         with tempfile.TemporaryDirectory() as directory:

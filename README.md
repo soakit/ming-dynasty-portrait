@@ -34,6 +34,8 @@ Excel 包含：
 3. `来源统计`
 4. `说明`
 
+当前 248 人中，129 人保留经核验的人物画像/雕像参考，4 人因原图不是人物、来源指向错误人物或属于影视演员照而明确标记“无参考图”。核验清单和逐条证据保存在 `character_refs/_reference_audit.json`。
+
 所有预览图都来自本项目内图片文件。点击“打开参考图”“打开头像”或“打开全身图”单元格，可直接打开对应原始文件。
 
 ## 规则
@@ -41,6 +43,7 @@ Excel 包含：
 - 不用影视剧、电影、演员饰演照或剧照。
 - 历史画像优先大型博物馆数字馆藏、Wikidata 与 Wikimedia Commons。
 - 有更高等级来源时替换低等级来源。
+- 参考图必须先通过人物/雕像和来源核验；核验清单为 `character_refs/_reference_audit.json`，核验报告见 `docs/REFERENCE_AUDIT_2026-12-05.md`。
 - 无画像时查史书外貌描述；仍无记载则使用人物特点生成想象设定，并明确标注。
 - 嘉靖帝与朱厚熜合并为同一人物；两位汪直分列为西厂宦官与徽商／海盗。
 - 禁止把头像脸部裁切、变形或重锁后直接贴到全身图；人物身份必须在生成阶段自然完成。
@@ -162,6 +165,7 @@ py -3 scripts\build_character_reference_table.py
 
 ```powershell
 py -3 -m unittest tests.test_collect_character_references
+py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
 py -3 -m unittest discover -s tests
 ```

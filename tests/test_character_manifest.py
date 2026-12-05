@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import re
 import copy
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -231,12 +232,37 @@ class CharacterManifestTests(unittest.TestCase):
             self.assertLessEqual(len(row["prompt"]), 500, row["name"])
             self.assertLessEqual(len(row["negative_prompt"]), 200, row["name"])
 
-    def test_every_stage_manifest_row_uses_a_local_web_reference(self) -> None:
+    def test_each_manifest_row_uses_a_reference_or_is_audited_no_reference(
+        self,
+    ) -> None:
         rows = manifest_module.build_rows(self.bible)
+        audit = json.loads(
+            (
+                manifest_module.ROOT
+                / "character_refs"
+                / "_reference_audit.json"
+            ).read_text(encoding="utf-8")
+        )
+        rejected_roles = {
+            record["role_ids"][0]
+            for record in audit["references"]
+            if record["status"] == "rejected"
+        }
 
         self.assertTrue(rows)
         for row in rows:
+            role_id = next(
+                (
+                    candidate
+                    for candidate in self.bible["roles"]
+                    if row["name"].startswith(f"{candidate}_")
+                ),
+                "",
+            )
             reference = Path(row["ref_image"])
+            if role_id in rejected_roles:
+                self.assertEqual(row["ref_image"], "")
+                continue
             if not reference.is_absolute():
                 reference = manifest_module.ROOT / reference
             self.assertTrue(reference.is_file(), row["name"])

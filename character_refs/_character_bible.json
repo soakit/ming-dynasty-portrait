@@ -1023,9 +1023,9 @@
     "shao_daxia": {
       "display_name": "邵大侠",
       "first_episode": 665,
-      "reference_status": "verified-name-matched-reference",
-      "reference_file": "character_refs/web_source/shao_daxia_reference.webp",
-      "reference_url": "http://baike.baidu.com/view/2275124.htm",
+      "reference_status": "rejected-reference",
+      "reference_file": "",
+      "reference_url": "",
       "identity_dna": "sly triangular face with receding hair, thin arched brows, glittering narrow eyes and a sparse curling moustache",
       "costume": "flashy dark purple travelling coat over plain Ming clothes, black cap and a folded fan",
       "archetype": "unlicensed political fixer, theatrical, shrewd and socially fearless",
@@ -1040,12 +1040,34 @@
           "prompt": "early 40s, sparse curling moustache, confident schemer's smirk, flashy unofficial bearing"
         }
       },
-      "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1034c002e62b3fb80e7aec90d4?x-bce-process=image/format,f_auto",
-      "reference_license": "Unknown; Baidu Baike private reference only",
-      "reference_source_kind": "baidu-baike",
-      "reference_sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
-      "reference_collected_at": "2026-12-05T06:16:02+00:00",
-      "reference_scope": "identity"
+      "reference_image_url": "",
+      "reference_license": "",
+      "reference_source_kind": "",
+      "reference_sha256": "",
+      "reference_collected_at": "",
+      "reference_scope": "",
+      "rejected_reference": {
+        "role_ids": [
+          "shao_daxia"
+        ],
+        "local_file": "character_refs/web_source/shao_daxia_reference.webp",
+        "source_title": "邵大侠 明代权谋人物",
+        "source_page": "http://baike.baidu.com/view/2275124.htm",
+        "reason_code": "modern-media-image",
+        "reason": "百度百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面，未发现可核实的历史画像；按演员照/剧照禁用规则移除",
+        "reviewed_at": "2026-12-05",
+        "previous": {
+          "reference_file": "character_refs/web_source/shao_daxia_reference.webp",
+          "reference_url": "http://baike.baidu.com/view/2275124.htm",
+          "reference_image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1034c002e62b3fb80e7aec90d4?x-bce-process=image/format,f_auto",
+          "reference_license": "Unknown; Baidu Baike private reference only",
+          "reference_source_kind": "baidu-baike",
+          "reference_scope": "identity",
+          "reference_sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
+          "reference_collected_at": "2026-12-05T06:16:02+00:00"
+        }
+      },
+      "reference_audit_reason": "百度百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面，未发现可核实的历史画像；按演员照/剧照禁用规则移除"
     },
     "zhao_zhenji": {
       "display_name": "赵贞吉",
@@ -2643,9 +2665,9 @@
     "ma_lin": {
       "display_name": "马林",
       "first_episode": 805,
-      "reference_status": "verified-public-source",
-      "reference_file": "character_refs/web_source/ma_lin_reference.jpg",
-      "reference_url": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
+      "reference_status": "rejected-reference",
+      "reference_file": "",
+      "reference_url": "",
       "identity_dna": "narrow scholarly general face with a high brow, worried eyes, thin nose and a sparse black beard",
       "costume": "dark blue Ming field armor over scholar-official's robe and a plain helmet",
       "archetype": "bookish improvised commander, cautious and out of his depth",
@@ -2659,12 +2681,34 @@
           "prompt": "late 40s, sparse black beard, worried theoretical gaze, uneasy armored scholar bearing"
         }
       },
-      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "reference_license": "Public domain",
-      "reference_source_kind": "wikidata-p18",
-      "reference_sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
-      "reference_collected_at": "2026-12-05T06:16:02+00:00",
-      "reference_scope": "identity"
+      "reference_image_url": "",
+      "reference_license": "",
+      "reference_source_kind": "",
+      "reference_sha256": "",
+      "reference_collected_at": "",
+      "reference_scope": "",
+      "rejected_reference": {
+        "role_ids": [
+          "ma_lin"
+        ],
+        "local_file": "character_refs/web_source/ma_lin_reference.jpg",
+        "source_title": "File:SneevlietMerkelbach.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
+        "reason_code": "wrong-person-source",
+        "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林",
+        "reviewed_at": "2026-12-05",
+        "previous": {
+          "reference_file": "character_refs/web_source/ma_lin_reference.jpg",
+          "reference_url": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
+          "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "reference_license": "Public domain",
+          "reference_source_kind": "wikidata-p18",
+          "reference_scope": "identity",
+          "reference_sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
+          "reference_collected_at": "2026-12-05T06:16:02+00:00"
+        }
+      },
+      "reference_audit_reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林"
     },
     "xiong_tingbi": {
       "display_name": "熊廷弼",

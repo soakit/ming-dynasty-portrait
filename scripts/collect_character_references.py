@@ -32,6 +32,7 @@ DEFAULT_BIBLES = (
 DEFAULT_OUTPUT_DIR = ROOT / "character_refs" / "web_source"
 DEFAULT_MANIFEST = DEFAULT_OUTPUT_DIR / "_character_reference_manifest.json"
 DEFAULT_REPORT = DEFAULT_OUTPUT_DIR / "_character_reference_report.json"
+DEFAULT_REFERENCE_AUDIT = ROOT / "character_refs" / "_reference_audit.json"
 EXTENDED_REFERENCE_FIELDS = (
     "reference_url",
     "reference_image_url",
@@ -1809,12 +1810,27 @@ def build_manifest(
 
 
 def apply_manifest_to_bibles(
-    bible_paths: Sequence[Path], manifest: Mapping[str, Any]
+    bible_paths: Sequence[Path],
+    manifest: Mapping[str, Any],
+    *,
+    reference_audit_path: Path = DEFAULT_REFERENCE_AUDIT,
 ) -> int:
     records = {
         str(record.get("key")): record
         for record in manifest.get("roles", [])
         if isinstance(record, dict) and record.get("key")
+    }
+    audit = (
+        json.loads(reference_audit_path.read_text(encoding="utf-8"))
+        if reference_audit_path.is_file()
+        else {"references": []}
+    )
+    rejected_roles = {
+        str(record["role_ids"][0])
+        for record in audit.get("references", [])
+        if isinstance(record, dict)
+        and record.get("status") == "rejected"
+        and record.get("role_ids")
     }
     updated = 0
     for path in bible_paths:
@@ -1827,6 +1843,8 @@ def apply_manifest_to_bibles(
                 continue
             record = records.get(key)
             if not record:
+                continue
+            if key in rejected_roles:
                 continue
             if key == "zhang_cong":
                 for field in EXTENDED_REFERENCE_FIELDS:

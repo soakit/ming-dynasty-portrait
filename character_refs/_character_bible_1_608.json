@@ -2242,9 +2242,9 @@
     "zhang_zhong": {
       "display_name": "张忠",
       "first_episode": 414,
-      "reference_status": "verified-public-source",
-      "reference_file": "character_refs/web_source/zhang_zhong_reference.jpg",
-      "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg",
+      "reference_status": "rejected-reference",
+      "reference_file": "",
+      "reference_url": "",
       "identity_dna": "square eunuch face with heavy brows, hard eyes and a thick moustache",
       "costume": "black eunuch cap and dark red military-eunuch robe",
       "archetype": "thuggish palace enforcer, bold, greedy and eager for violence",
@@ -2256,12 +2256,34 @@
           "prompt": "mid 40s, thick moustache, brutish command stare, heavy military-eunuch dress"
         }
       },
-      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "reference_license": "CC BY-SA 3.0",
-      "reference_source_kind": "commons-search",
-      "reference_sha256": "5f8ff893a14a9e928bb3401192cf2516de57632546f41bb2e54b8e0def9661d9",
-      "reference_collected_at": "2026-12-05T06:16:02+00:00",
-      "reference_scope": "identity"
+      "reference_image_url": "",
+      "reference_license": "",
+      "reference_source_kind": "",
+      "reference_sha256": "",
+      "reference_collected_at": "",
+      "reference_scope": "",
+      "rejected_reference": {
+        "role_ids": [
+          "zhang_zhong"
+        ],
+        "local_file": "character_refs/web_source/zhang_zhong_reference.jpg",
+        "source_title": "File:张忠翰的将军池 创建兵团农十师 - panoramio.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg",
+        "reason_code": "non-person-image",
+        "reason": "Commons 文件说明和画面均显示“张忠翰的将军池”风景，不含张忠本人或人物雕像",
+        "reviewed_at": "2026-12-05",
+        "previous": {
+          "reference_file": "character_refs/web_source/zhang_zhong_reference.jpg",
+          "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg",
+          "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "reference_license": "CC BY-SA 3.0",
+          "reference_source_kind": "commons-search",
+          "reference_scope": "identity",
+          "reference_sha256": "5f8ff893a14a9e928bb3401192cf2516de57632546f41bb2e54b8e0def9661d9",
+          "reference_collected_at": "2026-12-05T06:16:02+00:00"
+        }
+      },
+      "reference_audit_reason": "Commons 文件说明和画面均显示“张忠翰的将军池”风景，不含张忠本人或人物雕像"
     },
     "gu_dayong": {
       "display_name": "谷大用",
@@ -2663,9 +2685,9 @@
     "jiang_taihou": {
       "display_name": "蒋太后",
       "first_episode": 519,
-      "reference_status": "verified-public-source",
-      "reference_file": "character_refs/web_source/jiang_taihou_reference.jpg",
-      "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg",
+      "reference_status": "rejected-reference",
+      "reference_file": "",
+      "reference_url": "",
       "identity_dna": "strong oval palace face with arched brows, proud eyes and a firm mouth",
       "costume": "dark blue palace-dowager robe with silver phoenix embroidery and formal hairpins",
       "archetype": "proud defensive dowager, status-conscious, tenacious and politically inconvenient",
@@ -2677,12 +2699,34 @@
           "prompt": "late 40s, proud guarded gaze, formal dowager bearing, silver-embroidered blue robe"
         }
       },
-      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "reference_license": "Public domain",
-      "reference_source_kind": "zhwiki-page-image",
-      "reference_sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
-      "reference_collected_at": "2026-12-05T06:16:02+00:00",
-      "reference_scope": "identity"
+      "reference_image_url": "",
+      "reference_license": "",
+      "reference_source_kind": "",
+      "reference_sha256": "",
+      "reference_collected_at": "",
+      "reference_scope": "",
+      "rejected_reference": {
+        "role_ids": [
+          "jiang_taihou"
+        ],
+        "local_file": "character_refs/web_source/jiang_taihou_reference.jpg",
+        "source_title": "File:孝洁肃皇后陈氏.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg",
+        "reason_code": "wrong-person-source",
+        "reason": "Commons 文件明确标注为“孝洁肃皇后陈氏”，并非蒋太后",
+        "reviewed_at": "2026-12-05",
+        "previous": {
+          "reference_file": "character_refs/web_source/jiang_taihou_reference.jpg",
+          "reference_url": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg",
+          "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "reference_license": "Public domain",
+          "reference_source_kind": "zhwiki-page-image",
+          "reference_scope": "identity",
+          "reference_sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
+          "reference_collected_at": "2026-12-05T06:16:02+00:00"
+        }
+      },
+      "reference_audit_reason": "Commons 文件明确标注为“孝洁肃皇后陈氏”，并非蒋太后"
     },
     "zhu_houcong": {
       "display_name": "朱厚熜",

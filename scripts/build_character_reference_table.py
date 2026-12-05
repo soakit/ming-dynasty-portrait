@@ -30,6 +30,7 @@ DEFAULT_MANIFEST = (
 DEFAULT_PREFERRED_MANIFEST = (
     ROOT / "character_refs" / "preferred_refs" / "_manifest.json"
 )
+DEFAULT_REFERENCE_AUDIT = ROOT / "character_refs" / "_reference_audit.json"
 DEFAULT_CSV = ROOT / "character_refs" / "人物造型参考总表.csv"
 DEFAULT_XLSX = ROOT / "character_refs" / "人物造型参考总表.xlsx"
 DEFAULT_THUMB_DIR = ROOT / "character_refs" / "web_source" / "_table_thumbs"
@@ -293,6 +294,41 @@ def _single_face_portrait(path: Path) -> bool:
     return faces is not None and len(faces) == 1
 
 
+def _normalized_local_path(value: Any) -> str:
+    return str(value or "").replace("\\", "/")
+
+
+def _reference_audit_index(
+    reference_audit: Mapping[str, Any] | None,
+) -> dict[tuple[str, ...], Mapping[str, Any]]:
+    if not reference_audit:
+        return {}
+    result: dict[tuple[str, ...], Mapping[str, Any]] = {}
+    for record in reference_audit.get("references", []):
+        if not isinstance(record, dict):
+            continue
+        role_ids = tuple(str(value) for value in record.get("role_ids") or [])
+        if not role_ids:
+            continue
+        result[role_ids] = record
+    return result
+
+
+def _audit_allows_record(
+    audit_record: Mapping[str, Any] | None,
+    manifest_record: Mapping[str, Any],
+) -> bool:
+    if audit_record is None:
+        return False
+    if str(audit_record.get("status") or "") != "verified":
+        return False
+    if audit_record.get("person_or_statue") is not True:
+        return False
+    expected = _normalized_local_path(audit_record.get("local_file"))
+    actual = _normalized_local_path(manifest_record.get("local_file"))
+    return bool(expected) and expected == actual
+
+
 def _approved_image(
     record: Mapping[str, Any] | None,
     display_names: Sequence[str],
@@ -382,6 +418,7 @@ def build_table_rows(
     manifest: Mapping[str, Any],
     *,
     preferred_manifest: Mapping[str, Any] | None = None,
+    reference_audit: Mapping[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
     roles, order = _merge_role_maps(bibles)
     records = {
@@ -394,6 +431,7 @@ def build_table_rows(
         for record in (preferred_manifest or {}).get("roles", [])
         if isinstance(record, dict) and record.get("key")
     }
+    audit_records = _reference_audit_index(reference_audit)
     groups = _identity_groups(order)
     labels = _display_labels(groups, roles)
     rows: list[dict[str, Any]] = []
@@ -425,7 +463,15 @@ def build_table_rows(
             "E-想象设定",
             "否",
         )
+        audit_record = audit_records.get(group)
+        rejected_reason = ""
+        if audit_record is not None and str(audit_record.get("status") or "") != "verified":
+            rejected_reason = str(audit_record.get("reason") or "").strip()
         for record in record_candidates:
+            if reference_audit is not None and not _audit_allows_record(
+                audit_record, record
+            ):
+                continue
             image, ref_type, confidence, is_imagined = _approved_image(
                 record, display_names
             )
@@ -454,7 +500,9 @@ def build_table_rows(
             )
             is_imagined = "部分"
         elif history:
-            reference_type = "史书描述"
+            reference_type = (
+                "史书描述" if not rejected_reason else "史书描述（无参考图）"
+            )
             appearance = (
                 f"史载：{history['description']} "
                 f"未见可用于本项目的可靠单人画像，面部造型据此及人物身份补全。"
@@ -468,7 +516,7 @@ def build_table_rows(
                 f"项目造型提示：{identity}"
             )
         else:
-            reference_type = "人物想象"
+            reference_type = "无参考图" if rejected_reason else "人物想象"
             appearance = (
                 "未见可靠单人画像或可核实正史外貌记载。"
                 f"以下为根据人物身份、性格、年龄和服饰特点设计的想象形象：{identity}"
@@ -480,6 +528,10 @@ def build_table_rows(
         if record:
             source = str(record.get("title") or record.get("source_kind") or "")
             source_url = str(record.get("source_page") or "")
+            if audit_record is not None:
+                source_url = str(
+                    audit_record.get("verified_source_page") or source_url
+                )
         historical_basis = ""
         if history:
             historical_basis = f"{history['source']}：{history['description']}"
@@ -488,7 +540,14 @@ def build_table_rows(
                 source_url = history["url"]
         notes = "不得参考影视剧形象；百科/搜索图仅作内部研究。"
         if not image:
-            notes = "无可靠画像；想象部分已在长相描述中明确标注。"
+            notes = (
+                "无可靠画像；想象部分已在长相描述中明确标注。"
+                if not rejected_reason
+                else (
+                    f"参考图核验未通过：{rejected_reason}；"
+                    "已按无参考图处理，想象部分已在长相描述中明确标注。"
+                )
+            )
         row = {
             "person": labels[group],
             "role_ids": group,
@@ -733,6 +792,8 @@ def _write_notes_sheet(workbook: Workbook) -> None:
         "5. 既无画像也无史载者，使用身份、性格、年龄和服饰特点生成想象设定，并标记“是”。",
         "6. “嘉靖帝”和“朱厚熜”已合并为同一人物；两位同名的汪直分别标注为西厂宦官与徽商／海盗。",
         "7. 百科和搜索来源权利可能不明确，仅供内部研究；发行前需复核。",
+        "8. 有图记录均须通过人物/雕像和来源核验；未通过或未核验的图片不会进入本表。",
+        "9. 本次核验移除 4 张错误图片，相关人物已明确标记为“无参考图”，详见参考图核验记录。",
     )
     for index, note in enumerate(notes, 1):
         sheet.cell(index, 1, note)
@@ -953,6 +1014,7 @@ def build_character_reference_table(
     bible_paths: Sequence[Path] = DEFAULT_BIBLES,
     manifest_path: Path = DEFAULT_MANIFEST,
     preferred_manifest_path: Path = DEFAULT_PREFERRED_MANIFEST,
+    reference_audit_path: Path = DEFAULT_REFERENCE_AUDIT,
     csv_path: Path = DEFAULT_CSV,
     xlsx_path: Path = DEFAULT_XLSX,
     thumbnail_dir: Path = DEFAULT_THUMB_DIR,
@@ -965,7 +1027,17 @@ def build_character_reference_table(
         if preferred_manifest_path.is_file()
         else None
     )
-    rows = build_table_rows(bibles, manifest, preferred_manifest=preferred)
+    if not reference_audit_path.is_file():
+        raise FileNotFoundError(
+            f"reference audit manifest is required: {reference_audit_path}"
+        )
+    reference_audit = _load_json(reference_audit_path)
+    rows = build_table_rows(
+        bibles,
+        manifest,
+        preferred_manifest=preferred,
+        reference_audit=reference_audit,
+    )
     generated_rows = build_generated_stage_rows(
         bibles, sources=generated_sources
     )
@@ -988,6 +1060,17 @@ def build_character_reference_table(
         "csv": str(csv_path),
         "xlsx": str(xlsx_path),
         "preferred_manifest_used": preferred_manifest_path.is_file(),
+        "reference_audit_used": True,
+        "reference_audit_excluded": (
+            sum(
+                1
+                for record in (reference_audit or {}).get("references", [])
+                if isinstance(record, dict)
+                and record.get("status") == "rejected"
+            )
+            if reference_audit
+            else 0
+        ),
         "generated_stage_rows": len(generated_rows),
         "generated_head_images": sum(
             bool(row["head_exists"]) for row in generated_rows
@@ -1013,6 +1096,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument(
         "--preferred-manifest", type=Path, default=DEFAULT_PREFERRED_MANIFEST
     )
+    parser.add_argument(
+        "--reference-audit", type=Path, default=DEFAULT_REFERENCE_AUDIT
+    )
     parser.add_argument("--csv", type=Path, default=DEFAULT_CSV)
     parser.add_argument("--xlsx", type=Path, default=DEFAULT_XLSX)
     parser.add_argument("--thumbnail-dir", type=Path, default=DEFAULT_THUMB_DIR)
@@ -1021,6 +1107,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         bible_paths=tuple(args.bibles or DEFAULT_BIBLES),
         manifest_path=args.manifest,
         preferred_manifest_path=args.preferred_manifest,
+        reference_audit_path=args.reference_audit,
         csv_path=args.csv,
         xlsx_path=args.xlsx,
         thumbnail_dir=args.thumbnail_dir,

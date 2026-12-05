@@ -1,0 +1,2293 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-12-05",
+  "scope": "人物造型参考总表中有参考图的全部记录",
+  "review_method": "逐图联系表目视核验人物/人物雕像；百度百科接口核对当前词条封面；Wikimedia Commons 文件页核对标题和来源，文件哈希或缩放图视觉比对",
+  "references": [
+    {
+      "role_ids": [
+        "zhu_yuanzhang"
+      ],
+      "person": "朱元璋",
+      "local_file": "character_refs/preferred_refs/zhu_yuanzhang_reference.jpg",
+      "sha256": "a2c5d43ee70cf0b5c2e8cd4df4575d7c8c4346d437f17029fb9aa953aa8eb8b7",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Portrait assis de l'empereur Ming Taizu.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Taizu.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_da"
+      ],
+      "person": "徐达",
+      "local_file": "character_refs/preferred_refs/xu_da_reference.jpg",
+      "sha256": "c163a454330b5020a94f8cf5ba56599ae5b6e5c3523933fea6b8b7de0adf5794",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Xu Da.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Xu_Da.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "feng_sheng"
+      ],
+      "person": "冯胜",
+      "local_file": "character_refs/preferred_refs/feng_sheng_reference.jpg",
+      "sha256": "bc9ceadc82acf538df764b3c25b42fbc2c6968b46b40d325caccabb61a0da7cc",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Feng Sheng.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Feng_Sheng.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_wenzheng"
+      ],
+      "person": "朱文正",
+      "local_file": "character_refs/web_source/zhu_wenzheng_reference.webp",
+      "sha256": "4a86b9248c6c4a22d82cb15620e2c9685c244a100eb95167e2214b65a8c69e40",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "朱文正 明朝开国名将",
+      "verified_source_page": "http://baike.baidu.com/view/211761.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_shanzhang"
+      ],
+      "person": "李善长",
+      "local_file": "character_refs/preferred_refs/li_shanzhang_reference.jpg",
+      "sha256": "453effc089b6b59d613e035de4cb4ff3d55c6ca6b1ece2a9bbedb8b1bfa05a1a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:李善长.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%96%84%E9%95%BF.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_shicheng"
+      ],
+      "person": "张士诚",
+      "local_file": "character_refs/preferred_refs/zhang_shicheng_reference.jpg",
+      "sha256": "c9196804a338bb4aeabee350ac6e9be73aab3c35ffee39f9cb629c3e4c621329",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:ZhangShicheng.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:ZhangShicheng.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "chang_yuchun"
+      ],
+      "person": "常遇春",
+      "local_file": "character_refs/preferred_refs/chang_yuchun_reference.jpg",
+      "sha256": "1cfa01e6c9631e93d7cdd242855ee548f1d5bb541aff8a2d149afc69b8e1233d",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:開平王常遇春坐像.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E9%96%8B%E5%B9%B3%E7%8E%8B%E5%B8%B8%E9%81%87%E6%98%A5%E5%9D%90%E5%83%8F.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "liu_ji"
+      ],
+      "person": "刘基",
+      "local_file": "character_refs/preferred_refs/liu_ji_reference.jpg",
+      "sha256": "b3c89bad651387c10f3de5ce5b6b1dc70264319d27d5394b99adab9d72627f7c",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Liu Ji.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Liu_Ji.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "kang_maocai"
+      ],
+      "person": "康茂才",
+      "local_file": "character_refs/web_source/kang_maocai_reference.webp",
+      "sha256": "878151ff2e29f9dc923cee0445b55c29ba7fe5fb740ab9bf6a54f429f81d78fa",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "康茂才 明朝初期名将",
+      "verified_source_page": "http://baike.baidu.com/view/827320.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yuan_shundi"
+      ],
+      "person": "元顺帝",
+      "local_file": "character_refs/preferred_refs/yuan_shundi_reference.png",
+      "sha256": "df4ea9414ab60bc51f28c11d05f5fd05d7f84e83258a3a663933b25fe6813d45",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Toghon Temur.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Toghon_Temur.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_baobao"
+      ],
+      "person": "王保保",
+      "local_file": "character_refs/web_source/wang_baobao_reference.webp",
+      "sha256": "828e0b372370e21ad949c19f9ed862a1f85b970aa338757e31a1eab3563f91a5",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "王保保 元朝末年将领",
+      "verified_source_page": "http://baike.baidu.com/subview/82017/82017.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "ma_huanghou"
+      ],
+      "person": "马皇后",
+      "local_file": "character_refs/web_source/ma_huanghou_reference.webp",
+      "sha256": "4422d7c74e6dc9f9e04f853fa3e4a55c1eb952d3915df491d48bc84097065b75",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "孝慈高皇后 明太祖朱元璋的皇后",
+      "verified_source_page": "http://baike.baidu.com/subview/172862/5168378.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_liangzu"
+      ],
+      "person": "朱亮祖",
+      "local_file": "character_refs/web_source/zhu_liangzu_reference.webp",
+      "sha256": "7efbc1de5ae64080ec497969bd4a0759447e4c6027f89636c2f63b1eac7bdc9e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "朱亮祖 明朝开国将领",
+      "verified_source_page": "http://baike.baidu.com/view/717313.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_biao"
+      ],
+      "person": "朱标",
+      "local_file": "character_refs/preferred_refs/zhu_biao_reference.jpg",
+      "sha256": "59ee4cc1138a2ccfa00f7a0cfeeb40f2b282b30dbf92e57504d02cefbdf6b9cb",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Zhu Biao.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Zhu_Biao.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "fu_youde"
+      ],
+      "person": "傅友德",
+      "local_file": "character_refs/preferred_refs/fu_youde_reference.jpg",
+      "sha256": "ebbf0c9c0da48c7d5c082f8ab8e72e0da71d0fa4e62c0173c2f92ba15099c1df",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Ming Dynasty Portrait of Fu Youde.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Ming_Dynasty_Portrait_of_Fu_Youde.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_yunwen"
+      ],
+      "person": "朱允炆",
+      "local_file": "character_refs/preferred_refs/zhu_yunwen_reference.jpg",
+      "sha256": "9317f46b0e1b2b91ffaf51d6a61e466a6ab65a65eaa1dbc91a3d095cd9ce0ed6",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Jianwen Emperor.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Jianwen_Emperor.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_di"
+      ],
+      "person": "朱棣",
+      "local_file": "character_refs/preferred_refs/zhu_di_reference.jpg",
+      "sha256": "bd49a513279743b4a76a87454853c19b3be28076365ff6bf3526d45cf982a133",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Portrait assis de l'empereur Ming Chengzu.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "fang_xiaoru"
+      ],
+      "person": "方孝孺",
+      "local_file": "character_refs/preferred_refs/fang_xiaoru_reference.jpg",
+      "sha256": "635872d439494e59d92ebf2896fd8216d4d5c9028f57f671faf71609cfac6b11",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Fang-xiaoru.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Fang-xiaoru.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_jinglong"
+      ],
+      "person": "李景隆",
+      "local_file": "character_refs/preferred_refs/li_jinglong_reference.jpg",
+      "sha256": "06b9a89047ee98fab0a22c61c7f73c14997130eaf5260774efadd89e766d8d98",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:李景隆像.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E6%99%AF%E9%9A%86%E5%83%8F.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_gaochi"
+      ],
+      "person": "朱高炽",
+      "local_file": "character_refs/preferred_refs/zhu_gaochi_reference.jpg",
+      "sha256": "d217dbb150e80397a86214529a3cdccdcdb571c7ab9d01999b4726991470118a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明仁宗.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BB%81%E5%AE%97.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_gaoxu"
+      ],
+      "person": "朱高煦",
+      "local_file": "character_refs/web_source/zhu_gaoxu_reference.jpg",
+      "sha256": "21e5eb5feb1894f0c4492dab3b91ccc3e05950e1909d0676eade790e4845e70f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "360-image-search",
+      "source_title": "汉王朱高煦画像_汉王朱高煦画像是谁画的_汗王朱高煦 - 抖音",
+      "verified_source_page": "http://www.douyin.com/zhuanti/7204326946434467898",
+      "verification_method": "原始来源网页可访问且图片标题明确；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_huizu"
+      ],
+      "person": "徐辉祖",
+      "local_file": "character_refs/preferred_refs/xu_huizu_reference.jpg",
+      "sha256": "c1cf3e73e51921edb3006a66b8ff2c6e8ab5b89ecffee4ebef40c812ac8cb3db",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Xu Huizu.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Xu_Huizu.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zheng_he"
+      ],
+      "person": "郑和",
+      "local_file": "character_refs/preferred_refs/zheng_he_reference.jpg",
+      "sha256": "51225845237b4ff4bb0febb2f42363101a128be48dd1acd35a70bc07c9d32990",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Zheng He.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Zheng_He.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "huang_zicheng"
+      ],
+      "person": "黄子澄",
+      "local_file": "character_refs/preferred_refs/huang_zicheng_reference.png",
+      "sha256": "dda24fb451f3150238781e4c0026a65807fd4abb247e86a8c579bac0347e6866",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Huang Zicheng.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Huang_Zicheng.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yao_guangxiao"
+      ],
+      "person": "姚广孝",
+      "local_file": "character_refs/preferred_refs/yao_guangxiao_reference.png",
+      "sha256": "952ba32deac76e7b851159904ff52877aa7c51ac7a63ca5b33ebc07ee00b4f6c",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明人画姚广孝像轴.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E7%94%BB%E5%A7%9A%E5%B9%BF%E5%AD%9D%E5%83%8F%E8%BD%B4.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "tie_xuan"
+      ],
+      "person": "铁铉",
+      "local_file": "character_refs/preferred_refs/tie_xuan_reference.jpg",
+      "sha256": "f25794fe00bacbadfc04db144147b5822949b7c9195adb7791131bfacd920d11",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:济南大明湖公园铁公祠铁铉铜像.JPG",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%B5%8E%E5%8D%97%E5%A4%A7%E6%98%8E%E6%B9%96%E5%85%AC%E5%9B%AD%E9%93%81%E5%85%AC%E7%A5%A0%E9%93%81%E9%93%89%E9%93%9C%E5%83%8F.JPG",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xia_yuanji"
+      ],
+      "person": "夏原吉",
+      "local_file": "character_refs/preferred_refs/xia_yuanji_reference.jpg",
+      "sha256": "c9347e9b1fb2ae9df8b06ac9723dc252bdbaedbdba49fc009f8d1331b796c507",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Xia Yuanji.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Xia_Yuanji.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xie_jin"
+      ],
+      "person": "解缙",
+      "local_file": "character_refs/preferred_refs/xie_jin_reference.png",
+      "sha256": "34f204c3c57d338b810706d6c175f5dd35046190ac75d6e9221a210213a83312",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:解縉.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E8%A7%A3%E7%B8%89.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_shiqi"
+      ],
+      "person": "杨士奇",
+      "local_file": "character_refs/web_source/yang_shiqi_reference.webp",
+      "sha256": "d1f92a677df5fcc0fd8b52d92717ccc131bdf64756714a324694e72fae57886f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨士奇 中国明朝前期重臣、学者",
+      "verified_source_page": "http://baike.baidu.com/view/72680.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_rong"
+      ],
+      "person": "杨荣",
+      "local_file": "character_refs/preferred_refs/yang_rong_reference.png",
+      "sha256": "610c437e388a4bab7efb2f3fb0cfecd37551a35e85f46df7256c23aced7446e7",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Yang Rong.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Yang_Rong.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "chen_zuyi"
+      ],
+      "person": "陈祖义",
+      "local_file": "character_refs/web_source/chen_zuyi_reference.webp",
+      "sha256": "7904ebef3a1c5c54d3c5da38ba7a35270d8f0f814ee45425899a6b20809389f0",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "陈祖义 明朝海盗王",
+      "verified_source_page": "http://baike.baidu.com/subview/947746/12975803.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_zhanji"
+      ],
+      "person": "朱瞻基",
+      "local_file": "character_refs/preferred_refs/zhu_zhanji_reference.jpg",
+      "sha256": "635b65ea046f0e7f993e44154314c6de626e5b79d1b5b9db57b7d7ec409a3e36",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明宣宗.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%AE%A3%E5%AE%97.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yu_qian"
+      ],
+      "person": "于谦",
+      "local_file": "character_refs/preferred_refs/yu_qian_reference.jpg",
+      "sha256": "9af4587d6d1f7f5691d4a2234a878344091aa055999f7bf1bd9a68fc49fafc93",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Yu Qian.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Yu_Qian.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "liu_qiu"
+      ],
+      "person": "刘球",
+      "local_file": "character_refs/preferred_refs/liu_qiu_reference.png",
+      "sha256": "1af9d0572a5f6626300879c1a1a5791e97b677f042e62fc535369a35bd49c6ad",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Liu Qiu.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Liu_Qiu.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_qizhen"
+      ],
+      "person": "朱祁镇",
+      "local_file": "character_refs/preferred_refs/zhu_qizhen_reference.jpg",
+      "sha256": "a33b3fcd406353951a2da16d99cb1ddb525187be89ddbca96f6f58e5b994afc5",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明英宗.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E8%8B%B1%E5%AE%97.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "ye_xian"
+      ],
+      "person": "也先",
+      "local_file": "character_refs/web_source/ye_xian_reference.webp",
+      "sha256": "5d26f65afc4ea334659c7ff5f1350853734e38eb3067e098d042513a48a1ebb3",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "绰罗斯·也先 北元时期瓦剌部首领，蒙古大汗",
+      "verified_source_page": "http://baike.baidu.com/subview/1446576/1446576.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shang_lu"
+      ],
+      "person": "商辂",
+      "local_file": "character_refs/web_source/shang_lu_reference.webp",
+      "sha256": "6b32f9c2bf41faa4488fe244a2251c4e39550dd409589c8e498891ed1f47584b",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "商辂 明朝中期名臣、内阁首辅",
+      "verified_source_page": "http://baike.baidu.com/view/310914.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_qiyu"
+      ],
+      "person": "朱祁钰",
+      "local_file": "character_refs/preferred_refs/zhu_qiyu_reference.jpg",
+      "sha256": "e24fb7f425ee9391f3cc8eea68603f81945e7647cf08ce066d07bc299122786b",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Jingtai.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Jingtai.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shi_heng"
+      ],
+      "person": "石亨",
+      "local_file": "character_refs/web_source/shi_heng_reference.webp",
+      "sha256": "bd0b1147ad30974dfe0d0e27f6f0bb7c2e559b77e5a322e5bfb1acdb75359570",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "石亨 明朝将领",
+      "verified_source_page": "http://baike.baidu.com/subview/148466/148466.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_youzhen"
+      ],
+      "person": "徐有贞",
+      "local_file": "character_refs/web_source/xu_youzhen_reference.jpg",
+      "sha256": "f969fe1e493302f76ceca77c16c00f1985040bb2670b7448bc00345a241c814f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "360-image-search",
+      "source_title": "徐有贞塑像高清图片下载_红动中国",
+      "verified_source_page": "http://sucai.redocn.com/yishuwenhua_7187521.html",
+      "verification_method": "原始来源网页可访问且图片标题明确；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "cao_jixiang"
+      ],
+      "person": "曹吉祥",
+      "local_file": "character_refs/web_source/cao_jixiang_reference.webp",
+      "sha256": "015fe7277cac01d55b210e0b378109d269f6e729c5a7f7b9a857c8cefe4e9d54",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "曹吉祥 明代司设监太监",
+      "verified_source_page": "http://baike.baidu.com/subview/788525/788525.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_zhi_eunuch"
+      ],
+      "person": "汪直（西厂宦官）",
+      "local_file": "character_refs/web_source/wang_zhi_eunuch_reference.webp",
+      "sha256": "039ecd304b253f4b9e8106167e19572b43ab1c75e5e706de12ac68024a2ecd9c",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "汪直 明朝成化年间宦官",
+      "verified_source_page": "http://baike.baidu.com/subview/148356/5121785.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_jianshen"
+      ],
+      "person": "朱见深",
+      "local_file": "character_refs/preferred_refs/zhu_jianshen_reference.jpg",
+      "sha256": "798ba1027f2bb168f61476427ce8ffc1fe3ea861e4c890f606ca629b502d7ed9",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:MingXianzong1.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:MingXianzong1.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wan_guifei"
+      ],
+      "person": "万贵妃",
+      "local_file": "character_refs/web_source/wan_guifei_reference.webp",
+      "sha256": "4ce3c7dfdfd81be7df6102a16f257b4da79793b611be76443780e5129599ab31",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "万贞儿 明宪宗朱见深的嫔妃",
+      "verified_source_page": "http://baike.baidu.com/subview/29946/29946.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "liu_jin"
+      ],
+      "person": "刘瑾",
+      "local_file": "character_refs/web_source/liu_jin_reference.webp",
+      "sha256": "48f6a4cbc2ac709dc23e1a59463df8a7f2661b127e57ca5673b68922ef2e0e50",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "刘瑾 明朝权宦",
+      "verified_source_page": "http://baike.baidu.com/subview/28371/5111717.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "huai_en"
+      ],
+      "person": "怀恩",
+      "local_file": "character_refs/web_source/huai_en_reference.webp",
+      "sha256": "d836654c25ab33f5a54eed9f76acc6c770f44418e7f2e7c41a972f3fae716932",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "怀恩 明代宦官",
+      "verified_source_page": "http://baike.baidu.com/subview/675245/5745465.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_ao"
+      ],
+      "person": "王翱",
+      "local_file": "character_refs/preferred_refs/wang_ao_reference.png",
+      "sha256": "8ea371b198d73f1f818b5764e72ce18e1a2998aa906c205a6ec013439adb64f0",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:王翱.png",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E7%BF%B1.png",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_dongyang"
+      ],
+      "person": "李东阳",
+      "local_file": "character_refs/preferred_refs/li_dongyang_reference.jpg",
+      "sha256": "bb874ac3ea3b25d7fd03c792fc104d65cdc61976665b52403b4a3fc49816a38a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Li Dongyang.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Li_Dongyang.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_tinghe"
+      ],
+      "person": "杨廷和",
+      "local_file": "character_refs/web_source/yang_tinghe_reference.webp",
+      "sha256": "0253e1415b7eceda66342b4dd81626b299a6a1776c9e3502eb035038a6cc7caf",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨廷和 明朝中期政治改革家",
+      "verified_source_page": "http://baike.baidu.com/view/133704.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xie_qian"
+      ],
+      "person": "谢迁",
+      "local_file": "character_refs/web_source/xie_qian_reference.webp",
+      "sha256": "f288a7c88ca4c7df90079d2f0066b93a6c12ef781f1b9982920397e4aa286469",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "谢迁 明代名臣",
+      "verified_source_page": "http://baike.baidu.com/subview/314364/12007546.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "liu_daxia"
+      ],
+      "person": "刘大夏",
+      "local_file": "character_refs/preferred_refs/liu_daxia_reference.jpg",
+      "sha256": "2368c920b7b521f908ec62f2ee7c053d52884928287bf1beb80d45924f25308a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Liu Daxia.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Liu_Daxia.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_houzhao"
+      ],
+      "person": "朱厚照",
+      "local_file": "character_refs/preferred_refs/zhu_houzhao_reference.jpg",
+      "sha256": "cb097f21c1d6594c2d8cea002203c3490f10e340bc61102ae938e24f6994399d",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明武宗.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%AD%A6%E5%AE%97.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_yiqing"
+      ],
+      "person": "杨一清",
+      "local_file": "character_refs/web_source/yang_yiqing_reference.webp",
+      "sha256": "d009dcb018033d6dcf182af3f3e51eccc60e2852e3a23ab05fd0c2cb9ff029a6",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨一清 明代历史人物",
+      "verified_source_page": "http://baike.baidu.com/subview/153687/153687.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_youtang"
+      ],
+      "person": "朱祐樘",
+      "local_file": "character_refs/preferred_refs/zhu_youtang_reference.jpg",
+      "sha256": "566eb2b31502c4c4ac4f8d457b6084fb519d06f4445d5e5f4d70359716e71285",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:Hongzhi1.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Hongzhi1.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "jiao_fang"
+      ],
+      "person": "焦芳",
+      "local_file": "character_refs/preferred_refs/jiao_fang_reference.jpg",
+      "sha256": "b94eea43ae7163f1df3a8e3423c053469a04d580fd5c4750998d92b9059c6e52",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Jiao Fang.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Jiao_Fang.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_shouren"
+      ],
+      "person": "王守仁",
+      "local_file": "character_refs/preferred_refs/wang_shouren_reference.jpg",
+      "sha256": "a03a29fd700d00928fd8241f8241d5fe2abeb29861369ae0620dfda1b0a96a4a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:蔡世新 王阳明肖像轴 (cropped).jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E4%B8%96%E6%96%B0_%E7%8E%8B%E9%98%B3%E6%98%8E%E8%82%96%E5%83%8F%E8%BD%B4_(cropped).jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_zhong"
+      ],
+      "person": "张忠",
+      "local_file": "character_refs/web_source/zhang_zhong_reference.jpg",
+      "sha256": "5f8ff893a14a9e928bb3401192cf2516de57632546f41bb2e54b8e0def9661d9",
+      "status": "rejected",
+      "person_or_statue": false,
+      "identity_confirmed": false,
+      "source_confirmed": true,
+      "source_kind": "commons-search",
+      "source_title": "File:张忠翰的将军池 创建兵团农十师 - panoramio.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BF%A0%E7%BF%B0%E7%9A%84%E5%B0%86%E5%86%9B%E6%B1%A0_%E5%88%9B%E5%BB%BA%E5%85%B5%E5%9B%A2%E5%86%9C%E5%8D%81%E5%B8%88_-_panoramio.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明已核对；确认画面为风景而非人物或人物雕像",
+      "reviewed_at": "2026-12-05",
+      "reason_code": "non-person-image",
+      "reason": "Commons 文件说明和画面均显示“张忠翰的将军池”风景，不含张忠本人或人物雕像"
+    },
+    {
+      "role_ids": [
+        "sun_sui"
+      ],
+      "person": "孙燧",
+      "local_file": "character_refs/web_source/sun_sui_reference.webp",
+      "sha256": "fe24a63594c75e7d8de461613b85f4d3078fbef0b4f84105e259488773c88b6d",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "孙燧 明朝中期大臣",
+      "verified_source_page": "http://baike.baidu.com/view/1690884.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "jiajing",
+        "zhu_houcong"
+      ],
+      "person": "朱厚熜（嘉靖帝）",
+      "local_file": "character_refs/preferred_refs/jiajing_reference.jpg",
+      "sha256": "96f5c8139f9c7007c02f3a4a2c2fde080af5331baac39f672473b141bde0ee8b",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Portrait officiel de l'empereur Jiajing.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Portrait_officiel_de_l%27empereur_Jiajing.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_shizhen"
+      ],
+      "person": "李时珍",
+      "local_file": "character_refs/preferred_refs/li_shizhen_reference.jpg",
+      "sha256": "a290652c1adff9188da1d2f1878624f6d84932e0e0a2ccbe769e9f8a6d6a6028",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Li Shizhen portrait.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Li_Shizhen_portrait.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "jiang_taihou"
+      ],
+      "person": "蒋太后",
+      "local_file": "character_refs/web_source/jiang_taihou_reference.jpg",
+      "sha256": "de6a322fbbd0cb1fd5ecd988b2f9af7ab7fe6371eee0fb432d3948131631a80b",
+      "status": "rejected",
+      "person_or_statue": true,
+      "identity_confirmed": false,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:孝洁肃皇后陈氏.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E5%AD%9D%E6%B4%81%E8%82%83%E7%9A%87%E5%90%8E%E9%99%88%E6%B0%8F.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明已核对；确认来源指向不同人物",
+      "reviewed_at": "2026-12-05",
+      "reason_code": "wrong-person-source",
+      "reason": "Commons 文件明确标注为“孝洁肃皇后陈氏”，并非蒋太后"
+    },
+    {
+      "role_ids": [
+        "zhang_cong"
+      ],
+      "person": "张璁",
+      "local_file": "character_refs/web_source/zhang_cong_reference.jpg",
+      "sha256": "8dfb2394d27cd658446cc77e8a6bb98ca163bb6102bf0774e9778746504ddc5a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "existing-reference",
+      "source_title": "zhang_cong_portrait.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Zhang_Cong_(cropped).jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "gui_e"
+      ],
+      "person": "桂萼",
+      "local_file": "character_refs/web_source/gui_e_reference.webp",
+      "sha256": "bf410ac9bbef2bd9ca60aa5b6261447b263410f143a5732c360de10833ef20a4",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "桂萼 明朝中期政治家、内阁次辅",
+      "verified_source_page": "http://baike.baidu.com/view/133689.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "huo_tao"
+      ],
+      "person": "霍韬",
+      "local_file": "character_refs/web_source/huo_tao_reference.webp",
+      "sha256": "6a6d286aa3bf22aee6372cdf74079d6d67f1724304b951553238a3f39709f8c1",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "霍韬 明朝官员、学者",
+      "verified_source_page": "http://baike.baidu.com/view/859034.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_shen"
+      ],
+      "person": "杨慎",
+      "local_file": "character_refs/web_source/yang_shen_reference.webp",
+      "sha256": "f910c97bd9eafa83ba3ef8aa2100cf4ece03884023790856048974406be0d685",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨慎 明代文学家、官员",
+      "verified_source_page": "http://baike.baidu.com/subview/41819/41819.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xia_yan"
+      ],
+      "person": "夏言",
+      "local_file": "character_refs/web_source/xia_yan_reference.webp",
+      "sha256": "f1dbd161b2e3ed96c4ee121f9e14b449a941f181009fec5ce86b9991d78ec38f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "夏言 明朝中期政治家、文学家、内阁首辅",
+      "verified_source_page": "http://baike.baidu.com/subview/236342/236342.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_jie"
+      ],
+      "person": "徐阶",
+      "local_file": "character_refs/preferred_refs/xu_jie_reference.jpg",
+      "sha256": "20055c60c8bf4ba2d943908a3d3e1530b846585a863d3e31cb8b2abd37f7c6d5",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:徐階.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E9%9A%8E.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yan_song"
+      ],
+      "person": "严嵩",
+      "local_file": "character_refs/preferred_refs/yan_song_reference.jpg",
+      "sha256": "02bd9da225e2607e95c3fa803e6da0ffdb3ae1537cad4e2ee9ed1c84d28c3b9e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Yansong2.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Yansong2.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shen_lian"
+      ],
+      "person": "沈炼",
+      "local_file": "character_refs/web_source/shen_lian_reference.webp",
+      "sha256": "c7dcc3c542192087843caedfa73831357ad85daa3223a7b73553acfc438f523f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "沈炼 明朝中期名臣、锦衣卫",
+      "verified_source_page": "http://baike.baidu.com/subview/709693/7611922.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_jisheng"
+      ],
+      "person": "杨继盛",
+      "local_file": "character_refs/web_source/yang_jisheng_reference.jpg",
+      "sha256": "c6f5b6f34d0cf0a48c05f7548560e70bfb49998c6c1e666741cf7f0bfa16cad8",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "existing-reference",
+      "source_title": "yang_jisheng_portrait.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Yang_Jisheng.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yan_shifan"
+      ],
+      "person": "严世蕃",
+      "local_file": "character_refs/web_source/yan_shifan_reference.webp",
+      "sha256": "38b0c064391d5e76bb397803bebf09190b32bec5c6633e56c1c9ab9cb35e8929",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "严世蕃 嘉靖朝首辅严嵩之子",
+      "verified_source_page": "http://baike.baidu.com/subview/724591/724591.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "lu_bing"
+      ],
+      "person": "陆炳",
+      "local_file": "character_refs/web_source/lu_bing_reference.webp",
+      "sha256": "4886a759a017be5415aaf8473d1a1f0c36e08023c189629d6e283849f6054866",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "陆炳 明朝锦衣卫首领",
+      "verified_source_page": "http://baike.baidu.com/subview/972964/972964.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "hu_zongxian"
+      ],
+      "person": "胡宗宪",
+      "local_file": "character_refs/web_source/hu_zongxian_reference.jpg",
+      "sha256": "6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "existing-reference",
+      "source_title": "hu_zongxian_portrait.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E8%83%A1%E5%AE%97%E6%86%B2.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_juzheng"
+      ],
+      "person": "张居正",
+      "local_file": "character_refs/preferred_refs/zhang_juzheng_reference.jpg",
+      "sha256": "0e4baf0fba8028b264d9f013bbd7a9cb2c7e83513133cb7e5b3107ee61681eaf",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:張居正-清晰版.jpeg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%B1%85%E6%AD%A3-%E6%B8%85%E6%99%B0%E7%89%88.jpeg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "gao_gong"
+      ],
+      "person": "高拱",
+      "local_file": "character_refs/web_source/gao_gong_reference.webp",
+      "sha256": "07079d78a93dd41722367c5a355b7a0983a19f315f13f7eb677e019e990b54a1",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "高拱 中国明朝中期政治改革家、思想家，内阁首辅",
+      "verified_source_page": "http://baike.baidu.com/subview/28419/28419.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yu_dayou"
+      ],
+      "person": "俞大猷",
+      "local_file": "character_refs/web_source/yu_dayou_reference.webp",
+      "sha256": "410b2933bef99b2ff447df11a92539d5fe1161fb03a6c45b53aed6c26a58fea1",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "俞大猷 中国明朝军事家、抗倭名将，民族英雄",
+      "verified_source_page": "http://baike.baidu.com/subview/28579/28579.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_wei"
+      ],
+      "person": "徐渭",
+      "local_file": "character_refs/web_source/xu_wei_reference.jpg",
+      "sha256": "d72f14aa3baef134bee09a55de9caa795773ff1ac3720a87ccbeedee96b1a4da",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "360-image-search",
+      "source_title": "徐渭画像揭秘",
+      "verified_source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4660180349095988443",
+      "verification_method": "原始来源网页可访问且图片标题明确；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_zhi"
+      ],
+      "person": "汪直（徽商／海盗）",
+      "local_file": "character_refs/web_source/wang_zhi_reference.jpg",
+      "sha256": "7c7090d524ccf0d8b15565ebbbe3af8348abcfbc4a8aa2688091c2158865e828",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "360-image-search",
+      "source_title": "明朝\"称王日本\"的海盗王汪直:和倭寇勾结,日本人为其修建雕像",
+      "verified_source_page": "https://www.163.com/dy/article/IPD5OMIJ0543UXIM.html",
+      "verification_method": "原始来源网页可访问且图片标题明确；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_qianxue"
+      ],
+      "person": "徐乾学",
+      "local_file": "character_refs/web_source/xu_qianxue_reference.webp",
+      "sha256": "a02b48bcf094289dd399a0ccec02a96c5b7fc4442e4fcce2961a1760e4b13f60",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "徐乾学 清代学者、藏书家",
+      "verified_source_page": "http://baike.baidu.com/subview/227629/227629.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "luo_longwen"
+      ],
+      "person": "罗龙文",
+      "local_file": "character_refs/web_source/luo_longwen_reference.webp",
+      "sha256": "6658ab661c73e740ff90be877c1e9bd08d7bd6376a0b8586b2579d8f970b4a99",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "罗龙文 明代制墨业代表人物",
+      "verified_source_page": "http://baike.baidu.com/view/223136.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "qi_jiguang"
+      ],
+      "person": "戚继光",
+      "local_file": "character_refs/preferred_refs/qi_jiguang_reference.jpg",
+      "sha256": "db28f55aeb53b66858f8a7ab3ca533b181727c356e297d5608694ba735225106",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Qi Jiguang Portrait.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Qi_Jiguang_Portrait.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "tan_lun"
+      ],
+      "person": "谭纶",
+      "local_file": "character_refs/web_source/tan_lun_reference.webp",
+      "sha256": "22b5edd9bb758328b78b9c33f8bc093f6abc8e29f12660f2fadb933a9db2d3d0",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "谭纶 明朝抗倭名将，军事家、戏曲家",
+      "verified_source_page": "http://baike.baidu.com/subview/76871/76871.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wang_shizhen"
+      ],
+      "person": "王世贞",
+      "local_file": "character_refs/web_source/wang_shizhen_reference.webp",
+      "sha256": "1d86da3fb1a546ffa6ad4c37bdef082f149422996b7fd8f3dbf7ae03b407c758",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "王世贞 明代文学家、史学家",
+      "verified_source_page": "http://baike.baidu.com/subview/26849/26849.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "hai_rui"
+      ],
+      "person": "海瑞",
+      "local_file": "character_refs/preferred_refs/hai_rui_reference.jpg",
+      "sha256": "aaafc49df2a3c19a5c354e0fd8b44a2b8bd18a82160905dc3e58b6e541366a9f",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:海青天像.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E9%9D%92%E5%A4%A9%E5%83%8F.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "gu_lin"
+      ],
+      "person": "顾璘",
+      "local_file": "character_refs/web_source/gu_lin_reference.webp",
+      "sha256": "18d6b5bf2dd1685573b20ff4f7a26b2d5c272c46453253b79601642937dd8554",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "顾璘 明代官员、文学家",
+      "verified_source_page": "http://baike.baidu.com/view/1151885.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "longqing"
+      ],
+      "person": "朱载垕",
+      "local_file": "character_refs/web_source/longqing_reference.webp",
+      "sha256": "237cfaa79fa994c559e5dd5c1b9672c844153d2efbd32f06e8f182924ef4e234",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "朱载坖 明朝第十二位皇帝",
+      "verified_source_page": "http://baike.baidu.com/item/%E6%9C%B1%E8%BD%BD%E5%9D%96/23415895",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shao_daxia"
+      ],
+      "person": "邵大侠",
+      "local_file": "character_refs/web_source/shao_daxia_reference.webp",
+      "sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
+      "status": "rejected",
+      "person_or_statue": true,
+      "identity_confirmed": false,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "邵大侠 明代权谋人物",
+      "verified_source_page": "http://baike.baidu.com/view/2275124.htm",
+      "verification_method": "百度百科封面与来源页已核对；反向图搜主要命中影视人物/演员剧照，未发现可核实历史画像",
+      "reviewed_at": "2026-12-05",
+      "reason_code": "modern-media-image",
+      "reason": "百度百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面，未发现可核实的历史画像；按演员照/剧照禁用规则移除"
+    },
+    {
+      "role_ids": [
+        "zhao_zhenji"
+      ],
+      "person": "赵贞吉",
+      "local_file": "character_refs/web_source/zhao_zhenji_reference.webp",
+      "sha256": "437d786f83ca1579d485fb0d00a3f246142b639015c35b69d63f8dae53b35097",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "赵贞吉 明朝中期大臣、学者",
+      "verified_source_page": "http://baike.baidu.com/subview/235720/8838938.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "anda"
+      ],
+      "person": "俺答",
+      "local_file": "character_refs/web_source/anda_reference.webp",
+      "sha256": "ae18b74c19dfdac5cf923814ab6f1c3e7a4c9ed0f53080c309463cd5148805ce",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "孛儿只斤·俺答 明代蒙古右翼土默特部首领",
+      "verified_source_page": "http://baike.baidu.com/item/%E5%AD%9B%E5%84%BF%E5%8F%AA%E6%96%A4%C2%B7%E4%BF%BA%E7%AD%94",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "feng_bao"
+      ],
+      "person": "冯保",
+      "local_file": "character_refs/web_source/feng_bao_reference.webp",
+      "sha256": "f520fa8f46c945ab16c839bfcc3a5a14eedcb85a460447676bf7e1b7d779a586",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "冯保 明朝中后期权宦",
+      "verified_source_page": "http://baike.baidu.com/subview/209859/209859.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wanli"
+      ],
+      "person": "朱翊钧",
+      "local_file": "character_refs/preferred_refs/wanli_reference.jpg",
+      "sha256": "8642b073706a430eae7f982d28a09f386c8c819d8572e47a7be061fefad5c673",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:MingShenzong1.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:MingShenzong1.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_taihou"
+      ],
+      "person": "李太后",
+      "local_file": "character_refs/web_source/li_taihou_reference.webp",
+      "sha256": "bea7d1fe510146583d3ba1c1804b481cc1c3ed1345658c41112603edaf0f0477",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李太后 明穆宗朱载坖的嫔妃",
+      "verified_source_page": "http://baike.baidu.com/subview/216999/216999.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_siwei"
+      ],
+      "person": "张四维",
+      "local_file": "character_refs/web_source/zhang_siwei_reference.webp",
+      "sha256": "08942616781a33e83f8ee8d9a60c63a317b46c84c0bb56f48aa84cd8103e9be6",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "张四维 明代中期政治家、内阁首辅",
+      "verified_source_page": "http://baike.baidu.com/subview/221708/6063002.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shen_shixing"
+      ],
+      "person": "申时行",
+      "local_file": "character_refs/web_source/shen_shixing_reference.webp",
+      "sha256": "72b32d492aa829a6ba778b28c9140adee869f445e440df3d25520ec5d25cf000",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "申时行 明代大臣",
+      "verified_source_page": "http://baike.baidu.com/view/209246.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yi_sun_sin"
+      ],
+      "person": "李舜臣",
+      "local_file": "character_refs/web_source/yi_sun_sin_reference.webp",
+      "sha256": "2967d885693bde5781bfb6661bb71e2426585b31346f3f4af4daa83f6068f335",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李舜臣 朝鲜半岛民族英雄",
+      "verified_source_page": "http://baike.baidu.com/subview/60237/5277567.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "seonjo"
+      ],
+      "person": "李昖",
+      "local_file": "character_refs/web_source/seonjo_reference.webp",
+      "sha256": "52427f55946cba5bfb2326b95a9c2e603d42c5eb841835a707c48abdd40d2d77",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李昖 朝鲜宣祖",
+      "verified_source_page": "http://baike.baidu.com/view/347592.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shen_weijing"
+      ],
+      "person": "沈惟敬",
+      "local_file": "character_refs/web_source/shen_weijing_reference.webp",
+      "sha256": "a39106a93f86686bf3ef91a5ff5fa2619aae98bd458336ca17d7243bb1d24baf",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "沈惟敬 明朝使臣",
+      "verified_source_page": "http://baike.baidu.com/view/1292712.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_rusong"
+      ],
+      "person": "李如松",
+      "local_file": "character_refs/web_source/li_rusong_reference.webp",
+      "sha256": "5cab2488fee45ab417f00bb648356c7441af8c0b4dcff272928a9934e702801c",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李如松 明朝后期名将",
+      "verified_source_page": "http://baike.baidu.com/subview/70277/19980790.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wu_weizhong"
+      ],
+      "person": "吴惟忠",
+      "local_file": "character_refs/web_source/wu_weizhong_reference.webp",
+      "sha256": "7580fe6fc797f1b243a771acc0d07b34122742157ac31ef114cb3d31f4f5b01e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "吴惟忠 明朝抗倭名将",
+      "verified_source_page": "http://baike.baidu.com/view/1370983.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "liu_ting"
+      ],
+      "person": "刘綎",
+      "local_file": "character_refs/web_source/liu_ting_reference.webp",
+      "sha256": "8bed966836f86fd3442f3e703185f2d56cf93634c448c73956fcf586b25da33a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "刘綎 明朝抗倭将领、军事家",
+      "verified_source_page": "http://baike.baidu.com/view/1094497.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "dong_yiyuan"
+      ],
+      "person": "董一元",
+      "local_file": "character_refs/web_source/dong_yiyuan_reference.webp",
+      "sha256": "98503a9946e9a4e9120592c8ffe19fdd15e8072e9d57e90e91284792469d2d35",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "董一元 明朝将领",
+      "verified_source_page": "http://baike.baidu.com/view/1668647.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "chen_lin"
+      ],
+      "person": "陈璘",
+      "local_file": "character_refs/web_source/chen_lin_reference.webp",
+      "sha256": "b7012409cdf28274bbd21ad92eeffad6f0264d4936e4970dde5d136aeae7bf31",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "陈璘 明朝抗倭名将",
+      "verified_source_page": "http://baike.baidu.com/subview/215080/9245246.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_changluo"
+      ],
+      "person": "朱常洛",
+      "local_file": "character_refs/preferred_refs/zhu_changluo_reference.jpg",
+      "sha256": "a38097d4d324a363ca14cbef1e2aeae1106f2f6fbc634f68637f529ab5b93dac",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:MingGuangzong1.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:MingGuangzong1.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "tang_xianzu"
+      ],
+      "person": "汤显祖",
+      "local_file": "character_refs/web_source/tang_xianzu_reference.webp",
+      "sha256": "489bc590a8c1cac485f7957b281dfc9f1445816712e33e6b10f1b2dc57051759",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "汤显祖 中国明代戏曲家、文学家",
+      "verified_source_page": "http://baike.baidu.com/subview/24370/17105203.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "gu_xiancheng"
+      ],
+      "person": "顾宪成",
+      "local_file": "character_refs/web_source/gu_xiancheng_reference.webp",
+      "sha256": "77d0d51d7ec5d9201ee82198eb1c4e3d8808b83980dc52251e16cf27ec755654",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "顾宪成 明代思想家",
+      "verified_source_page": "http://baike.baidu.com/view/68756.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "gao_panlong"
+      ],
+      "person": "高攀龙",
+      "local_file": "character_refs/web_source/gao_panlong_reference.webp",
+      "sha256": "29bf45f78dcf447ebd0d20ede5490e749ee83f399d1fca60a7d2d3084a5065c6",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "高攀龙 明朝政治家、思想家",
+      "verified_source_page": "http://baike.baidu.com/subview/41793/41793.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_changxun"
+      ],
+      "person": "朱常洵",
+      "local_file": "character_refs/web_source/zhu_changxun_reference.webp",
+      "sha256": "89e4a59186edf8286e70da57a9e377be360a809869c677d386edaf42ace28f32",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "朱常洵 明朝宗室，明神宗朱翊钧第三子",
+      "verified_source_page": "http://baike.baidu.com/view/121295.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "shen_yiguan"
+      ],
+      "person": "沈一贯",
+      "local_file": "character_refs/web_source/shen_yiguan_reference.webp",
+      "sha256": "bb0dffc10219613251a70d4281013a38521035cd087e9af9e44b8ae3613f7677",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "沈一贯 明代大臣，万历朝内阁首辅",
+      "verified_source_page": "http://baike.baidu.com/view/420744.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_wenda"
+      ],
+      "person": "张问达",
+      "local_file": "character_refs/web_source/zhang_wenda_reference.webp",
+      "sha256": "8d4a8c64410196146d89826adfd06993d80b17c7c076f51f0647576bf52f83ac",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "张问达 明朝官吏",
+      "verified_source_page": "http://baike.baidu.com/view/2529251.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_chengliang"
+      ],
+      "person": "李成梁",
+      "local_file": "character_refs/web_source/li_chengliang_reference.webp",
+      "sha256": "968f328e24e8fb2f5e447e772724808bc399abe598f572935928c31c2ba43f82",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李成梁 明朝中后期将领",
+      "verified_source_page": "http://baike.baidu.com/subview/50460/50460.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "nurhaci"
+      ],
+      "person": "努尔哈赤",
+      "local_file": "character_refs/preferred_refs/nurhaci_reference.jpg",
+      "sha256": "06bcd8d0364925802c88a0a52693856efb0ab19a1d57ac0a0bae5a68ab6c7319",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:清 佚名 《清太祖天命皇帝朝服像》.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%A4%AA%E7%A5%96%E5%A4%A9%E5%91%BD%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "ma_lin"
+      ],
+      "person": "马林",
+      "local_file": "character_refs/web_source/ma_lin_reference.jpg",
+      "sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
+      "status": "rejected",
+      "person_or_statue": true,
+      "identity_confirmed": false,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:SneevlietMerkelbach.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明已核对；确认来源指向不同人物",
+      "reviewed_at": "2026-12-05",
+      "reason_code": "wrong-person-source",
+      "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林"
+    },
+    {
+      "role_ids": [
+        "xiong_tingbi"
+      ],
+      "person": "熊廷弼",
+      "local_file": "character_refs/web_source/xiong_tingbi_reference.webp",
+      "sha256": "2b25b98df48f3f937bd6679544e81b2c903dd35b9a4d387fc8907e00d7d566cf",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "熊廷弼 明朝后期名臣",
+      "verified_source_page": "http://baike.baidu.com/view/100464.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_lian"
+      ],
+      "person": "杨涟",
+      "local_file": "character_refs/web_source/yang_lian_reference.webp",
+      "sha256": "3e2445b50e9797f7b341fbdb91034bb90353eeea78c5e430d7c682e0b15e3a1e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨涟 明末著名谏臣",
+      "verified_source_page": "http://baike.baidu.com/subview/81008/81008.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_youxiao"
+      ],
+      "person": "朱由校",
+      "local_file": "character_refs/preferred_refs/zhu_youxiao_reference.jpg",
+      "sha256": "bab994f93bfc24e616bfaea262ca1cb9f71f957e669fc79543766f064689fb58",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:明熹宗像.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%86%B9%E5%AE%97%E5%83%8F.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zuo_guangdou"
+      ],
+      "person": "左光斗",
+      "local_file": "character_refs/web_source/zuo_guangdou_reference.webp",
+      "sha256": "ca912dd908cd0d13451a2555922123446b2494b72879656066c47c52e22a9c07",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "左光斗 明朝晚期名臣",
+      "verified_source_page": "http://baike.baidu.com/subview/56146/56146.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "sun_chengzong"
+      ],
+      "person": "孙承宗",
+      "local_file": "character_refs/web_source/sun_chengzong_reference.webp",
+      "sha256": "c8abde65ee70c4683e7d2220c853fb3ff41e1a482eaeadc99ea03073ec3fe195",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "孙承宗 明末名臣",
+      "verified_source_page": "http://baike.baidu.com/view/140751.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yuan_chonghuan"
+      ],
+      "person": "袁崇焕",
+      "local_file": "character_refs/web_source/yuan_chonghuan_reference.webp",
+      "sha256": "21c9702581f718b253999f1820c5acb94ff39c36db9b5e15fa66d3057b5381db",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "袁崇焕 明朝末年大臣、名将",
+      "verified_source_page": "http://baike.baidu.com/subview/2853/18833880.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "mao_wenlong"
+      ],
+      "person": "毛文龙",
+      "local_file": "character_refs/web_source/mao_wenlong_reference.webp",
+      "sha256": "85e7cb7d07dbde3ed5bdef0a0f7ad80e0c547644b93b8be901d3a8b27ea3470e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "毛文龙 明末将领",
+      "verified_source_page": "http://baike.baidu.com/subview/34789/34789.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zu_dashou"
+      ],
+      "person": "祖大寿",
+      "local_file": "character_refs/web_source/zu_dashou_reference.webp",
+      "sha256": "16a17f841bccfcddf5c823c7d7a1a1d8bc355fba8522d6a5294b2bd6d8413e87",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "祖大寿 明末清初名将",
+      "verified_source_page": "http://baike.baidu.com/subview/412191/412191.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "man_gui"
+      ],
+      "person": "满桂",
+      "local_file": "character_refs/web_source/man_gui_reference.webp",
+      "sha256": "17ecab0ceacd62d2808b9cdd545d83ffe5e844ac0402f5f234f7f73435ace298",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "满桂 明朝历史人物",
+      "verified_source_page": "http://baike.baidu.com/view/578714.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "daishan"
+      ],
+      "person": "代善",
+      "local_file": "character_refs/preferred_refs/daishan_reference.jpg",
+      "sha256": "2769355ceef5696df567095a5da2c346455d0ca2dde88b7453c30743cb9f1563",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "zhwiki-page-image",
+      "source_title": "File:Daishan.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Daishan.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "dorgon"
+      ],
+      "person": "多尔衮",
+      "local_file": "character_refs/preferred_refs/dorgon_reference.jpg",
+      "sha256": "e31ec3e3eaec4a07e11bcac2a924931d799dd595243770f83e3397859fbc9b59",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Dorgon, the Prince Rui (17th century).jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Dorgon,_the_Prince_Rui_(17th_century).jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "hong_taiji"
+      ],
+      "person": "皇太极",
+      "local_file": "character_refs/preferred_refs/hong_taiji_reference.jpg",
+      "sha256": "952e75508630717ec00aa1754a0507d3704e66cb7ee42edd2ffb08b3e4a68b2a",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:Emperor Huang Taiji.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:Emperor_Huang_Taiji.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhu_youjian"
+      ],
+      "person": "朱由检",
+      "local_file": "character_refs/web_source/zhu_youjian_reference.gif",
+      "sha256": "f4a6f173fa6fcf4df87ab210bd0c7004c102e0427871c99448af9fcf464c9e5d",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "朱由检 明朝第十六位皇帝",
+      "verified_source_page": "http://baike.baidu.com/subview/17452/19526569.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "wen_tiren"
+      ],
+      "person": "温体仁",
+      "local_file": "character_refs/web_source/wen_tiren_reference.webp",
+      "sha256": "503190fd2bfcab715eeb2ae2d333090adb8de1bef8a36e4b0c158f89c28e7295",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "温体仁 明朝末年大臣",
+      "verified_source_page": "http://baike.baidu.com/view/98305.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "qian_qianyi"
+      ],
+      "person": "钱谦益",
+      "local_file": "character_refs/web_source/qian_qianyi_reference.webp",
+      "sha256": "45bf122fa0a7cd9441822c59f26f5e429e8eaa3e70076aff818ffeb215e6ffb0",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "钱谦益 明末清初诗人",
+      "verified_source_page": "http://baike.baidu.com/subview/63415/63415.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "zhang_xianzhong"
+      ],
+      "person": "张献忠",
+      "local_file": "character_refs/preferred_refs/zhang_xianzhong_reference.jpg",
+      "sha256": "f14e93119d717f19eb84fe3d4e7eeb650b70b4e7a5065ab50a8a5a088e6ba541",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "wikidata-p18",
+      "source_title": "File:張獻忠.jpg",
+      "verified_source_page": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E7%8D%BB%E5%BF%A0.jpg",
+      "verification_method": "Wikimedia Commons 文件页标题/说明匹配；文件哈希或缩放图视觉比对一致；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "li_zicheng"
+      ],
+      "person": "李自成",
+      "local_file": "character_refs/web_source/li_zicheng_reference.webp",
+      "sha256": "3c40627cd8ff8c6e65ae31a5834af0dbdd52e26b2b55b341321e411e83d9301b",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "李自成 明末农民起义领袖、大顺政权建立者",
+      "verified_source_page": "http://baike.baidu.com/subview/9761/6071479.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "hong_chengchou"
+      ],
+      "person": "洪承畴",
+      "local_file": "character_refs/web_source/hong_chengchou_reference.webp",
+      "sha256": "0b437d1ce15572d9ef5ffeddf72efc6dddc3e9e539df9815fea519d9349c70d2",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "洪承畴 明末清初历史人物",
+      "verified_source_page": "http://baike.baidu.com/subview/81030/81030.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "lu_xiangsheng"
+      ],
+      "person": "卢象升",
+      "local_file": "character_refs/web_source/lu_xiangsheng_reference.webp",
+      "sha256": "5378eb51890351ca33eba253aec7d13ad43a12399cf652f7b22911b49c94a796",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "卢象升 明末大臣、名将",
+      "verified_source_page": "http://baike.baidu.com/subview/168777/168777.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "yang_sichang"
+      ],
+      "person": "杨嗣昌",
+      "local_file": "character_refs/web_source/yang_sichang_reference.webp",
+      "sha256": "5cdc70a9ea838d067d596881aae1bf9d89a9d351bbf65589d4e199f0a6210ac3",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "杨嗣昌 明朝后期重臣、诗人",
+      "verified_source_page": "http://baike.baidu.com/view/456185.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "role_ids": [
+        "xu_xiake"
+      ],
+      "person": "徐霞客",
+      "local_file": "character_refs/web_source/xu_xiake_reference.webp",
+      "sha256": "d126be4d99db2b9c17e183a5c64e9a0efaaa877bfdb6681556e8a87d0751253e",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "baidu-baike",
+      "source_title": "徐霞客 明代地理学家、旅行家、文学家、探险家",
+      "verified_source_page": "http://baike.baidu.com/subview/5614/5614.htm",
+      "verification_method": "百度百科词条接口标题与封面图 URL 匹配；来源页可访问；逐图目视核验",
+      "reviewed_at": "2026-12-05"
+    }
+  ],
+  "summary": {
+    "available_reference_rows": 129,
+    "verified_references": 129,
+    "rejected_references": 4,
+    "person_or_statue_confirmed": 132,
+    "source_confirmed": 133,
+    "source_kind_counts": {
+      "360-image-search": 4,
+      "baidu-baike": 72,
+      "commons-search": 1,
+      "existing-reference": 3,
+      "wikidata-p18": 43,
+      "zhwiki-page-image": 10
+    }
+  }
+}
