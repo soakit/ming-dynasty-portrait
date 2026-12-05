@@ -105,6 +105,27 @@ Each card records:
 The generated head must satisfy the positive card and avoid the negative
 identity anchors.
 
+The canonical card document is
+`character_refs/_identity_cards.json`. Every card has an explicit
+`basis.kind = project_inference` and `basis.historical_claim = false`; a
+project-designed appearance must never be presented as a historical likeness.
+The planning step rejects a card that is missing, incomplete, duplicated, or
+has fewer than three distinct visual-conflict roles.
+
+The positive prompt contains the complete face card. The negative prompt
+contains the traits reserved by the nearest conflicting characters. This
+separation keeps every field visible without silently truncating the final
+conflict at the API prompt limit.
+
+Audit the current description-mode tasks with:
+
+```powershell
+py -3 scripts\audit_identity_cards.py
+```
+
+The command writes `character_refs/_identity_cards_audit.json`. A non-zero exit
+status blocks generation until every required card passes.
+
 ## Current 609 No-Reference Cards
 
 ### Yan Shifan
@@ -172,9 +193,16 @@ exception.
 
 1. Generate and review heads.
 2. Human approves one identity head per character.
-3. Generate full-body figures from the approved heads.
-4. Human reviews the corresponding figures.
-5. Only then update canonical production assets and downstream scenes.
+3. Generate a neutral upper-body identity anchor from the approved head.
+4. Verify the anchor against the approved head with the head identity gate.
+5. Generate full-body figures from the approved head and the verified
+   same-person anchor.
+6. Human reviews the corresponding figures.
+7. Only then update canonical production assets and downstream scenes.
+
+The second reference for a full-body figure must be the verified anchor of the
+same person. Do not use another character's face as the second identity
+reference.
 
 Working defaults:
 
@@ -182,11 +210,41 @@ Working defaults:
 - same-person adjacent stage similarity `>= 0.60`
 - same-person distant stage similarity `>= 0.50`
 - unrelated character similarity `<= 0.55`
-- full-body figure to approved head top-1 with similarity `>= 0.60`
+- upper-body identity anchor to approved head: target top-1, margin `>= 0.05`,
+  similarity `>= 0.60`
+- full-body figure to approved head: target top-1, margin `>= 0.05`,
+  calibrated similarity `>= 0.50`
 - related-character similarity requires the documented relationship check
 
-Thresholds are calibrated against human-approved examples. Relative identity
-ranking and trait conformity take precedence over one global cosine score.
+The `0.60` value is a head-scale identity threshold. Applying it directly to a
+small stylized face inside a full-body composition is invalid: in the current
+108 approved head-to-figure pairs, the median is `0.618`, the lower quartile is
+`0.540`, and `38%` are below `0.60`. The full-body floor therefore starts at
+`0.50` and must be calibrated per model and framing.
+
+Relative identity ranking, margin and trait conformity take precedence over one
+global cosine score. A wrong top-1 result is a hard rejection. A low score with
+the correct top-1 may enter human review only when the identity's documented
+distinctive traits are visibly satisfied.
+
+## Full-Body Identity Bootstrap
+
+Generate full-body figures in this order:
+
+1. Use the approved identity head as the sole reference.
+2. Generate a head-through-waist anchor with the face unobscured.
+3. Require the anchor to identify as the target with margin `>= 0.05` and
+   similarity `>= 0.60`.
+4. Use the approved head and the verified anchor as ordered references:
+   `[image1]` identity head, `[image2]` same-person anchor.
+5. Require the full-body face to identify as the target with margin `>= 0.05`
+   and similarity `>= 0.50`.
+6. Require the face to be unobscured and at least approximately one eighth of
+   the full figure height.
+
+Distinctive traits such as Yan Shifan's single blind eye, Qiu Luan's soft jowls
+with both eyes sighted, and Lu Bing's severe square jaw remain mandatory human
+checks. Their presence cannot be inferred from a single embedding score.
 
 ## Prohibited Technique
 

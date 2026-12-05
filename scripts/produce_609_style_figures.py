@@ -25,13 +25,13 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_SIZE = (736, 1312)
 TARGET_RATIO = OUTPUT_SIZE[0] / OUTPUT_SIZE[1]
 CONTENT_SCALE = 0.92
-IDENTITY_SIMILARITY_FLOOR = 0.40
+IDENTITY_SIMILARITY_FLOOR = 0.50
 NEAR_WHITE_LUMA = 245
 NEAR_WHITE_FRACTION = 0.95
 MIN_SUBJECT_HEIGHT_RATIO = 0.72
 MIN_SUBJECT_COVERAGE = 0.04
 MAX_SUBJECT_COVERAGE = 0.72
-SUBJECT_RGB_DISTANCE = 28
+SUBJECT_RGB_DISTANCE = 20
 FaceDetection = identity_qa.FaceDetection
 
 
@@ -569,7 +569,10 @@ def select_candidates(
         eligible = [
             candidate
             for candidate in group
-            if bool(candidate.get("metrics", {}).get("accepted"))
+            if bool(candidate.get("accepted"))
+            and bool(candidate.get("metrics", {}).get("accepted"))
+            and bool(candidate.get("identity", {}).get("accepted"))
+            and candidate.get("identity", {}).get("best_role") == base_name
             and identity_score(candidate) >= min_similarity
         ]
         if not eligible:
@@ -588,6 +591,47 @@ def select_candidates(
         )
         selected[base_name] = dict(best)
     return selected
+
+
+def identity_calibration_summary(
+    similarities: Sequence[float],
+    *,
+    thresholds: Sequence[float] = (0.50, 0.55, 0.60),
+) -> dict[str, Any]:
+    values = sorted(
+        float(value)
+        for value in similarities
+        if isinstance(value, (int, float)) and math.isfinite(float(value))
+    )
+    if not values:
+        raise ValueError("identity calibration requires at least one similarity")
+    quantiles = {
+        label: float(np.quantile(values, fraction))
+        for label, fraction in (
+            ("p05", 0.05),
+            ("p10", 0.10),
+            ("p25", 0.25),
+            ("median", 0.50),
+            ("p75", 0.75),
+            ("p90", 0.90),
+        )
+    }
+    rejections = {
+        f"{float(threshold):.2f}": {
+            "count": sum(value < float(threshold) for value in values),
+            "fraction": (
+                sum(value < float(threshold) for value in values) / len(values)
+            ),
+        }
+        for threshold in thresholds
+    }
+    return {
+        "count": len(values),
+        "minimum": values[0],
+        "maximum": values[-1],
+        **quantiles,
+        "rejections": rejections,
+    }
 
 
 def identity_decision(
