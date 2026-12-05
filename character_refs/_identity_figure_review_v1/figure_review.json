@@ -1,0 +1,1229 @@
+{
+  "schema_version": 1,
+  "status": "review_required",
+  "scope": "one approved identity head to one corresponding full-body figure",
+  "face_patch_or_compositing_used": false,
+  "selection_policy": "manual trait conformity among generated candidates; automatic SFace results retained but not used to hide failures",
+  "identity_metadata": {
+    "detector": "YuNet multi-scale score>=0.35",
+    "recognizer": "SFace cosine",
+    "heads": {
+      "chou_luan_prime": {
+        "detection": {
+          "bbox": [
+            741.5529696156095,
+            199.25109064083838,
+            1040.9675076793123,
+            619.7783663263748
+          ],
+          "landmarks": [
+            [
+              837.0752521514893,
+              361.6085051656421
+            ],
+            [
+              973.7541534423827,
+              375.5021132172131
+            ],
+            [
+              899.5929153442382,
+              448.62313225751365
+            ],
+            [
+              835.7565330505371,
+              505.8736071977459
+            ],
+            [
+              947.5392517089844,
+              514.0861082650273
+            ]
+          ],
+          "score": 0.9235262123161524
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\chou_luan_prime.png",
+        "sha256": "759f459e3eed35c2baab775c798a6a3844e0845a5027e0bc4c89bbbabd3b013e"
+      },
+      "jiajing_prime": {
+        "detection": {
+          "bbox": [
+            730.7008692256813,
+            255.46543117051246,
+            1065.0095761783714,
+            686.2072122721105
+          ],
+          "landmarks": [
+            [
+              815.1425659179687,
+              419.49201173209104
+            ],
+            [
+              973.950227355957,
+              431.7538548870816
+            ],
+            [
+              888.0948477745056,
+              513.5741440403006
+            ],
+            [
+              818.2583541870117,
+              571.9053855020492
+            ],
+            [
+              946.1864517211914,
+              584.6080195525956
+            ]
+          ],
+          "score": 0.9170788274506467
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\jiajing_prime.png",
+        "sha256": "01e4290cbe649aca44621e8b4b0117df351e207c1605a4d3e5e8b79a7c181fd2"
+      },
+      "lu_bing_prime": {
+        "detection": {
+          "bbox": [
+            711.5085270320825,
+            158.1501411040318,
+            1063.0991443241185,
+            591.3965577945337
+          ],
+          "landmarks": [
+            [
+              798.6701034545898,
+              320.385277920082
+            ],
+            [
+              971.5346099853515,
+              325.69714422173837
+            ],
+            [
+              883.5475708007813,
+              404.22592746755464
+            ],
+            [
+              808.8040550231933,
+              469.16675204918033
+            ],
+            [
+              959.8974411010742,
+              472.5885736851093
+            ]
+          ],
+          "score": 0.9166781628425623
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\lu_bing_prime.png",
+        "sha256": "f98b772c4dc8fe9f35a5974fd7340ad4b1c3fef980b0a1607d1c4b4304b1cc21"
+      },
+      "xia_yan_elder": {
+        "detection": {
+          "bbox": [
+            730.0525257161444,
+            182.42243123284132,
+            1053.4024562784846,
+            592.2272443136068
+          ],
+          "landmarks": [
+            [
+              823.5969223022461,
+              339.6470113452015
+            ],
+            [
+              981.938794708252,
+              345.76637209699453
+            ],
+            [
+              906.8289307594299,
+              426.8486381489071
+            ],
+            [
+              833.7724075317383,
+              483.537931181694
+            ],
+            [
+              962.2568649291992,
+              490.79151724726773
+            ]
+          ],
+          "score": 0.9010867268699468
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\xia_yan_elder.png",
+        "sha256": "b139e71f53f7920cf3b899fe0141a8b5a0c6637e21d3604744e8bbd4b061f3a0"
+      },
+      "yan_shifan_prime": {
+        "detection": {
+          "bbox": [
+            692.7665748491161,
+            140.11315491697107,
+            1081.829192362798,
+            626.0670662237393
+          ],
+          "landmarks": [
+            [
+              791.0316215515137,
+              294.8333226605191
+            ],
+            [
+              980.1555282592773,
+              270.1424393784153
+            ],
+            [
+              891.7335205078125,
+              364.48307825307376
+            ],
+            [
+              827.1584297180176,
+              462.82608649248635
+            ],
+            [
+              1008.7999328613281,
+              438.136206454918
+            ]
+          ],
+          "score": 0.8942441253573689
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\yan_shifan_prime.png",
+        "sha256": "0e4eda5c0374dc379347d85c22f8ee9728074f9e331a31cf28d103dca42c59b0"
+      },
+      "yan_song_elder": {
+        "detection": {
+          "bbox": [
+            715.6751393841126,
+            215.28618261440838,
+            1084.215818257489,
+            708.8329153193348
+          ],
+          "landmarks": [
+            [
+              823.4480724334717,
+              397.88090206625685
+            ],
+            [
+              1001.9645935058594,
+              414.54213960574623
+            ],
+            [
+              907.646450805664,
+              512.3337709187158
+            ],
+            [
+              822.9834850311279,
+              577.0869834357924
+            ],
+            [
+              973.5537002563476,
+              587.3731429303278
+            ]
+          ],
+          "score": 0.9186677862796956
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\yan_song_elder.png",
+        "sha256": "cea3f96f559d88eca82186ad2371eefb81c0922e0ad4b8bbb07518b5decb3460"
+      },
+      "zeng_xian_prime": {
+        "detection": {
+          "bbox": [
+            747.7586622159514,
+            163.92926776905995,
+            1045.3041765291657,
+            555.4486992732898
+          ],
+          "landmarks": [
+            [
+              818.3832702636719,
+              319.8406362064549
+            ],
+            [
+              962.2952369689941,
+              324.6425461065574
+            ],
+            [
+              885.9876059532165,
+              393.8086631232924
+            ],
+            [
+              828.4724945068359,
+              450.9503393954918
+            ],
+            [
+              945.6845443725585,
+              456.5284110314208
+            ]
+          ],
+          "score": 0.9152823522496479
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\zeng_xian_prime.png",
+        "sha256": "ebb399d8f1951fdc51f8c87c3d6931447406d943016067f7a057b6ee89ee7237"
+      },
+      "zhang_cong_elder": {
+        "detection": {
+          "bbox": [
+            718.2886410844943,
+            178.1516564301828,
+            1088.8059847699978,
+            703.5897973138404
+          ],
+          "landmarks": [
+            [
+              814.1034566879272,
+              376.9430925546448
+            ],
+            [
+              993.6597625732421,
+              373.32151319159834
+            ],
+            [
+              903.5072479248047,
+              479.770662568306
+            ],
+            [
+              834.5820388793945,
+              561.7021857923497
+            ],
+            [
+              993.8058166503906,
+              552.8459699453551
+            ]
+          ],
+          "score": 0.9251299887199506
+        },
+        "detection_count": 1,
+        "path": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\heads\\zhang_cong_elder.png",
+        "sha256": "476b502a44d76a13f91ec347510b3a04eaf2278a65c52776b95729f10e85fc5a"
+      }
+    }
+  },
+  "selected": {
+    "yan_song_elder": {
+      "base_name": "yan_song_elder",
+      "candidate": "006_yan_song_elder__c01",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\006_yan_song_elder__c01.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_song_elder.png",
+      "selection_basis": "highest target similarity among the four two-reference candidates",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\006_yan_song_elder__c01.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_song_elder.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          126,
+          126,
+          125
+        ],
+        "sha256": "1931eb145686ba16373f00424727018e08b022a2e1f7184a5eebdd076b2ac5d9"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_song_elder.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          126,
+          126,
+          125
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          174,
+          114,
+          538,
+          1186
+        ],
+        "subject_height_ratio": 0.817073,
+        "subject_coverage": 0.265939,
+        "top_margin": 114,
+        "bottom_margin": 126,
+        "issues": [],
+        "accepted": true,
+        "sha256": "1931eb145686ba16373f00424727018e08b022a2e1f7184a5eebdd076b2ac5d9"
+      },
+      "identity": {
+        "target": "yan_song_elder",
+        "similarity": 0.40514206886291504,
+        "margin": -0.0293046236038208,
+        "best_role": "chou_luan_prime",
+        "best_similarity": 0.4451856017112732,
+        "second_role": "xia_yan_elder",
+        "second_similarity": 0.43444669246673584,
+        "issues": [
+          "wrong_identity:chou_luan_prime",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            327.7680925665844,
+            176.36920857400062,
+            411.4325020671503,
+            300.05755505591276
+          ],
+          "landmarks": [
+            [
+              358.62969005871616,
+              223.6570765376091
+            ],
+            [
+              390.09112387314485,
+              223.58648862838746
+            ],
+            [
+              379.74599203890745,
+              249.29944944381714
+            ],
+            [
+              364.6636372303232,
+              267.047256565094
+            ],
+            [
+              388.12563347351585,
+              269.39064826965335
+            ]
+          ],
+          "score": 0.699684444108793
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "zhang_cong_elder": {
+      "base_name": "zhang_cong_elder",
+      "candidate": "008_zhang_cong_elder__c04",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\008_zhang_cong_elder__c04.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zhang_cong_elder.png",
+      "selection_basis": "highest target similarity and clear austere long-face silhouette",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\008_zhang_cong_elder__c04.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zhang_cong_elder.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          140,
+          139,
+          139
+        ],
+        "sha256": "3f8579da105c0a68c96d7ed6f130684a9dd02a9a926d9700f9cc1cb40faa4af7"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zhang_cong_elder.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          140,
+          139,
+          139
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          175,
+          119,
+          529,
+          1195
+        ],
+        "subject_height_ratio": 0.820122,
+        "subject_coverage": 0.282613,
+        "top_margin": 119,
+        "bottom_margin": 117,
+        "issues": [],
+        "accepted": true,
+        "sha256": "3f8579da105c0a68c96d7ed6f130684a9dd02a9a926d9700f9cc1cb40faa4af7"
+      },
+      "identity": {
+        "target": "zhang_cong_elder",
+        "similarity": 0.425918847322464,
+        "margin": -0.08687081933021545,
+        "best_role": "yan_song_elder",
+        "best_similarity": 0.5353281497955322,
+        "second_role": "chou_luan_prime",
+        "second_similarity": 0.5127896666526794,
+        "issues": [
+          "wrong_identity:yan_song_elder",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            334.43333885389666,
+            181.92635173924063,
+            416.66741845808104,
+            299.2897758471241
+          ],
+          "landmarks": [
+            [
+              367.41894837275856,
+              225.25266152620316
+            ],
+            [
+              399.7945607219898,
+              225.81666978597642
+            ],
+            [
+              388.7037496646467,
+              249.00833730697633
+            ],
+            [
+              370.36963281658035,
+              266.7415989875794
+            ],
+            [
+              395.47610235612706,
+              268.59825801849365
+            ]
+          ],
+          "score": 0.8676222877390157
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "jiajing_prime": {
+      "base_name": "jiajing_prime",
+      "candidate": "002_jiajing_prime__c03",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\002_jiajing_prime__c03.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\jiajing_prime.png",
+      "selection_basis": "highest target similarity and strongest retention of imperial costume and narrow face",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\002_jiajing_prime__c03.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\jiajing_prime.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          134,
+          133,
+          133
+        ],
+        "sha256": "ba2d40ccdd188d3f33e1b69281a650315ade16cee8c3e3e94cb9bb44c5b957a9"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\jiajing_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          134,
+          133,
+          133
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          160,
+          113,
+          553,
+          1183
+        ],
+        "subject_height_ratio": 0.815549,
+        "subject_coverage": 0.288126,
+        "top_margin": 113,
+        "bottom_margin": 129,
+        "issues": [],
+        "accepted": true,
+        "sha256": "ba2d40ccdd188d3f33e1b69281a650315ade16cee8c3e3e94cb9bb44c5b957a9"
+      },
+      "identity": {
+        "target": "jiajing_prime",
+        "similarity": 0.5197046399116516,
+        "margin": -0.08399862051010132,
+        "best_role": "chou_luan_prime",
+        "best_similarity": 0.6127577424049377,
+        "second_role": "yan_song_elder",
+        "second_similarity": 0.6037032604217529,
+        "issues": [
+          "wrong_identity:chou_luan_prime",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            336.5050978863244,
+            164.03597454400435,
+            425.54798833339953,
+            287.89577432303054
+          ],
+          "landmarks": [
+            [
+              367.8237731423551,
+              212.2295907959342
+            ],
+            [
+              400.53126500376754,
+              210.71109474897386
+            ],
+            [
+              388.9520441549402,
+              238.48382339477538
+            ],
+            [
+              372.3527069941869,
+              251.3399362564087
+            ],
+            [
+              397.9128882532997,
+              257.0769395828247
+            ]
+          ],
+          "score": 0.7655361992459442
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "yan_shifan_prime": {
+      "base_name": "yan_shifan_prime",
+      "candidate": "001_yan_shifan_prime__c03",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\pilot_flare_large_face\\001_yan_shifan_prime__c03.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_shifan_prime.png",
+      "selection_basis": "clearest preservation of one blind eye, obese round face, smug expression and gold-trimmed robe",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\pilot_flare_large_face\\001_yan_shifan_prime__c03.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_shifan_prime.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          136,
+          133,
+          130
+        ],
+        "sha256": "018a4b0205ea2554a88ec3258f9d1bd4fae731b55e0083daba9c5e22cdcf382c"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\yan_shifan_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          136,
+          133,
+          130
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          97,
+          72,
+          652,
+          1239
+        ],
+        "subject_height_ratio": 0.889482,
+        "subject_coverage": 0.476745,
+        "top_margin": 72,
+        "bottom_margin": 73,
+        "issues": [],
+        "accepted": true,
+        "sha256": "018a4b0205ea2554a88ec3258f9d1bd4fae731b55e0083daba9c5e22cdcf382c"
+      },
+      "identity": {
+        "target": "yan_shifan_prime",
+        "similarity": 0.3286900520324707,
+        "margin": 0.09820201992988586,
+        "best_role": "lu_bing_prime",
+        "best_similarity": 0.4818664491176605,
+        "second_role": "chou_luan_prime",
+        "second_similarity": 0.23048803210258484,
+        "issues": [
+          "wrong_identity:lu_bing_prime",
+          "identity_similarity_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            299.46805518334895,
+            120.61081047401824,
+            419.65243297549085,
+            280.092603083988
+          ],
+          "landmarks": [
+            [
+              341.10970618797876,
+              175.89078240394593
+            ],
+            [
+              396.28356406549227,
+              176.15689358711242
+            ],
+            [
+              376.8540319586199,
+              206.54608454704285
+            ],
+            [
+              346.98193724905883,
+              234.52814388275146
+            ],
+            [
+              392.83507501713746,
+              235.44493675231934
+            ]
+          ],
+          "score": 0.9109368548851037
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "lu_bing_prime": {
+      "base_name": "lu_bing_prime",
+      "candidate": "003_lu_bing_prime__c03",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\003_lu_bing_prime__c03.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\lu_bing_prime.png",
+      "selection_basis": "highest target similarity and strongest square-jaw Jinyiwei silhouette",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\003_lu_bing_prime__c03.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\lu_bing_prime.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          124,
+          122,
+          121
+        ],
+        "sha256": "0686fe5185d24187d3134ff052a2eee4294fb129cac82c3b3523babb591e436d"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\lu_bing_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          124,
+          122,
+          121
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          152,
+          109,
+          558,
+          1201
+        ],
+        "subject_height_ratio": 0.832317,
+        "subject_coverage": 0.285465,
+        "top_margin": 109,
+        "bottom_margin": 111,
+        "issues": [],
+        "accepted": true,
+        "sha256": "0686fe5185d24187d3134ff052a2eee4294fb129cac82c3b3523babb591e436d"
+      },
+      "identity": {
+        "target": "lu_bing_prime",
+        "similarity": 0.5614771246910095,
+        "margin": 0.009934604167938232,
+        "best_role": "chou_luan_prime",
+        "best_similarity": 0.6571254730224609,
+        "second_role": "zhang_cong_elder",
+        "second_similarity": 0.5515425205230713,
+        "issues": [
+          "wrong_identity:chou_luan_prime",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            335.4862414358563,
+            160.74750051419707,
+            424.739062532823,
+            288.1716314800504
+          ],
+          "landmarks": [
+            [
+              372.52463053328745,
+              208.4845597267151
+            ],
+            [
+              406.58945866746825,
+              208.59067301750184
+            ],
+            [
+              397.1363113105795,
+              234.56655782461166
+            ],
+            [
+              377.1358406683197,
+              254.4189010620117
+            ],
+            [
+              404.52775654487294,
+              254.9712778568268
+            ]
+          ],
+          "score": 0.8805715122458609
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "xia_yan_elder": {
+      "base_name": "xia_yan_elder",
+      "candidate": "004_xia_yan_elder__c03",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\004_xia_yan_elder__c03.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\xia_yan_elder.png",
+      "selection_basis": "highest target similarity and clearest long rectangular face with grey beard",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\004_xia_yan_elder__c03.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\xia_yan_elder.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          136,
+          134,
+          134
+        ],
+        "sha256": "6acbea07a4786a6bcbc14e8b39d9c1efc10d0d9a87381f67fdf69a80608f0d9b"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\xia_yan_elder.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          136,
+          134,
+          134
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          182,
+          118,
+          545,
+          1195
+        ],
+        "subject_height_ratio": 0.820884,
+        "subject_coverage": 0.286303,
+        "top_margin": 118,
+        "bottom_margin": 117,
+        "issues": [],
+        "accepted": true,
+        "sha256": "6acbea07a4786a6bcbc14e8b39d9c1efc10d0d9a87381f67fdf69a80608f0d9b"
+      },
+      "identity": {
+        "target": "xia_yan_elder",
+        "similarity": 0.4081112742424011,
+        "margin": -0.1046297550201416,
+        "best_role": "chou_luan_prime",
+        "best_similarity": 0.5447267889976501,
+        "second_role": "zhang_cong_elder",
+        "second_similarity": 0.5127410292625427,
+        "issues": [
+          "wrong_identity:chou_luan_prime",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            332.047769340217,
+            168.74863839294903,
+            416.02829857100016,
+            281.7839681133987
+          ],
+          "landmarks": [
+            [
+              363.4514235812642,
+              212.99645883291961
+            ],
+            [
+              399.12401238656645,
+              212.84312057495117
+            ],
+            [
+              389.4026808884815,
+              236.24557332992555
+            ],
+            [
+              371.19550900472575,
+              253.56751184463502
+            ],
+            [
+              398.82654573658385,
+              252.63743648529052
+            ]
+          ],
+          "score": 0.8628148810396027
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "zeng_xian_prime": {
+      "base_name": "zeng_xian_prime",
+      "candidate": "007_zeng_xian_prime__c02",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\007_zeng_xian_prime__c02.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zeng_xian_prime.png",
+      "selection_basis": "highest target similarity and clear lean frontier-official silhouette",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\work\\normalized\\007_zeng_xian_prime__c02.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zeng_xian_prime.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          136,
+          136,
+          135
+        ],
+        "sha256": "9731a1dd06a1f81ce91783e1ed79ff266ced5bcf5fd166f7c62663223f247ab1"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\zeng_xian_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          136,
+          136,
+          135
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          171,
+          123,
+          560,
+          1191
+        ],
+        "subject_height_ratio": 0.814024,
+        "subject_coverage": 0.285159,
+        "top_margin": 123,
+        "bottom_margin": 121,
+        "issues": [],
+        "accepted": true,
+        "sha256": "9731a1dd06a1f81ce91783e1ed79ff266ced5bcf5fd166f7c62663223f247ab1"
+      },
+      "identity": {
+        "target": "zeng_xian_prime",
+        "similarity": 0.49478113651275635,
+        "margin": -0.05706876516342163,
+        "best_role": "yan_song_elder",
+        "best_similarity": 0.5653772354125977,
+        "second_role": "chou_luan_prime",
+        "second_similarity": 0.551849901676178,
+        "issues": [
+          "wrong_identity:yan_song_elder",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            327.9111979141429,
+            159.6521457572128,
+            419.23511466134346,
+            279.51531029747474
+          ],
+          "landmarks": [
+            [
+              355.12441226034775,
+              209.13968813419342
+            ],
+            [
+              398.36295652256706,
+              207.87385454177857
+            ],
+            [
+              381.57244966554777,
+              232.5429883956909
+            ],
+            [
+              364.0860833935751,
+              249.54554109573365
+            ],
+            [
+              399.195383736018,
+              248.59860553741456
+            ]
+          ],
+          "score": 0.8944814530544494
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    },
+    "chou_luan_prime": {
+      "base_name": "chou_luan_prime",
+      "candidate": "001_chou_luan_prime__c02",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\pilot_qiu_large_face\\001_chou_luan_prime__c02.png",
+      "selected_path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\chou_luan_prime.png",
+      "selection_basis": "clearest soft heavy jowls, both eyes sighted, broad flat nose and pompous stance without Lu Bing's chiseled jaw",
+      "normalization": {
+        "source": "D:\\workspace\\ming-dynasty-portrait\\tmp\\609_identity_figure_review_v1\\pilot_qiu_large_face\\001_chou_luan_prime__c02.png",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\chou_luan_prime.png",
+        "source_size": [
+          736,
+          1312
+        ],
+        "crop_box": [
+          0,
+          0,
+          736,
+          1312
+        ],
+        "target_size": [
+          736,
+          1312
+        ],
+        "content_size": [
+          677,
+          1207
+        ],
+        "content_offset": [
+          29,
+          52
+        ],
+        "content_scale": 0.92,
+        "canvas_background_rgb": [
+          142,
+          138,
+          136
+        ],
+        "sha256": "4ff7be7d594530e04c10662c68871a21914e6bbf9f3b1a1c331830c684f4705c"
+      },
+      "metrics": {
+        "path": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_figure_review_v1\\selected\\chou_luan_prime.png",
+        "size": [
+          736,
+          1312
+        ],
+        "mode": "RGBA",
+        "background_rgb": [
+          142,
+          138,
+          136
+        ],
+        "near_white_fraction": 0.0,
+        "subject_bbox": [
+          95,
+          76,
+          656,
+          1242
+        ],
+        "subject_height_ratio": 0.88872,
+        "subject_coverage": 0.444255,
+        "top_margin": 76,
+        "bottom_margin": 70,
+        "issues": [],
+        "accepted": true,
+        "sha256": "4ff7be7d594530e04c10662c68871a21914e6bbf9f3b1a1c331830c684f4705c"
+      },
+      "identity": {
+        "target": "chou_luan_prime",
+        "similarity": 0.37942567467689514,
+        "margin": -0.07574865221977234,
+        "best_role": "lu_bing_prime",
+        "best_similarity": 0.5457174777984619,
+        "second_role": "zhang_cong_elder",
+        "second_similarity": 0.4551743268966675,
+        "issues": [
+          "wrong_identity:lu_bing_prime",
+          "identity_similarity_below_threshold",
+          "identity_margin_below_threshold"
+        ],
+        "accepted": false,
+        "detection": {
+          "bbox": [
+            316.9728791636472,
+            121.77158596003153,
+            438.32117368293746,
+            258.10146329915426
+          ],
+          "landmarks": [
+            [
+              366.09616377891604,
+              162.42140522003174
+            ],
+            [
+              413.99532324490775,
+              159.80928649902344
+            ],
+            [
+              401.7504385520489,
+              185.81978173255922
+            ],
+            [
+              373.73638911765266,
+              205.5116163253784
+            ],
+            [
+              417.61416583472976,
+              211.7301714897156
+            ]
+          ],
+          "score": 0.7942142383006301
+        },
+        "detection_count": 1
+      },
+      "automatic_identity_accepted": false,
+      "manual_identity_review": "pending"
+    }
+  },
+  "automatic_gate": {
+    "similarity_floor": 0.6,
+    "all_selected_pass": false,
+    "note": "SFace materially under-scores small stylized full-body faces; every selected image still requires human confirmation."
+  }
+}
