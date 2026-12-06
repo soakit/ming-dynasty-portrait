@@ -9,6 +9,11 @@ import tempfile
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
+try:
+    from scripts import identity_cards
+except ImportError:
+    import identity_cards  # type: ignore[no-redef]
+
 
 ROOT = Path(__file__).resolve().parents[1]
 LIBRARY_ID = "609_882"
@@ -16,6 +21,7 @@ STYLE_HEAD = ROOT / "assets" / "style" / "609_style_board_no_face.png"
 RELEASE_REPORT = ROOT / "character_refs" / "_release_manifest_report.json"
 RELEASE_MANIFEST = ROOT / "character_refs" / "_release_manifest.json"
 EXISTING_PLAN = ROOT / "productions" / "non_609_head_rebuild" / "planned" / "plan.json"
+BIBLE = ROOT / "character_refs" / "_character_bible.json"
 FORMAL_HEADS = ROOT / "assets" / "character_heads"
 DEFAULT_OUTPUT = ROOT / "productions" / "609_882_head_candidates_20261206"
 PRESENTATION_REUSE = {
@@ -32,6 +38,8 @@ WAVE_RANGES = {
     "811_882": (811, 882),
 }
 WAVE_ORDER = tuple(WAVE_RANGES)
+MAX_PROMPT_CHARS = 1600
+MAX_NEGATIVE_PROMPT_CHARS = 800
 CANDIDATE_FIELDS = (
     "name",
     "base_name",
@@ -106,6 +114,18 @@ def _normalize_references(row: Mapping[str, str]) -> dict[str, str]:
     return result
 
 
+def _compact_prompt(prompt: str, maximum: int = MAX_PROMPT_CHARS) -> str:
+    normalized = " ".join(prompt.split())
+    if len(normalized) <= maximum:
+        return normalized
+    marker = " ... "
+    head_length = (maximum - len(marker)) // 2
+    tail_length = maximum - len(marker) - head_length
+    head = normalized[:head_length].rsplit(" ", 1)[0].rstrip(" .;:")
+    tail = normalized[-tail_length:].split(" ", 1)[-1].lstrip(" .;:")
+    return f"{head}{marker}{tail}"
+
+
 def load_missing_head_keys(
     report_path: Path = RELEASE_REPORT,
     *,
@@ -170,6 +190,26 @@ def load_existing_plan_rows(plan_path: Path = EXISTING_PLAN) -> dict[str, dict[s
             )
             normalized["base_name"] = name
             normalized["name"] = name
+            references = json.loads(normalized.get("ref_images_json", "[]"))
+            repaired: list[str] = []
+            for index, reference in enumerate(references):
+                path = Path(reference)
+                if path.is_file():
+                    repaired.append(str(path.resolve()))
+                    continue
+                if index == 0 and normalized.get("reference_mode") != "description":
+                    raise CandidatePassError(
+                        f"identity reference is missing for {name}: {path}"
+                    )
+                repaired.append(str(STYLE_HEAD.resolve()))
+            repaired = list(dict.fromkeys(repaired))
+            if not repaired:
+                raise CandidatePassError(f"no references remain for {name}")
+            normalized["ref_image"] = repaired[0]
+            normalized["ref_images_json"] = json.dumps(
+                repaired,
+                ensure_ascii=False,
+            )
             rows[name] = normalized
     return rows
 
@@ -193,6 +233,7 @@ def build_candidate_plan(
     release_report_path: Path = RELEASE_REPORT,
     existing_plan_path: Path = EXISTING_PLAN,
     release_manifest_path: Path = RELEASE_MANIFEST,
+    bible_path: Path = BIBLE,
     presentation_reuse: Mapping[str, str] = PRESENTATION_REUSE,
 ) -> dict[str, Any]:
     expected = set(load_missing_head_keys(release_report_path))
@@ -216,6 +257,42 @@ def build_candidate_plan(
         raise CandidatePassError(
             f"existing plan contains extra material rows: {unexpected_rows}"
         )
+    bible = _load_json(bible_path, "character bible")
+    bible_roles = bible.get("roles")
+    if not isinstance(bible_roles, Mapping):
+        raise CandidatePassError("character bible has no roles object")
+    for base, row in material_rows.items():
+        if row.get("reference_mode") != "description":
+            continue
+        role_id = row["role_id"]
+        role = bible_roles.get(role_id)
+        if not isinstance(role, Mapping):
+            raise CandidatePassError(f"character bible has no role: {role_id}")
+        if isinstance(role.get("identity_card"), Mapping):
+            try:
+                row["prompt"] = identity_cards.build_description_prompt(
+                    display_name=row.get("display_name", role_id),
+                    role_id=role_id,
+                    role=role,
+                    stage_id=row["stage_id"],
+                )
+                row["negative_prompt"] = (
+                    identity_cards.build_description_negative_prompt(role)
+                )
+            except ValueError as error:
+                raise CandidatePassError(
+                    f"cannot rebuild description prompt for {base}: {error}"
+                ) from error
+        else:
+            row["prompt"] = _compact_prompt(row.get("prompt", ""))
+        row["prompt"] = _compact_prompt(row.get("prompt", ""))
+    for base, row in material_rows.items():
+        if len(row.get("prompt", "")) > MAX_PROMPT_CHARS:
+            raise CandidatePassError(f"prompt exceeds {MAX_PROMPT_CHARS}: {base}")
+        if len(row.get("negative_prompt", "")) > MAX_NEGATIVE_PROMPT_CHARS:
+            raise CandidatePassError(
+                f"negative prompt exceeds {MAX_NEGATIVE_PROMPT_CHARS}: {base}"
+            )
     for source, target in reuse.items():
         if source not in expected:
             raise CandidatePassError(f"presentation source is not missing: {source}")

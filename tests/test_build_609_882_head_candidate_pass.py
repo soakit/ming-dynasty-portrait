@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from scripts import build_609_882_head_candidate_pass as module
+from scripts import generate_images
 
 
 def write_json(path: Path, value: Any) -> None:
@@ -64,6 +65,21 @@ class CandidatePlanTests(unittest.TestCase):
         for base in plan["presentation_reuse"]:
             self.assertNotIn(base, plan["generation_bases"])
 
+    def test_every_generation_request_fits_provider_limits(self) -> None:
+        plan = module.build_candidate_plan()
+
+        for base in plan["generation_bases"]:
+            row = plan["rows"][base]
+            self.assertLessEqual(len(row["prompt"]), 1600, base)
+            self.assertLessEqual(len(row["negative_prompt"]), 800, base)
+            generate_images.validate_image_request(
+                row["prompt"],
+                row["negative_prompt"],
+                row["size"],
+                provider=row["provider"],
+                model=row["model"],
+            )
+
     def test_write_plan_outputs_manifests_and_approved_selection(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "candidate-pass"
@@ -88,6 +104,73 @@ class CandidatePlanTests(unittest.TestCase):
             self.assertEqual(len(approved["assets"]), 16)
             self.assertEqual(result["material_identities"], 138)
 
+    def test_missing_style_reference_uses_face_free_board(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            identity = root / "identity.png"
+            identity.write_bytes(b"identity")
+            missing_style = root / "missing-style.png"
+            manifest = root / "batch.csv"
+            write_csv(
+                manifest,
+                [
+                    {
+                        "name": "role_a_prime",
+                        "role_id": "role_a",
+                        "stage_id": "prime",
+                        "first_episode": "609",
+                        "reference_mode": "historical_reference",
+                        "ref_image": str(identity),
+                        "ref_images_json": json.dumps(
+                            [str(identity), str(missing_style)]
+                        ),
+                    }
+                ],
+            )
+            plan_path = root / "plan.json"
+            write_json(
+                plan_path,
+                {"batches": [{"manifest": str(manifest)}]},
+            )
+
+            rows = module.load_existing_plan_rows(plan_path)
+
+        references = json.loads(rows["role_a_prime"]["ref_images_json"])
+        self.assertEqual(references[0], str(identity.resolve()))
+        self.assertEqual(references[1], str(module.STYLE_HEAD.resolve()))
+
+    def test_missing_identity_reference_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "batch.csv"
+            write_csv(
+                manifest,
+                [
+                    {
+                        "name": "role_a_prime",
+                        "role_id": "role_a",
+                        "stage_id": "prime",
+                        "first_episode": "609",
+                        "reference_mode": "historical_reference",
+                        "ref_image": str(root / "missing-identity.png"),
+                        "ref_images_json": json.dumps(
+                            [str(root / "missing-identity.png")]
+                        ),
+                    }
+                ],
+            )
+            plan_path = root / "plan.json"
+            write_json(
+                plan_path,
+                {"batches": [{"manifest": str(manifest)}]},
+            )
+
+            with self.assertRaisesRegex(
+                module.CandidatePassError,
+                "identity reference is missing",
+            ):
+                module.load_existing_plan_rows(plan_path)
+
     def test_coverage_rejects_unknown_extra_stage(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -110,7 +193,7 @@ class CandidatePlanTests(unittest.TestCase):
                         "role_id": "role_a",
                         "stage_id": "prime",
                         "first_episode": "609",
-                        "reference_mode": "description",
+                        "reference_mode": "historical_reference",
                         "ref_images_json": json.dumps(
                             [str(module.STYLE_HEAD.resolve())]
                         ),
@@ -120,7 +203,7 @@ class CandidatePlanTests(unittest.TestCase):
                         "role_id": "role_b",
                         "stage_id": "prime",
                         "first_episode": "610",
-                        "reference_mode": "description",
+                        "reference_mode": "historical_reference",
                         "ref_images_json": json.dumps(
                             [str(module.STYLE_HEAD.resolve())]
                         ),

@@ -11,8 +11,12 @@ from typing import Any, Callable, Mapping, Sequence
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps, UnidentifiedImageError
 
-from scripts import identity_qa
-from scripts import plan_missing_stage_assets
+try:
+    from scripts import identity_qa
+    from scripts import plan_missing_stage_assets
+except ImportError:
+    import identity_qa  # type: ignore[no-redef]
+    import plan_missing_stage_assets  # type: ignore[no-redef]
 
 
 ROOT = Path(__file__).resolve().parents[1]
