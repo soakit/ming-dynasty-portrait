@@ -9,8 +9,9 @@ Approved scope, pending written-spec review.
 ## Goal
 
 Complete an auditable candidate-only production pass for every missing
-`609_882` identity head, produce the corresponding deferred full-body plans,
-and add a release-manifest validator for exact downstream asset selections.
+material `609_882` identity head, reconcile presentation-only states to their
+canonical identity stages, produce deferred full-body plans, and add a
+release-manifest validator for exact downstream asset selections.
 
 Candidates must not be installed as canonical assets. This pass does not write
 release approvals and does not generate full-body figures.
@@ -22,10 +23,10 @@ release approvals and does not generate full-body figures.
 - 141 head slots are missing from the release manifest.
 - The existing `productions/non_609_head_rebuild/planned` pass covers 138 of
   those missing stage heads.
-- The uncovered stages are `chou_luan_decline`, `shen_lian_exile`, and
-  `yan_shifan_fall`.
-- `assets/character_heads/yan_shifan_fall.png` already exists but is not
-  approved. It can enter the candidate inventory without being regenerated.
+- The remaining three keys, `chou_luan_decline`, `shen_lian_exile`, and
+  `yan_shifan_fall`, are presentation states rather than material identity
+  stages. They must reuse their role's prime identity and must not receive a
+  separate head or full-body image.
 - `assets/character_heads/ma_lin_prime.png` and
   `assets/character_heads/shao_daxia_prime.png` exist but were derived from
   rejected references. They must not be used as canonical or identity anchors.
@@ -36,6 +37,8 @@ release approvals and does not generate full-body figures.
 
 - Do not install or overwrite files under `assets/character_heads/`.
 - Do not generate or install full-body figures.
+- Do not generate separate assets for expression, decline, downfall, exile, or
+  other presentation states.
 - Do not write `character_refs/_release_approvals.json`.
 - Do not rebuild the canonical `_release_manifest.json`.
 - Do not mark any candidate as human-approved.
@@ -102,19 +105,19 @@ single reproducible candidate plan.
 
 ### Coverage Rules
 
-The plan must exactly cover the 141 unapproved `609_882` head keys from the
-release report.
+The plan must reconcile all 141 unapproved `609_882` head keys from the release
+report:
+
+- 138 material identity stages receive candidate records;
+- 3 presentation states map to an existing or candidate prime identity;
+- no presentation state receives a separate generated image.
 
 - Reuse the 138 actionable rows from the existing six-batch plan.
-- Add `chou_luan_decline` using the approved `chou_luan_prime` head as its
-  identity anchor when that asset is valid.
-- Add `shen_lian_exile` through the same reference-tier rules used by the
-  existing rebuild planner.
-- Add `yan_shifan_fall` to the candidate inventory from the existing formal
-  file, with its SHA-256 and an `existing_unapproved_candidate` status.
-- Reject any plan with missing, extra, or duplicate stage coverage.
-- Generate one strong candidate request per missing stage other than
-  `yan_shifan_fall`.
+- Map `chou_luan_decline` to `chou_luan_prime`.
+- Map `shen_lian_exile` to `shen_lian_prime`.
+- Map `yan_shifan_fall` to `yan_shifan_prime`.
+- Reject any plan with missing, extra, or duplicate stage-key coverage.
+- Generate one strong candidate request per material identity stage.
 
 ### Reference Selection
 
@@ -151,11 +154,8 @@ Use one candidate per stage with:
 - requested size: `16*9`
 - prompt and negative-prompt limits enforced by `generate_images.py`
 
-The expected workload is:
-
-- 140 newly generated stage-head candidates;
-- 1 existing unapproved `yan_shifan_fall` candidate;
-- 141 total candidate records across the missing stage set.
+The expected workload is exactly 138 newly generated material identity-head
+candidates. Presentation states produce reuse mappings and zero image requests.
 
 ### Execution Safety
 
@@ -204,13 +204,18 @@ review material.
 
 ## Workstream 5: Deferred Full-Body Plans
 
-Produce a figure-plan record for all 141 stages. Each record contains:
+Produce a figure-plan record for all 141 missing release keys:
+
+- 138 material identity stages use `status: awaiting_head_review`;
+- 3 presentation states use `status: reuse_canonical_identity`.
+
+Each record contains:
 
 - role ID and stage ID;
-- expected head candidate path;
-- full-body prompt and negative prompt;
-- expected figure output name;
-- `status: awaiting_head_review`;
+- expected head candidate path or canonical reuse target;
+- full-body prompt and negative prompt for material stages;
+- expected figure output name or reuse target;
+- `status: awaiting_head_review` or `reuse_canonical_identity`;
 - a human-review requirement reference.
 
 No full-body image request is submitted in this pass.
@@ -263,12 +268,15 @@ Tests are written before implementation and include:
    global release remains unready.
 2. Scoped validation fails closed for missing, duplicate, unknown, or tampered
    requirements.
-3. Candidate planning covers exactly 141 missing heads with no extras.
-4. Existing `yan_shifan_fall` is inventoried rather than regenerated.
+3. Candidate planning reconciles exactly 141 missing keys with 138 material
+   candidates and 3 presentation-state mappings.
+4. `chou_luan_decline`, `shen_lian_exile`, and `yan_shifan_fall` receive no
+   generation request.
 5. `ma_lin` and `shao_daxia` use the no-face style board and never their
    rejected references or existing formal heads.
 6. The generation manifest contains one request per newly generated stage.
-7. Figure planning yields 141 deferred records and no figure requests.
+7. Figure planning yields 138 deferred records, 3 presentation-state reuse
+   records, and no figure requests.
 8. Candidate reporting does not mutate canonical assets, approvals, or the
    release manifest.
 9. Contact-sheet grouping covers every wave and every candidate exactly once.
@@ -278,11 +286,12 @@ Tests are written before implementation and include:
 
 - Scoped release validation can validate the existing 16 approved assets
   without requiring global readiness.
-- The missing-head coverage report contains exactly 141 unique stage keys.
-- The candidate directory contains 141 reviewable records: 140 generated
-  candidates plus the inventoried `yan_shifan_fall`.
-- The figure plan contains exactly 141 `awaiting_head_review` records and zero
-  figure generation requests.
+- The missing-head coverage report contains exactly 141 unique release keys:
+  138 generated identities and 3 presentation-state reuse mappings.
+- The candidate directory contains exactly 138 reviewable material identity
+  records.
+- The figure plan contains 138 `awaiting_head_review` records, 3
+  `reuse_canonical_identity` records, and zero figure generation requests.
 - All tracked manifests, hashes, QA reports, contact sheets, and summary
   documents are reproducible.
 - No file under `assets/character_heads/` or `assets/character_figures_v1/`
