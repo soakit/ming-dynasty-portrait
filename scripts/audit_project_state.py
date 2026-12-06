@@ -263,6 +263,9 @@ def collect_project_state(root: Path = ROOT) -> dict[str, Any]:
             "no_reference_card_audit_status": card_audit.get("status"),
             "no_reference_cards_checked": card_audit.get("checked"),
             "no_reference_card_audit_issues": len(card_audit.get("issues", [])),
+            "max_visual_basis_similarity": card_audit.get("basis", {}).get(
+                "max_visual_basis_similarity"
+            ),
         },
         "assets": {
             "heads": len(heads),

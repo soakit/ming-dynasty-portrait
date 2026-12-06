@@ -11,13 +11,12 @@
     "stages": 278
   },
   "summary": {
-    "collected": 214,
-    "missing": 35,
+    "collected": 212,
+    "missing": 37,
     "by_source": {
       "360-image-search": 62,
-      "baidu-baike": 146,
-      "existing-reference": 5,
-      "wikidata-p18": 1
+      "baidu-baike": 145,
+      "existing-reference": 5
     }
   },
   "missing": [
@@ -33,9 +32,11 @@
     "li_xuanshi",
     "lin_run",
     "ma_gui",
+    "ma_lin",
     "ma_ye",
     "mao_haifeng",
     "nikan_wailan",
+    "shao_daxia",
     "shi_xing",
     "wang_an",
     "wang_bengu",

@@ -14,9 +14,11 @@
     "li_xuanshi",
     "lin_run",
     "ma_gui",
+    "ma_lin",
     "ma_ye",
     "mao_haifeng",
     "nikan_wailan",
+    "shao_daxia",
     "shi_xing",
     "wang_an",
     "wang_bengu",
@@ -39,9 +41,9 @@
     "zu_chengxun"
   ],
   "summary": {
-    "roles": 35,
-    "identity_cards": 35,
+    "roles": 37,
+    "identity_cards": 37,
     "reference_audit_rejected": 37,
-    "source_manifest_missing": 35
+    "source_manifest_missing": 37
   }
 }

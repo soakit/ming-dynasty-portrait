@@ -107,6 +107,8 @@ HIGH_RISK_ROLE_IDS = (
     "zheng_guifei",
     "jiang_taihou",
     "zhang_zhong",
+    "ma_lin",
+    "shao_daxia",
 )
 
 
@@ -152,7 +154,13 @@ def apply_identity_enrichment(
     review_zh = str(enrichment.get("review_zh") or "").strip()
     rationale_zh = str(enrichment.get("rationale_zh") or "").strip()
     anchors = enrichment.get("anchors")
-    if not review_zh or not rationale_zh or not isinstance(anchors, Mapping):
+    visual_basis = enrichment.get("visual_basis")
+    if (
+        not review_zh
+        or not rationale_zh
+        or not isinstance(anchors, Mapping)
+        or not isinstance(visual_basis, Mapping)
+    ):
         raise ValueError(f"identity enrichment is incomplete: {role_id}")
     basis = result.get("basis")
     if not isinstance(basis, dict):
@@ -164,6 +172,10 @@ def apply_identity_enrichment(
             axis: str(anchors.get(axis) or "").strip()
             for axis in ("structure", "surface", "bearing")
         }
+    }
+    result["visual_basis"] = {
+        axis: str(visual_basis.get(axis) or "").strip()
+        for axis in identity_cards.VISUAL_BASIS_AXES
     }
     return result
 
@@ -704,8 +716,8 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             "“无可靠参考图”，人物图描述属于项目想象，不主张历史真人长相。"
         ),
         "",
-        "| 角色 | 状态 | 移除原因 | 中文审阅 | 造型依据 | 差异锚点 | 英文身份摘要 | 服饰与轮廓 |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| 角色 | 状态 | 移除原因 | 中文审阅 | 造型依据 | 差异锚点 | 六维视觉依据 | 英文身份摘要 | 服饰与轮廓 |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for role_id, entry in roles.items():
         reason_code = str(entry.get("reason_code") or "")
@@ -724,13 +736,28 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             raise ValueError(f"curation role has no identity card: {role_id}")
         basis = card.get("basis")
         anchors = card.get("differentiation", {}).get("anchors", {})
-        if not isinstance(basis, Mapping) or not isinstance(anchors, Mapping):
+        visual_basis = card.get("visual_basis")
+        if (
+            not isinstance(basis, Mapping)
+            or not isinstance(anchors, Mapping)
+            or not isinstance(visual_basis, Mapping)
+        ):
             raise ValueError(f"curation role has incomplete identity card: {role_id}")
         anchor_text = "；".join(
             [
                 f"结构锚点={str(anchors.get('structure') or '').strip()}",
                 f"皮相锚点={str(anchors.get('surface') or '').strip()}",
                 f"举止锚点={str(anchors.get('bearing') or '').strip()}",
+            ]
+        )
+        visual_basis_text = "；".join(
+            [
+                f"身份压力={str(visual_basis.get('identity_pressure') or '').strip()}",
+                f"社会剪影={str(visual_basis.get('social_silhouette') or '').strip()}",
+                f"年龄风化={str(visual_basis.get('age_and_weathering') or '').strip()}",
+                f"服饰构造={str(visual_basis.get('costume_construction') or '').strip()}",
+                f"习惯动作={str(visual_basis.get('habitual_motion') or '').strip()}",
+                f"专属细节={str(visual_basis.get('non_generic_detail') or '').strip()}",
             ]
         )
         lines.append(
@@ -743,6 +770,7 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
                     str(card.get("review_zh") or ""),
                     str(basis.get("rationale_zh") or ""),
                     anchor_text,
+                    visual_basis_text,
                     str(entry.get("identity_dna") or ""),
                     str(entry.get("costume") or ""),
                 ]
@@ -757,7 +785,7 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             "- 不得从上述旧图、同名搜索结果、演员照或影视剧截图恢复身份参考。",
             "- 生成时只提交 `assets/style/609_style_board_no_face.png`。",
             "- 身份结构使用角色圣经中的 `identity_card` 与 `portrait_description`。",
-            "- 中文审阅用于人工核查造型依据；英文身份摘要和三类差异锚点继续驱动生图。",
+            "- 中文审阅用于人工核查造型依据；六维视觉依据、英文身份摘要和三类差异锚点继续驱动生图。",
             "- 描述中的面部差异来自职业、年龄、服饰、行为和冲突约束，不用于推断族裔、宗教或道德。",
             "",
         ]

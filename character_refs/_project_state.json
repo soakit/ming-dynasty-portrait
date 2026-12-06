@@ -15,8 +15,8 @@
     "rejected_role_ids": 37,
     "table_rows_with_reference": 128,
     "preferred_images": 52,
-    "web_source_images": 214,
-    "web_image_metadata_entries": 214,
+    "web_source_images": 212,
+    "web_image_metadata_entries": 212,
     "web_image_metadata_absolute_paths": 0,
     "web_image_metadata_missing_paths": 0,
     "web_image_metadata_hash_mismatches": 0
@@ -27,7 +27,8 @@
     "missing_no_reference_cards": 0,
     "no_reference_card_audit_status": "accepted",
     "no_reference_cards_checked": 37,
-    "no_reference_card_audit_issues": 0
+    "no_reference_card_audit_issues": 0,
+    "max_visual_basis_similarity": 0.1594
   },
   "assets": {
     "heads": 13,

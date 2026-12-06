@@ -27,8 +27,18 @@ FACE_FIELDS = (
     "costume_cues",
 )
 DIFFERENTIATION_AXES = ("structure", "surface", "bearing")
+VISUAL_BASIS_AXES = (
+    "identity_pressure",
+    "social_silhouette",
+    "age_and_weathering",
+    "costume_construction",
+    "habitual_motion",
+    "non_generic_detail",
+)
 NO_REFERENCE_REVIEW_POLICY = "no_reference_project_design"
 MIN_VISUAL_CONFLICTS = 3
+MIN_VISUAL_BASIS_WORDS = 5
+MAX_VISUAL_BASIS_SIMILARITY = 0.30
 REQUIRED_BASIS_FIELDS = {
     "identity_dna",
     "stage_prompts",
@@ -99,6 +109,26 @@ def _string(value: Any) -> str:
 
 def _requires_no_reference_review(card: Mapping[str, Any]) -> bool:
     return card.get("review_policy") == NO_REFERENCE_REVIEW_POLICY
+
+
+def _validate_visual_basis(card: Mapping[str, Any]) -> dict[str, str]:
+    if not _requires_no_reference_review(card):
+        return {}
+    visual_basis = card.get("visual_basis")
+    if not isinstance(visual_basis, Mapping):
+        raise ValueError("visual_basis must be an object")
+    result: dict[str, str] = {}
+    for axis in VISUAL_BASIS_AXES:
+        value = _string(visual_basis.get(axis))
+        if not value:
+            raise ValueError(f"visual_basis.{axis} is required")
+        if len(value.split()) < MIN_VISUAL_BASIS_WORDS:
+            raise ValueError(
+                f"visual_basis.{axis} must contain at least "
+                f"{MIN_VISUAL_BASIS_WORDS} words"
+            )
+        result[axis] = value
+    return result
 
 
 def load_document(path: Path) -> dict[str, Mapping[str, Any]]:
@@ -175,6 +205,7 @@ def _validate_basis(card: Mapping[str, Any]) -> None:
             "basis.historical_appearance_evidence must be none_verified"
         )
     if _requires_no_reference_review(card):
+        _validate_visual_basis(card)
         rationale_zh = _string(basis.get("rationale_zh"))
         if len(rationale_zh) < MIN_RATIONALE_ZH_CHARS:
             raise ValueError(
@@ -257,6 +288,16 @@ def _review_zh_tokens(card: Mapping[str, Any]) -> set[str]:
     }
 
 
+def _visual_basis_tokens(card: Mapping[str, Any]) -> set[str]:
+    text = " ".join(_validate_visual_basis(card).values())
+    words = re.findall(r"[a-z]+", text.lower())
+    return {
+        word
+        for word in words
+        if len(word) > 3 and word not in IDENTITY_READ_STOPWORDS
+    }
+
+
 def _jaccard_similarity(first: set[str], second: set[str]) -> float:
     if not first or not second:
         return 0.0
@@ -281,6 +322,7 @@ def face_summary(card: Mapping[str, Any]) -> str:
         raise ValueError("distinctive_traits must not be empty")
     identity_read = _validate_identity_read(card)
     differentiation = _validate_differentiation(card)
+    visual_basis = _validate_visual_basis(card)
     identity_read = identity_read.rstrip(" .;:") + "."
     summary = (
         f"Identity read: {identity_read} "
@@ -296,6 +338,21 @@ def face_summary(card: Mapping[str, Any]) -> str:
             + differentiation["surface"]
             + ", bearing="
             + differentiation["bearing"]
+        )
+    if visual_basis:
+        summary += (
+            "; visual basis: identity pressure="
+            + visual_basis["identity_pressure"]
+            + ", social silhouette="
+            + visual_basis["social_silhouette"]
+            + ", age and weathering="
+            + visual_basis["age_and_weathering"]
+            + ", costume construction="
+            + visual_basis["costume_construction"]
+            + ", habitual motion="
+            + visual_basis["habitual_motion"]
+            + ", non-generic detail="
+            + visual_basis["non_generic_detail"]
         )
     return summary
 
@@ -384,6 +441,8 @@ def audit_cards(
     max_identity_read_similarity = 0.0
     review_reads: list[tuple[str, set[str]]] = []
     max_review_zh_similarity = 0.0
+    visual_basis_reads: list[tuple[str, set[str]]] = []
+    max_visual_basis_similarity = 0.0
     checked = 0
     no_reference_checked = 0
     anchor_owners: dict[tuple[str, str], str] = {}
@@ -439,6 +498,52 @@ def audit_cards(
                     "code": "duplicate_differentiation_anchor",
                     "role_id": role_id,
                     "message": f"{axis} anchor duplicates {owner}: {anchors[axis]}",
+                }
+            )
+            continue
+        visual_basis = _validate_visual_basis(card)
+        duplicate_visual_axis: tuple[str, str, str] | None = None
+        for axis, value in visual_basis.items():
+            normalized_value = " ".join(value.casefold().split())
+            owner = anchor_owners.get((f"visual_basis.{axis}", normalized_value))
+            if owner:
+                duplicate_visual_axis = (axis, normalized_value, owner)
+                break
+        if duplicate_visual_axis is not None:
+            axis, _, owner = duplicate_visual_axis
+            issues.append(
+                {
+                    "code": "duplicate_visual_basis_axis",
+                    "role_id": role_id,
+                    "message": (
+                        f"visual_basis.{axis} duplicates {owner}: "
+                        f"{visual_basis[axis]}"
+                    ),
+                }
+            )
+            continue
+        visual_tokens = _visual_basis_tokens(card)
+        closest_visual_role = ""
+        closest_visual_similarity = 0.0
+        for other_role_id, other_tokens in visual_basis_reads:
+            similarity = _jaccard_similarity(visual_tokens, other_tokens)
+            if similarity > closest_visual_similarity:
+                closest_visual_role = other_role_id
+                closest_visual_similarity = similarity
+        max_visual_basis_similarity = max(
+            max_visual_basis_similarity,
+            closest_visual_similarity,
+        )
+        if closest_visual_similarity > MAX_VISUAL_BASIS_SIMILARITY:
+            issues.append(
+                {
+                    "code": "near_duplicate_visual_basis",
+                    "role_id": role_id,
+                    "message": (
+                        f"{closest_visual_role} "
+                        f"({closest_visual_similarity:.3f}) exceeds "
+                        f"{MAX_VISUAL_BASIS_SIMILARITY:.2f}"
+                    ),
                 }
             )
             continue
@@ -505,6 +610,12 @@ def audit_cards(
         summaries[normalized] = role_id
         for axis, anchor in anchors.items():
             anchor_owners[(axis, " ".join(anchor.casefold().split()))] = role_id
+        for axis, value in visual_basis.items():
+            anchor_owners[
+                (f"visual_basis.{axis}", " ".join(value.casefold().split()))
+            ] = role_id
+        if visual_tokens:
+            visual_basis_reads.append((role_id, visual_tokens))
         if review_tokens:
             review_reads.append((role_id, review_tokens))
         no_reference_checked += int(_requires_no_reference_review(card))
@@ -524,6 +635,9 @@ def audit_cards(
             "rationale_zh_min_chars": MIN_RATIONALE_ZH_CHARS,
             "required_differentiation_axes": list(DIFFERENTIATION_AXES),
             "visual_conflict_min_roles": MIN_VISUAL_CONFLICTS,
+            "required_visual_basis_axes": list(VISUAL_BASIS_AXES),
+            "visual_basis_min_words": MIN_VISUAL_BASIS_WORDS,
+            "visual_basis_similarity_threshold": MAX_VISUAL_BASIS_SIMILARITY,
             "no_reference_review_policy": NO_REFERENCE_REVIEW_POLICY,
             "max_identity_read_similarity": round(
                 max_identity_read_similarity,
@@ -531,6 +645,10 @@ def audit_cards(
             ),
             "max_review_zh_similarity": round(
                 max_review_zh_similarity,
+                4,
+            ),
+            "max_visual_basis_similarity": round(
+                max_visual_basis_similarity,
                 4,
             ),
         },
@@ -581,15 +699,11 @@ def build_description_prompt(
                 "background and bust style; do not copy its face."
             ),
             f"Card: {summary}.",
-            (
-                "Basis: project-designed from role, age, costume and conflicts; "
-                "not a historical likeness."
-            ),
+            "Basis: project-designed, not a historical likeness.",
             (
                 f"Stage: {_string(stage.get('age'))}. "
                 f"{_string(stage.get('prompt'))}."
             ),
-            f"Bearing: {_string(role.get('archetype'))}.",
             f"Reserve: {constraints}.",
             "Single centered bust, full face unobscured, one person, no text "
             "or duplicate faces.",

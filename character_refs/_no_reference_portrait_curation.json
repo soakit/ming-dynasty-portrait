@@ -671,6 +671,14 @@
         ],
         "identity_read": "Zhang Zhong reads as palace coercion made physical: a compressed square face, blunt jaw corners, heavy low brows and small hard eyes give him an unnervingly direct stare. The dense horseshoe moustache, dark red military-eunuch robe and chin-first low stance make violence feel routine, transactional and always close to the surface."
       }
+    },
+    "ma_lin": {
+      "reason_code": "wrong-person-source",
+      "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林"
+    },
+    "shao_daxia": {
+      "reason_code": "modern-media-image",
+      "reason": "百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面"
     }
   }
 }

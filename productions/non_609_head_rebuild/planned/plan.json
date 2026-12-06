@@ -501,6 +501,20 @@
       "reason_code": "contextual-non-portrait-photo",
       "reason": "原图为神龛和悬挂画像的环境照片，无法证明画中人物为王本固",
       "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "ma_lin": {
+      "status": "rejected-reference",
+      "reason_code": "wrong-person-source",
+      "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\ma_lin.png"
+    },
+    "shao_daxia": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\shao_daxia.png"
     }
   },
   "models": {
@@ -521,9 +535,11 @@
       "li_xuanshi",
       "lin_run",
       "ma_gui",
+      "ma_lin",
       "ma_ye",
       "mao_haifeng",
       "nikan_wailan",
+      "shao_daxia",
       "shi_xing",
       "wang_an",
       "wang_bengu",

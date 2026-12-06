@@ -24,7 +24,7 @@ class ProjectStateAuditTests(unittest.TestCase):
         self.assertEqual(report["scope"]["deduplicated_people"], 248)
         self.assertEqual(report["references"]["verified_records"], 128)
         self.assertEqual(report["references"]["rejected_role_ids"], 37)
-        self.assertEqual(report["references"]["web_image_metadata_entries"], 214)
+        self.assertEqual(report["references"]["web_image_metadata_entries"], 212)
         self.assertEqual(
             report["references"]["web_image_metadata_absolute_paths"],
             0,
@@ -42,6 +42,10 @@ class ProjectStateAuditTests(unittest.TestCase):
             "accepted",
         )
         self.assertEqual(report["identity_cards"]["no_reference_cards_checked"], 37)
+        self.assertLessEqual(
+            report["identity_cards"]["max_visual_basis_similarity"],
+            0.30,
+        )
         self.assertEqual(report["assets"]["heads"], 13)
         self.assertEqual(report["assets"]["figures"], 12)
         self.assertEqual(report["assets"]["complete_stages"], 12)

@@ -12,6 +12,26 @@ from scripts import plan_character_head_remediation as planner
 def complete_card() -> dict:
     return {
         "review_policy": "no_reference_project_design",
+        "visual_basis": {
+            "identity_pressure": (
+                "constant night watch turns rank into a rigid shoulder line"
+            ),
+            "social_silhouette": (
+                "compact guard silhouette with a narrow belt and square cap"
+            ),
+            "age_and_weathering": (
+                "middle age shows as dry lips and shallow sleep creases"
+            ),
+            "costume_construction": (
+                "black uniform layers a stiff collar over a short padded jacket"
+            ),
+            "habitual_motion": (
+                "he checks a corridor with a small head turn before stepping"
+            ),
+            "non_generic_detail": (
+                "white chalk dust caught in the left cuff seam identifies his post"
+            ),
+        },
         "review_zh": (
             "这个角色以窄而紧的方颌、较小的深眼窝和僵直的颈线作为识别核心，"
             "面部起伏不依赖夸张的伤疤。其皮相呈中年长期值夜后的干冷质感，"
@@ -189,6 +209,20 @@ class IdentityCardValidationTests(unittest.TestCase):
         self.assertEqual(report["issues"][0]["code"], "invalid_identity_card")
         self.assertIn("review_zh", report["issues"][0]["message"])
 
+    def test_audit_rejects_missing_visual_basis(self) -> None:
+        card = complete_card()
+        card.pop("visual_basis")
+
+        report = module.audit_cards(
+            {"role_a": card},
+            bible(),
+            required_roles={"role_a"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["issues"][0]["code"], "invalid_identity_card")
+        self.assertIn("visual_basis", report["issues"][0]["message"])
+
     def test_audit_rejects_missing_differentiation_anchors(self) -> None:
         card = complete_card()
         card.pop("differentiation")
@@ -258,6 +292,46 @@ class IdentityCardValidationTests(unittest.TestCase):
             "duplicate_differentiation_anchor",
         )
 
+    def test_audit_rejects_duplicate_visual_basis_axis(self) -> None:
+        first = complete_card()
+        second = complete_card()
+        second["identity_read"] = (
+            "A porcelain administrator turns every greeting into a measured "
+            "ritual, hiding irritation behind folded hands and exact diction. "
+            "The immaculate posture makes silence feel administratively binding, "
+            "while a small recessed jaw and ink-stained fingertips keep the "
+            "portrait visibly clerical rather than martial or theatrical."
+        )
+        second["review_zh"] = (
+            "这个人物以修长的瓷白脸、内收的小颌和长期执笔形成的干净指尖为识别，"
+            "眼睑安静、嘴角克制，站姿端正而略向前倾。深色文官袍和窄玉带收住"
+            "肩线，笔墨与纸张的细屑表明其工作环境；整体来自案牍职业、年龄、"
+            "服饰与谨慎性格，不主张历史真人长相。"
+        )
+        second["differentiation"]["anchors"] = {
+            "structure": "porcelain cheek plane with a recessed triangular jaw",
+            "surface": "ink-stained fingertips under shaved immaculate skin",
+            "bearing": "folded hands and a perfectly level administrative head",
+        }
+        second["visual_basis"] = dict(first["visual_basis"])
+        second["visual_conflicts"] = [
+            {"role_id": "role_a", "reserved_traits": "rigid night-watch jaw"},
+            {"role_id": "role_c", "reserved_traits": "long narrow jaw"},
+            {"role_id": "role_d", "reserved_traits": "blind left eye"},
+        ]
+
+        report = module.audit_cards(
+            {"role_a": first, "role_b": second},
+            bible(),
+            required_roles={"role_a", "role_b"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(
+            report["issues"][0]["code"],
+            "duplicate_visual_basis_axis",
+        )
+
     def test_audit_rejects_near_duplicate_chinese_reviews(self) -> None:
         first = complete_card()
         second = complete_card()
@@ -272,6 +346,14 @@ class IdentityCardValidationTests(unittest.TestCase):
             "structure": "long porcelain cheek plane with a small recessed jaw",
             "surface": "ink-stained fingertips and immaculate shaved skin",
             "bearing": "folded hands and a head held perfectly level",
+        }
+        second["visual_basis"] = {
+            "identity_pressure": "document work rewards exactness over speed",
+            "social_silhouette": "thin clerk frame wrapped by a narrow blue robe",
+            "age_and_weathering": "indoor skin marked by ink shadow under the eyes",
+            "costume_construction": "stiff crossing collar and a close jade belt",
+            "habitual_motion": "fingers align a page edge before answering",
+            "non_generic_detail": "two red seal strings hang from the left lapel",
         }
         second["visual_conflicts"] = [
             {"role_id": "role_a", "reserved_traits": "rigid night watch jaw"},
@@ -296,6 +378,14 @@ class IdentityCardValidationTests(unittest.TestCase):
             "structure": "porcelain cheek plane with a recessed triangular jaw",
             "surface": "ink-stained fingertips under shaved immaculate skin",
             "bearing": "folded hands and a perfectly level administrative head",
+        }
+        second["visual_basis"] = {
+            "identity_pressure": "document work rewards exactness over speed",
+            "social_silhouette": "thin clerk frame wrapped by a narrow blue robe",
+            "age_and_weathering": "indoor skin marked by ink shadow under the eyes",
+            "costume_construction": "stiff crossing collar and a close jade belt",
+            "habitual_motion": "fingers align a page edge before answering",
+            "non_generic_detail": "two red seal strings hang from the left lapel",
         }
         second["review_zh"] = (
             "这个角色像一间整理过度的书房：长而薄的颊面、向后收的三角下颌，"
@@ -383,6 +473,21 @@ class DescriptionPromptTests(unittest.TestCase):
         self.assertNotIn(".;", prompt)
         self.assertIn("full face unobscured", prompt)
         self.assertLessEqual(len(prompt), module.MAX_PROMPT_CHARS)
+
+    def test_prompt_contains_visual_basis(self) -> None:
+        card = complete_card()
+        role = bible()["roles"]["role_a"]
+        role["identity_card"] = card
+
+        prompt = module.build_description_prompt(
+            display_name="角色甲",
+            role_id="role_a",
+            role=role,
+            stage_id="prime",
+        )
+
+        for value in card["visual_basis"].values():
+            self.assertIn(value, prompt)
 
     def test_negative_prompt_contains_all_reserved_traits(self) -> None:
         card = complete_card()

@@ -11,13 +11,12 @@
   },
   "source_policy": "One verified primary reference per role. Prefer Wikidata P18 and Wikimedia Commons; then the relevant Wikipedia page image; then a name-matched Bing image search result as an explicitly unverified private research reference. Every downloaded file records its source page, license label, dimensions and SHA-256.",
   "summary": {
-    "collected": 214,
-    "missing": 35,
+    "collected": 212,
+    "missing": 37,
     "by_source": {
       "360-image-search": 62,
-      "baidu-baike": 146,
-      "existing-reference": 5,
-      "wikidata-p18": 1
+      "baidu-baike": 145,
+      "existing-reference": 5
     }
   },
   "roles": [
@@ -4572,9 +4571,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/shao_daxia_reference.webp",
+      "local_file": "",
       "title": "邵大侠 明代权谋人物",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1034c002e62b3fb80e7aec90d4?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/2275124.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 538,
@@ -4586,10 +4585,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 32730,
-      "sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/shao_daxia_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1034c002e62b3fb80e7aec90d4?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 32730,
+        "previous_sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
+        "previous_source_page": "http://baike.baidu.com/view/2275124.htm",
+        "previous_source_title": "邵大侠 明代权谋人物",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\shao_daxia_reference.webp"
+      }
     },
     {
       "key": "zhao_zhenji",
@@ -6458,9 +6470,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ma_lin_reference.jpg",
+      "local_file": "",
       "title": "File:SneevlietMerkelbach.jpg",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "",
       "source_page": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
       "license": "Public domain",
       "width": 2100,
@@ -6470,12 +6482,25 @@
       "description": "Photograph of Henk Sneevliet by Jacob Merkelbach (1877-1942)",
       "artist": "Jacob Merkelbach",
       "credit": "Beeldbank Stadsarchief Amsterdam (using Dememorixer)",
-      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SneevlietMerkelbach.jpg/1920px-SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbnail_url": "",
       "entity_id": "Q663465",
-      "bytes": 809469,
-      "sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
-      "confidence": "verified-public-source",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "wrong-person-source",
+        "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/ma_lin_reference.jpg",
+        "previous_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "previous_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SneevlietMerkelbach.jpg/1920px-SneevlietMerkelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "previous_bytes": 809469,
+        "previous_sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
+        "previous_source_page": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
+        "previous_source_title": "File:SneevlietMerkelbach.jpg",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\ma_lin_reference.jpg"
+      }
     },
     {
       "key": "xiong_tingbi",

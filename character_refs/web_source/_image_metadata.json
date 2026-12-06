@@ -1,5 +1,5 @@
 {
-  "image_count": 214,
+  "image_count": 212,
   "images": [
     {
       "path": "character_refs/web_source/anda_reference.webp",
@@ -1370,24 +1370,6 @@
       }
     },
     {
-      "path": "character_refs/web_source/ma_lin_reference.jpg",
-      "bytes": 809469,
-      "sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
-      "format": "JPEG",
-      "mode": "RGB",
-      "width": 2100,
-      "height": 2782,
-      "aspect_ratio": 0.754853,
-      "border_background": {
-        "median_rgb": [
-          230,
-          230,
-          228
-        ],
-        "near_white_fraction": 0.0009
-      }
-    },
-    {
       "path": "character_refs/web_source/ma_shun_reference.webp",
       "bytes": 24322,
       "sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
@@ -1635,24 +1617,6 @@
           75,
           75,
           83
-        ],
-        "near_white_fraction": 0.0
-      }
-    },
-    {
-      "path": "character_refs/web_source/shao_daxia_reference.webp",
-      "bytes": 32730,
-      "sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
-      "format": "WEBP",
-      "mode": "RGB",
-      "width": 538,
-      "height": 466,
-      "aspect_ratio": 1.154506,
-      "border_background": {
-        "median_rgb": [
-          77,
-          65,
-          64
         ],
         "near_white_fraction": 0.0
       }

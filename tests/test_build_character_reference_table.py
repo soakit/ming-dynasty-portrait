@@ -143,6 +143,26 @@ class CharacterReferenceTableTests(unittest.TestCase):
         bibles = [{"roles": {"role_a": role("角色甲", 610)}}]
         card = {
             "review_policy": "no_reference_project_design",
+            "visual_basis": {
+                "identity_pressure": (
+                    "bureaucratic scrutiny rewards composure over open emotion"
+                ),
+                "social_silhouette": (
+                    "narrow official column held by a black cap and plain robe"
+                ),
+                "age_and_weathering": (
+                    "middle-aged indoor skin with faint ink shadow"
+                ),
+                "costume_construction": (
+                    "black gauze cap sits over a stiff crossed official collar"
+                ),
+                "habitual_motion": (
+                    "he squares a document before looking up"
+                ),
+                "non_generic_detail": (
+                    "two writing brushes are tucked behind the right sleeve"
+                ),
+            },
             "review_zh": (
                 "角色以窄而紧的方颌、平直眉和克制眼神作为识别核心，"
                 "面颊不靠夸张伤疤区分。中年官吏阶段只留下浅而干的皮相，"

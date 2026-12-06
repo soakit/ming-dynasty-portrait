@@ -120,7 +120,7 @@ py -3 -m unittest tests.test_reference_audit tests.test_build_character_referenc
 py -3 -m unittest discover -s tests
 ```
 
-结果：定向参考链路 36 个测试通过；完整测试集 341 个测试通过，0 个失败。
+结果：定向参考链路 36 个测试通过；完整测试集 345 个测试通过，0 个失败。
 
 候选图元数据由 `prevent-codex-413` 的
 `scripts/image_metadata.py` 以只读磁盘方式生成，未向当前会话内联图片、base64

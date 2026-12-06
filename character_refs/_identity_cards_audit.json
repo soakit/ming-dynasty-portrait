@@ -29,11 +29,22 @@
       "bearing"
     ],
     "visual_conflict_min_roles": 3,
+    "required_visual_basis_axes": [
+      "identity_pressure",
+      "social_silhouette",
+      "age_and_weathering",
+      "costume_construction",
+      "habitual_motion",
+      "non_generic_detail"
+    ],
+    "visual_basis_min_words": 5,
+    "visual_basis_similarity_threshold": 0.3,
     "no_reference_review_policy": "no_reference_project_design",
     "max_identity_read_similarity": 0.2364,
-    "max_review_zh_similarity": 0.045
+    "max_review_zh_similarity": 0.045,
+    "max_visual_basis_similarity": 0.1594
   },
-  "no_reference_cards_checked": 35,
+  "no_reference_cards_checked": 37,
   "issues": [],
   "bible": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_character_bible.json",
   "extra_bibles": [

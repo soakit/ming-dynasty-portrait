@@ -80,7 +80,7 @@ class ReferenceImageRecheckTests(unittest.TestCase):
         self.assertIn("413 Payload Too Large", report)
         self.assertIn("400 reasoning_content must be passed back", report)
         self.assertIn("36 个测试通过", report)
-        self.assertIn("341 个测试通过", report)
+        self.assertIn("345 个测试通过", report)
 
 
 if __name__ == "__main__":

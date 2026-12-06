@@ -1485,16 +1485,19 @@
       "local_file": "character_refs/web_source/shao_daxia_reference.webp",
       "sha256": "109ec9c594f793f08faced01d63039768aab4a33ee944c4c54b2492d5468a3ec",
       "status": "rejected",
-      "person_or_statue": true,
+      "person_or_statue": false,
       "identity_confirmed": false,
-      "source_confirmed": true,
+      "source_confirmed": false,
       "source_kind": "baidu-baike",
       "source_title": "邵大侠 明代权谋人物",
       "verified_source_page": "http://baike.baidu.com/view/2275124.htm",
       "verification_method": "百度百科封面与来源页已核对；反向图搜主要命中影视人物/演员剧照，未发现可核实历史画像",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-06",
       "reason_code": "modern-media-image",
-      "reason": "百度百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面，未发现可核实的历史画像；按演员照/剧照禁用规则移除"
+      "reason": "百度百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面，未发现可核实的历史画像；按演员照/剧照禁用规则移除",
+      "rejection_code": "modern-media-image",
+      "rejection_reason": "百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\shao_daxia_reference.webp"
     },
     {
       "role_ids": [
@@ -1915,16 +1918,19 @@
       "local_file": "character_refs/web_source/ma_lin_reference.jpg",
       "sha256": "e3ac6f8058f1e64f09b0a44b4d7d9d28f5bf230dc8f8ad59f9d7ffcd42347ec0",
       "status": "rejected",
-      "person_or_statue": true,
+      "person_or_statue": false,
       "identity_confirmed": false,
-      "source_confirmed": true,
+      "source_confirmed": false,
       "source_kind": "wikidata-p18",
       "source_title": "File:SneevlietMerkelbach.jpg",
       "verified_source_page": "https://commons.wikimedia.org/wiki/File:SneevlietMerkelbach.jpg",
       "verification_method": "Wikimedia Commons 文件页标题/说明已核对；确认来源指向不同人物",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-06",
       "reason_code": "wrong-person-source",
-      "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林"
+      "reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林",
+      "rejection_code": "wrong-person-source",
+      "rejection_reason": "Commons 文件明确标注为 Henk Sneevliet 照片，并非明末将领马林",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\ma_lin_reference.jpg"
     },
     {
       "role_ids": [

@@ -14,6 +14,26 @@ from scripts import identity_cards
 def _card() -> dict[str, object]:
     return {
         "review_policy": "no_reference_project_design",
+        "visual_basis": {
+            "identity_pressure": (
+                "secret orders require endurance without visible rank"
+            ),
+            "social_silhouette": (
+                "compact wedge of shoulders under a short envoy cape"
+            ),
+            "age_and_weathering": (
+                "flat windburned cheeks and salt dust along the jaw"
+            ),
+            "costume_construction": (
+                "plain officer robe fitted with a narrow travel cape and satchel"
+            ),
+            "habitual_motion": (
+                "he steps forward first and lets his gaze settle afterward"
+            ),
+            "non_generic_detail": (
+                "satchel corners are polished by repeated courier duty"
+            ),
+        },
         "review_zh": (
             "夏正的面部识别不依靠浓眉大眼，而是紧凑方颌、平直低眉和持续直视的眼睛。"
             "晒伤的额头与干裂嘴角说明他长期在外执行使命，短须和短披风保持行动利落，"
@@ -234,7 +254,7 @@ class DefaultCurationTests(unittest.TestCase):
         document = curation.load_curation(curation.DEFAULT_CURATION)
 
         self.assertEqual(set(document["roles"]), set(curation.HIGH_RISK_ROLE_IDS))
-        self.assertEqual(len(document["roles"]), 35)
+        self.assertEqual(len(document["roles"]), 37)
         for role_id, entry in document["roles"].items():
             self.assertTrue(entry["reason_code"], role_id)
             self.assertTrue(entry["display_name"], role_id)
@@ -310,6 +330,35 @@ class DefaultCurationTests(unittest.TestCase):
 
 
 class AuditCreationTests(unittest.TestCase):
+    def test_identity_enrichment_copies_visual_basis(self) -> None:
+        visual_basis = {
+            "identity_pressure": "duty compresses the shoulders",
+            "social_silhouette": "narrow officer coat and rigid belt",
+            "age_and_weathering": "late summer heat reddens the cheeks",
+            "costume_construction": "layered cotton collar under plain armor",
+            "habitual_motion": "listens with the right ear angled forward",
+            "non_generic_detail": "salt bloom marks the sword scabbard tip",
+        }
+        card = {"basis": {}}
+        enrichment = {
+            "review_zh": "完整中文审阅",
+            "rationale_zh": "完整造型依据",
+            "anchors": {
+                "structure": "structure",
+                "surface": "surface",
+                "bearing": "bearing",
+            },
+            "visual_basis": visual_basis,
+        }
+
+        enriched = curation.apply_identity_enrichment(
+            card,
+            enrichment,
+            role_id="role_a",
+        )
+
+        self.assertEqual(enriched["visual_basis"], visual_basis)
+
     def test_missing_reference_audit_rows_are_created_as_rejected(self) -> None:
         audit = {"references": []}
         curation_doc = {
@@ -434,6 +483,9 @@ class MarkdownTests(unittest.TestCase):
         self.assertIn("中文审阅", markdown)
         self.assertIn(_card()["review_zh"], markdown)
         self.assertIn("结构锚点", markdown)
+        self.assertIn("六维视觉依据", markdown)
+        for value in _card()["visual_basis"].values():
+            self.assertIn(value, markdown)
         self.assertIn("现代影视", markdown)
 
 
