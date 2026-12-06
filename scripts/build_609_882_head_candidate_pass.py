@@ -40,6 +40,8 @@ WAVE_RANGES = {
 WAVE_ORDER = tuple(WAVE_RANGES)
 MAX_PROMPT_CHARS = 1600
 MAX_NEGATIVE_PROMPT_CHARS = 800
+MAX_COMBINED_PROMPT_CHARS = 1600
+NEGATIVE_PROMPT_PREFIX = "\nNegative constraints (never render these): "
 CANDIDATE_FIELDS = (
     "name",
     "base_name",
@@ -287,11 +289,27 @@ def build_candidate_plan(
             row["prompt"] = _compact_prompt(row.get("prompt", ""))
         row["prompt"] = _compact_prompt(row.get("prompt", ""))
     for base, row in material_rows.items():
+        negative = row.get("negative_prompt", "")
+        available = (
+            MAX_COMBINED_PROMPT_CHARS
+            - len(NEGATIVE_PROMPT_PREFIX)
+            - len(negative)
+        )
+        row["prompt"] = _compact_prompt(row.get("prompt", ""), maximum=available)
         if len(row.get("prompt", "")) > MAX_PROMPT_CHARS:
             raise CandidatePassError(f"prompt exceeds {MAX_PROMPT_CHARS}: {base}")
-        if len(row.get("negative_prompt", "")) > MAX_NEGATIVE_PROMPT_CHARS:
+        if len(negative) > MAX_NEGATIVE_PROMPT_CHARS:
             raise CandidatePassError(
                 f"negative prompt exceeds {MAX_NEGATIVE_PROMPT_CHARS}: {base}"
+            )
+        combined = (
+            row["prompt"].rstrip()
+            + NEGATIVE_PROMPT_PREFIX
+            + negative
+        )
+        if len(combined) > MAX_COMBINED_PROMPT_CHARS:
+            raise CandidatePassError(
+                f"combined prompt exceeds {MAX_COMBINED_PROMPT_CHARS}: {base}"
             )
     for source, target in reuse.items():
         if source not in expected:

@@ -177,6 +177,45 @@ class CandidateAuditTests(unittest.TestCase):
         self.assertEqual(statuses.count("reuse_canonical_identity"), 3)
         self.assertEqual(result["generation_requests"], 0)
 
+    def test_candidate_hash_verification_rejects_changed_file(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            plan = fixture_plan(root)
+            qa = {
+                "candidates": {
+                    base: {
+                        "sha256": module._sha256(
+                            root / "candidates" / f"{base}.png"
+                        )
+                    }
+                    for base in plan["generation_bases"]
+                }
+            }
+            Image.new("RGB", (96, 64), (200, 10, 10)).save(
+                root / "candidates" / "role_b_prime.png"
+            )
+
+            issues = module.verify_candidate_hashes(plan, root, qa)
+
+        self.assertEqual(len(issues), 1)
+        self.assertIn("role_b_prime", issues[0])
+
+    def test_summary_markdown_contains_candidate_and_figure_counts(self) -> None:
+        text = module.render_summary_markdown(
+            {
+                "qa_status": "review_required",
+                "checked": 138,
+                "contact_sheets": 6,
+                "figure_records": 141,
+                "figure_requests": 0,
+            }
+        )
+
+        self.assertIn("138", text)
+        self.assertIn("141", text)
+        self.assertIn("review_required", text)
+        self.assertIn("generation requests: 0", text)
+
 
 if __name__ == "__main__":
     unittest.main()

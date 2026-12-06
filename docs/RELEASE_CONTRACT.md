@@ -92,6 +92,46 @@ py -3 scripts\release_manifest.py validate `
 
 下游不得复制正式资产作为第二权威版本，也不得直接修改发布清单。
 
+## 增量发布校验
+
+当全局发布尚未完成时，下游可按实际镜头或任务需要校验精确资产集合：
+
+```powershell
+py -3 scripts\release_manifest.py validate-selection `
+  --libraries character_refs\_release_libraries.json `
+  --manifest character_refs\_release_manifest.json `
+  --requirements path\to\requirements.json `
+  --report path\to\selection-report.json
+```
+
+需求文件格式：
+
+```json
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "library_id": "609_882",
+      "role_id": "jiajing",
+      "stage_id": "prime",
+      "kind": "head"
+    }
+  ]
+}
+```
+
+规则：
+
+- 先验证完整发布清单及每个正式文件的 SHA-256。
+- 只要求需求文件中的四元组全部存在，不要求 `ready_for_release=true`。
+- 重复需求、未知字段、缺失资产或哈希不匹配均失败关闭。
+- 任一需求缺失时统一报告全部缺失项。
+- 不得回退到其他阶段、其他 kind、其他库、候选目录或本地旧副本。
+
+候选-only 的 `609_882` 头像审查包位于
+`productions/609_882_head_candidates_20261206/`，其中
+`reports/approved_selection_example.json` 可直接用于验证当前 16 个已批准资产。
+
 ## 当前发布状态
 
 当前契约覆盖两个角色库，共 584 个头像/全身图发布项：

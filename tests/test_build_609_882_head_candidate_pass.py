@@ -72,6 +72,12 @@ class CandidatePlanTests(unittest.TestCase):
             row = plan["rows"][base]
             self.assertLessEqual(len(row["prompt"]), 1600, base)
             self.assertLessEqual(len(row["negative_prompt"]), 800, base)
+            combined = (
+                row["prompt"].rstrip()
+                + "\nNegative constraints (never render these): "
+                + row["negative_prompt"]
+            )
+            self.assertLessEqual(len(combined), 1600, base)
             generate_images.validate_image_request(
                 row["prompt"],
                 row["negative_prompt"],

@@ -44,6 +44,24 @@ py -3 scripts\release_manifest.py validate `
 当前 `ready_for_release=false`：584 个发布项中已有 16 个头像/全身图通过审批和哈希
 校验，仍有 568 项缺失或未批准。
 
+下游在全局发布尚未完整时，可按明确需求增量校验已批准资产：
+
+```powershell
+py -3 scripts\release_manifest.py validate-selection `
+  --libraries character_refs\_release_libraries.json `
+  --manifest character_refs\_release_manifest.json `
+  --requirements path\to\requirements.json `
+  --report path\to\selection-report.json
+```
+
+该命令不改变全局 `ready_for_release` 的含义，只验证需求文件中的
+`library_id + role_id + stage_id + kind` 全部存在并通过完整清单哈希校验。
+
+`609_882` 头像候选-only 审查包位于
+[`productions/609_882_head_candidates_20261206/`](productions/609_882_head_candidates_20261206/README.md)。
+其中 138 个真实身份阶段拥有头像候选，3 个表现状态复用 prime 身份；
+本轮不生成全身图、不安装候选、不写发布审批。
+
 ## 当前数据状态
 
 2026-12-06 的项目状态可以通过一条命令重新核对：

@@ -518,7 +518,23 @@ def run_audit(
         "figure_requests": figures["generation_requests"],
     }
     _write_json(output_dir / "reports" / "summary.json", summary)
+    _atomic_text(
+        output_dir / "reports" / "summary.md",
+        render_summary_markdown(summary),
+    )
     return summary
+
+
+def render_summary_markdown(summary: Mapping[str, Any]) -> str:
+    return (
+        "# 609-882 Head Candidate Summary\n\n"
+        f"- QA status: {summary.get('qa_status', 'unknown')}\n"
+        f"- Material head candidates checked: {summary.get('checked', 0)}\n"
+        f"- Contact sheets: {summary.get('contact_sheets', 0)}\n"
+        f"- Figure/reuse records: {summary.get('figure_records', 0)}\n"
+        f"- Figure generation requests: {summary.get('figure_requests', 0)}\n"
+        "- Canonical installs and release approvals: 0\n"
+    )
 
 
 def verify_audit(output_dir: Path) -> dict[str, Any]:
@@ -527,7 +543,7 @@ def verify_audit(output_dir: Path) -> dict[str, Any]:
     figures = _load_json(output_dir / "reports" / "figure_plan.json", "figure plan")
     expected = set(plan["generation_bases"])
     checked = set(qa.get("candidates", {}))
-    issues: list[str] = []
+    issues = verify_candidate_hashes(plan, output_dir, qa)
     if expected != checked:
         issues.append(
             f"candidate coverage mismatch: missing={sorted(expected - checked)}, "
@@ -555,6 +571,44 @@ def verify_audit(output_dir: Path) -> dict[str, Any]:
         "checked": len(checked),
         "figure_records": len(statuses),
     }
+
+
+def verify_candidate_hashes(
+    plan: Mapping[str, Any],
+    root: Path,
+    qa: Mapping[str, Any],
+) -> list[str]:
+    inventory = plan.get("inventory")
+    qa_candidates = qa.get("candidates")
+    if not isinstance(inventory, Mapping) or not isinstance(
+        qa_candidates, Mapping
+    ):
+        return ["plan inventory or QA candidates are missing"]
+    issues: list[str] = []
+    for base, entry in sorted(inventory.items()):
+        candidate = qa_candidates.get(base)
+        if not isinstance(candidate, Mapping):
+            issues.append(f"candidate QA record is missing: {base}")
+            continue
+        expected_hash = candidate.get("sha256")
+        if not isinstance(expected_hash, str) or not expected_hash:
+            issues.append(f"candidate QA hash is missing: {base}")
+            continue
+        relative = entry.get("candidate_path")
+        if not isinstance(relative, str) or not relative:
+            issues.append(f"candidate path is missing: {base}")
+            continue
+        path = (root.resolve() / relative).resolve()
+        if not path.is_file():
+            issues.append(f"candidate file is missing: {base}")
+            continue
+        actual = _sha256(path)
+        if actual != expected_hash:
+            issues.append(
+                f"candidate SHA-256 mismatch: {base} "
+                f"(expected {expected_hash}, got {actual})"
+            )
+    return issues
 
 
 def main(argv: Sequence[str] | None = None) -> int:
