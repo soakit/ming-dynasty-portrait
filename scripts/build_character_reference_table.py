@@ -473,7 +473,11 @@ def build_table_rows(
         audit_record = audit_records.get(group)
         rejected_reason = ""
         if audit_record is not None and str(audit_record.get("status") or "") != "verified":
-            rejected_reason = str(audit_record.get("reason") or "").strip()
+            rejected_reason = str(
+                audit_record.get("rejection_reason")
+                or audit_record.get("reason")
+                or ""
+            ).strip()
         for record in record_candidates:
             if reference_audit is not None and not _audit_allows_record(
                 audit_record, record

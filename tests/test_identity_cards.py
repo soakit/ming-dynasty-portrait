@@ -260,7 +260,7 @@ class DescriptionPromptTests(unittest.TestCase):
         )
 
         self.assertEqual(report["status"], "accepted", report["issues"])
-        self.assertEqual(report["checked"], 50)
+        self.assertEqual(report["checked"], 57)
         for role_id, card in cards.items():
             self.assertGreaterEqual(
                 len(card.get("identity_read", "")),

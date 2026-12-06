@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06",
+  "roles": {
+    "ma_ye": {
+      "reason_code": "wrong-semantic-match",
+      "reason": "原图为中药“麻叶”的大麻植物叶片，与明嘉靖时期海盗麻叶无关"
+    },
+    "wang_cuiqiao": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员剧照，违反演员照与影视剧照禁用规则；未发现可靠同时代肖像"
+    },
+    "xia_zheng": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为多人影视剧截图，画面不能证明为夏正，且违反影视剧照禁用规则",
+      "identity_dna": "compact square face with a disciplined jaw, broad weathered forehead, flat straight brows, steady dark eyes, broad nose, firm compressed mouth and close-cropped black beard",
+      "costume": "plain dark Ming officer robe, short travel cape, plain leather belt and a worn messenger satchel",
+      "archetype": "laconic trusted envoy, loyal, disciplined and fatalistically brave",
+      "stage_prompts": {
+        "prime": "mid 30s, close-cropped black beard, level unblinking gaze, compact shoulders and a disciplined envoy stance"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "compact square face with a disciplined broad jaw",
+          "forehead_cheekbones": "broad weathered forehead and flat sun-exposed cheeks",
+          "brows": "straight low black brows",
+          "eyes": "steady dark eyes with direct unblinking focus",
+          "nose": "broad straight nose with a practical bridge",
+          "mouth": "firm compressed mouth with dry corners",
+          "chin_facial_hair": "clean chin and close-cropped black beard",
+          "skin_age": "mid-thirties salt-weathered skin",
+          "build_neck_posture": "compact shoulders and forward envoy stance",
+          "costume_cues": "plain dark officer robe, short cape, leather belt and messenger satchel"
+        },
+        "distinctive_traits": [
+          "disciplined square jaw",
+          "steady unblinking eyes",
+          "compact envoy posture"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "gao_gong",
+            "reserved_traits": "imperious grand-secretary bearing and dense beard"
+          },
+          {
+            "role_id": "gu_xiancheng",
+            "reserved_traits": "long scholar face and restrained literary gaze"
+          },
+          {
+            "role_id": "hai_rui",
+            "reserved_traits": "ascetic hollow-cheeked severity and rigid moral posture"
+          }
+        ],
+        "identity_read": "Xia Zheng reads as a disciplined envoy carrying danger without display: a compact square jaw, flat wind-worn cheeks and steady direct eyes anchor a plain officer silhouette. His close-cropped beard, short cape and forward stance make loyalty look practical, fatalistic and calm rather than ceremonial."
+      }
+    },
+    "wang_furen": {
+      "reason_code": "modern-media-image",
+      "reason": "原图来自《红楼梦》相关文章并使用影视剧人物照，与戚继光夫人王氏无关"
+    },
+    "xu_hai": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为海防地图，没有人脸或人物肖像，不能作为徐海身份参考"
+    },
+    "chen_dong": {
+      "reason_code": "wrong-person-source",
+      "reason": "原图标题明确为“胡宗宪与王翠翘”，画面主体不是陈东",
+      "identity_dna": "round broad sea-raider face with heavy cheeks, bristling thick brows, small suspicious eyes, wide nose and a dense black moustache",
+      "costume": "dark green coastal captain coat, patched rope belt, simple iron plates and a broad cutlass",
+      "archetype": "proud co-investor and suspicious captain, quick to see betrayal and slow to forgive",
+      "stage_prompts": {
+        "prime": "late 30s, dense black moustache, heavy suspicious stare and a broad defensive sea-captain posture"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "round broad face with heavy lower cheeks",
+          "forehead_cheekbones": "short broad forehead and thick lateral cheekbones",
+          "brows": "bristling black brows drawn close",
+          "eyes": "small suspicious eyes set beneath heavy lids",
+          "nose": "wide blunt nose with strong wings",
+          "mouth": "full mouth buried beneath a dense moustache",
+          "chin_facial_hair": "broad chin and heavy black moustache",
+          "skin_age": "late-thirties salt-reddened skin",
+          "build_neck_posture": "thick neck and broad defensive sea-captain stance",
+          "costume_cues": "dark green coastal captain coat, rope belt, mismatched iron plates and broad cutlass"
+        },
+        "distinctive_traits": [
+          "round heavy captain face",
+          "suspicious under-lidded eyes",
+          "broad defensive sea stance"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "xu_hai",
+            "reserved_traits": "diamond face, charismatic strategist gaze and red lamellar armor"
+          },
+          {
+            "role_id": "mao_haifeng",
+            "reserved_traits": "young hard oval face, temple scar and volatile forward energy"
+          },
+          {
+            "role_id": "zhao_wenhua",
+            "reserved_traits": "narrow pale official face and ingratiating stoop"
+          }
+        ],
+        "identity_read": "Chen Dong reads as a co-investor who expects betrayal before friendship: a round broad face, thick cheeks, close bristling brows and small suspicious eyes dominate his sea-worn silhouette. The heavy moustache, rope-belted green coat and wide defensive stance make suspicion look commercial, guarded and difficult to disarm."
+      }
+    },
+    "mao_haifeng": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为燃烧战船场景，没有毛海峰本人肖像"
+    },
+    "zhao_wenhua": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员剧照，不是赵文华历史肖像"
+    },
+    "xu_weixue": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视人物截图，与徐惟学真实长相无可靠对应关系"
+    },
+    "lin_run": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为墓地建筑照片，没有林润的人物肖像"
+    },
+    "zhao_quan": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为古代战争场面，不能证明画面中任何一人为赵全",
+      "identity_dna": "narrow angular frontier-broker face with a receding hairline, thin arched brows, quick side-glancing eyes, sharp nose and a pointed black moustache",
+      "costume": "mixed Mongol and Ming frontier dress, dark brown travelling coat, fur-edged cap, leather belt and hidden iron plates",
+      "archetype": "opportunistic frontier strategist, adaptable, calculating and politically isolated",
+      "stage_prompts": {
+        "prime": "late 40s, receding hairline, pointed moustache, side-glancing appraisal and a guarded frontier-broker posture"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "narrow angular face with a pointed chin",
+          "forehead_cheekbones": "high receding forehead and dry flat cheeks",
+          "brows": "thin arched brows with uneven lift",
+          "eyes": "quick dark eyes that glance sideways under narrow lids",
+          "nose": "sharp straight nose with a pointed tip",
+          "mouth": "thin guarded mouth beneath a pointed moustache",
+          "chin_facial_hair": "clean chin and a narrow pointed black moustache",
+          "skin_age": "late-forties dry northern-frontier skin",
+          "build_neck_posture": "lean shoulders and a cautious side-turned neck",
+          "costume_cues": "dark brown frontier coat, fur-edged cap, leather belt and concealed iron plates"
+        },
+        "distinctive_traits": [
+          "receding hairline",
+          "pointed frontier moustache",
+          "side-glancing broker posture"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "nikan_wailan",
+            "reserved_traits": "triangular face, nervous profile and fur-edged opportunist cap"
+          },
+          {
+            "role_id": "atai",
+            "reserved_traits": "long pointed jaw, braided beard and wolf-fur raider collar"
+          },
+          {
+            "role_id": "wang_gao",
+            "reserved_traits": "fleshy cheeks, protruding bold eyes and chin-up chieftain posture"
+          }
+        ],
+        "identity_read": "Zhao Quan reads as a broker whose survival depends on reading the stronger side of a room: a narrow angular face, high receding forehead and quick side-glancing eyes create guarded calculation. The pointed moustache, mixed frontier coat and concealed armor make his diplomacy feel provisional and personally reversible."
+      }
+    },
+    "li_taihou": {
+      "reason_code": "wrong-person-source",
+      "reason": "原图为现代漫画式人物，不是李太后历史肖像，画面来源也无法证明身份",
+      "identity_dna": "composed oval imperial-mother face with a broad forehead, high level brows, clear stern eyes, straight nose and firmly closed mouth",
+      "costume": "formal blue-grey Ming palace robe, restrained gold hairpins, pearl earrings and a dark ceremonial shawl",
+      "archetype": "authoritative imperial mother, disciplined, protective and politically exacting",
+      "stage_prompts": {
+        "prime": "early 40s, restrained gold hairpins, level stern gaze and composed imperial-mother authority"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "composed oval face with a firm rounded jaw",
+          "forehead_cheekbones": "broad clear forehead and restrained high cheekbones",
+          "brows": "high level brows with a firm inward line",
+          "eyes": "clear dark eyes with disciplined direct focus",
+          "nose": "straight narrow nose with a formal bridge",
+          "mouth": "firm closed mouth with compressed corners",
+          "chin_facial_hair": "smooth rounded chin with no facial hair",
+          "skin_age": "early-forties mature palace complexion",
+          "build_neck_posture": "erect neck and controlled maternal authority",
+          "costume_cues": "blue-grey palace robe, restrained gold hairpins, pearl earrings and ceremonial shawl"
+        },
+        "distinctive_traits": [
+          "composed imperial-mother oval",
+          "level disciplinary gaze",
+          "blue-grey ceremonial authority"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "li_xuanshi",
+            "reserved_traits": "sharp willful palace face, narrowed eyes and green embroidered robe"
+          },
+          {
+            "role_id": "zheng_guifei",
+            "reserved_traits": "ornate crimson beauty, crescent brows and imperial-favorite ambition"
+          },
+          {
+            "role_id": "ke_shi",
+            "reserved_traits": "possessive mature beauty, plucked brows and dark plum fur ornament"
+          }
+        ],
+        "identity_read": "Li Taihou reads as palace authority held under exact control: a broad forehead, level brows and clear stern eyes organize a composed oval face rather than a decorative one. The blue-grey ceremonial robe, restrained hairpins and upright neck make maternal protection feel disciplined, political and difficult to challenge."
+      }
+    },
+    "wang_dachen": {
+      "reason_code": "generic-unverified-reference",
+      "reason": "原图为未绑定身份的通用明代官员画像，不能证明是王大臣",
+      "identity_dna": "thin frightened face with hollow cheeks, uneven brows, darting eyes, narrow nose and patchy stubble under disordered hair",
+      "costume": "soiled grey prison robe, loose rope belt, bare feet and a rough travel wrap",
+      "archetype": "frightened pawn in a palace conspiracy, desperate, confused and easily coerced",
+      "stage_prompts": {
+        "prime": "late 30s, hollow cheeks, patchy stubble, darting gaze and a collapsed frightened posture"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "thin narrow face with hollow temples and a weak chin",
+          "forehead_cheekbones": "low uneven forehead and sharply hollow cheeks",
+          "brows": "uneven bristly brows",
+          "eyes": "small darting eyes with anxious upper lids",
+          "nose": "narrow pinched nose",
+          "mouth": "loose mouth with dry cracked corners",
+          "chin_facial_hair": "weak chin under patchy stubble",
+          "skin_age": "late-thirties underfed prison pallor",
+          "build_neck_posture": "thin shoulders and collapsed captive posture",
+          "costume_cues": "soiled grey prison robe, rope belt, bare feet and rough travel wrap"
+        },
+        "distinctive_traits": [
+          "hollow frightened cheeks",
+          "darting prisoner gaze",
+          "collapsed captive shoulders"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "zhang_cha",
+            "reserved_traits": "coarse square peasant face, slack mouth and crude wooden staff"
+          },
+          {
+            "role_id": "jiao_shengguang",
+            "reserved_traits": "receding triangular face, darting ringed eyes and torn scholar cap"
+          },
+          {
+            "role_id": "wang_an",
+            "reserved_traits": "round calm eunuch face, soft jaw and kingmaking palace composure"
+          }
+        ],
+        "identity_read": "Wang Dachen reads as a man physically reduced by accusation: hollow cheeks, uneven brows and small darting eyes sit in a thin face with no settled focus. The patchy stubble, soiled prison robe and collapsed shoulders make fear visible through posture, while the pinched mouth suggests confusion rather than defiance."
+      }
+    },
+    "shi_xing": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为书封或书籍页面，不是石星人物肖像"
+    },
+    "zu_chengxun": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为战争场景画，不能作为祖承训的单人身份参考"
+    },
+    "ma_gui": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为山水景观，没有麻贵的人物脸部"
+    },
+    "deng_zilong": {
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为韩国新闻中的铜像揭幕照片，包含环境且无法直接作为单脸身份锚点"
+    },
+    "jiao_shengguang": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为宫廷群像场景，没有皦生光本人肖像"
+    },
+    "zheng_guotai": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为多人影视剧截图，不能证明画面中任何人物为郑国泰",
+      "identity_dna": "heavy soft nobleman face with full cheeks, high anxious brows, close-set wary eyes, short nose and a thin moustache",
+      "costume": "ornate dark red Ming nobleman robe, formal jade belt, tall black cap and expensive but hastily arranged accessories",
+      "archetype": "panicked imperial relative, privileged, defensive and politically clumsy",
+      "stage_prompts": {
+        "prime": "late 30s, full soft cheeks, anxious lifted brows, thin moustache and a defensive nobleman posture"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "heavy soft face with full lower cheeks",
+          "forehead_cheekbones": "high rounded forehead and fleshy cheekbones",
+          "brows": "high brows drawn upward by anxiety",
+          "eyes": "close-set wary eyes with tense lower lids",
+          "nose": "short rounded nose with narrow wings",
+          "mouth": "small defensive mouth with uneven corners",
+          "chin_facial_hair": "soft chin and a thin black moustache",
+          "skin_age": "late-thirties pampered indoor complexion",
+          "build_neck_posture": "heavy shoulders and backward defensive nobleman posture",
+          "costume_cues": "ornate dark red nobleman robe, jade belt, tall black cap and expensive ornaments"
+        },
+        "distinctive_traits": [
+          "soft nobleman cheeks",
+          "anxious high brows",
+          "backward defensive posture"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "zhu_changxun",
+            "reserved_traits": "lazy imperial entitlement, full face and ornate prince robe"
+          },
+          {
+            "role_id": "li_taihou",
+            "reserved_traits": "disciplined imperial-mother gaze and restrained blue-grey palace authority"
+          },
+          {
+            "role_id": "cui_chengxiu",
+            "reserved_traits": "slim faction-broker face, false half-smile and purple official trim"
+          }
+        ],
+        "identity_read": "Zheng Guotai reads as privilege destabilized by fear: a heavy soft face, full cheeks and high anxious brows make defensiveness his resting structure. The thin moustache, ornate red robe and slightly backward stance suggest a nobleman who expects protection, while tense close-set eyes show that protection slipping away."
+      }
+    },
+    "zhang_cha": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视剧场景截图，不是张差历史肖像"
+    },
+    "wang_gao": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为战争画，没有王杲的可核实单人肖像"
+    },
+    "atai": {
+      "reason_code": "wrong-context-reference",
+      "reason": "原图为地图，不是阿台人物肖像"
+    },
+    "nikan_wailan": {
+      "reason_code": "wrong-person-source",
+      "reason": "原图是清代皇帝式朝服肖像，与尼堪外兰人物和时代不符"
+    },
+    "yang_hao": {
+      "reason_code": "wrong-context-reference",
+      "reason": "原图为人物关系网络图，不是杨镐肖像"
+    },
+    "du_song": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视战争截图，不是杜松历史肖像"
+    },
+    "li_xuanshi": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为戏曲舞台演员剧照，不能作为李选侍身份参考",
+      "identity_dna": "sharp pale palace face with a high forehead, narrow lifted brows, close-set willful eyes, small nose and a tight downturned mouth",
+      "costume": "elaborate dark green Ming palace robe with flowered embroidery, heavy silver hairpins and asymmetrical pearl ornaments",
+      "archetype": "entitled palace schemer, willful, frightened and politically reckless",
+      "stage_prompts": {
+        "prime": "late 20s, pale sharp face, narrowed willful gaze, silver hairpins and tense palace posture"
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "sharp pale oval face with a small narrow jaw",
+          "forehead_cheekbones": "high smooth forehead and delicate high cheekbones",
+          "brows": "narrow brows lifted close to the center",
+          "eyes": "close-set willful eyes with tense outer corners",
+          "nose": "small narrow nose with a fine tip",
+          "mouth": "small tight mouth with a downturned lower lip",
+          "chin_facial_hair": "small bare chin with no facial hair",
+          "skin_age": "late-twenties pale palace complexion",
+          "build_neck_posture": "slender neck and rigid entitled palace posture",
+          "costume_cues": "dark green embroidered palace robe, heavy silver hairpins and asymmetrical pearl ornaments"
+        },
+        "distinctive_traits": [
+          "close-set willful eyes",
+          "small downturned lower lip",
+          "rigid silver-pinned palace silhouette"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "zheng_guifei",
+            "reserved_traits": "ornate crimson beauty, high crescent brows and commanding imperial-favorite poise"
+          },
+          {
+            "role_id": "li_taihou",
+            "reserved_traits": "disciplined oval face, level maternal gaze and blue-grey ceremonial authority"
+          },
+          {
+            "role_id": "ke_shi",
+            "reserved_traits": "older possessive beauty, plucked brows and dark plum fur ornament"
+          }
+        ],
+        "identity_read": "Li Xuanshi reads as spoiled palace tension rather than mature authority: a sharp pale oval, high forehead and close-set willful eyes make her face appear narrow and guarded. The small downturned lower lip, rigid silver-pinned silhouette and tense green embroidered robe turn entitlement into brittle, visible pressure."
+      }
+    },
+    "wang_an": {
+      "reason_code": "unverified-modern-illustration",
+      "reason": "原图为现代数字插画人物，没有可追溯历史肖像或明确画面身份"
+    },
+    "wang_huazhen": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视战争画面，不是王化贞历史肖像"
+    },
+    "cui_chengxiu": {
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员特写，违反剧照禁用规则"
+    },
+    "zhou_yanru": {
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为牌坊建筑照片，没有周延儒人物脸部"
+    },
+    "jingwen": {
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为寺庙环境中的雕像或景观照片，来源无法证明雕像对应静闻本人"
+    },
+    "wang_bengu": {
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为神龛和悬挂画像的环境照片，无法证明画中人物为王本固"
+    },
+    "zheng_guifei": {
+      "reason_code": "unverified-modern-illustration",
+      "reason": "原图为现代幻想人物绘画，与明神宗郑贵妃无可靠视觉对应关系"
+    }
+  }
+}

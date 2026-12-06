@@ -53,6 +53,25 @@ py -3 scripts\cleanup_non609_reference_style.py
 py -3 scripts\cleanup_non609_reference_style.py --execute
 ```
 
+### 参考图正确性补充复核
+
+`scripts/curate_no_reference_portraits.py` 处理“图片存在且人物名匹配，但画面并非目标人物”的语义错误。2026-12-06 已确认并移除 33 张高风险参考图：
+
+- 同名异物，如“麻叶”中药植物图。
+- 演员照、影视剧截图和舞台剧照。
+- 地图、战场、书封、墓地、牌坊、关系图和环境照片。
+- 错人物、通用官员图和无来源现代插画。
+
+这些角色统一使用：
+
+- `reference_status = no-reliable-portrait`
+- 空 `reference_file` / `reference_url`
+- `rejected_reference` 保留原路径、原来源、失败代码、原因和隔离路径
+- 完整 `identity_card`
+- `portrait_description`，明确标注项目想象与“不主张历史真人长相”
+
+生成时只允许使用 `assets/style/609_style_board_no_face.png`。禁止继续使用 `360-image-search` 结果恢复这些角色身份。
+
 ## 目标
 
 所有角色都必须先取得可追溯的网络视觉资料，再进入头像、全身图和视频生成。禁止把文字 DNA、旧生成图、影视剧照或同名搜索结果直接当成历史人物依据。

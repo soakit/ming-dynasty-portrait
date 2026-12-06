@@ -1,7 +1,7 @@
 {
   "status": "accepted",
-  "checked": 50,
-  "required": 50,
+  "checked": 57,
+  "required": 57,
   "basis": {
     "required_source_fields": [
       "archetype",
@@ -29,6 +29,7 @@
   "required_roles": [
     "atai",
     "cao_wenzhao",
+    "chen_dong",
     "chen_qiyu",
     "cui_chengxiu",
     "deng_zilong",
@@ -42,6 +43,8 @@
     "ke_shi",
     "kong_youde",
     "li_sancai",
+    "li_taihou",
+    "li_xuanshi",
     "lin_run",
     "ma_gui",
     "ma_lin",
@@ -55,11 +58,13 @@
     "wang_bengu",
     "wang_chonggu",
     "wang_cuiqiao",
+    "wang_dachen",
     "wang_furen",
     "wang_gao",
     "wang_huazhen",
     "wang_xijue",
     "wang_zhi",
+    "xia_zheng",
     "xiong_wencan",
     "xu_hai",
     "xu_hong",
@@ -72,8 +77,10 @@
     "zhang_cha",
     "zhang_jing",
     "zhang_xianzhong",
+    "zhao_quan",
     "zhao_wenhua",
     "zheng_guifei",
+    "zheng_guotai",
     "zhou_yanru",
     "zou_yinglong",
     "zu_chengxun"

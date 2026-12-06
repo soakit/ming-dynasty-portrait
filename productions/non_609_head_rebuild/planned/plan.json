@@ -88,18 +88,27 @@
       "status": "reused"
     },
     "chen_dong": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "wrong-person-source",
+      "reason": "原图标题明确为“胡宗宪与王翠翘”，画面主体不是陈东",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\chen_dong.png"
     },
     "luo_longwen": {
       "status": "reused"
     },
     "ma_ye": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_ye_reference.webp",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_ye_reference.webp"
+      "status": "rejected-reference",
+      "reason_code": "wrong-semantic-match",
+      "reason": "原图为中药“麻叶”的大麻植物叶片，与明嘉靖时期海盗麻叶无关",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "xia_zheng": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为多人影视剧截图，画面不能证明为夏正，且违反影视剧照禁用规则",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\xia_zheng.png"
     },
     "qi_jiguang": {
       "status": "reused"
@@ -114,9 +123,10 @@
       "status": "reused"
     },
     "lin_run": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\lin_run_reference.webp",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\lin_run_reference.webp"
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为墓地建筑照片，没有林润的人物肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "hai_rui": {
       "status": "reused"
@@ -134,7 +144,11 @@
       "status": "reused"
     },
     "zhao_quan": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为古代战争场面，不能证明画面中任何一人为赵全",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\zhao_quan.png"
     },
     "feng_bao": {
       "status": "reused"
@@ -143,10 +157,18 @@
       "status": "reused"
     },
     "li_taihou": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "wrong-person-source",
+      "reason": "原图为现代漫画式人物，不是李太后历史肖像，画面来源也无法证明身份",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\li_taihou.png"
     },
     "wang_dachen": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "generic-unverified-reference",
+      "reason": "原图为未绑定身份的通用明代官员画像，不能证明是王大臣",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\wang_dachen.png"
     },
     "zhang_siwei": {
       "status": "reused"
@@ -193,9 +215,10 @@
       "status": "reused"
     },
     "ma_gui": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_gui_reference.webp",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\ma_gui_reference.webp"
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为山水景观，没有麻贵的人物脸部",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "liu_ting": {
       "status": "reused"
@@ -207,9 +230,10 @@
       "status": "reused"
     },
     "zheng_guifei": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zheng_guifei_reference.webp",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zheng_guifei_reference.webp"
+      "status": "rejected-reference",
+      "reason_code": "unverified-modern-illustration",
+      "reason": "原图为现代幻想人物绘画，与明神宗郑贵妃无可靠视觉对应关系",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "zhu_changluo": {
       "status": "reused"
@@ -236,7 +260,11 @@
       "status": "reused"
     },
     "zheng_guotai": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为多人影视剧截图，不能证明画面中任何人物为郑国泰",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\zheng_guotai.png"
     },
     "ye_xianggao": {
       "status": "reused"
@@ -251,9 +279,10 @@
       "status": "reused"
     },
     "atai": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\atai_reference.jpg",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\atai_reference.jpg"
+      "status": "rejected-reference",
+      "reason_code": "wrong-context-reference",
+      "reason": "原图为地图，不是阿台人物肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "nurhaci": {
       "status": "reused"
@@ -265,7 +294,11 @@
       "status": "reused"
     },
     "li_xuanshi": {
-      "status": "reused"
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为戏曲舞台演员剧照，不能作为李选侍身份参考",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\li_xuanshi.png"
     },
     "yang_lian": {
       "status": "reused"
@@ -335,9 +368,10 @@
       "status": "reused"
     },
     "zhou_yanru": {
-      "status": "crop_failed",
-      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zhou_yanru_reference.webp",
-      "error": "no face found for head reference crop: D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\zhou_yanru_reference.webp"
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为牌坊建筑照片，没有周延儒人物脸部",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     },
     "yang_sichang": {
       "status": "reused"
@@ -347,10 +381,169 @@
     },
     "xu_xiake": {
       "status": "reused"
+    },
+    "wang_cuiqiao": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员剧照，违反演员照与影视剧照禁用规则；未发现可靠同时代肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "wang_furen": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图来自《红楼梦》相关文章并使用影视剧人物照，与戚继光夫人王氏无关",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "xu_hai": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为海防地图，没有人脸或人物肖像，不能作为徐海身份参考",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "mao_haifeng": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为燃烧战船场景，没有毛海峰本人肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "zhao_wenhua": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员剧照，不是赵文华历史肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "xu_weixue": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视人物截图，与徐惟学真实长相无可靠对应关系",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "shi_xing": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为书封或书籍页面，不是石星人物肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "zu_chengxun": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为战争场景画，不能作为祖承训的单人身份参考",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "deng_zilong": {
+      "status": "rejected-reference",
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为韩国新闻中的铜像揭幕照片，包含环境且无法直接作为单脸身份锚点",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "jiao_shengguang": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为宫廷群像场景，没有皦生光本人肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "zhang_cha": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视剧场景截图，不是张差历史肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "wang_gao": {
+      "status": "rejected-reference",
+      "reason_code": "non-portrait-reference",
+      "reason": "原图为战争画，没有王杲的可核实单人肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "nikan_wailan": {
+      "status": "rejected-reference",
+      "reason_code": "wrong-person-source",
+      "reason": "原图是清代皇帝式朝服肖像，与尼堪外兰人物和时代不符",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "yang_hao": {
+      "status": "rejected-reference",
+      "reason_code": "wrong-context-reference",
+      "reason": "原图为人物关系网络图，不是杨镐肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "du_song": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视战争截图，不是杜松历史肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "wang_an": {
+      "status": "rejected-reference",
+      "reason_code": "unverified-modern-illustration",
+      "reason": "原图为现代数字插画人物，没有可追溯历史肖像或明确画面身份",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "wang_huazhen": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视战争画面，不是王化贞历史肖像",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "cui_chengxiu": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为影视演员特写，违反剧照禁用规则",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "jingwen": {
+      "status": "rejected-reference",
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为寺庙环境中的雕像或景观照片，来源无法证明雕像对应静闻本人",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
+    },
+    "wang_bengu": {
+      "status": "rejected-reference",
+      "reason_code": "contextual-non-portrait-photo",
+      "reason": "原图为神龛和悬挂画像的环境照片，无法证明画中人物为王本固",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     }
   },
   "models": {
     "historical_reference": "gpt-image-2.6-flare",
     "description": "gpt-image-2.6-flare"
+  },
+  "no_reference_curation": {
+    "reviewed_at": "2026-12-06",
+    "roles": [
+      "atai",
+      "chen_dong",
+      "cui_chengxiu",
+      "deng_zilong",
+      "du_song",
+      "jiao_shengguang",
+      "jingwen",
+      "li_taihou",
+      "li_xuanshi",
+      "lin_run",
+      "ma_gui",
+      "ma_ye",
+      "mao_haifeng",
+      "nikan_wailan",
+      "shi_xing",
+      "wang_an",
+      "wang_bengu",
+      "wang_cuiqiao",
+      "wang_dachen",
+      "wang_furen",
+      "wang_gao",
+      "wang_huazhen",
+      "xia_zheng",
+      "xu_hai",
+      "xu_weixue",
+      "yang_hao",
+      "zhang_cha",
+      "zhao_quan",
+      "zhao_wenhua",
+      "zheng_guifei",
+      "zheng_guotai",
+      "zhou_yanru",
+      "zu_chengxun"
+    ],
+    "style_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
   }
 }

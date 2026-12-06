@@ -3082,26 +3082,106 @@
     "zhao_wenhua": {
       "display_name": "赵文华",
       "first_episode": 597,
-      "reference_status": "unverified-source-metadata",
-      "reference_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
-      "reference_url": "https://baijiahao.baidu.com/s?id=1610266413191442196",
-      "identity_dna": "narrow pale face with pointed jaw, thin high brows and a shallow ingratiating smile",
-      "costume": "black gauze cap and ornate red ritual-official robe with gold trim",
-      "archetype": "ambitious flatterer, theatrical, opportunistic and ultimately expendable",
+      "reference_status": "no-reliable-portrait",
+      "reference_file": "",
+      "reference_url": "",
+      "identity_dna": "narrow pale face with a pointed jaw, thin high brows, shallow calculating eyes, sharp nose, thin ingratiating smile, sparse moustache and slight stoop",
+      "costume": "black gauze cap, red or purple Ming official robe with ornate trim",
+      "archetype": "ambitious flatterer and opportunistic scapegoat",
       "aliases": [],
       "stages": {
         "prime": {
           "label": "祭海",
           "age": "mid 40s",
-          "prompt": "mid 40s, sparse moustache, sycophantic smile, ornate ritual-official dress"
+          "prompt": "mid 40s, sparse black moustache, sycophantic smile that does not reach the eyes, shoulders slightly bent"
         }
       },
-      "reference_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
-      "reference_license": "Unknown; 360 Image Search private reference only",
-      "reference_source_kind": "360-image-search",
-      "reference_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
-      "reference_collected_at": "2026-12-05T06:16:02+00:00",
-      "reference_scope": "identity"
+      "reference_image_url": "",
+      "reference_license": "",
+      "reference_source_kind": "",
+      "reference_sha256": "",
+      "reference_collected_at": "",
+      "reference_scope": "",
+      "rejected_reference": {
+        "role_ids": [
+          "zhao_wenhua"
+        ],
+        "local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
+        "source_title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
+        "source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视演员剧照，不是赵文华历史肖像",
+        "reviewed_at": "2026-12-06",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_wenhua_reference.jpg",
+        "previous": {
+          "reference_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
+          "reference_url": "https://baijiahao.baidu.com/s?id=1610266413191442196",
+          "reference_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
+          "reference_license": "Unknown; 360 Image Search private reference only",
+          "reference_source_kind": "360-image-search",
+          "reference_scope": "identity",
+          "reference_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
+          "reference_collected_at": "2026-12-05T06:16:02+00:00"
+        }
+      },
+      "identity_card": {
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype",
+            "visual_conflict_similarity"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "narrow pale face with a pointed receding jaw",
+          "forehead_cheekbones": "high anxious forehead and hollow narrow cheeks",
+          "brows": "thin brows lifted at the inner ends",
+          "eyes": "shallow calculating eyes that avoid direct contact",
+          "nose": "sharp narrow nose with a pinched bridge",
+          "mouth": "thin ingratiating smile with uneven corners",
+          "chin_facial_hair": "pointed chin and sparse black moustache",
+          "skin_age": "mid-forties pale indoor complexion",
+          "build_neck_posture": "stooped shoulders and deferential forward neck",
+          "costume_cues": "black cap and ornate red-purple official robe"
+        },
+        "distinctive_traits": [
+          "deferential stoop",
+          "insincere uneven smile",
+          "pointed receding jaw"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "wanli",
+            "reserved_traits": "imperial centralized gaze, formal dragon robe and remote authority"
+          },
+          {
+            "role_id": "zhao_quan",
+            "reserved_traits": "receding frontier schemer hairline, pointed moustache and darting eyes"
+          },
+          {
+            "role_id": "zhang_juzheng",
+            "reserved_traits": "refined symmetrical face, controlled mouth and grand-secretary confidence"
+          }
+        ],
+        "identity_read": "Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic."
+      },
+      "portrait_description": "Identity read: Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic. narrow pale face with a pointed receding jaw; high anxious forehead and hollow narrow cheeks; thin brows lifted at the inner ends; shallow calculating eyes that avoid direct contact; sharp narrow nose with a pinched bridge; thin ingratiating smile with uneven corners; pointed chin and sparse black moustache; mid-forties pale indoor complexion; stooped shoulders and deferential forward neck; black cap and ornate red-purple official robe; key traits: deferential stoop, insincere uneven smile, pointed receding jaw 视觉依据：根据人物身份、阶段年龄、服饰轮廓、职业功能与性格气质做项目化推断；面部结构为原创设计，不主张历史真人长相。",
+      "description_status": "project_design_only_no_historical_likeness",
+      "reference_audit_reason": "原图为影视演员剧照，不是赵文华历史肖像"
     },
     "hu_zongxian": {
       "display_name": "胡宗宪",

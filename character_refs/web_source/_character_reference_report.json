@@ -1,5 +1,5 @@
 {
-  "ready": true,
+  "ready": false,
   "generated_at": "2026-12-05T06:16:02+00:00",
   "manifest": "character_refs/web_source/_character_reference_manifest.json",
   "scope": {
@@ -11,18 +11,52 @@
     "stages": 278
   },
   "summary": {
-    "collected": 249,
-    "missing": 0,
+    "collected": 216,
+    "missing": 33,
     "by_source": {
-      "360-image-search": 88,
-      "baidu-baike": 153,
+      "360-image-search": 62,
+      "baidu-baike": 146,
       "commons-search": 1,
       "existing-reference": 5,
       "wikidata-p18": 1,
       "zhwiki-page-image": 1
     }
   },
-  "missing": [],
+  "missing": [
+    "atai",
+    "chen_dong",
+    "cui_chengxiu",
+    "deng_zilong",
+    "du_song",
+    "jiao_shengguang",
+    "jingwen",
+    "li_taihou",
+    "li_xuanshi",
+    "lin_run",
+    "ma_gui",
+    "ma_ye",
+    "mao_haifeng",
+    "nikan_wailan",
+    "shi_xing",
+    "wang_an",
+    "wang_bengu",
+    "wang_cuiqiao",
+    "wang_dachen",
+    "wang_furen",
+    "wang_gao",
+    "wang_huazhen",
+    "xia_zheng",
+    "xu_hai",
+    "xu_weixue",
+    "yang_hao",
+    "zhang_cha",
+    "zhao_quan",
+    "zhao_wenhua",
+    "zheng_guifei",
+    "zheng_guotai",
+    "zhou_yanru",
+    "zu_chengxun"
+  ],
   "roles_with_errors": 0,
-  "policy": "Generation must not start from prompt DNA alone. Each role needs one locally stored web-sourced visual reference or an explicit unresolved gate failure."
+  "policy": "Generation must not start from prompt DNA alone. Each role needs one locally stored and identity-verified reference image; rejected images are recorded as missing and use project-designed identity cards."
 }

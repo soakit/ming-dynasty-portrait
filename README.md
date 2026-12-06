@@ -210,6 +210,18 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 `docs/NON609_REFERENCE_STYLE_CLEANUP_2026-12-06.md`，机器报告见
 `character_refs/_non609_reference_style_cleanup.json`。
 
+随后复核发现其中 33 张现存参考图本身错误，包括麻叶中药植物图、影视剧截图、地图、书封和通用画像。这 33 个角色已统一标记为 `no-reliable-portrait`，原图和相关裁剪已隔离，并全部补齐项目化身份卡与人物图描述：
+
+- 人物描述：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
+- 策展数据：`character_refs/_no_reference_portrait_curation.json`
+- 执行报告：`character_refs/_no_reference_portrait_curation_report.json`
+- 工具：`scripts/curate_no_reference_portraits.py`
+
+```powershell
+py -3 scripts\curate_no_reference_portraits.py
+py -3 scripts\curate_no_reference_portraits.py --execute
+```
+
 ### 413 处理
 
 2026-12-05 出现的 `413 Payload Too Large` 来自本地模型代理
@@ -230,5 +242,6 @@ py -3 -m unittest tests.test_collect_character_references
 py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
 py -3 -m unittest tests.test_cleanup_non609_reference_style
+py -3 -m unittest tests.test_curate_no_reference_portraits
 py -3 -m unittest discover -s tests
 ```

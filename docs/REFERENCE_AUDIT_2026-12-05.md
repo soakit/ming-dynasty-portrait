@@ -49,3 +49,36 @@ py -3 scripts\build_character_reference_table.py
 py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
 ```
+
+## 2026-12-06 补充复核
+
+后续目视复核发现，原核验主要证明了“来源页面可访问、标题含人物名”，但不能证明图片画面真的是该人物。本轮重点复核 `609-882` 非 609 参考图，新增判定并移除 33 张高风险图片，包括：
+
+- 同名异物：麻叶中药植物图。
+- 影视剧照：王翠翘、夏正、王夫人、赵文华、徐惟学、郑国泰、张差、杜松、李选侍、王化贞、崔呈秀等。
+- 非人物肖像：地图、海战图、书封、墓地、牌坊、关系图和环境照片。
+- 错人物或通用图：陈东、尼堪外兰、李太后、王大臣、王安、郑贵妃等。
+
+处理结果：
+
+- 33 个角色统一标记为 `no-reliable-portrait`。
+- 33 个角色的 `reference_file`、`reference_url` 和图像哈希字段全部清空。
+- 33 张原图和 7 张由错误参考图裁出的头像参考已移入
+  `D:\workspace\ming-dynasty-portrait_quarantine\20261206_reference_quality_rejection`。
+- `_reference_audit.json` 当前保留 `128` 张可用图和 `37` 条拒绝记录。
+- `_character_reference_manifest.json` 当前为 `216` 张已收集、`33` 个明确缺失。
+- 33 个角色全部补齐项目化 `identity_card` 和 `portrait_description`。
+- 身份卡审计：`57/57` 通过，问题 `0`。
+
+人物描述与使用规则：
+
+- `docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
+- `character_refs/_no_reference_portrait_curation.json`
+- `character_refs/_no_reference_portrait_curation_report.json`
+
+复现命令：
+
+```powershell
+py -3 scripts\curate_no_reference_portraits.py
+py -3 scripts\curate_no_reference_portraits.py --execute
+```

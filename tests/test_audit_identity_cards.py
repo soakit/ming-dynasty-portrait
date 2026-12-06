@@ -96,8 +96,8 @@ class AuditIdentityCardsCliTests(unittest.TestCase):
         )
 
         self.assertEqual(report["status"], "accepted", report["issues"])
-        self.assertEqual(report["required"], 50)
-        self.assertEqual(report["checked"], 50)
+        self.assertEqual(report["required"], 57)
+        self.assertEqual(report["checked"], 57)
 
     def test_main_writes_accepted_report_for_manifest_description_roles(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

@@ -112,6 +112,9 @@ class CharacterManifestTests(unittest.TestCase):
     def test_new_roles_have_local_web_references(self) -> None:
         for role_id in NEW_ROLE_FIRST_EPISODES:
             role = self.bible["roles"][role_id]
+            if role.get("reference_status") == "no-reliable-portrait":
+                self.assertEqual(role["reference_file"], "")
+                continue
             self.assertTrue(role["reference_file"])
             self.assertTrue((manifest_module.ROOT / role["reference_file"]).is_file())
             self.assertTrue(role["reference_url"])

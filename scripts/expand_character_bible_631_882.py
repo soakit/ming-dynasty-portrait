@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
@@ -1236,6 +1237,24 @@ EXTRA_STAGES: dict[str, dict[str, dict[str, str]]] = {
 }
 
 
+def merge_role_specs(existing: dict[str, Any]) -> dict[str, Any]:
+    preserved: set[str] = set()
+    for role_id, spec in ROLE_SPECS.items():
+        current = existing.get(role_id)
+        if (
+            isinstance(current, dict)
+            and current.get("reference_status") == "no-reliable-portrait"
+        ):
+            preserved.add(role_id)
+            continue
+        existing[role_id] = deepcopy(spec)
+    for role_id, stages in EXTRA_STAGES.items():
+        if role_id in preserved or role_id not in existing:
+            continue
+        existing[role_id]["stages"].update(deepcopy(stages))
+    return existing
+
+
 def main() -> int:
     data = json.loads(BIBLE.read_text(encoding="utf-8-sig"))
     existing = data["roles"]
@@ -1252,9 +1271,7 @@ def main() -> int:
     if duplicates:
         raise ValueError(f"duplicate display names: {', '.join(duplicates)}")
 
-    existing.update(ROLE_SPECS)
-    for role_id, stages in EXTRA_STAGES.items():
-        existing[role_id]["stages"].update(stages)
+    merge_role_specs(existing)
 
     data["batch"]["end_episode"] = 882
     data["batch"]["policy"] = (

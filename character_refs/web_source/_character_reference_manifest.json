@@ -11,11 +11,11 @@
   },
   "source_policy": "One verified primary reference per role. Prefer Wikidata P18 and Wikimedia Commons; then the relevant Wikipedia page image; then a name-matched Bing image search result as an explicitly unverified private research reference. Every downloaded file records its source page, license label, dimensions and SHA-256.",
   "summary": {
-    "collected": 249,
-    "missing": 0,
+    "collected": 216,
+    "missing": 33,
     "by_source": {
-      "360-image-search": 88,
-      "baidu-baike": 153,
+      "360-image-search": 62,
+      "baidu-baike": 146,
       "commons-search": 1,
       "existing-reference": 5,
       "wikidata-p18": 1,
@@ -3386,9 +3386,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
+      "local_file": "",
       "title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
-      "image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 580,
@@ -3398,12 +3398,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t014273951726eb0494.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 31277,
-      "sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视演员剧照，不是赵文华历史肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
+        "previous_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t014273951726eb0494.jpg",
+        "previous_bytes": 31277,
+        "previous_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
+        "previous_source_title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_wenhua_reference.jpg"
+      }
     },
     {
       "key": "yan_shifan",
@@ -3744,9 +3757,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xu_hai_reference.jpg",
+      "local_file": "",
       "title": "徐海 :明代嘉靖年间的倭寇",
-      "image_url": "https://www.krzzjn.com/uploadfile/2018/0927/20180927084236708.jpg",
+      "image_url": "",
       "source_page": "https://www.krzzjn.com/show-377-82133.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 568,
@@ -3756,12 +3769,25 @@
       "description": "www.krzzjn.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t041b60eb52c60d060c.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 103609,
-      "sha256": "949cd380eb20ae119ad6443c91ec850c7da2d636c5913082046860b6685dddf9",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为海防地图，没有人脸或人物肖像，不能作为徐海身份参考",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/xu_hai_reference.jpg",
+        "previous_image_url": "https://www.krzzjn.com/uploadfile/2018/0927/20180927084236708.jpg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t041b60eb52c60d060c.jpg",
+        "previous_bytes": 103609,
+        "previous_sha256": "949cd380eb20ae119ad6443c91ec850c7da2d636c5913082046860b6685dddf9",
+        "previous_source_page": "https://www.krzzjn.com/show-377-82133.html",
+        "previous_source_title": "徐海 :明代嘉靖年间的倭寇",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\xu_hai_reference.jpg"
+      }
     },
     {
       "key": "xu_weixue",
@@ -3771,9 +3797,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xu_weixue_reference.jpg",
+      "local_file": "",
       "title": "他是海盗也是抗倭英雄,为何日本人却为他立铜像,至今还在纪念他",
-      "image_url": "https://ss2.baidu.com/6ONYsjip0QIZ8tyhnq/it/u=478043378,1632437517&fm=173&s=49C9A844C45A5FDC1328789903005090&w=640&h=907&img.JPEG",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1593150497688663657",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -3783,12 +3809,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01dd63bc90e460d794.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 61442,
-      "sha256": "e82f28957b0b9b6793d541df4d3d4af7225d5b8b344ee2439b5dc25460d086e1",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视人物截图，与徐惟学真实长相无可靠对应关系",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/xu_weixue_reference.jpg",
+        "previous_image_url": "https://ss2.baidu.com/6ONYsjip0QIZ8tyhnq/it/u=478043378,1632437517&fm=173&s=49C9A844C45A5FDC1328789903005090&w=640&h=907&img.JPEG",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01dd63bc90e460d794.jpg",
+        "previous_bytes": 61442,
+        "previous_sha256": "e82f28957b0b9b6793d541df4d3d4af7225d5b8b344ee2439b5dc25460d086e1",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1593150497688663657",
+        "previous_source_title": "他是海盗也是抗倭英雄,为何日本人却为他立铜像,至今还在纪念他",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\xu_weixue_reference.jpg"
+      }
     },
     {
       "key": "xu_qianxue",
@@ -3825,9 +3864,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/chen_dong_reference.jpg",
+      "local_file": "",
       "title": "明朝抗倭名将胡宗宪是怎么除掉大汉奸徐海的",
-      "image_url": "https://ss1.baidu.com/6ONXsjip0QIZ8tyhnq/it/u=288155548,2367141183&fm=173&app=49&f=JPEG?w=600&h=309&s=E5E09843025304655091DC9003008091",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1622345730889187145",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 600,
@@ -3837,12 +3876,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t0132235d28f5e2e3a8.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 24897,
-      "sha256": "11e0c1c31614725d516d429fea1be7c5d4c96ddb0cc62ac25688b711e0679f58",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "wrong-person-source",
+        "reason": "原图标题明确为“胡宗宪与王翠翘”，画面主体不是陈东",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/chen_dong_reference.jpg",
+        "previous_image_url": "https://ss1.baidu.com/6ONXsjip0QIZ8tyhnq/it/u=288155548,2367141183&fm=173&app=49&f=JPEG?w=600&h=309&s=E5E09843025304655091DC9003008091",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t0132235d28f5e2e3a8.jpg",
+        "previous_bytes": 24897,
+        "previous_sha256": "11e0c1c31614725d516d429fea1be7c5d4c96ddb0cc62ac25688b711e0679f58",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1622345730889187145",
+        "previous_source_title": "明朝抗倭名将胡宗宪是怎么除掉大汉奸徐海的",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\chen_dong_reference.jpg"
+      }
     },
     {
       "key": "luo_longwen",
@@ -3879,9 +3931,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ma_ye_reference.webp",
+      "local_file": "",
       "title": "麻叶 中药",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711c5536c9ab0efce1b9c16c4b1?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/item/%E9%BA%BB%E5%8F%B6/22507733",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 800,
@@ -3893,10 +3945,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 66222,
-      "sha256": "8e177fb6768a635330eded380163c433f929e0532b96adefd7d3509b16cc7e44",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "wrong-semantic-match",
+        "reason": "原图为中药“麻叶”的大麻植物叶片，与明嘉靖时期海盗麻叶无关",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/ma_ye_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711c5536c9ab0efce1b9c16c4b1?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 66222,
+        "previous_sha256": "8e177fb6768a635330eded380163c433f929e0532b96adefd7d3509b16cc7e44",
+        "previous_source_page": "http://baike.baidu.com/item/%E9%BA%BB%E5%8F%B6/22507733",
+        "previous_source_title": "麻叶 中药",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\ma_ye_reference.webp"
+      }
     },
     {
       "key": "wang_cuiqiao",
@@ -3906,9 +3971,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_cuiqiao_reference.jpg",
+      "local_file": "",
       "title": "王翠翘是一代奇女子,她的一生就像是一部传奇,死后叫人念念不忘",
-      "image_url": "https://f12.baidu.com/it/u=217745438,527498347&fm=173&app=49&f=JPEG?w=601&h=400&s=616BB157183121987C1951ED03007028&access=215967316",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1621075659395727438",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 601,
@@ -3918,12 +3983,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t01fdace2c15fb1f52f.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 24485,
-      "sha256": "195415917111db2e06766afa16815e311dd989d03c08f22f17aa33c0f2915d5a",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视演员剧照，违反演员照与影视剧照禁用规则；未发现可靠同时代肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_cuiqiao_reference.jpg",
+        "previous_image_url": "https://f12.baidu.com/it/u=217745438,527498347&fm=173&app=49&f=JPEG?w=601&h=400&s=616BB157183121987C1951ED03007028&access=215967316",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t01fdace2c15fb1f52f.jpg",
+        "previous_bytes": 24485,
+        "previous_sha256": "195415917111db2e06766afa16815e311dd989d03c08f22f17aa33c0f2915d5a",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1621075659395727438",
+        "previous_source_title": "王翠翘是一代奇女子,她的一生就像是一部传奇,死后叫人念念不忘",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_cuiqiao_reference.jpg"
+      }
     },
     {
       "key": "mao_haifeng",
@@ -3933,9 +4011,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/mao_haifeng_reference.jpg",
+      "local_file": "",
       "title": "《锦衣之下》中的海盗毛海峰很牛?其实,他干爹才是明朝最牛海盗",
-      "image_url": "http://p8.img.360kuai.com/t012de222f4e69c3b97.jpg?size=1000x641",
+      "image_url": "",
       "source_page": "https://www.360kuai.com/pc/940fa24d30de0902e?cota=3&kuai_so=1",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1000,
@@ -3945,12 +4023,25 @@
       "description": "www.360kuai.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01727b7f37d5b0d7a6.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 123059,
-      "sha256": "5c8efd5c3165b6a0c27946e514286751f43393651e5081a3b6927f36bc0b670f",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为燃烧战船场景，没有毛海峰本人肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/mao_haifeng_reference.jpg",
+        "previous_image_url": "http://p8.img.360kuai.com/t012de222f4e69c3b97.jpg?size=1000x641",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01727b7f37d5b0d7a6.jpg",
+        "previous_bytes": 123059,
+        "previous_sha256": "5c8efd5c3165b6a0c27946e514286751f43393651e5081a3b6927f36bc0b670f",
+        "previous_source_page": "https://www.360kuai.com/pc/940fa24d30de0902e?cota=3&kuai_so=1",
+        "previous_source_title": "《锦衣之下》中的海盗毛海峰很牛?其实,他干爹才是明朝最牛海盗",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\mao_haifeng_reference.jpg"
+      }
     },
     {
       "key": "xia_zheng",
@@ -3960,9 +4051,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xia_zheng_reference.jpg",
+      "local_file": "",
       "title": "明朝抗倭名臣胡宗宪,为什么却屡遭弹劾为奸党,最后冤死狱中",
-      "image_url": "https://pics0.baidu.com/feed/6c224f4a20a446238f606784890fdf0b0df3d765.jpeg?token=11d05c6d7aac5fdbeb7b510e2766d723&s=AEB479844E3393D45C2CB405030050CB",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1648899370047974375",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -3972,12 +4063,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t015754f4f589bbe168.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 45859,
-      "sha256": "f8b43cbd2a5cca5c5d2a277b6de847797ee55bf09dc258d30dae599f9a10932b",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为多人影视剧截图，画面不能证明为夏正，且违反影视剧照禁用规则",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/xia_zheng_reference.jpg",
+        "previous_image_url": "https://pics0.baidu.com/feed/6c224f4a20a446238f606784890fdf0b0df3d765.jpeg?token=11d05c6d7aac5fdbeb7b510e2766d723&s=AEB479844E3393D45C2CB405030050CB",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t015754f4f589bbe168.jpg",
+        "previous_bytes": 45859,
+        "previous_sha256": "f8b43cbd2a5cca5c5d2a277b6de847797ee55bf09dc258d30dae599f9a10932b",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1648899370047974375",
+        "previous_source_title": "明朝抗倭名臣胡宗宪,为什么却屡遭弹劾为奸党,最后冤死狱中",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\xia_zheng_reference.jpg"
+      }
     },
     {
       "key": "xu_hong",
@@ -4014,9 +4118,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_bengu_reference.jpg",
+      "local_file": "",
       "title": "王本固 - 搜搜百科",
-      "image_url": "http://pic.baike.soso.com/p/20120803/bki-20120803140431-1011512097.jpg",
+      "image_url": "",
       "source_page": "http://baike.soso.com/v54518794.htm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 225,
@@ -4026,12 +4130,25 @@
       "description": "baike.soso.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01fe716111f135aa86.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 13018,
-      "sha256": "badc41dbbacffe9329df2a6def9ac37b4bda194699f9cd9b580fce01c930fafa",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "contextual-non-portrait-photo",
+        "reason": "原图为神龛和悬挂画像的环境照片，无法证明画中人物为王本固",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_bengu_reference.jpg",
+        "previous_image_url": "http://pic.baike.soso.com/p/20120803/bki-20120803140431-1011512097.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01fe716111f135aa86.jpg",
+        "previous_bytes": 13018,
+        "previous_sha256": "badc41dbbacffe9329df2a6def9ac37b4bda194699f9cd9b580fce01c930fafa",
+        "previous_source_page": "http://baike.soso.com/v54518794.htm",
+        "previous_source_title": "王本固 - 搜搜百科",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_bengu_reference.jpg"
+      }
     },
     {
       "key": "qi_jiguang",
@@ -4132,9 +4249,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_furen_reference.jpg",
+      "local_file": "",
       "title": "《红楼梦》为何在清朝被查禁,你看王夫人原型在明朝啥地位?",
-      "image_url": "https://f10.baidu.com/it/u=2081805897,1036273842&fm=173&app=49&f=JPEG?w=640&h=444&s=FF12628D5ABAC0D8168C5EB903006087&access=215967316",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1618800444598977905",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -4144,12 +4261,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t015d66be6639b4c122.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 58140,
-      "sha256": "cc3cf81bcaced0117890e962cbc7c2533287e13cbc300b376b5bef8bf5c106b0",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图来自《红楼梦》相关文章并使用影视剧人物照，与戚继光夫人王氏无关",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_furen_reference.jpg",
+        "previous_image_url": "https://f10.baidu.com/it/u=2081805897,1036273842&fm=173&app=49&f=JPEG?w=640&h=444&s=FF12628D5ABAC0D8168C5EB903006087&access=215967316",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t015d66be6639b4c122.jpg",
+        "previous_bytes": 58140,
+        "previous_sha256": "cc3cf81bcaced0117890e962cbc7c2533287e13cbc300b376b5bef8bf5c106b0",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1618800444598977905",
+        "previous_source_title": "《红楼梦》为何在清朝被查禁,你看王夫人原型在明朝啥地位?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_furen_reference.jpg"
+      }
     },
     {
       "key": "wang_shizhen",
@@ -4252,9 +4382,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/lin_run_reference.webp",
+      "local_file": "",
       "title": "林润 明朝右佥都御史、应天巡抚",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/4b90f603738da9773912f6141901ef198618367a45c9?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/921296/921296.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 800,
@@ -4266,10 +4396,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 58274,
-      "sha256": "7752afa405657d4ad0b280e0488bd013bc28570e6579006cdb4bc7b5bf2ebcc3",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为墓地建筑照片，没有林润的人物肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/lin_run_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/4b90f603738da9773912f6141901ef198618367a45c9?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 58274,
+        "previous_sha256": "7752afa405657d4ad0b280e0488bd013bc28570e6579006cdb4bc7b5bf2ebcc3",
+        "previous_source_page": "http://baike.baidu.com/subview/921296/921296.htm",
+        "previous_source_title": "林润 明朝右佥都御史、应天巡抚",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\lin_run_reference.webp"
+      }
     },
     {
       "key": "hai_rui",
@@ -4524,9 +4667,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhao_quan_reference.jpg",
+      "local_file": "",
       "title": "土默特与明朝连年争战,白莲教蛊惑俺答称帝建国!",
-      "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2FrvtFNXvMuZJVJdoledIOn0zzJgiY81mkNW3xq5Yk16jCr1537973678572.jpg&thumbnail=650x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "https://www.163.com/dy/article/DSLQCQSR0511U8OJ.html ",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -4536,12 +4679,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01a806b550b93c6694.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 49965,
-      "sha256": "c943d9deb384cf6e3e9ecb35614ebac3ff4267a192399f599f32c6c48d417e80",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为古代战争场面，不能证明画面中任何一人为赵全",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zhao_quan_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2FrvtFNXvMuZJVJdoledIOn0zzJgiY81mkNW3xq5Yk16jCr1537973678572.jpg&thumbnail=650x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01a806b550b93c6694.jpg",
+        "previous_bytes": 49965,
+        "previous_sha256": "c943d9deb384cf6e3e9ecb35614ebac3ff4267a192399f599f32c6c48d417e80",
+        "previous_source_page": "https://www.163.com/dy/article/DSLQCQSR0511U8OJ.html ",
+        "previous_source_title": "土默特与明朝连年争战,白莲教蛊惑俺答称帝建国!",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_quan_reference.jpg"
+      }
     },
     {
       "key": "feng_bao",
@@ -4617,9 +4773,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_taihou_reference.webp",
+      "local_file": "",
       "title": "李太后 明穆宗朱载坖的嫔妃",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/77094b36acaf2edde3d249d68f1001e9390193e9?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/216999/216999.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 360,
@@ -4631,10 +4787,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 93018,
-      "sha256": "bea7d1fe510146583d3ba1c1804b481cc1c3ed1345658c41112603edaf0f0477",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "wrong-person-source",
+        "reason": "原图为现代漫画式人物，不是李太后历史肖像，画面来源也无法证明身份",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/li_taihou_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/77094b36acaf2edde3d249d68f1001e9390193e9?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 93018,
+        "previous_sha256": "bea7d1fe510146583d3ba1c1804b481cc1c3ed1345658c41112603edaf0f0477",
+        "previous_source_page": "http://baike.baidu.com/subview/216999/216999.htm",
+        "previous_source_title": "李太后 明穆宗朱载坖的嫔妃",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\li_taihou_reference.webp"
+      }
     },
     {
       "key": "wang_dachen",
@@ -4647,9 +4816,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_dachen_reference.jpg",
+      "local_file": "",
       "title": "明朝四品官员朝服画像图片",
-      "image_url": "http://pic20.photophoto.cn/20110924/0006019036788926_b.jpg",
+      "image_url": "",
       "source_page": "http://www.photophoto.cn/show/12406657.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 623,
@@ -4659,12 +4828,25 @@
       "description": "www.photophoto.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t0118c9aa2650959b34.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 130392,
-      "sha256": "88df8a704c65b6bf3ae9f4a1069e31c7a1f947ea651dc346dcda73e604c719d9",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "generic-unverified-reference",
+        "reason": "原图为未绑定身份的通用明代官员画像，不能证明是王大臣",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_dachen_reference.jpg",
+        "previous_image_url": "http://pic20.photophoto.cn/20110924/0006019036788926_b.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t0118c9aa2650959b34.jpg",
+        "previous_bytes": 130392,
+        "previous_sha256": "88df8a704c65b6bf3ae9f4a1069e31c7a1f947ea651dc346dcda73e604c719d9",
+        "previous_source_page": "http://www.photophoto.cn/show/12406657.html",
+        "previous_source_title": "明朝四品官员朝服画像图片",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_dachen_reference.jpg"
+      }
     },
     {
       "key": "wang_xijue",
@@ -4950,9 +5132,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/shi_xing_reference.jpg",
+      "local_file": "",
       "title": "明代三部尚书--石星",
-      "image_url": "https://www.kfzimg.com/20130222/3386152/3386152dNFAX0_b.jpg",
+      "image_url": "",
       "source_page": "https://mbook.kongfz.com/121059/187329726/",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 480,
@@ -4962,12 +5144,25 @@
       "description": "mbook.kongfz.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t034416fc2cc41b1aa3.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 36602,
-      "sha256": "c5099d2b18e09a1420cb89ddb603fa148d08f4c366879c07170ae6a0af6551f0",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为书封或书籍页面，不是石星人物肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/shi_xing_reference.jpg",
+        "previous_image_url": "https://www.kfzimg.com/20130222/3386152/3386152dNFAX0_b.jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t034416fc2cc41b1aa3.jpg",
+        "previous_bytes": 36602,
+        "previous_sha256": "c5099d2b18e09a1420cb89ddb603fa148d08f4c366879c07170ae6a0af6551f0",
+        "previous_source_page": "https://mbook.kongfz.com/121059/187329726/",
+        "previous_source_title": "明代三部尚书--石星",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\shi_xing_reference.jpg"
+      }
     },
     {
       "key": "zu_chengxun",
@@ -4979,9 +5174,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zu_chengxun_reference.webp",
+      "local_file": "",
       "title": "祖承训的人物生平",
-      "image_url": "https://iknow-pic.cdn.bcebos.com/80cb39dbb6fd5266ee769eccac18972bd507368c?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_600%2Ch_800%2Climit_1%2Fquality%2Cq_85%2Fformat%2Cf_auto",
+      "image_url": "",
       "source_page": "http://zhidao.baidu.com/question/330748079772187205.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 600,
@@ -4991,12 +5186,25 @@
       "description": "zhidao.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t03a9ae8e5049780696.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 59788,
-      "sha256": "df366346f610344413653bc8584bfd87de18fa907c5f32adc8a5f1ad9d21b5eb",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为战争场景画，不能作为祖承训的单人身份参考",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zu_chengxun_reference.webp",
+        "previous_image_url": "https://iknow-pic.cdn.bcebos.com/80cb39dbb6fd5266ee769eccac18972bd507368c?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_600%2Ch_800%2Climit_1%2Fquality%2Cq_85%2Fformat%2Cf_auto",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t03a9ae8e5049780696.jpg",
+        "previous_bytes": 59788,
+        "previous_sha256": "df366346f610344413653bc8584bfd87de18fa907c5f32adc8a5f1ad9d21b5eb",
+        "previous_source_page": "http://zhidao.baidu.com/question/330748079772187205.html",
+        "previous_source_title": "祖承训的人物生平",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zu_chengxun_reference.webp"
+      }
     },
     {
       "key": "ryu_seong_ryong",
@@ -5186,9 +5394,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ma_gui_reference.webp",
+      "local_file": "",
       "title": "麻贵 大同参将麻禄之子",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e711e688575cf3bc79f3d560b?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/785370.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 320,
@@ -5200,10 +5408,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 46816,
-      "sha256": "561e7cc6df862f51d7f830d42d91abf63e0e6660423337f311fb16340186d5f7",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为山水景观，没有麻贵的人物脸部",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/ma_gui_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e711e688575cf3bc79f3d560b?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 46816,
+        "previous_sha256": "561e7cc6df862f51d7f830d42d91abf63e0e6660423337f311fb16340186d5f7",
+        "previous_source_page": "http://baike.baidu.com/view/785370.htm",
+        "previous_source_title": "麻贵 大同参将麻禄之子",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\ma_gui_reference.webp"
+      }
     },
     {
       "key": "liu_ting",
@@ -5306,9 +5527,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/deng_zilong_reference.webp",
+      "local_file": "",
       "title": "抗倭名将,民族英雄邓子龙铜像在韩国顺天市揭幕",
-      "image_url": "https://q2.itc.cn/images01/20241119/c7bcc104f8fb42b98e1d55a947bcd535.jpeg",
+      "image_url": "",
       "source_page": "http://baijiahao.baidu.com/s?id=1672580834208839073",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 540,
@@ -5318,12 +5539,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t042905cc9910c3518f.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 40988,
-      "sha256": "0364d62853b8fa3b46460998fd02d4b1c117b395729d56ca01d62c5551ddf52b",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "contextual-non-portrait-photo",
+        "reason": "原图为韩国新闻中的铜像揭幕照片，包含环境且无法直接作为单脸身份锚点",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/deng_zilong_reference.webp",
+        "previous_image_url": "https://q2.itc.cn/images01/20241119/c7bcc104f8fb42b98e1d55a947bcd535.jpeg",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t042905cc9910c3518f.jpg",
+        "previous_bytes": 40988,
+        "previous_sha256": "0364d62853b8fa3b46460998fd02d4b1c117b395729d56ca01d62c5551ddf52b",
+        "previous_source_page": "http://baijiahao.baidu.com/s?id=1672580834208839073",
+        "previous_source_title": "抗倭名将,民族英雄邓子龙铜像在韩国顺天市揭幕",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\deng_zilong_reference.webp"
+      }
     },
     {
       "key": "zheng_guifei",
@@ -5336,9 +5570,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zheng_guifei_reference.webp",
+      "local_file": "",
       "title": "郑贵妃 明神宗朱翊钧的妃嫔",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b0ef4851fb138cac451da80cb9189?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/472491/472491.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 600,
@@ -5350,10 +5584,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 155494,
-      "sha256": "f15a5bdf612c5e10766cf7afdde51b83a1d05801adbc6a8569697446943b4ba1",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "unverified-modern-illustration",
+        "reason": "原图为现代幻想人物绘画，与明神宗郑贵妃无可靠视觉对应关系",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zheng_guifei_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b0ef4851fb138cac451da80cb9189?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 155494,
+        "previous_sha256": "f15a5bdf612c5e10766cf7afdde51b83a1d05801adbc6a8569697446943b4ba1",
+        "previous_source_page": "http://baike.baidu.com/subview/472491/472491.htm",
+        "previous_source_title": "郑贵妃 明神宗朱翊钧的妃嫔",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zheng_guifei_reference.webp"
+      }
     },
     {
       "key": "zhu_changluo",
@@ -5608,9 +5855,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/jiao_shengguang_reference.jpg",
+      "local_file": "",
       "title": "掀起明末党争的导火索,妖书案到底是怎么回事,皦生光冤不冤?",
-      "image_url": "https://pic.rmb.bdstatic.com/bjh/cms/240804/b0407e549b6a3b7274f0c3c2f276e4b6_1722769766.1437_555.jpeg",
+      "image_url": "",
       "source_page": "http://baijiahao.baidu.com/s?id=1806455034129333300&wfr=spider&for=pc",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -5620,12 +5867,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t04a063ecbb8a9dd155.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 36744,
-      "sha256": "5b8bd105428ea80da18c174d93f27dffdcf9d3be5ff98404c9b71c4a20925a4c",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为宫廷群像场景，没有皦生光本人肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/jiao_shengguang_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/bjh/cms/240804/b0407e549b6a3b7274f0c3c2f276e4b6_1722769766.1437_555.jpeg",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t04a063ecbb8a9dd155.jpg",
+        "previous_bytes": 36744,
+        "previous_sha256": "5b8bd105428ea80da18c174d93f27dffdcf9d3be5ff98404c9b71c4a20925a4c",
+        "previous_source_page": "http://baijiahao.baidu.com/s?id=1806455034129333300&wfr=spider&for=pc",
+        "previous_source_title": "掀起明末党争的导火索,妖书案到底是怎么回事,皦生光冤不冤?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\jiao_shengguang_reference.jpg"
+      }
     },
     {
       "key": "zheng_guotai",
@@ -5637,9 +5897,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zheng_guotai_reference.jpg",
+      "local_file": "",
       "title": "明朝统治两百七十多年,为何没出现后宫干政、外戚专权?",
-      "image_url": "https://pics5.baidu.com/feed/2cf5e0fe9925bc31db7c1c0fd3bcd3b4ca1370e8.jpeg?token=43e45017a4b04122355cb5fc7b581314&s=81E042A34AF282D018D862BD0300F002",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1643355225535291715",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 600,
@@ -5649,12 +5909,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t01f92de72bc259aa63.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 53091,
-      "sha256": "16fecb4e2cfc63e8b245b4c6882b3524b2e8df732dd113522d78aa2a138ff9a8",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为多人影视剧截图，不能证明画面中任何人物为郑国泰",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zheng_guotai_reference.jpg",
+        "previous_image_url": "https://pics5.baidu.com/feed/2cf5e0fe9925bc31db7c1c0fd3bcd3b4ca1370e8.jpeg?token=43e45017a4b04122355cb5fc7b581314&s=81E042A34AF282D018D862BD0300F002",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t01f92de72bc259aa63.jpg",
+        "previous_bytes": 53091,
+        "previous_sha256": "16fecb4e2cfc63e8b245b4c6882b3524b2e8df732dd113522d78aa2a138ff9a8",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1643355225535291715",
+        "previous_source_title": "明朝统治两百七十多年,为何没出现后宫干政、外戚专权?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zheng_guotai_reference.jpg"
+      }
     },
     {
       "key": "li_sancai",
@@ -5727,9 +6000,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_cha_reference.jpg",
+      "local_file": "",
       "title": "历史上的今天:1615年5月30日,苏州猎人张差持枣木棍闯皇宫",
-      "image_url": "http://5b0988e595225.cdn.sohucs.com/images/20180529/574ec55e076c4b999c1758f6748b4e8e.jpeg",
+      "image_url": "",
       "source_page": "http://www.sohu.com/a/233354448_388741",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 950,
@@ -5739,12 +6012,25 @@
       "description": "www.sohu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01a4430d17e56fde90.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 80067,
-      "sha256": "a3e0b5ee45f9b8f92e7e024bd76146250b5626fb7b30795733fa7975ff18a730",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视剧场景截图，不是张差历史肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zhang_cha_reference.jpg",
+        "previous_image_url": "http://5b0988e595225.cdn.sohucs.com/images/20180529/574ec55e076c4b999c1758f6748b4e8e.jpeg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01a4430d17e56fde90.jpg",
+        "previous_bytes": 80067,
+        "previous_sha256": "a3e0b5ee45f9b8f92e7e024bd76146250b5626fb7b30795733fa7975ff18a730",
+        "previous_source_page": "http://www.sohu.com/a/233354448_388741",
+        "previous_source_title": "历史上的今天:1615年5月30日,苏州猎人张差持枣木棍闯皇宫",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhang_cha_reference.jpg"
+      }
     },
     {
       "key": "wang_zhicai",
@@ -5846,9 +6132,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_gao_reference.webp",
+      "local_file": "",
       "title": "与女真纠葛百年,明朝战略失误如何改写历史?_辽东_王杲_建州",
-      "image_url": "https://q8.itc.cn/images01/20250221/f7ef1888450d4d7f8360bee4c9afd9e6.jpeg",
+      "image_url": "",
       "source_page": "http://roll.sohu.com/a/861701141_121158529",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1263,
@@ -5858,12 +6144,25 @@
       "description": "roll.sohu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t04f4860e0ed300b2e6.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 455174,
-      "sha256": "12d87198834283d975331742e23f9c9e17dd00becbf532b4de54ceee78800a31",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为战争画，没有王杲的可核实单人肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_gao_reference.webp",
+        "previous_image_url": "https://q8.itc.cn/images01/20250221/f7ef1888450d4d7f8360bee4c9afd9e6.jpeg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t04f4860e0ed300b2e6.jpg",
+        "previous_bytes": 455174,
+        "previous_sha256": "12d87198834283d975331742e23f9c9e17dd00becbf532b4de54ceee78800a31",
+        "previous_source_page": "http://roll.sohu.com/a/861701141_121158529",
+        "previous_source_title": "与女真纠葛百年,明朝战略失误如何改写历史?_辽东_王杲_建州",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_gao_reference.webp"
+      }
     },
     {
       "key": "atai",
@@ -5875,9 +6174,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/atai_reference.jpg",
+      "local_file": "",
       "title": "成功的战争,失败的战略:明朝对建州女真的两次\"犁庭\" - 知乎",
-      "image_url": "https://pic2.zhimg.com/v2-5e117a669ceef57b88accde9f4942571_r.jpg",
+      "image_url": "",
       "source_page": "http://zhuanlan.zhihu.com/p/467042713",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 638,
@@ -5887,12 +6186,25 @@
       "description": "zhuanlan.zhihu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t04ce0f6cbeb31eb7b6.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 46777,
-      "sha256": "ed4bfd1330e905dec6dfa020837353780da51d16a18b43c936dbcdebe59113f0",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "wrong-context-reference",
+        "reason": "原图为地图，不是阿台人物肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/atai_reference.jpg",
+        "previous_image_url": "https://pic2.zhimg.com/v2-5e117a669ceef57b88accde9f4942571_r.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t04ce0f6cbeb31eb7b6.jpg",
+        "previous_bytes": 46777,
+        "previous_sha256": "ed4bfd1330e905dec6dfa020837353780da51d16a18b43c936dbcdebe59113f0",
+        "previous_source_page": "http://zhuanlan.zhihu.com/p/467042713",
+        "previous_source_title": "成功的战争,失败的战略:明朝对建州女真的两次\"犁庭\" - 知乎",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\atai_reference.jpg"
+      }
     },
     {
       "key": "giocangga",
@@ -5993,9 +6305,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/nikan_wailan_reference.webp",
+      "local_file": "",
       "title": "尼堪外兰",
-      "image_url": "https://imgs0.zupu.cn/photos/items/150/6c9dd8cc-376a-4a7f-88d9-2ec8a71df1dc.jpeg",
+      "image_url": "",
       "source_page": "https://www.zupu.cn/citiao/17759.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 268,
@@ -6005,12 +6317,25 @@
       "description": "www.zupu.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t04bbf3d689ed2bc471.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 19928,
-      "sha256": "1ba5ae28334248b0d33d0fccbf1a3a12cb821ec3e5c574084adc123be28ba231",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "wrong-person-source",
+        "reason": "原图是清代皇帝式朝服肖像，与尼堪外兰人物和时代不符",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/nikan_wailan_reference.webp",
+        "previous_image_url": "https://imgs0.zupu.cn/photos/items/150/6c9dd8cc-376a-4a7f-88d9-2ec8a71df1dc.jpeg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t04bbf3d689ed2bc471.jpg",
+        "previous_bytes": 19928,
+        "previous_sha256": "1ba5ae28334248b0d33d0fccbf1a3a12cb821ec3e5c574084adc123be28ba231",
+        "previous_source_page": "https://www.zupu.cn/citiao/17759.html",
+        "previous_source_title": "尼堪外兰",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\nikan_wailan_reference.webp"
+      }
     },
     {
       "key": "du_song",
@@ -6024,9 +6349,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/du_song_reference.webp",
+      "local_file": "",
       "title": "杜松:明朝大将。",
-      "image_url": "https://f7.baidu.com/it/u=1339299426,3538267847&fm=222&app=106&f=PNG?x-bce-process=image/quality,q_100/resize,m_fill,w_454,h_256/format,f_auto",
+      "image_url": "",
       "source_page": "https://haokan.baidu.com/v?vid=8614112642521221205",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 454,
@@ -6036,12 +6361,25 @@
       "description": "haokan.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t049ff7bee2f344dafc.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 42358,
-      "sha256": "896eab4db9c9067357474b99d6c7a0303861a74a4691058f692df2abbe8f19ee",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视战争截图，不是杜松历史肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/du_song_reference.webp",
+        "previous_image_url": "https://f7.baidu.com/it/u=1339299426,3538267847&fm=222&app=106&f=PNG?x-bce-process=image/quality,q_100/resize,m_fill,w_454,h_256/format,f_auto",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t049ff7bee2f344dafc.png",
+        "previous_bytes": 42358,
+        "previous_sha256": "896eab4db9c9067357474b99d6c7a0303861a74a4691058f692df2abbe8f19ee",
+        "previous_source_page": "https://haokan.baidu.com/v?vid=8614112642521221205",
+        "previous_source_title": "杜松:明朝大将。",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\du_song_reference.webp"
+      }
     },
     {
       "key": "yang_hao",
@@ -6054,9 +6392,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yang_hao_reference.webp",
+      "local_file": "",
       "title": "杨镐",
-      "image_url": "https://imgs0.zupu.cn/news/2020/10/18/789/7a1bcb91-6bf3-440a-b778-d06258234d6d.jpg",
+      "image_url": "",
       "source_page": "https://www.zupu.cn/renwu/20201016/471813.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1366,
@@ -6066,12 +6404,25 @@
       "description": "www.zupu.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t0413cb5b6445009f1a.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 40298,
-      "sha256": "4eb6b1f7494f6dec10e2591ce934af53e55c07517ae8fb3f9a4c595429a66d63",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "wrong-context-reference",
+        "reason": "原图为人物关系网络图，不是杨镐肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/yang_hao_reference.webp",
+        "previous_image_url": "https://imgs0.zupu.cn/news/2020/10/18/789/7a1bcb91-6bf3-440a-b778-d06258234d6d.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t0413cb5b6445009f1a.png",
+        "previous_bytes": 40298,
+        "previous_sha256": "4eb6b1f7494f6dec10e2591ce934af53e55c07517ae8fb3f9a4c595429a66d63",
+        "previous_source_page": "https://www.zupu.cn/renwu/20201016/471813.html",
+        "previous_source_title": "杨镐",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\yang_hao_reference.webp"
+      }
     },
     {
       "key": "ma_lin",
@@ -6145,9 +6496,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_xuanshi_reference.webp",
+      "local_file": "",
       "title": "李康妃 明光宗朱常洛的后妃",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03d8ccbed3c33f8794a4c2894d?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/1724727/1724727.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 900,
@@ -6159,10 +6510,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 199722,
-      "sha256": "3a515a531d6d5dcb1ea463f4778954556ea651d7077553f043d8b4dad2d59d14",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为戏曲舞台演员剧照，不能作为李选侍身份参考",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/li_xuanshi_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03d8ccbed3c33f8794a4c2894d?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 199722,
+        "previous_sha256": "3a515a531d6d5dcb1ea463f4778954556ea651d7077553f043d8b4dad2d59d14",
+        "previous_source_page": "http://baike.baidu.com/subview/1724727/1724727.htm",
+        "previous_source_title": "李康妃 明光宗朱常洛的后妃",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\li_xuanshi_reference.webp"
+      }
     },
     {
       "key": "yang_lian",
@@ -6238,9 +6602,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_an_reference.jpg",
+      "local_file": "",
       "title": "王安(明朝)",
-      "image_url": "http://pic.gerenjianli.com/mingren/2481/62764259.jpg",
+      "image_url": "",
       "source_page": "http://m.gerenjianli.com/Mingren/51/rbsom95aka.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 240,
@@ -6250,12 +6614,25 @@
       "description": "m.gerenjianli.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t01979d231f7abe6f6f.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 8326,
-      "sha256": "d9209ce732ebe06e141f4ba7fd8757956201f1b431c1870416678a3f99f7382f",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "unverified-modern-illustration",
+        "reason": "原图为现代数字插画人物，没有可追溯历史肖像或明确画面身份",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_an_reference.jpg",
+        "previous_image_url": "http://pic.gerenjianli.com/mingren/2481/62764259.jpg",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t01979d231f7abe6f6f.jpg",
+        "previous_bytes": 8326,
+        "previous_sha256": "d9209ce732ebe06e141f4ba7fd8757956201f1b431c1870416678a3f99f7382f",
+        "previous_source_page": "http://m.gerenjianli.com/Mingren/51/rbsom95aka.html",
+        "previous_source_title": "王安(明朝)",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_an_reference.jpg"
+      }
     },
     {
       "key": "zuo_guangdou",
@@ -6298,9 +6675,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_huazhen_reference.jpg",
+      "local_file": "",
       "title": "王化贞为什么会和熊廷弼产生分歧 王化贞不是极善于处理朝中的关系吗",
-      "image_url": "http://i.qulishi.com/static/2018/4/5be27cb6e226b",
+      "image_url": "",
       "source_page": "http://www.qulishi.com/article/201811/305067.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 397,
@@ -6310,12 +6687,25 @@
       "description": "www.qulishi.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t0173063355f79d8b15.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 11398,
-      "sha256": "13792a19a2343405d6d1880acbfd267c51f816ca531f8efe3ac77d97826645cb",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视战争画面，不是王化贞历史肖像",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/wang_huazhen_reference.jpg",
+        "previous_image_url": "http://i.qulishi.com/static/2018/4/5be27cb6e226b",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t0173063355f79d8b15.jpg",
+        "previous_bytes": 11398,
+        "previous_sha256": "13792a19a2343405d6d1880acbfd267c51f816ca531f8efe3ac77d97826645cb",
+        "previous_source_page": "http://www.qulishi.com/article/201811/305067.html",
+        "previous_source_title": "王化贞为什么会和熊廷弼产生分歧 王化贞不是极善于处理朝中的关系吗",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\wang_huazhen_reference.jpg"
+      }
     },
     {
       "key": "sun_chengzong",
@@ -6662,9 +7052,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/cui_chengxiu_reference.jpg",
+      "local_file": "",
       "title": "崔呈秀",
-      "image_url": "https://img.acgot.com/26333/tn.jpg",
+      "image_url": "",
       "source_page": "https://www.acgot.com/\\u5d14\\u5448\\u79c0",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 400,
@@ -6674,12 +7064,25 @@
       "description": "www.acgot.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t03f5a91d30bc543024.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 11261,
-      "sha256": "be1e82cdf0039f279479d78911158153f534c238def1c86aa9b74e6fe58aedda",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为影视演员特写，违反剧照禁用规则",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/cui_chengxiu_reference.jpg",
+        "previous_image_url": "https://img.acgot.com/26333/tn.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t03f5a91d30bc543024.jpg",
+        "previous_bytes": 11261,
+        "previous_sha256": "be1e82cdf0039f279479d78911158153f534c238def1c86aa9b74e6fe58aedda",
+        "previous_source_page": "https://www.acgot.com/\\u5d14\\u5448\\u79c0",
+        "previous_source_title": "崔呈秀",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\cui_chengxiu_reference.jpg"
+      }
     },
     {
       "key": "qian_qianyi",
@@ -7027,9 +7430,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhou_yanru_reference.webp",
+      "local_file": "",
       "title": "周延儒 明朝末年历史人物",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/4034970a304e251f95caa5ac8dd6de177f3e6709f51d?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/941899.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1280,
@@ -7041,10 +7444,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 128326,
-      "sha256": "5286f00dcfee07dc4d92bd434fe4e1b4ce078e71e08cf26b75bae91d9587c932",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-portrait-reference",
+        "reason": "原图为牌坊建筑照片，没有周延儒人物脸部",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/zhou_yanru_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/4034970a304e251f95caa5ac8dd6de177f3e6709f51d?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 128326,
+        "previous_sha256": "5286f00dcfee07dc4d92bd434fe4e1b4ce078e71e08cf26b75bae91d9587c932",
+        "previous_source_page": "http://baike.baidu.com/view/941899.htm",
+        "previous_source_title": "周延儒 明朝末年历史人物",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhou_yanru_reference.webp"
+      }
     },
     {
       "key": "yang_sichang",
@@ -7145,9 +7561,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/jingwen_reference.webp",
+      "local_file": "",
       "title": "【人文宾川】 鸡足山发现疑似明代《静闻碑记》原碑",
-      "image_url": "https://inews.gtimg.com/om_bt/OV4T0rhGmuyq0uvdkMm0zafimYfrJhi0xVYRD4uUb0l2QAA/641",
+      "image_url": "",
       "source_page": "https://new.qq.com/rain/a/20230804A06P8B00",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 960,
@@ -7157,12 +7573,25 @@
       "description": "new.qq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t04104b482bf40024fc.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "identity",
-      "bytes": 168476,
-      "sha256": "c96f680fc96f4facebda3c6510f514e67686892ef7441d69b8eda54e74ee7040",
-      "confidence": "unverified-source-metadata"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "contextual-non-portrait-photo",
+        "reason": "原图为寺庙环境中的雕像或景观照片，来源无法证明雕像对应静闻本人",
+        "reviewed_at": "2026-12-06",
+        "previous_local_file": "character_refs/web_source/jingwen_reference.webp",
+        "previous_image_url": "https://inews.gtimg.com/om_bt/OV4T0rhGmuyq0uvdkMm0zafimYfrJhi0xVYRD4uUb0l2QAA/641",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t04104b482bf40024fc.jpg",
+        "previous_bytes": 168476,
+        "previous_sha256": "c96f680fc96f4facebda3c6510f514e67686892ef7441d69b8eda54e74ee7040",
+        "previous_source_page": "https://new.qq.com/rain/a/20230804A06P8B00",
+        "previous_source_title": "【人文宾川】 鸡足山发现疑似明代《静闻碑记》原碑",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\jingwen_reference.webp"
+      }
     },
     {
       "key": "xu_xiake",

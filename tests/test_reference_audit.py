@@ -24,28 +24,32 @@ class ReferenceAuditTests(unittest.TestCase):
 
     def test_audit_manifest_is_complete_and_internally_consistent(self) -> None:
         references = self.audit["references"]
-        self.assertEqual(len(references), 133)
+        self.assertEqual(len(references), 165)
         self.assertEqual(
             sum(record["status"] == "verified" for record in references),
-            129,
+            128,
         )
         self.assertEqual(
             sum(record["status"] == "rejected" for record in references),
-            4,
+            37,
         )
         for record in references:
             self.assertIn(record["status"], {"verified", "rejected"})
-            self.assertTrue(record["source_confirmed"])
-            self.assertTrue(record["verified_source_page"].startswith("http"))
-            local_path = ROOT / record["local_file"]
-            self.assertTrue(local_path.is_file(), local_path)
-            self.assertEqual(
-                hashlib.sha256(local_path.read_bytes()).hexdigest(),
-                record["sha256"],
-            )
             if record["status"] == "verified":
+                self.assertTrue(record["source_confirmed"])
+                self.assertTrue(record["verified_source_page"].startswith("http"))
+                local_path = ROOT / record["local_file"]
+                self.assertTrue(local_path.is_file(), local_path)
+                self.assertEqual(
+                    hashlib.sha256(local_path.read_bytes()).hexdigest(),
+                    record["sha256"],
+                )
                 self.assertTrue(record["person_or_statue"])
                 self.assertTrue(record["identity_confirmed"])
+            else:
+                self.assertTrue(
+                    record.get("rejection_reason") or record.get("reason")
+                )
 
     def test_table_contains_only_verified_reference_images(self) -> None:
         verified_paths = {
@@ -60,7 +64,7 @@ class ReferenceAuditTests(unittest.TestCase):
         }
 
         self.assertEqual(table_paths, verified_paths)
-        self.assertEqual(len(table_paths), 129)
+        self.assertEqual(len(table_paths), 128)
 
     def test_rejected_references_are_marked_without_source(self) -> None:
         rejected = {
@@ -79,7 +83,10 @@ class ReferenceAuditTests(unittest.TestCase):
             self.assertEqual(row["参考图路径"], "")
             self.assertEqual(row["来源链接"], "")
             self.assertEqual(row["参考类型"], "无参考图")
-            self.assertIn(record["reason"], row["备注"])
+            self.assertIn(
+                record.get("rejection_reason") or record.get("reason"),
+                row["备注"],
+            )
 
     def test_rejected_references_are_cleared_from_character_bibles(self) -> None:
         rejected_keys = {
@@ -96,18 +103,14 @@ class ReferenceAuditTests(unittest.TestCase):
             for key in rejected_keys & set(data.get("roles", {})):
                 role = data["roles"][key]
                 found.add(key)
-                self.assertEqual(role["reference_status"], "rejected-reference")
+                self.assertIn(
+                    role["reference_status"],
+                    {"rejected-reference", "no-reliable-portrait"},
+                )
                 self.assertEqual(role["reference_file"], "")
                 self.assertEqual(role["reference_url"], "")
                 self.assertTrue(role["reference_audit_reason"])
-                self.assertEqual(
-                    role["rejected_reference"]["local_file"],
-                    next(
-                        record["local_file"]
-                        for record in self.audit["references"]
-                        if record["role_ids"] == [key]
-                    ),
-                )
+                self.assertTrue(role["rejected_reference"]["local_file"])
         self.assertEqual(found, rejected_keys)
 
     def test_rejected_references_are_cleared_from_ai_manifests(self) -> None:
