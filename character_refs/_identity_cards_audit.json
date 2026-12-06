@@ -1,7 +1,7 @@
 {
   "status": "accepted",
-  "checked": 59,
-  "required": 59,
+  "checked": 57,
+  "required": 57,
   "basis": {
     "required_source_fields": [
       "archetype",
@@ -44,12 +44,10 @@
     "max_review_zh_similarity": 0.045,
     "max_visual_basis_similarity": 0.1594
   },
-  "no_reference_cards_checked": 37,
+  "no_reference_cards_checked": 35,
   "issues": [],
   "bible": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_character_bible.json",
-  "extra_bibles": [
-    "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_character_bible_1_608.json"
-  ],
+  "extra_bibles": [],
   "cards": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_cards.json",
   "manifests_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\manifests",
   "required_roles": [
@@ -64,7 +62,6 @@
     "giocangga",
     "he_xinyi",
     "hu_zongxian",
-    "jiang_taihou",
     "jiao_shengguang",
     "jingwen",
     "ke_shi",
@@ -104,7 +101,6 @@
     "zhang_cha",
     "zhang_jing",
     "zhang_xianzhong",
-    "zhang_zhong",
     "zhao_quan",
     "zhao_wenhua",
     "zheng_guifei",
