@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06",
+  "production_reference_changed": false,
+  "candidates": [
+    {
+      "role_id": "deng_zilong",
+      "display_name": "邓子龙",
+      "file": "character_refs/_review_candidates/2026-12-06/deng_zilong_statue_906x1006.jpg",
+      "width": 906,
+      "height": 1006,
+      "sha256": "3db21b5ce900321d6f88ebe9678edf16fddb9216e30d219caa5e233a771b076e",
+      "image_url": "https://bkimg.cdn.bcebos.com/pic/37d12f2eb9389b504fc2d003e363f2dde71190efc01e",
+      "source_page": "https://wapbaike.baidu.com/tashuo/browse/content?id=dfe13240be847b68beb97f50",
+      "image_type": "commemorative-bronze-statue",
+      "identity_basis": "来源文章的图片标题和文章主题明确指向邓子龙；画面为身披甲胄、手执卷轴的纪念铜像。",
+      "decision": "candidate-only",
+      "reason": "分辨率明显高于原隔离图，但来源等级为 B/C 级，未直接写回生产参考清单。"
+    }
+  ],
+  "contact_sheets": [
+    {
+      "file": "character_refs/_review_candidates/2026-12-06/statue_candidates_contact.jpg",
+      "sha256": "23c7f88208603e13da9fc6d69f4624333bdf900ed57d4c2ec09c02885f949e55"
+    },
+    {
+      "file": "character_refs/_review_candidates/2026-12-06/media_recheck_contact.jpg",
+      "sha256": "5946cf3016395381e9cfb2e3aae675c3785239c35456a2098e99df514d6fc953"
+    }
+  ]
+}
