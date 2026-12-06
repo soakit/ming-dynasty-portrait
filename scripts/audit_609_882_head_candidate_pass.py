@@ -29,7 +29,9 @@ CROSS_ROLE_MAX = 0.55
 ADJACENT_STAGE_MIN = 0.60
 DISTANT_STAGE_MIN = 0.50
 MIN_FACE_PIXELS = 4096
+MIN_FACE_EDGE_PIXELS = 64
 WAVE_ORDER = ("609_620", "621_630", "631_700", "701_750", "751_810", "811_882")
+SUCCESS_GENERATION_STATUSES = {"success", "replaced"}
 
 
 class CandidateAuditError(RuntimeError):
@@ -120,7 +122,9 @@ def _stage_orders(bible_path: Path) -> dict[str, dict[str, int]]:
 
 
 def _default_extractor() -> Callable[[Path], dict[str, Any]]:
-    thresholds = identity_qa.IdentityThresholds(min_face_pixels=MIN_FACE_PIXELS)
+    thresholds = identity_qa.IdentityThresholds(
+        min_face_pixels=MIN_FACE_EDGE_PIXELS
+    )
     for spec in (identity_qa.YUNET, identity_qa.SFACE):
         identity_qa.ensure_model(
             DEFAULT_MODEL_DIR / str(spec["name"]),
@@ -561,7 +565,7 @@ def summarize_generation(root: Path) -> dict[str, Any]:
             if not name:
                 continue
             last[name] = item
-            if item.get("status") == "success":
+            if item.get("status") in SUCCESS_GENERATION_STATUSES:
                 success[name] = item
     failures: list[dict[str, Any]] = []
     for name in sorted(expected):
@@ -577,7 +581,7 @@ def summarize_generation(root: Path) -> dict[str, Any]:
             continue
         output = Path(str(item.get("output") or ""))
         if not output.is_absolute():
-            output = root / output
+            output = ROOT / output
         try:
             metadata = _image_metadata(output)
         except Exception as error:

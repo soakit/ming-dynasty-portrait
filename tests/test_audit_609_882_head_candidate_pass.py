@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from typing import Any
+from unittest import mock
 
 from PIL import Image
 
@@ -222,12 +223,14 @@ class CandidateAuditTests(unittest.TestCase):
             manifest = root / "manifests" / "wave_609_620.csv"
             manifest.parent.mkdir(parents=True)
             manifest.write_text(
-                "name\nrole_a_prime\n",
+                "name\nrole_a_prime\nrole_b_prime\n",
                 encoding="utf-8-sig",
             )
             candidate = root / "candidates" / "role_a_prime.png"
+            replaced = root / "candidates" / "role_b_prime.png"
             candidate.parent.mkdir(parents=True)
             Image.new("RGB", (96, 64), (40, 50, 60)).save(candidate)
+            Image.new("RGB", (96, 64), (50, 60, 70)).save(replaced)
             state = root / "generation" / "wave_609_620.jsonl"
             state.parent.mkdir(parents=True)
             state.write_text(
@@ -247,6 +250,13 @@ class CandidateAuditTests(unittest.TestCase):
                                 "output": str(candidate),
                             }
                         ),
+                        json.dumps(
+                            {
+                                "name": "role_b_prime",
+                                "status": "replaced",
+                                "output": str(replaced),
+                            }
+                        ),
                     ]
                 )
                 + "\n",
@@ -256,8 +266,48 @@ class CandidateAuditTests(unittest.TestCase):
             report = module.summarize_generation(root)
 
         self.assertEqual(report["status"], "accepted")
-        self.assertEqual(report["generated_count"], 1)
+        self.assertEqual(report["generated_count"], 2)
         self.assertEqual(report["failures"], [])
+
+    def test_generation_summary_resolves_repository_relative_output(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            repository = Path(directory)
+            root = repository / "production"
+            manifest = root / "manifests" / "wave_609_620.csv"
+            manifest.parent.mkdir(parents=True)
+            manifest.write_text("name\nrole_a_prime\n", encoding="utf-8-sig")
+            candidate = (
+                repository
+                / "production"
+                / "candidates"
+                / "role_a_prime.png"
+            )
+            candidate.parent.mkdir(parents=True)
+            Image.new("RGB", (96, 64), (40, 50, 60)).save(candidate)
+            state = root / "generation" / "wave_609_620.jsonl"
+            state.parent.mkdir(parents=True)
+            state.write_text(
+                json.dumps(
+                    {
+                        "name": "role_a_prime",
+                        "status": "success",
+                        "output": "production/candidates/role_a_prime.png",
+                    }
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
+            with mock.patch.object(module, "ROOT", repository):
+                report = module.summarize_generation(root)
+
+        self.assertEqual(report["status"], "accepted")
+
+    def test_face_edge_threshold_matches_documented_area(self) -> None:
+        self.assertEqual(
+            module.MIN_FACE_EDGE_PIXELS**2,
+            module.MIN_FACE_PIXELS,
+        )
 
     def test_atomic_text_writes_utf8_file(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
