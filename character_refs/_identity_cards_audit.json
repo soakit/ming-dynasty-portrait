@@ -20,8 +20,20 @@
     "identity_read_min_chars": 180,
     "identity_read_min_words": 28,
     "identity_read_similarity_threshold": 0.42,
-    "max_identity_read_similarity": 0.2364
+    "review_zh_similarity_threshold": 0.2,
+    "review_zh_min_chars": 100,
+    "rationale_zh_min_chars": 80,
+    "required_differentiation_axes": [
+      "structure",
+      "surface",
+      "bearing"
+    ],
+    "visual_conflict_min_roles": 3,
+    "no_reference_review_policy": "no_reference_project_design",
+    "max_identity_read_similarity": 0.2364,
+    "max_review_zh_similarity": 0.045
   },
+  "no_reference_cards_checked": 33,
   "issues": [],
   "bible": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_character_bible.json",
   "cards": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\_identity_cards.json",

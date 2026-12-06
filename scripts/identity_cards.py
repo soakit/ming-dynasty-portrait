@@ -6,11 +6,14 @@ from pathlib import Path
 from typing import Any, Mapping
 
 
-MAX_PROMPT_CHARS = 1600
+MAX_PROMPT_CHARS = 2200
 MAX_NEGATIVE_PROMPT_CHARS = 420
 MIN_IDENTITY_READ_CHARS = 180
 MIN_IDENTITY_READ_WORDS = 28
+MIN_REVIEW_ZH_CHARS = 100
+MIN_RATIONALE_ZH_CHARS = 80
 MAX_IDENTITY_READ_SIMILARITY = 0.42
+MAX_REVIEW_ZH_SIMILARITY = 0.20
 FACE_FIELDS = (
     "silhouette_jaw",
     "forehead_cheekbones",
@@ -23,6 +26,9 @@ FACE_FIELDS = (
     "build_neck_posture",
     "costume_cues",
 )
+DIFFERENTIATION_AXES = ("structure", "surface", "bearing")
+NO_REFERENCE_REVIEW_POLICY = "no_reference_project_design"
+MIN_VISUAL_CONFLICTS = 3
 REQUIRED_BASIS_FIELDS = {
     "identity_dna",
     "stage_prompts",
@@ -36,6 +42,12 @@ REQUIRED_INFERENCE_RULES = {
     "costume_silhouette_supports_recognition",
     "avoid_ethnic_religious_and_moral_physiognomy",
     "avoid_actor_and_film_likeness",
+}
+BASIS_ZH_CATEGORY_TERMS = {
+    "role": ("身份", "职业", "职能", "职位", "处境"),
+    "age": ("年龄", "阶段", "青年", "壮年", "中年", "老年"),
+    "costume": ("服饰", "衣", "服", "冠", "甲", "发", "妆"),
+    "temperament": ("性格", "气质", "经历", "心理", "行为"),
 }
 DESCRIPTION_NEGATIVE_PROMPT = (
     "different person, duplicated identity, generic face, identical faces, "
@@ -83,6 +95,10 @@ IDENTITY_READ_STOPWORDS = {
 
 def _string(value: Any) -> str:
     return str(value or "").strip()
+
+
+def _requires_no_reference_review(card: Mapping[str, Any]) -> bool:
+    return card.get("review_policy") == NO_REFERENCE_REVIEW_POLICY
 
 
 def load_document(path: Path) -> dict[str, Mapping[str, Any]]:
@@ -158,6 +174,24 @@ def _validate_basis(card: Mapping[str, Any]) -> None:
         raise ValueError(
             "basis.historical_appearance_evidence must be none_verified"
         )
+    if _requires_no_reference_review(card):
+        rationale_zh = _string(basis.get("rationale_zh"))
+        if len(rationale_zh) < MIN_RATIONALE_ZH_CHARS:
+            raise ValueError(
+                f"basis.rationale_zh must contain at least "
+                f"{MIN_RATIONALE_ZH_CHARS} characters"
+            )
+        missing_categories = [
+            category
+            for category, terms in BASIS_ZH_CATEGORY_TERMS.items()
+            if not any(term in rationale_zh for term in terms)
+        ]
+        if missing_categories:
+            raise ValueError(
+                "basis.rationale_zh must explain role, age, costume and "
+                "temperament; missing: "
+                + ", ".join(missing_categories)
+            )
 
 
 def _validate_identity_read(card: Mapping[str, Any]) -> str:
@@ -174,12 +208,52 @@ def _validate_identity_read(card: Mapping[str, Any]) -> str:
     return identity_read
 
 
+def _validate_review_zh(card: Mapping[str, Any]) -> str:
+    if not _requires_no_reference_review(card):
+        return ""
+    review_zh = _string(card.get("review_zh"))
+    if len(review_zh) < MIN_REVIEW_ZH_CHARS:
+        raise ValueError(
+            f"review_zh must contain at least {MIN_REVIEW_ZH_CHARS} characters"
+        )
+    return review_zh
+
+
+def _validate_differentiation(card: Mapping[str, Any]) -> dict[str, str]:
+    if not _requires_no_reference_review(card):
+        return {}
+    differentiation = card.get("differentiation")
+    if not isinstance(differentiation, Mapping):
+        raise ValueError("differentiation must be an object")
+    anchors = differentiation.get("anchors")
+    if not isinstance(anchors, Mapping):
+        raise ValueError("differentiation.anchors must be an object")
+    result: dict[str, str] = {}
+    for axis in DIFFERENTIATION_AXES:
+        value = _string(anchors.get(axis))
+        if not value:
+            raise ValueError(f"differentiation.anchors.{axis} is required")
+        result[axis] = value
+    normalized = [value.casefold() for value in result.values()]
+    if len(set(normalized)) != len(normalized):
+        raise ValueError("differentiation anchors must be distinct")
+    return result
+
+
 def _identity_read_tokens(card: Mapping[str, Any]) -> set[str]:
     words = re.findall(r"[a-z]+", _string(card.get("identity_read")).lower())
     return {
         word
         for word in words
         if len(word) > 3 and word not in IDENTITY_READ_STOPWORDS
+    }
+
+
+def _review_zh_tokens(card: Mapping[str, Any]) -> set[str]:
+    compact = re.sub(r"\s+", "", _string(card.get("review_zh")).casefold())
+    return {
+        compact[index : index + 3]
+        for index in range(max(0, len(compact) - 2))
     }
 
 
@@ -206,20 +280,47 @@ def face_summary(card: Mapping[str, Any]) -> str:
     if not traits:
         raise ValueError("distinctive_traits must not be empty")
     identity_read = _validate_identity_read(card)
+    differentiation = _validate_differentiation(card)
     identity_read = identity_read.rstrip(" .;:") + "."
-    return (
+    summary = (
         f"Identity read: {identity_read} "
         + "; ".join(_string(face[field]) for field in FACE_FIELDS)
         + "; key traits: "
         + ", ".join(traits)
     )
+    if differentiation:
+        summary += (
+            "; differentiation: structure="
+            + differentiation["structure"]
+            + ", surface="
+            + differentiation["surface"]
+            + ", bearing="
+            + differentiation["bearing"]
+        )
+    return summary
 
 
 def basis_note(card: Mapping[str, Any]) -> str:
     _validate_basis(card)
-    return (
+    note = (
         "视觉依据：根据人物身份、阶段年龄、服饰轮廓、职业功能与性格气质"
         "做项目化推断；面部结构为原创设计，不主张历史真人长相。"
+    )
+    if _requires_no_reference_review(card):
+        note += f" 造型理由：{_string(card['basis'].get('rationale_zh'))}"
+    return note
+
+
+def review_note_zh(card: Mapping[str, Any]) -> str:
+    if not _requires_no_reference_review(card):
+        raise ValueError("review note requires a no-reference project-design card")
+    review_zh = _validate_review_zh(card)
+    anchors = _validate_differentiation(card)
+    return (
+        f"中文审阅：{review_zh} "
+        f"差异锚点：结构={anchors['structure']}；"
+        f"皮相={anchors['surface']}；"
+        f"举止={anchors['bearing']}。"
     )
 
 
@@ -246,9 +347,10 @@ def _conflict_constraints(
         ):
             seen.add(role_id)
             result.append((role_id, reserved))
-    if len(result) < 3:
+    if len(result) < MIN_VISUAL_CONFLICTS:
         raise ValueError(
-            "requires at least three distinct visual conflicts with "
+            f"requires at least three distinct ({MIN_VISUAL_CONFLICTS}) visual "
+            "conflicts with "
             "reserved traits"
         )
     return result
@@ -259,6 +361,8 @@ def validate_card(
     card: Mapping[str, Any],
 ) -> tuple[str, list[tuple[str, str]]]:
     _validate_basis(card)
+    _validate_review_zh(card)
+    _validate_differentiation(card)
     return (
         face_summary(card),
         _conflict_constraints(card, current_role_id=role_id),
@@ -278,7 +382,11 @@ def audit_cards(
     summaries: dict[str, str] = {}
     identity_reads: list[tuple[str, set[str]]] = []
     max_identity_read_similarity = 0.0
+    review_reads: list[tuple[str, set[str]]] = []
+    max_review_zh_similarity = 0.0
     checked = 0
+    no_reference_checked = 0
+    anchor_owners: dict[tuple[str, str], str] = {}
     for role_id in sorted(required_roles):
         if role_id not in roles:
             issues.append(
@@ -313,6 +421,49 @@ def audit_cards(
                     "code": "unknown_visual_conflict",
                     "role_id": role_id,
                     "message": ", ".join(missing_conflicts),
+                }
+            )
+            continue
+        anchors = _validate_differentiation(card)
+        duplicate_anchor: tuple[str, str, str] | None = None
+        for axis, anchor in anchors.items():
+            normalized_anchor = " ".join(anchor.casefold().split())
+            owner = anchor_owners.get((axis, normalized_anchor))
+            if owner:
+                duplicate_anchor = (axis, normalized_anchor, owner)
+                break
+        if duplicate_anchor is not None:
+            axis, _, owner = duplicate_anchor
+            issues.append(
+                {
+                    "code": "duplicate_differentiation_anchor",
+                    "role_id": role_id,
+                    "message": f"{axis} anchor duplicates {owner}: {anchors[axis]}",
+                }
+            )
+            continue
+        review_tokens = _review_zh_tokens(card)
+        closest_review_role = ""
+        closest_review_similarity = 0.0
+        for other_role_id, other_tokens in review_reads:
+            similarity = _jaccard_similarity(review_tokens, other_tokens)
+            if similarity > closest_review_similarity:
+                closest_review_role = other_role_id
+                closest_review_similarity = similarity
+        max_review_zh_similarity = max(
+            max_review_zh_similarity,
+            closest_review_similarity,
+        )
+        if closest_review_similarity > MAX_REVIEW_ZH_SIMILARITY:
+            issues.append(
+                {
+                    "code": "near_duplicate_review_zh",
+                    "role_id": role_id,
+                    "message": (
+                        f"{closest_review_role} "
+                        f"({closest_review_similarity:.3f}) exceeds "
+                        f"{MAX_REVIEW_ZH_SIMILARITY:.2f}"
+                    ),
                 }
             )
             continue
@@ -352,6 +503,11 @@ def audit_cards(
             continue
         identity_reads.append((role_id, read_tokens))
         summaries[normalized] = role_id
+        for axis, anchor in anchors.items():
+            anchor_owners[(axis, " ".join(anchor.casefold().split()))] = role_id
+        if review_tokens:
+            review_reads.append((role_id, review_tokens))
+        no_reference_checked += int(_requires_no_reference_review(card))
         checked += 1
     return {
         "status": "accepted" if not issues else "rejected",
@@ -363,11 +519,22 @@ def audit_cards(
             "identity_read_min_chars": MIN_IDENTITY_READ_CHARS,
             "identity_read_min_words": MIN_IDENTITY_READ_WORDS,
             "identity_read_similarity_threshold": MAX_IDENTITY_READ_SIMILARITY,
+            "review_zh_similarity_threshold": MAX_REVIEW_ZH_SIMILARITY,
+            "review_zh_min_chars": MIN_REVIEW_ZH_CHARS,
+            "rationale_zh_min_chars": MIN_RATIONALE_ZH_CHARS,
+            "required_differentiation_axes": list(DIFFERENTIATION_AXES),
+            "visual_conflict_min_roles": MIN_VISUAL_CONFLICTS,
+            "no_reference_review_policy": NO_REFERENCE_REVIEW_POLICY,
             "max_identity_read_similarity": round(
                 max_identity_read_similarity,
                 4,
             ),
+            "max_review_zh_similarity": round(
+                max_review_zh_similarity,
+                4,
+            ),
         },
+        "no_reference_cards_checked": no_reference_checked,
         "issues": issues,
     }
 

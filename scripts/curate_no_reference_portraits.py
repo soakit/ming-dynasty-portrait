@@ -22,6 +22,9 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CURATION = ROOT / "character_refs" / "_no_reference_portrait_curation.json"
+DEFAULT_ENRICHMENT = (
+    ROOT / "character_refs" / "_no_reference_identity_enrichment.json"
+)
 DEFAULT_CARDS = ROOT / "character_refs" / "_identity_cards.json"
 DEFAULT_AUDIT = ROOT / "character_refs" / "_reference_audit.json"
 DEFAULT_MANIFEST = ROOT / "character_refs" / "web_source" / "_character_reference_manifest.json"
@@ -121,12 +124,68 @@ def _load_json(path: Path) -> dict[str, Any]:
     return value
 
 
-def load_curation(path: Path = DEFAULT_CURATION) -> dict[str, Any]:
+def load_enrichment(path: Path = DEFAULT_ENRICHMENT) -> dict[str, dict[str, Any]]:
+    document = _load_json(path)
+    if document.get("schema_version") != 1:
+        raise ValueError("identity enrichment schema_version must be 1")
+    roles = document.get("roles")
+    if not isinstance(roles, dict):
+        raise ValueError("identity enrichment has no roles object")
+    result: dict[str, dict[str, Any]] = {}
+    for role_id, entry in roles.items():
+        if not isinstance(entry, dict):
+            raise ValueError(f"identity enrichment entry must be an object: {role_id}")
+        result[str(role_id)] = entry
+    return result
+
+
+def apply_identity_enrichment(
+    card: dict[str, Any],
+    enrichment: Mapping[str, Any],
+    *,
+    role_id: str,
+) -> dict[str, Any]:
+    result = copy.deepcopy(card)
+    result["review_policy"] = identity_cards.NO_REFERENCE_REVIEW_POLICY
+    review_zh = str(enrichment.get("review_zh") or "").strip()
+    rationale_zh = str(enrichment.get("rationale_zh") or "").strip()
+    anchors = enrichment.get("anchors")
+    if not review_zh or not rationale_zh or not isinstance(anchors, Mapping):
+        raise ValueError(f"identity enrichment is incomplete: {role_id}")
+    basis = result.get("basis")
+    if not isinstance(basis, dict):
+        raise ValueError(f"identity card has no basis object: {role_id}")
+    basis["rationale_zh"] = rationale_zh
+    result["review_zh"] = review_zh
+    result["differentiation"] = {
+        "anchors": {
+            axis: str(anchors.get(axis) or "").strip()
+            for axis in ("structure", "surface", "bearing")
+        }
+    }
+    return result
+
+
+def load_curation(
+    path: Path = DEFAULT_CURATION,
+    *,
+    enrichment_path: Path = DEFAULT_ENRICHMENT,
+) -> dict[str, Any]:
     document = _load_json(path)
     roles = document.get("roles")
     if not isinstance(roles, dict):
         raise ValueError("curation document has no roles object")
     existing_cards = load_identity_cards(DEFAULT_CARDS).get("cards", {})
+    enrichment = load_enrichment(enrichment_path)
+    missing_enrichment = set(roles) - set(enrichment)
+    extra_enrichment = set(enrichment) - set(roles)
+    if missing_enrichment or extra_enrichment:
+        raise ValueError(
+            "identity enrichment role mismatch; missing: "
+            + ", ".join(sorted(missing_enrichment))
+            + "; extra: "
+            + ", ".join(sorted(extra_enrichment))
+        )
     display_names: dict[str, str] = {}
     source_roles: dict[str, dict[str, Any]] = {}
     for bible_path in DEFAULT_BIBLES.values():
@@ -146,7 +205,11 @@ def load_curation(path: Path = DEFAULT_CURATION) -> dict[str, Any]:
         card = entry.get("identity_card") or existing_cards.get(role_id)
         if not isinstance(card, dict):
             raise ValueError(f"curation identity card is missing: {role_id}")
-        entry["identity_card"] = copy.deepcopy(card)
+        entry["identity_card"] = apply_identity_enrichment(
+            card,
+            enrichment[role_id],
+            role_id=role_id,
+        )
         entry["display_name"] = display_names.get(role_id, role_id)
         source_role = source_roles.get(role_id, {})
         for field in ("identity_dna", "costume", "archetype"):
@@ -210,6 +273,8 @@ def _apply_role_description(
         identity_cards.face_summary(card)
         + " "
         + identity_cards.basis_note(card)
+        + " "
+        + identity_cards.review_note_zh(card)
     )
     role["description_status"] = "project_design_only_no_historical_likeness"
 
@@ -637,8 +702,8 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             "“无可靠参考图”，人物图描述属于项目想象，不主张历史真人长相。"
         ),
         "",
-        "| 角色 | 状态 | 移除原因 | 人物视觉描述 | 服饰与轮廓 |",
-        "| --- | --- | --- | --- | --- |",
+        "| 角色 | 状态 | 移除原因 | 中文审阅 | 造型依据 | 差异锚点 | 英文身份摘要 | 服饰与轮廓 |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for role_id, entry in roles.items():
         reason_code = str(entry.get("reason_code") or "")
@@ -652,6 +717,20 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             "unverified-modern-illustration": "现代插画",
             "wrong-context-reference": "错误语境",
         }.get(reason_code, reason_code)
+        card = entry.get("identity_card")
+        if not isinstance(card, Mapping):
+            raise ValueError(f"curation role has no identity card: {role_id}")
+        basis = card.get("basis")
+        anchors = card.get("differentiation", {}).get("anchors", {})
+        if not isinstance(basis, Mapping) or not isinstance(anchors, Mapping):
+            raise ValueError(f"curation role has incomplete identity card: {role_id}")
+        anchor_text = "；".join(
+            [
+                f"结构锚点={str(anchors.get('structure') or '').strip()}",
+                f"皮相锚点={str(anchors.get('surface') or '').strip()}",
+                f"举止锚点={str(anchors.get('bearing') or '').strip()}",
+            ]
+        )
         lines.append(
             "| "
             + " | ".join(
@@ -659,6 +738,9 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
                     str(entry.get("display_name") or role_id),
                     "无可靠参考图",
                     reason_label,
+                    str(card.get("review_zh") or ""),
+                    str(basis.get("rationale_zh") or ""),
+                    anchor_text,
                     str(entry.get("identity_dna") or ""),
                     str(entry.get("costume") or ""),
                 ]
@@ -673,6 +755,7 @@ def render_curation_markdown(curation_doc: Mapping[str, Any]) -> str:
             "- 不得从上述旧图、同名搜索结果、演员照或影视剧截图恢复身份参考。",
             "- 生成时只提交 `assets/style/609_style_board_no_face.png`。",
             "- 身份结构使用角色圣经中的 `identity_card` 与 `portrait_description`。",
+            "- 中文审阅用于人工核查造型依据；英文身份摘要和三类差异锚点继续驱动生图。",
             "- 描述中的面部差异来自职业、年龄、服饰、行为和冲突约束，不用于推断族裔、宗教或道德。",
             "",
         ]
@@ -873,6 +956,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         )
     )
     parser.add_argument("--curation", type=Path, default=DEFAULT_CURATION)
+    parser.add_argument("--enrichment", type=Path, default=DEFAULT_ENRICHMENT)
     parser.add_argument("--cards", type=Path, default=DEFAULT_CARDS)
     parser.add_argument("--audit", type=Path, default=DEFAULT_AUDIT)
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
@@ -889,7 +973,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     try:
-        curation_doc = load_curation(args.curation)
+        curation_doc = load_curation(
+            args.curation,
+            enrichment_path=args.enrichment,
+        )
         bibles = {key: _load_json(path) for key, path in DEFAULT_BIBLES.items()}
         audit = _load_json(args.audit)
         manifest = _load_json(args.manifest)

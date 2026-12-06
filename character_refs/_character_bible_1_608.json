@@ -3144,7 +3144,8 @@
             "costume_silhouette_supports_recognition",
             "avoid_ethnic_religious_and_moral_physiognomy",
             "avoid_actor_and_film_likeness"
-          ]
+          ],
+          "rationale_zh": "赵文华的身份是野心大、依附权势又可能成为替罪者的文官，年龄在四十多岁；红紫织金官袍要求外表富丽，苍白室内肤与稀疏胡须暴露缺少真实历练，前伸颈项、微塌肩和不等笑来自逢迎、算计与不安的性格。服饰越华丽，人物越要显得内心不稳。"
         },
         "face": {
           "silhouette_jaw": "narrow pale face with a pointed receding jaw",
@@ -3177,9 +3178,18 @@
             "reserved_traits": "refined symmetrical face, controlled mouth and grand-secretary confidence"
           }
         ],
-        "identity_read": "Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic."
+        "identity_read": "Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic.",
+        "review_zh": "赵文华要突出“向前凑”的轮廓：窄长后缩的下颌、较高而紧绷的额头、薄眉内端上提、眼睛浅而避视，嘴角形成左右不等的小笑。皮肤白皙少晒，胡须稀疏，和织金红紫官袍的富态形成刺眼反差。颈项前伸、肩背微塌，像随时准备附和却同时计算代价。",
+        "differentiation": {
+          "anchors": {
+            "structure": "narrow pale face with a receding pointed jaw and high anxious forehead",
+            "surface": "indoor-flat complexion with thin brows and a sparse moustache",
+            "bearing": "deferential forward neck over a calculating uneven half-smile"
+          }
+        },
+        "review_policy": "no_reference_project_design"
       },
-      "portrait_description": "Identity read: Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic. narrow pale face with a pointed receding jaw; high anxious forehead and hollow narrow cheeks; thin brows lifted at the inner ends; shallow calculating eyes that avoid direct contact; sharp narrow nose with a pinched bridge; thin ingratiating smile with uneven corners; pointed chin and sparse black moustache; mid-forties pale indoor complexion; stooped shoulders and deferential forward neck; black cap and ornate red-purple official robe; key traits: deferential stoop, insincere uneven smile, pointed receding jaw 视觉依据：根据人物身份、阶段年龄、服饰轮廓、职业功能与性格气质做项目化推断；面部结构为原创设计，不主张历史真人长相。",
+      "portrait_description": "Identity read: Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic. narrow pale face with a pointed receding jaw; high anxious forehead and hollow narrow cheeks; thin brows lifted at the inner ends; shallow calculating eyes that avoid direct contact; sharp narrow nose with a pinched bridge; thin ingratiating smile with uneven corners; pointed chin and sparse black moustache; mid-forties pale indoor complexion; stooped shoulders and deferential forward neck; black cap and ornate red-purple official robe; key traits: deferential stoop, insincere uneven smile, pointed receding jaw; differentiation: structure=narrow pale face with a receding pointed jaw and high anxious forehead, surface=indoor-flat complexion with thin brows and a sparse moustache, bearing=deferential forward neck over a calculating uneven half-smile 视觉依据：根据人物身份、阶段年龄、服饰轮廓、职业功能与性格气质做项目化推断；面部结构为原创设计，不主张历史真人长相。 造型理由：赵文华的身份是野心大、依附权势又可能成为替罪者的文官，年龄在四十多岁；红紫织金官袍要求外表富丽，苍白室内肤与稀疏胡须暴露缺少真实历练，前伸颈项、微塌肩和不等笑来自逢迎、算计与不安的性格。服饰越华丽，人物越要显得内心不稳。 中文审阅：赵文华要突出“向前凑”的轮廓：窄长后缩的下颌、较高而紧绷的额头、薄眉内端上提、眼睛浅而避视，嘴角形成左右不等的小笑。皮肤白皙少晒，胡须稀疏，和织金红紫官袍的富态形成刺眼反差。颈项前伸、肩背微塌，像随时准备附和却同时计算代价。 差异锚点：结构=narrow pale face with a receding pointed jaw and high anxious forehead；皮相=indoor-flat complexion with thin brows and a sparse moustache；举止=deferential forward neck over a calculating uneven half-smile。",
       "description_status": "project_design_only_no_historical_likeness",
       "reference_audit_reason": "原图为影视演员剧照，不是赵文华历史肖像"
     },

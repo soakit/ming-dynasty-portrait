@@ -8,10 +8,25 @@ from pathlib import Path
 
 from scripts import curate_no_reference_portraits as curation
 from scripts import expand_character_bible_631_882 as expansion
+from scripts import identity_cards
 
 
 def _card() -> dict[str, object]:
     return {
+        "review_policy": "no_reference_project_design",
+        "review_zh": (
+            "夏正的面部识别不依靠浓眉大眼，而是紧凑方颌、平直低眉和持续直视的眼睛。"
+            "晒伤的额头与干裂嘴角说明他长期在外执行使命，短须和短披风保持行动利落，"
+            "前倾肩线则体现少言、守责和随时出发的性格。造型来自身份、年龄、服饰与气质，"
+            "属于项目原创设计，不主张历史真人长相。"
+        ),
+        "differentiation": {
+            "anchors": {
+                "structure": "compact square jaw with broad flat cheek planes",
+                "surface": "salt-weathered forehead and dry mouth corners",
+                "bearing": "forward envoy stance with controlled direct focus",
+            },
+        },
         "basis": {
             "kind": "project_inference",
             "historical_claim": False,
@@ -23,6 +38,11 @@ def _card() -> dict[str, object]:
             ],
             "confidence": "project_design_only",
             "historical_appearance_evidence": "none_verified",
+            "rationale_zh": (
+                "夏正处于中年使者阶段，职业要求他少言、守责并随时出发；"
+                "紧凑方颌和直视眼神形成冷静识别点，深色短披风与皮包收束行动轮廓，"
+                "晒伤皮肤和前倾肩线来自长期奔走的经历与克制性格。"
+            ),
             "inference_rules": [
                 "function_shapes_build_and_posture",
                 "climate_and_service_shape_skin_and_weathering",
@@ -160,6 +180,8 @@ class DocumentApplicationTests(unittest.TestCase):
         self.assertEqual(role["reference_file"], "")
         self.assertEqual(role["reference_url"], "")
         self.assertEqual(role["identity_card"], _card())
+        self.assertIn("中文审阅", role["portrait_description"])
+        self.assertIn(_card()["review_zh"], role["portrait_description"])
         self.assertEqual(
             role["rejected_reference"]["reason_code"],
             "modern-media-image",
@@ -219,6 +241,38 @@ class DefaultCurationTests(unittest.TestCase):
             self.assertTrue(entry["identity_dna"], role_id)
             self.assertTrue(entry["costume"], role_id)
             self.assertGreaterEqual(len(entry["identity_card"]["identity_read"]), 180)
+            self.assertGreaterEqual(
+                len(entry["identity_card"]["review_zh"]),
+                identity_cards.MIN_REVIEW_ZH_CHARS,
+            )
+            self.assertEqual(
+                set(entry["identity_card"]["differentiation"]["anchors"]),
+                {"structure", "surface", "bearing"},
+            )
+            self.assertGreaterEqual(
+                len(entry["identity_card"]["basis"]["rationale_zh"]),
+                80,
+            )
+
+    def test_default_curation_prompts_fit_current_budget(self) -> None:
+        document = curation.load_curation()
+        bible = json.loads(
+            (curation.ROOT / "character_refs" / "_character_bible.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        for role_id, entry in document["roles"].items():
+            role = bible["roles"][role_id]
+            role = dict(role)
+            role["identity_card"] = entry["identity_card"]
+            for stage_id in role["stages"]:
+                prompt = identity_cards.build_description_prompt(
+                    display_name=entry["display_name"],
+                    role_id=role_id,
+                    role=role,
+                    stage_id=stage_id,
+                )
+                self.assertLessEqual(len(prompt), identity_cards.MAX_PROMPT_CHARS)
 
 
 class AuditCreationTests(unittest.TestCase):
@@ -343,6 +397,9 @@ class MarkdownTests(unittest.TestCase):
         self.assertIn("无可靠参考图", markdown)
         self.assertIn("项目想象", markdown)
         self.assertIn("xia_zheng", markdown)
+        self.assertIn("中文审阅", markdown)
+        self.assertIn(_card()["review_zh"], markdown)
+        self.assertIn("结构锚点", markdown)
         self.assertIn("现代影视", markdown)
 
 

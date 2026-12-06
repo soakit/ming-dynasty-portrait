@@ -72,6 +72,34 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 生成时只允许使用 `assets/style/609_style_board_no_face.png`。禁止继续使用 `360-image-search` 结果恢复这些角色身份。
 
+### 无参考图双语文案与差异化硬门槛
+
+无参考图角色不代表可以随手编一张“古装脸”。身份卡先由用户提供的角色身份、阶段年龄、服饰轮廓和性格经历推导，再写可见造型；不得借用演员、影视截图或同名搜索结果反推历史真人长相。
+
+每张无参考图卡必须满足：
+
+- `review_zh`：至少 100 个中文字符，分别说明骨相、五官、皮相/毛发、体态和服饰如何区分该人物。
+- `basis.rationale_zh`：至少 80 个中文字符，并明确覆盖身份、年龄、服饰和性格四类依据。
+- `differentiation.anchors.structure`：不可与他人重复的骨相/比例识别点。
+- `differentiation.anchors.surface`：不可与他人重复的皮相、毛发、伤痕、年龄或风化识别点。
+- `differentiation.anchors.bearing`：不可与他人重复的颈肩、体态、视线或动作识别点。
+- `visual_conflicts`：至少三个近似角色及其保留特征，生成负向提示必须携带这些避让项。
+- 英文 `identity_read` 仍是生图主提示；中文 `review_zh` 用于人工审阅和发布说明，不替代英文生成字段。
+
+自动审计阈值：
+
+- 英文 `identity_read` 归一化词项 Jaccard 相似度不得高于 `0.42`。
+- 中文 `review_zh` 三字 shingle Jaccard 相似度不得高于 `0.20`。
+- 任一角色的三类锚点都必须非空，同一轴上的归一化文本不得跨角色重复。
+- `scripts/audit_identity_cards.py` 输出必须为 `accepted` 且 `issues = 0`，否则禁止生成。
+
+数据源与产物：
+
+- 人工补全源：`character_refs/_no_reference_identity_enrichment.json`
+- 合并后身份卡：`character_refs/_identity_cards.json`
+- 审计报告：`character_refs/_identity_cards_audit.json`
+- 中文审阅表：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
+
 ## 目标
 
 所有角色都必须先取得可追溯的网络视觉资料，再进入头像、全身图和视频生成。禁止把文字 DNA、旧生成图、影视剧照或同名搜索结果直接当成历史人物依据。

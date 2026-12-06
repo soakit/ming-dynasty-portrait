@@ -11,11 +11,32 @@ from scripts import plan_character_head_remediation as planner
 
 def complete_card() -> dict:
     return {
+        "review_policy": "no_reference_project_design",
+        "review_zh": (
+            "这个角色以窄而紧的方颌、较小的深眼窝和僵直的颈线作为识别核心，"
+            "面部起伏不依赖夸张的伤疤。其皮相呈中年长期值夜后的干冷质感，"
+            "短髭修得整齐，黑帽与深色制服压住肩线，使静止也带有监视感。"
+            "这些特征来自职业功能、年龄、服饰轮廓与克制性格的共同约束，"
+            "属于项目原创设计，不主张历史真人长相。"
+        ),
+        "differentiation": {
+            "anchors": {
+                "structure": "narrow square jaw with close-set deep eyes",
+                "surface": "dry night-watch skin and a precisely cropped moustache",
+                "bearing": "rigid neck and motionless surveillance stance",
+            },
+        },
         "basis": {
             "kind": "project_inference",
             "historical_claim": False,
             "confidence": "project_design_only",
             "historical_appearance_evidence": "none_verified",
+            "rationale_zh": (
+                "本角色处于中年看守阶段，职业要求长期保持清醒和克制；"
+                "窄方颌、深眼窝与短髭负责身份识别，黑帽和深色制服收束轮廓，"
+                "僵直颈线则来自少言而警觉的性格。全部为项目原创造型，"
+                "不以历史真人长相为依据。"
+            ),
             "source_fields": [
                 "identity_dna",
                 "stage_prompts",
@@ -97,6 +118,14 @@ class IdentityCardValidationTests(unittest.TestCase):
                 "avoid_actor_and_film_likeness",
             },
         )
+        self.assertEqual(
+            report["basis"]["required_differentiation_axes"],
+            ["structure", "surface", "bearing"],
+        )
+        self.assertEqual(report["basis"]["visual_conflict_min_roles"], 3)
+        self.assertEqual(report["basis"]["review_zh_min_chars"], 100)
+        self.assertEqual(report["basis"]["rationale_zh_min_chars"], 80)
+        self.assertEqual(report["basis"]["no_reference_review_policy"], "no_reference_project_design")
 
     def test_audit_rejects_missing_card(self) -> None:
         report = module.audit_cards(
@@ -147,10 +176,133 @@ class IdentityCardValidationTests(unittest.TestCase):
         self.assertEqual(report["status"], "rejected")
         self.assertIn("identity_read", report["issues"][0]["message"])
 
+    def test_audit_rejects_missing_chinese_review(self) -> None:
+        card = complete_card()
+        card.pop("review_zh")
+        report = module.audit_cards(
+            {"role_a": card},
+            bible(),
+            required_roles={"role_a"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["issues"][0]["code"], "invalid_identity_card")
+        self.assertIn("review_zh", report["issues"][0]["message"])
+
+    def test_audit_rejects_missing_differentiation_anchors(self) -> None:
+        card = complete_card()
+        card.pop("differentiation")
+        report = module.audit_cards(
+            {"role_a": card},
+            bible(),
+            required_roles={"role_a"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["issues"][0]["code"], "invalid_identity_card")
+        self.assertIn("differentiation", report["issues"][0]["message"])
+
+    def test_audit_rejects_missing_chinese_styling_basis(self) -> None:
+        card = complete_card()
+        card["basis"].pop("rationale_zh")
+        report = module.audit_cards(
+            {"role_a": card},
+            bible(),
+            required_roles={"role_a"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["issues"][0]["code"], "invalid_identity_card")
+        self.assertIn("rationale_zh", report["issues"][0]["message"])
+
+    def test_reference_backed_card_does_not_require_no_reference_enrichment(
+        self,
+    ) -> None:
+        card = complete_card()
+        card.pop("review_zh")
+        card.pop("differentiation")
+        card.pop("review_policy")
+        card["basis"].pop("rationale_zh")
+
+        report = module.audit_cards(
+            {"role_a": card},
+            bible(),
+            required_roles={"role_a"},
+        )
+
+        self.assertEqual(report["status"], "accepted")
+
+    def test_audit_rejects_duplicate_differentiation_anchor(self) -> None:
+        first = complete_card()
+        second = complete_card()
+        second["identity_read"] = (
+            "A narrow porcelain scholar turns every sentence into a measured "
+            "ritual, using unhurried diction and folded hands to hide impatience. "
+            "His immaculate posture makes silence feel administratively binding."
+        )
+        second["visual_conflicts"] = [
+            {"role_id": "role_a", "reserved_traits": "rigid night watch jaw"},
+            {"role_id": "role_c", "reserved_traits": "long narrow jaw"},
+            {"role_id": "role_d", "reserved_traits": "blind left eye"},
+        ]
+
+        report = module.audit_cards(
+            {"role_a": first, "role_b": second},
+            bible(),
+            required_roles={"role_a", "role_b"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(
+            report["issues"][0]["code"],
+            "duplicate_differentiation_anchor",
+        )
+
+    def test_audit_rejects_near_duplicate_chinese_reviews(self) -> None:
+        first = complete_card()
+        second = complete_card()
+        second["identity_read"] = (
+            "A porcelain administrator turns every greeting into a measured "
+            "ritual, hiding irritation behind folded hands and exact diction. "
+            "The immaculate posture makes silence feel administratively binding, "
+            "while a small recessed jaw and ink-stained fingertips keep the "
+            "portrait visibly clerical rather than martial or theatrical."
+        )
+        second["differentiation"]["anchors"] = {
+            "structure": "long porcelain cheek plane with a small recessed jaw",
+            "surface": "ink-stained fingertips and immaculate shaved skin",
+            "bearing": "folded hands and a head held perfectly level",
+        }
+        second["visual_conflicts"] = [
+            {"role_id": "role_a", "reserved_traits": "rigid night watch jaw"},
+            {"role_id": "role_c", "reserved_traits": "long narrow jaw"},
+            {"role_id": "role_d", "reserved_traits": "blind left eye"},
+        ]
+
+        report = module.audit_cards(
+            {"role_a": first, "role_b": second},
+            bible(),
+            required_roles={"role_a", "role_b"},
+        )
+
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["issues"][0]["code"], "near_duplicate_review_zh")
+
     def test_audit_rejects_near_duplicate_identity_reads(self) -> None:
         first = complete_card()
         second = complete_card()
         second["face"]["eyes"] = "wide alarmed eyes"
+        second["differentiation"]["anchors"] = {
+            "structure": "porcelain cheek plane with a recessed triangular jaw",
+            "surface": "ink-stained fingertips under shaved immaculate skin",
+            "bearing": "folded hands and a perfectly level administrative head",
+        }
+        second["review_zh"] = (
+            "这个角色像一间整理过度的书房：长而薄的颊面、向后收的三角下颌，"
+            "与完全剃净的皮肤组成冷而干净的轮廓。指尖残留墨痕，双手总在腹前叠放，"
+            "头颈保持水平，像把不耐烦也编进公文秩序。它来自文吏身份、官袍约束、"
+            "中年阶段与克制性格，是项目原创设计而非历史真人长相。"
+        )
         second["visual_conflicts"] = [
             {"role_id": "role_a", "reserved_traits": "small watchful eyes"},
             {"role_id": "role_c", "reserved_traits": "long narrow jaw"},

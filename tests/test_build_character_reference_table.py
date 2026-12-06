@@ -142,11 +142,32 @@ class CharacterReferenceTableTests(unittest.TestCase):
     def test_no_reference_row_uses_structured_identity_card(self) -> None:
         bibles = [{"roles": {"role_a": role("角色甲", 610)}}]
         card = {
+            "review_policy": "no_reference_project_design",
+            "review_zh": (
+                "角色以窄而紧的方颌、平直眉和克制眼神作为识别核心，"
+                "面颊不靠夸张伤疤区分。中年官吏阶段只留下浅而干的皮相，"
+                "黑帽、素色官袍和窄领共同收束肩颈，长时间案牍使头略前伸但不佝偻，"
+                "僵直站姿来自谨慎服从的性格。造型依据来自身份、年龄、服饰和气质，"
+                "属于项目原创设计，不主张历史真人长相。"
+            ),
+            "differentiation": {
+                "anchors": {
+                    "structure": "narrow square jaw and close-set watchful eyes",
+                    "surface": "dry middle-aged skin with a clipped moustache",
+                    "bearing": "rigid bureaucratic neck with squared shoulders",
+                },
+            },
             "basis": {
                 "kind": "project_inference",
                 "historical_claim": False,
                 "confidence": "project_design_only",
                 "historical_appearance_evidence": "none_verified",
+                "rationale_zh": (
+                    "角色处于中年官吏阶段，身份要求长期值守、克制和服从；"
+                    "窄方颌与平直眉形成唯一结构识别点，黑帽、素色官袍和窄领约束服饰轮廓，"
+                    "僵直肩颈与低视线来自谨慎性格和长期案牍经历；"
+                    "皮相只保留轻微干燥，不借用夸张伤疤制造辨识度。"
+                ),
                 "source_fields": [
                     "identity_dna",
                     "stage_prompts",
@@ -180,7 +201,11 @@ class CharacterReferenceTableTests(unittest.TestCase):
                 "costume_cues": "black gauze cap",
             },
             "distinctive_traits": ["small watchful eyes"],
-            "visual_conflicts": [],
+            "visual_conflicts": [
+                {"role_id": "role_b", "reserved_traits": "soft round cheeks"},
+                {"role_id": "role_c", "reserved_traits": "long narrow jaw"},
+                {"role_id": "role_d", "reserved_traits": "loose sloped shoulders"},
+            ],
         }
 
         rows = module.build_table_rows(
@@ -192,6 +217,7 @@ class CharacterReferenceTableTests(unittest.TestCase):
         for value in card["face"].values():
             self.assertIn(value, rows[0]["appearance"])
         self.assertIn(card["identity_read"], rows[0]["appearance"])
+        self.assertIn(card["review_zh"], rows[0]["appearance"])
         self.assertIn("视觉依据", rows[0]["notes"])
         self.assertTrue(rows[0]["appearance"].startswith("未见可靠单人画像"))
 

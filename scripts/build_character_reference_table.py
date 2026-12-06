@@ -559,6 +559,18 @@ def build_table_rows(
                 "未见可靠单人画像或可核实正史外貌记载。"
                 f"以下为根据人物身份、性格、年龄和服饰特点设计的想象形象：{identity}"
             )
+            review_notes = [
+                identity_card_module.review_note_zh(card)
+                for role_id in group
+                if isinstance(
+                    card := (identity_cards or {}).get(role_id),
+                    Mapping,
+                )
+                and card.get("review_policy")
+                == identity_card_module.NO_REFERENCE_REVIEW_POLICY
+            ]
+            if review_notes:
+                appearance += "。" + "；".join(_unique(review_notes))
             if conflict_notes:
                 appearance += "；差异化约束：" + "；".join(
                     _unique(conflict_notes)

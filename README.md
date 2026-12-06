@@ -88,10 +88,11 @@ Excel 包含：
 - 参考图必须先通过人物/雕像和来源核验；核验清单为 `character_refs/_reference_audit.json`，核验报告见 `docs/REFERENCE_AUDIT_2026-12-05.md`。
 - 无画像时查史书外貌描述；仍无记载则使用人物特点生成想象设定，并明确标注。
 - 无参考图角色使用 `character_refs/_identity_cards.json` 中的完整身份卡，禁止仅用“方脸、浓眉、胡须”这类短句批量套模板。
-- 每张无参考图身份卡包含至少 28 词的独特 `identity_read`，先写第一视觉钩子，再写骨相、五官、体态、风化和服饰剪影；`basis` 必须记录项目推断来源、规则及“非历史真人复原”声明。
-- 身份卡审计会对 `identity_read` 做归一化词项 Jaccard 检查，相似度超过 `0.42` 直接失败，防止批量生成近似模板描述。
+- 每张无参考图身份卡包含至少 28 词的独特 `identity_read`、至少 100 字的中文审阅 `review_zh`，以及明确说明身份、年龄、服饰和性格如何塑造造型的 `basis.rationale_zh`。
+- 每张卡必须同时提供 `structure`、`surface`、`bearing` 三类差异锚点：骨相结构、皮相/毛发/痕迹、体态/颈部/行为气场；三类不能互相替代。
+- 身份卡审计会对英文 `identity_read` 做归一化词项 Jaccard 检查，相似度超过 `0.42` 直接失败；中文审阅做三字 shingle 检查，相似度超过 `0.20` 直接失败；跨角色重复锚点同样失败。
 - 禁止把民族、宗教、残障或道德品格编码成脸型；差异必须来自职业功能、年龄、气候、社会地位、服饰、行为与冲突约束。
-- 每张身份卡必须明确标记为项目想象，并记录三个最近视觉冲突角色及其不可借用的专属特征。
+- 每张身份卡必须明确标记为项目想象，并记录至少三个最近视觉冲突角色及其不可借用的专属特征；负向提示同时写入这些避让特征。
 - 无参考图生成只传 `assets/style/609_style_board_no_face.png` 无脸风格板；带头像的示例会污染无关角色身份，不得作为风格图使用。
 - `scripts/audit_identity_cards.py` 是生成前硬门槛；`scripts/audit_no_reference_heads.py` 是无参考图候选图的单人脸和跨角色差异硬门槛。
 - 嘉靖帝与朱厚熜合并为同一人物；两位汪直分列为西厂宦官与徽商／海盗。
@@ -214,6 +215,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 - 人物描述：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
 - 策展数据：`character_refs/_no_reference_portrait_curation.json`
+- 双语身份补全：`character_refs/_no_reference_identity_enrichment.json`
 - 执行报告：`character_refs/_no_reference_portrait_curation_report.json`
 - 工具：`scripts/curate_no_reference_portraits.py`
 
