@@ -44,6 +44,28 @@ py -3 scripts\release_manifest.py validate `
 当前 `ready_for_release=false`：584 个发布项中已有 16 个头像/全身图通过审批和哈希
 校验，仍有 568 项缺失或未批准。
 
+## 当前数据状态
+
+2026-12-06 的项目状态可以通过一条命令重新核对：
+
+```powershell
+py -3 scripts\audit_project_state.py
+```
+
+当前结果：
+
+- 两套角色圣经共 249 个角色记录、292 个年龄/状态阶段，合并后为 248 个去重人物。
+- 参考审计包含 165 条记录：128 条已验证图像记录、37 个无参考图人物。
+- 52 张首选馆藏图和 214 张原始网络参考图；图片来源元数据使用仓库相对路径，
+  214/214 张图的路径与 SHA-256 全部有效。
+- 59 张身份卡覆盖全部 37 个无参考图人物；身份卡差异审计通过。
+- 正式人物资产目录当前为 13 张头像、12 张全身图，12/149 个阶段完整。
+- 发布契约共 584 项，已批准 16 项，缺失 568 项。
+- 25 个 Markdown 文档中的本地链接全部有效。
+
+机器快照见
+[`character_refs/_project_state.json`](character_refs/_project_state.json)。
+
 ## 主要内容
 
 - `character_refs/`
@@ -76,7 +98,7 @@ Excel 包含：
 3. `来源统计`
 4. `说明`
 
-当前 248 人中，129 人保留经核验的人物画像/雕像参考，4 人因原图不是人物、来源指向错误人物或属于影视演员照而明确标记“无参考图”。核验清单和逐条证据保存在 `character_refs/_reference_audit.json`。
+当前 248 人中，128 条已验证图像记录覆盖 129 个角色 ID（嘉靖帝与朱厚熜合并为一行），37 人因原图不是人物、来源指向错误人物或属于影视演员照而明确标记“无参考图”。核验清单和逐条证据保存在 `character_refs/_reference_audit.json`。
 
 所有预览图都来自本项目内图片文件。点击“打开参考图”“打开头像”或“打开全身图”单元格，可直接打开对应原始文件。
 
@@ -114,13 +136,13 @@ Excel 包含：
 - 清理报告：`character_refs/_style_cleanup_609_882_pass2.json`
 - 清理后审计：`character_refs/_cross_identity_609_882_post_cleanup.json`
 
-清理后项目内只保留 609 统一风格资产：124 张头像、122 张全身图。Excel 中 246 张阶段预览全部嵌入单元格。复核结果：
+该轮清理后曾保留 609 统一风格资产 124 张头像、122 张全身图；后续非 609 参考复核又隔离了不合格产物。当前正式目录状态请以本节下方的数据状态命令为准。历史复核结果：
 
 - 非亲属跨人物相似度违规：`0`
 - 头像同人物阶段相似度低于 `0.50`：`0`
 - 全身图同人物阶段相似度最低为 `0.4536`（张居正青年／晚年）；两张图的骨相、五官方向和服装轮廓一致，仅年龄、胡须与姿态改变，经人工视觉复核保留
 - 14 张全身图因小脸或侧脸未被 YuNet 稳定截取，已逐张人工复核为正常 609 风格构图
-- Excel 阶段表中 122 个阶段完整，170 个阶段因缺少统一风格重制图而明确标记“部分缺失”
+- 当前 Excel 阶段表中 12 个阶段完整，137 个阶段因缺少统一风格重制图而明确标记“部分缺失”
 
 详细规则见 `docs/CHARACTER_REFERENCE_SOURCE_POLICY.md`。
 
@@ -148,7 +170,7 @@ D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass4_c
 - 哈希清单：`manifest.json` 与 `manifest.csv`
 - 核验结果：160/160 文件存在，SHA-256 全部一致
 
-项目内只保留 125 张正式最优头像、124 张正式最优全身图，以及生成所需的来源参考图和 Excel 缩略图。`generated/` 已加入 `.gitignore`，后续只有在正式资产入选后才能移出候选区。
+当前项目正式目录保留 13 张头像、12 张全身图，以及生成所需的来源参考图和 Excel 缩略图。`generated/` 已加入 `.gitignore`，后续只有在正式资产入选后才能移出候选区。
 
 阶段资产按角色圣经中的 137 人、149 个阶段计算。补图前先审计正式目录，只生成缺失阶段：
 
@@ -219,6 +241,8 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 执行报告：`character_refs/_no_reference_portrait_curation_report.json`
 - 工具：`scripts/curate_no_reference_portraits.py`
 
+首轮错误人物图还有蒋太后、张忠等 4 个旧拒绝角色。现已把其中仍缺卡的蒋太后、张忠也纳入策展和双语身份卡流程；当前 37 个无参考图人物全部有完整身份卡。
+
 ```powershell
 py -3 scripts\curate_no_reference_portraits.py
 py -3 scripts\curate_no_reference_portraits.py --execute
@@ -245,5 +269,6 @@ py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
 py -3 -m unittest tests.test_cleanup_non609_reference_style
 py -3 -m unittest tests.test_curate_no_reference_portraits
+py -3 scripts\audit_project_state.py
 py -3 -m unittest discover -s tests
 ```

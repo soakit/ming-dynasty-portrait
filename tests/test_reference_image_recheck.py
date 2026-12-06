@@ -59,7 +59,7 @@ class ReferenceImageRecheckTests(unittest.TestCase):
         self.assertEqual(len(document["images"]), 6)
 
         for image in document["images"]:
-            path = Path(image["path"])
+            path = ROOT / image["path"]
             self.assertTrue(path.is_file(), path)
             self.assertEqual(
                 hashlib.sha256(path.read_bytes()).hexdigest(),
@@ -80,7 +80,7 @@ class ReferenceImageRecheckTests(unittest.TestCase):
         self.assertIn("413 Payload Too Large", report)
         self.assertIn("400 reasoning_content must be passed back", report)
         self.assertIn("36 个测试通过", report)
-        self.assertIn("335 个测试通过", report)
+        self.assertIn("341 个测试通过", report)
 
 
 if __name__ == "__main__":

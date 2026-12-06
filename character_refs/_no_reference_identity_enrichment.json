@@ -322,6 +322,24 @@
         "surface": "luminous mature beauty with calculating almond eyes and a stubborn lower lip",
         "bearing": "poised commanding imperial-favorite neck and squared shoulders"
       }
+    },
+    "jiang_taihou": {
+      "review_zh": "蒋太后不能被画成温和慈母：她的脸是宽而高的椭圆，颧骨上提，下颌长而实，眉毛明显上拱，眼睛带被冒犯时的定视，嘴唇薄而下压。银丝与正式发簪把头发收得极紧，深蓝凤纹礼服和直立颈项让身份像一件随时用于争礼制的甲胄；她的骄傲是防御性的，不是轻松的威仪。",
+      "rationale_zh": "蒋太后的身份是重视名分、处境被动却强硬维护地位的太后，年龄在四十多岁后期；深蓝凤纹礼服、正式银簪和宫礼发式决定高等级服饰轮廓，宫中成熟肤相来自长期礼制生活，高拱眉、薄压唇、长实下颌与抬颌站姿来自防御、固执和不肯在名分上退让的性格。",
+      "anchors": {
+        "structure": "broad high-cheeked palace oval with a long firm jaw and sharp upward brows",
+        "surface": "mature court skin with compressed lips and silver-threaded temples under formal pins",
+        "bearing": "chin-lifted dowager posture braced for a precedence dispute"
+      }
+    },
+    "zhang_zhong": {
+      "review_zh": "张忠不能画成阴柔内侍：他是压低的方形太监脸，额面短而实，眉骨粗重，眼睛小而硬，鼻梁短直，厚黑八字胡把嘴压住，下颌两角明显。皮肤是宫内少见日晒后的粗红，黑内官帽和暗红武监袍让肩胸显得厚。他的重心低、下巴先向前，像随时准备替主子动手。",
+      "rationale_zh": "张忠的身份是倚仗宫廷权力、贪利且习惯以暴力执行命令的武监，年龄在四十多岁中段；黑内官帽与暗红武监袍决定厚重、偏军务的服饰轮廓，粗红肤色和厚胡须来自长期在外奔走与威慑，短额、硬眼、宽下颌和下巴前顶的低重心站姿来自蛮横、急功和好斗的性格。",
+      "anchors": {
+        "structure": "hard square eunuch face with a compressed forehead and blunt jaw corners",
+        "surface": "coarse sun-reddened palace skin under a dense black horseshoe moustache",
+        "bearing": "low-shouldered enforcer stance with the chin thrust ahead of the chest"
+      }
     }
   }
 }

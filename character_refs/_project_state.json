@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "scope": {
+    "role_records": 264,
+    "stage_records": 292,
+    "unique_roles": 249,
+    "deduplicated_people": 248,
+    "current_bible_stages": 149
+  },
+  "references": {
+    "audit_records": 165,
+    "verified_records": 128,
+    "verified_role_ids": 129,
+    "rejected_role_ids": 37,
+    "table_rows_with_reference": 128,
+    "preferred_images": 52,
+    "web_source_images": 214,
+    "web_image_metadata_entries": 214,
+    "web_image_metadata_absolute_paths": 0,
+    "web_image_metadata_missing_paths": 0,
+    "web_image_metadata_hash_mismatches": 0
+  },
+  "identity_cards": {
+    "cards": 59,
+    "no_reference_roles": 37,
+    "missing_no_reference_cards": 0,
+    "no_reference_card_audit_status": "accepted",
+    "no_reference_cards_checked": 37,
+    "no_reference_card_audit_issues": 0
+  },
+  "assets": {
+    "heads": 13,
+    "figures": 12,
+    "complete_stages": 12,
+    "incomplete_or_partial_stages": 137
+  },
+  "release": {
+    "expected": 584,
+    "approved": 16,
+    "missing": 568,
+    "ready_for_release": false
+  },
+  "documentation": {
+    "markdown_files": 25,
+    "broken_local_links": []
+  },
+  "issues": []
+}

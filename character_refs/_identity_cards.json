@@ -3501,6 +3501,134 @@
           "bearing": "rigid silver-pinned neck and narrow entitled shoulders"
         }
       }
+    },
+    "jiang_taihou": {
+      "review_policy": "no_reference_project_design",
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ],
+        "rationale_zh": "蒋太后的身份是重视名分、处境被动却强硬维护地位的太后，年龄在四十多岁后期；深蓝凤纹礼服、正式银簪和宫礼发式决定高等级服饰轮廓，宫中成熟肤相来自长期礼制生活，高拱眉、薄压唇、长实下颌与抬颌站姿来自防御、固执和不肯在名分上退让的性格。"
+      },
+      "face": {
+        "silhouette_jaw": "broad high-cheeked oval with a long firm jaw",
+        "forehead_cheekbones": "high clear forehead and lifted mature cheekbones",
+        "brows": "sharply arched brows held high with defensive tension",
+        "eyes": "proud guarded eyes with a fixed offended stare",
+        "nose": "straight narrow nose with a formal bridge",
+        "mouth": "thin firmly compressed mouth",
+        "chin_facial_hair": "clean long chin with no facial hair",
+        "skin_age": "late-forties mature palace complexion",
+        "build_neck_posture": "upright neck and chin-lifted dowager carriage",
+        "costume_cues": "dark blue palace-dowager robe with silver phoenix embroidery, formal hairpins and restrained pearl ornaments"
+      },
+      "distinctive_traits": [
+        "broad high-cheeked palace oval",
+        "defensively arched brows",
+        "chin-lifted precedence posture"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "li_taihou",
+          "reserved_traits": "broad composed oval, level maternal brows and disciplined blue-grey authority"
+        },
+        {
+          "role_id": "zheng_guifei",
+          "reserved_traits": "crimson imperial-favorite beauty, tiny jaw and crescent ambition brows"
+        },
+        {
+          "role_id": "wang_zhen",
+          "reserved_traits": "soft pale eunuch face, plucked brows and deceptively mild mouth"
+        }
+      ],
+      "identity_read": "Jiang Taihou reads as precedence turned into bone: a broad high-cheeked oval, sharply arched brows and a long firm jaw make pride structural rather than theatrical. Her dark blue phoenix robe, formal silver pins, compressed mouth and chin-lifted neck present status as something she defends inch by inch.",
+      "review_zh": "蒋太后不能被画成温和慈母：她的脸是宽而高的椭圆，颧骨上提，下颌长而实，眉毛明显上拱，眼睛带被冒犯时的定视，嘴唇薄而下压。银丝与正式发簪把头发收得极紧，深蓝凤纹礼服和直立颈项让身份像一件随时用于争礼制的甲胄；她的骄傲是防御性的，不是轻松的威仪。",
+      "differentiation": {
+        "anchors": {
+          "structure": "broad high-cheeked palace oval with a long firm jaw and sharp upward brows",
+          "surface": "mature court skin with compressed lips and silver-threaded temples under formal pins",
+          "bearing": "chin-lifted dowager posture braced for a precedence dispute"
+        }
+      }
+    },
+    "zhang_zhong": {
+      "review_policy": "no_reference_project_design",
+      "basis": {
+        "kind": "project_inference",
+        "historical_claim": false,
+        "source_fields": [
+          "identity_dna",
+          "stage_prompts",
+          "costume",
+          "archetype"
+        ],
+        "confidence": "project_design_only",
+        "historical_appearance_evidence": "none_verified",
+        "inference_rules": [
+          "function_shapes_build_and_posture",
+          "climate_and_service_shape_skin_and_weathering",
+          "stage_age_controls_soft_tissue_and_grooming",
+          "costume_silhouette_supports_recognition",
+          "avoid_ethnic_religious_and_moral_physiognomy",
+          "avoid_actor_and_film_likeness"
+        ],
+        "rationale_zh": "张忠的身份是倚仗宫廷权力、贪利且习惯以暴力执行命令的武监，年龄在四十多岁中段；黑内官帽与暗红武监袍决定厚重、偏军务的服饰轮廓，粗红肤色和厚胡须来自长期在外奔走与威慑，短额、硬眼、宽下颌和下巴前顶的低重心站姿来自蛮横、急功和好斗的性格。"
+      },
+      "face": {
+        "silhouette_jaw": "hard square face with blunt jaw corners",
+        "forehead_cheekbones": "short compressed forehead and heavy lateral cheeks",
+        "brows": "thick low brows meeting over hard small eyes",
+        "eyes": "small hard eyes with a direct coercive stare",
+        "nose": "short straight nose with broad wings",
+        "mouth": "tight mouth almost buried by a thick horseshoe moustache",
+        "chin_facial_hair": "heavy black horseshoe moustache above a blunt chin",
+        "skin_age": "mid-forties coarse sun-reddened palace skin",
+        "build_neck_posture": "thick neck and low enforcer stance with chin thrust",
+        "costume_cues": "black eunuch cap and dark red military-eunuch robe with plain leather belt and iron fittings"
+      },
+      "distinctive_traits": [
+        "compressed square eunuch face",
+        "dense black horseshoe moustache",
+        "chin-first palace enforcer stance"
+      ],
+      "visual_conflicts": [
+        {
+          "role_id": "wang_zhen",
+          "reserved_traits": "soft pale eunuch face, plucked brows and deceptively mild mouth"
+        },
+        {
+          "role_id": "wang_an",
+          "reserved_traits": "round calm eunuch face, soft double jaw and kingmaking composure"
+        },
+        {
+          "role_id": "chou_luan",
+          "reserved_traits": "soft heavy-jawed arrogant commander, puffed chest and contemptuous half-smile"
+        }
+      ],
+      "identity_read": "Zhang Zhong reads as palace coercion made physical: a compressed square face, blunt jaw corners, heavy low brows and small hard eyes give him an unnervingly direct stare. The dense horseshoe moustache, dark red military-eunuch robe and chin-first low stance make violence feel routine, transactional and always close to the surface.",
+      "review_zh": "张忠不能画成阴柔内侍：他是压低的方形太监脸，额面短而实，眉骨粗重，眼睛小而硬，鼻梁短直，厚黑八字胡把嘴压住，下颌两角明显。皮肤是宫内少见日晒后的粗红，黑内官帽和暗红武监袍让肩胸显得厚。他的重心低、下巴先向前，像随时准备替主子动手。",
+      "differentiation": {
+        "anchors": {
+          "structure": "hard square eunuch face with a compressed forehead and blunt jaw corners",
+          "surface": "coarse sun-reddened palace skin under a dense black horseshoe moustache",
+          "bearing": "low-shouldered enforcer stance with the chin thrust ahead of the chest"
+        }
+      }
     }
   }
 }

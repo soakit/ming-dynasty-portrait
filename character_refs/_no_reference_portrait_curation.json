@@ -553,6 +553,124 @@
     "zheng_guifei": {
       "reason_code": "unverified-modern-illustration",
       "reason": "原图为现代幻想人物绘画，与明神宗郑贵妃无可靠视觉对应关系"
+    },
+    "jiang_taihou": {
+      "reason_code": "wrong-person-source",
+      "reason": "Commons 文件明确标注为孝洁肃皇后陈氏，并非蒋太后",
+      "identity_card": {
+        "review_policy": "no_reference_project_design",
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "broad high-cheeked oval with a long firm jaw",
+          "forehead_cheekbones": "high clear forehead and lifted mature cheekbones",
+          "brows": "sharply arched brows held high with defensive tension",
+          "eyes": "proud guarded eyes with a fixed offended stare",
+          "nose": "straight narrow nose with a formal bridge",
+          "mouth": "thin firmly compressed mouth",
+          "chin_facial_hair": "clean long chin with no facial hair",
+          "skin_age": "late-forties mature palace complexion",
+          "build_neck_posture": "upright neck and chin-lifted dowager carriage",
+          "costume_cues": "dark blue palace-dowager robe with silver phoenix embroidery, formal hairpins and restrained pearl ornaments"
+        },
+        "distinctive_traits": [
+          "broad high-cheeked palace oval",
+          "defensively arched brows",
+          "chin-lifted precedence posture"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "li_taihou",
+            "reserved_traits": "broad composed oval, level maternal brows and disciplined blue-grey authority"
+          },
+          {
+            "role_id": "zheng_guifei",
+            "reserved_traits": "crimson imperial-favorite beauty, tiny jaw and crescent ambition brows"
+          },
+          {
+            "role_id": "wang_zhen",
+            "reserved_traits": "soft pale eunuch face, plucked brows and deceptively mild mouth"
+          }
+        ],
+        "identity_read": "Jiang Taihou reads as precedence turned into bone: a broad high-cheeked oval, sharply arched brows and a long firm jaw make pride structural rather than theatrical. Her dark blue phoenix robe, formal silver pins, compressed mouth and chin-lifted neck present status as something she defends inch by inch."
+      }
+    },
+    "zhang_zhong": {
+      "reason_code": "non-person-image",
+      "reason": "Commons 文件说明和画面均显示将军池风景，不含张忠本人或人物雕像",
+      "identity_card": {
+        "review_policy": "no_reference_project_design",
+        "basis": {
+          "kind": "project_inference",
+          "historical_claim": false,
+          "source_fields": [
+            "identity_dna",
+            "stage_prompts",
+            "costume",
+            "archetype"
+          ],
+          "confidence": "project_design_only",
+          "historical_appearance_evidence": "none_verified",
+          "inference_rules": [
+            "function_shapes_build_and_posture",
+            "climate_and_service_shape_skin_and_weathering",
+            "stage_age_controls_soft_tissue_and_grooming",
+            "costume_silhouette_supports_recognition",
+            "avoid_ethnic_religious_and_moral_physiognomy",
+            "avoid_actor_and_film_likeness"
+          ]
+        },
+        "face": {
+          "silhouette_jaw": "hard square face with blunt jaw corners",
+          "forehead_cheekbones": "short compressed forehead and heavy lateral cheeks",
+          "brows": "thick low brows meeting over hard small eyes",
+          "eyes": "small hard eyes with a direct coercive stare",
+          "nose": "short straight nose with broad wings",
+          "mouth": "tight mouth almost buried by a thick horseshoe moustache",
+          "chin_facial_hair": "heavy black horseshoe moustache above a blunt chin",
+          "skin_age": "mid-forties coarse sun-reddened palace skin",
+          "build_neck_posture": "thick neck and low enforcer stance with chin thrust",
+          "costume_cues": "black eunuch cap and dark red military-eunuch robe with plain leather belt and iron fittings"
+        },
+        "distinctive_traits": [
+          "compressed square eunuch face",
+          "dense black horseshoe moustache",
+          "chin-first palace enforcer stance"
+        ],
+        "visual_conflicts": [
+          {
+            "role_id": "wang_zhen",
+            "reserved_traits": "soft pale eunuch face, plucked brows and deceptively mild mouth"
+          },
+          {
+            "role_id": "wang_an",
+            "reserved_traits": "round calm eunuch face, soft double jaw and kingmaking composure"
+          },
+          {
+            "role_id": "chou_luan",
+            "reserved_traits": "soft heavy-jawed arrogant commander, puffed chest and contemptuous half-smile"
+          }
+        ],
+        "identity_read": "Zhang Zhong reads as palace coercion made physical: a compressed square face, blunt jaw corners, heavy low brows and small hard eyes give him an unnervingly direct stare. The dense horseshoe moustache, dark red military-eunuch robe and chin-first low stance make violence feel routine, transactional and always close to the surface."
+      }
     }
   }
 }

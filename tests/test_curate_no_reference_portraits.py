@@ -234,7 +234,7 @@ class DefaultCurationTests(unittest.TestCase):
         document = curation.load_curation(curation.DEFAULT_CURATION)
 
         self.assertEqual(set(document["roles"]), set(curation.HIGH_RISK_ROLE_IDS))
-        self.assertEqual(len(document["roles"]), 33)
+        self.assertEqual(len(document["roles"]), 35)
         for role_id, entry in document["roles"].items():
             self.assertTrue(entry["reason_code"], role_id)
             self.assertTrue(entry["display_name"], role_id)
@@ -261,6 +261,14 @@ class DefaultCurationTests(unittest.TestCase):
                 encoding="utf-8"
             )
         )
+        bible_1_608 = json.loads(
+            (
+                curation.ROOT
+                / "character_refs"
+                / "_character_bible_1_608.json"
+            ).read_text(encoding="utf-8")
+        )
+        bible["roles"].update(bible_1_608["roles"])
         for role_id, entry in document["roles"].items():
             role = bible["roles"][role_id]
             role = dict(role)
@@ -273,6 +281,32 @@ class DefaultCurationTests(unittest.TestCase):
                     stage_id=stage_id,
                 )
                 self.assertLessEqual(len(prompt), identity_cards.MAX_PROMPT_CHARS)
+
+    def test_head_plan_only_receives_roles_from_its_own_scope(self) -> None:
+        plan = {"reference_crops": {"role_609": {"status": "pending"}}}
+        curation_doc = {
+            "reviewed_at": "2026-12-06",
+            "roles": {
+                "role_609": {
+                    "reason_code": "modern-media-image",
+                    "reason": "not a historical portrait",
+                },
+                "role_1_608": {
+                    "reason_code": "wrong-person-source",
+                    "reason": "wrong person",
+                },
+            },
+        }
+
+        curation.update_head_plan_document(
+            plan,
+            curation_doc=curation_doc,
+            style_reference=curation.ROOT / "assets" / "style" / "board.png",
+            roles={"role_609": {}},
+        )
+
+        self.assertEqual(set(plan["reference_crops"]), {"role_609"})
+        self.assertEqual(plan["no_reference_curation"]["roles"], ["role_609"])
 
 
 class AuditCreationTests(unittest.TestCase):

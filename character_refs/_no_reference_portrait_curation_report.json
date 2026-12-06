@@ -7,6 +7,7 @@
     "cui_chengxiu",
     "deng_zilong",
     "du_song",
+    "jiang_taihou",
     "jiao_shengguang",
     "jingwen",
     "li_taihou",
@@ -29,6 +30,7 @@
     "xu_weixue",
     "yang_hao",
     "zhang_cha",
+    "zhang_zhong",
     "zhao_quan",
     "zhao_wenhua",
     "zheng_guifei",
@@ -37,9 +39,9 @@
     "zu_chengxun"
   ],
   "summary": {
-    "roles": 33,
-    "identity_cards": 33,
+    "roles": 35,
+    "identity_cards": 35,
     "reference_audit_rejected": 37,
-    "source_manifest_missing": 33
+    "source_manifest_missing": 35
   }
 }

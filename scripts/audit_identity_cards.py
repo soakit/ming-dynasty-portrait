@@ -60,6 +60,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         )
     )
     parser.add_argument("--bible", type=Path, default=DEFAULT_BIBLE)
+    parser.add_argument("--extra-bible", type=Path, action="append", default=[])
+    parser.add_argument("--include-no-reference", action="store_true")
     parser.add_argument("--cards", type=Path, default=DEFAULT_CARDS)
     parser.add_argument("--manifests-dir", type=Path, default=DEFAULT_MANIFESTS)
     parser.add_argument("--required-role", action="append")
@@ -68,8 +70,23 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     try:
         bible = json.loads(args.bible.read_text(encoding="utf-8"))
+        merged_roles = bible.setdefault("roles", {})
+        for extra_path in args.extra_bible:
+            extra = json.loads(extra_path.read_text(encoding="utf-8"))
+            extra_roles = extra.get("roles")
+            if not isinstance(extra_roles, dict):
+                raise ValueError(f"extra bible has no roles object: {extra_path}")
+            merged_roles.update(extra_roles)
         cards = identity_cards.load_document(args.cards)
         required_roles = description_roles_from_manifests(args.manifests_dir)
+        if args.include_no_reference:
+            required_roles.update(
+                role_id
+                for role_id, role in merged_roles.items()
+                if isinstance(role, dict)
+                and role.get("reference_status")
+                in {"no-reliable-portrait", "rejected-reference"}
+            )
         required_roles.update(args.required_role or ())
         if not required_roles:
             raise ValueError(
@@ -84,6 +101,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         report.update(
             {
                 "bible": str(args.bible.resolve()),
+                "extra_bibles": [
+                    str(path.resolve()) for path in args.extra_bible
+                ],
                 "cards": str(args.cards.resolve()),
                 "manifests_dir": str(args.manifests_dir.resolve()),
                 "required_roles": sorted(required_roles),

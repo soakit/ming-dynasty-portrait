@@ -11,15 +11,13 @@
     "stages": 278
   },
   "summary": {
-    "collected": 216,
-    "missing": 33,
+    "collected": 214,
+    "missing": 35,
     "by_source": {
       "360-image-search": 62,
       "baidu-baike": 146,
-      "commons-search": 1,
       "existing-reference": 5,
-      "wikidata-p18": 1,
-      "zhwiki-page-image": 1
+      "wikidata-p18": 1
     }
   },
   "missing": [
@@ -28,6 +26,7 @@
     "cui_chengxiu",
     "deng_zilong",
     "du_song",
+    "jiang_taihou",
     "jiao_shengguang",
     "jingwen",
     "li_taihou",
@@ -50,6 +49,7 @@
     "xu_weixue",
     "yang_hao",
     "zhang_cha",
+    "zhang_zhong",
     "zhao_quan",
     "zhao_wenhua",
     "zheng_guifei",

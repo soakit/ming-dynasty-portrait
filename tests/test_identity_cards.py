@@ -405,6 +405,12 @@ class DescriptionPromptTests(unittest.TestCase):
                 encoding="utf-8"
             )
         )
+        bible_1_608 = json.loads(
+            (
+                root / "character_refs" / "_character_bible_1_608.json"
+            ).read_text(encoding="utf-8")
+        )
+        bible_value["roles"].update(bible_1_608["roles"])
         report = module.audit_cards(
             cards,
             bible_value,
@@ -412,7 +418,7 @@ class DescriptionPromptTests(unittest.TestCase):
         )
 
         self.assertEqual(report["status"], "accepted", report["issues"])
-        self.assertEqual(report["checked"], 57)
+        self.assertEqual(report["checked"], 59)
         for role_id, card in cards.items():
             self.assertGreaterEqual(
                 len(card.get("identity_read", "")),

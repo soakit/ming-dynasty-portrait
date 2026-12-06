@@ -105,6 +105,8 @@ HIGH_RISK_ROLE_IDS = (
     "jingwen",
     "wang_bengu",
     "zheng_guifei",
+    "jiang_taihou",
+    "zhang_zhong",
 )
 
 
@@ -928,13 +930,24 @@ def update_head_plan_document(
     *,
     curation_doc: Mapping[str, Any],
     style_reference: Path,
+    roles: Mapping[str, Any] | None = None,
 ) -> None:
     curated = curation_doc.get("roles")
     if not isinstance(curated, Mapping):
         raise ValueError("curation roles must be an object")
     crops = plan.get("reference_crops")
+    relevant_roles = (
+        set(curated) & set(roles or {})
+        if roles is not None
+        else set(curated) & set(crops)
+        if isinstance(crops, dict)
+        else set()
+    )
     if isinstance(crops, dict):
-        for role_id, entry in curated.items():
+        for role_id in set(curated) - relevant_roles:
+            crops.pop(role_id, None)
+        for role_id in sorted(relevant_roles):
+            entry = curated[role_id]
             crops[role_id] = {
                 "status": "rejected-reference",
                 "reason_code": str(entry.get("reason_code") or ""),
@@ -943,7 +956,7 @@ def update_head_plan_document(
             }
     plan["no_reference_curation"] = {
         "reviewed_at": curation_doc.get("reviewed_at"),
-        "roles": sorted(curated),
+        "roles": sorted(relevant_roles),
         "style_reference": style_reference.resolve().as_posix(),
     }
 
@@ -1041,6 +1054,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 plan,
                 curation_doc=applied.curation,
                 style_reference=DEFAULT_STYLE_REFERENCE,
+                roles=roles,
             )
             crops = plan.get("reference_crops")
             if isinstance(crops, dict):

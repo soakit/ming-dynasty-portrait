@@ -20,7 +20,7 @@
 - 头像终检：`character_refs/_cross_identity_609_882_heads_final.json`
 - 全身图终检：`character_refs/_cross_identity_609_882_figures_final.json`
 
-清理后只保留 609 统一风格资产：124 张头像、122 张全身图。头像与全身图的非亲属跨人物相似度违规均为 `0`，头像同人物阶段违规为 `0`。张居正青年／晚年的全身图阶段相似度为 `0.4536`，视觉上骨相、五官方向和服装轮廓一致，只是年龄和胡须改变，经人工复核保留。另有 14 张全身图因小脸或侧脸未被 YuNet 稳定截取，已逐张人工确认其构图和 609 风格。
+该轮清理后曾保留 609 统一风格资产 124 张头像、122 张全身图；后续非 609 参考复核又隔离了不合格产物。当前正式目录为 13 张头像、12 张全身图、12/149 个完整阶段，可用 `scripts/audit_project_state.py` 重新核对。该轮头像与全身图的非亲属跨人物相似度违规均为 `0`，头像同人物阶段违规为 `0`。张居正青年／晚年的全身图阶段相似度为 `0.4536`，视觉上骨相、五官方向和服装轮廓一致，只是年龄和胡须改变，经人工复核保留。另有 14 张全身图因小脸或侧脸未被 YuNet 稳定截取，已逐张人工确认其构图和 609 风格。
 
 有明确血缘关系的角色允许保留相承的面部特征，例外组包括明朝朱氏皇族、努尔哈赤家族、严嵩／严世蕃、李成梁／李如松／李如柏、徐达／徐辉祖。无明显血缘关系的角色仍执行跨人物硬阈值。
 
@@ -100,6 +100,8 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 审计报告：`character_refs/_identity_cards_audit.json`
 - 中文审阅表：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
 
+当前 37 个无参考图人物均有完整身份卡；共 59 张身份卡参与跨角色差异审计。
+
 ## 目标
 
 所有角色都必须先取得可追溯的网络视觉资料，再进入头像、全身图和视频生成。禁止把文字 DNA、旧生成图、影视剧照或同名搜索结果直接当成历史人物依据。
@@ -123,7 +125,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 当前已在 Wikimedia/Wikidata 批量核查并替换 52 个角色为 A 级来源，其中 7 条元数据明确注明来自故宫博物院、南京博物院或其他博物馆馆藏。
 
-2026-12-05 已逐图核验全部 133 条原参考图。129 条确认画面为人物画像、人物线描或人物雕像并保留；4 条因风景图、来源人物不符或属于影视演员照而改为“无参考图”。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md`。
+2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图；当前汇总为 165 条审计记录、128 条已验证图像记录、37 个无参考图人物。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md` 和 `docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`。
 
 表格生成器默认读取核验清单并采用 fail-closed 策略：核验状态不是 `verified`、画面确认字段不是 `true`，或本地文件路径与清单不一致时，图片不会进入总表。
 
@@ -134,17 +136,26 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 首选来源清单：`character_refs/preferred_refs/_manifest.json`
 - 原始来源清单：`character_refs/web_source/_character_reference_manifest.json`
 - 完整性报告：`character_refs/web_source/_character_reference_report.json`
-- 元数据审计：`character_refs/web_source/_image_metadata.json`
+- 元数据审计：`character_refs/web_source/_image_metadata.json`；所有路径必须相对仓库根目录，避免迁移后失效
+
+如外部工具生成了绝对路径，执行：
+
+```powershell
+py -3 scripts\canonicalize_image_metadata.py `
+  character_refs\web_source\_image_metadata.json
+```
+
+`scripts/audit_project_state.py` 会同时检查 214 张来源图的路径、文件存在性与 SHA-256。
 
 Excel 的“图像预览”列直接嵌入单元格，不是只放图片路径。无可靠单人画像的单元格显示“无可靠画像”。
 
-`AI生成阶段图` 工作表按“角色 × 年龄/身份阶段”列出已有生成资源：
+`AI生成阶段图` 工作表按“角色 × 年龄/身份阶段”列出已有生成资源。当前正式目录状态：
 
-- 124 张头像
-- 122 张全身图
+- 13 张头像
+- 12 张全身图
 - 头像与全身图均嵌入预览单元格
 - 相邻单元格提供可点击的原始图片文件链接
-- 122 个阶段头像与全身图均完整，170 个阶段因统一风格重制资产缺失而在表中明确标记“部分缺失”
+- 12 个阶段头像与全身图均完整，137 个阶段因统一风格重制资产缺失而在表中明确标记“部分缺失”
 
 609 高混淆身份的 32 张候选经过全组合 SFace 筛选，只把 8 张最终头像留在项目。入选哈希与相似度矩阵保存在 `character_refs/_identity_rebuild_flare_selection.json`；未入选候选、重复入选副本、对照图、状态文件和覆盖前备份保存在 `D:\workspace\ming-dynasty-portrait_quarantine\20261205_style_unification_pass4_candidates`。
 
