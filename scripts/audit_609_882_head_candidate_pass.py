@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import math
@@ -46,6 +47,10 @@ def _load_json(path: Path, label: str) -> dict[str, Any]:
 
 
 def _write_json(path: Path, value: Any) -> None:
+    _atomic_text(path, json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+
+
+def _atomic_text(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     descriptor, temporary_name = tempfile.mkstemp(
         prefix=f".{path.name}.",
@@ -55,7 +60,7 @@ def _write_json(path: Path, value: Any) -> None:
     temporary = Path(temporary_name)
     try:
         with os.fdopen(descriptor, "w", encoding="utf-8", newline="\n") as handle:
-            handle.write(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+            handle.write(text)
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(temporary, path)
@@ -495,6 +500,8 @@ def run_audit(
     extractor: Callable[[Path], Mapping[str, Any]] | None = None,
 ) -> dict[str, Any]:
     plan = _load_json(output_dir / "plan.json", "candidate plan")
+    generation = summarize_generation(output_dir)
+    _write_json(output_dir / "reports" / "generation_failures.json", generation)
     qa = audit_candidate_pass(plan, output_dir, extractor=extractor)
     contacts = render_contact_sheets(
         plan,
@@ -523,6 +530,82 @@ def run_audit(
         render_summary_markdown(summary),
     )
     return summary
+
+
+def summarize_generation(root: Path) -> dict[str, Any]:
+    root = root.resolve()
+    expected: set[str] = set()
+    manifests = sorted((root / "manifests").glob("wave_*.csv"))
+    if not manifests:
+        raise CandidateAuditError("no wave manifests were found")
+    for manifest in manifests:
+        with manifest.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                name = str(row.get("name") or "").strip()
+                if not name:
+                    raise CandidateAuditError(f"manifest row has no name: {manifest}")
+                if name in expected:
+                    raise CandidateAuditError(f"duplicate generation name: {name}")
+                expected.add(name)
+    success: dict[str, dict[str, Any]] = {}
+    last: dict[str, dict[str, Any]] = {}
+    for state_path in sorted((root / "generation").glob("wave_*.jsonl")):
+        for line in state_path.read_text(encoding="utf-8").splitlines():
+            try:
+                item = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(item, dict):
+                continue
+            name = str(item.get("name") or "")
+            if not name:
+                continue
+            last[name] = item
+            if item.get("status") == "success":
+                success[name] = item
+    failures: list[dict[str, Any]] = []
+    for name in sorted(expected):
+        item = success.get(name)
+        if item is None:
+            failures.append(
+                {
+                    "name": name,
+                    "issue": "no successful generation record",
+                    "last_status": last.get(name, {}).get("status"),
+                }
+            )
+            continue
+        output = Path(str(item.get("output") or ""))
+        if not output.is_absolute():
+            output = root / output
+        try:
+            metadata = _image_metadata(output)
+        except Exception as error:
+            failures.append({"name": name, "issue": str(error)})
+            continue
+        expected_hash = item.get("sha256")
+        if isinstance(expected_hash, str) and expected_hash:
+            actual_hash = _sha256(output)
+            if actual_hash != expected_hash:
+                failures.append(
+                    {
+                        "name": name,
+                        "issue": "generation state SHA-256 mismatch",
+                        "expected": expected_hash,
+                        "actual": actual_hash,
+                    }
+                )
+                continue
+        success[name]["validated_width"] = metadata["width"]
+        success[name]["validated_height"] = metadata["height"]
+    return {
+        "schema_version": 1,
+        "status": "accepted" if not failures else "rejected",
+        "expected_count": len(expected),
+        "generated_count": len(expected) - len(failures),
+        "wave_count": len(manifests),
+        "failures": failures,
+    }
 
 
 def render_summary_markdown(summary: Mapping[str, Any]) -> str:

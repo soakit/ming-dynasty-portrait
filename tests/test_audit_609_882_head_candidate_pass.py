@@ -216,6 +216,57 @@ class CandidateAuditTests(unittest.TestCase):
         self.assertIn("review_required", text)
         self.assertIn("generation requests: 0", text)
 
+    def test_generation_summary_prefers_success_over_skip_log(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "manifests" / "wave_609_620.csv"
+            manifest.parent.mkdir(parents=True)
+            manifest.write_text(
+                "name\nrole_a_prime\n",
+                encoding="utf-8-sig",
+            )
+            candidate = root / "candidates" / "role_a_prime.png"
+            candidate.parent.mkdir(parents=True)
+            Image.new("RGB", (96, 64), (40, 50, 60)).save(candidate)
+            state = root / "generation" / "wave_609_620.jsonl"
+            state.parent.mkdir(parents=True)
+            state.write_text(
+                "\n".join(
+                    [
+                        json.dumps(
+                            {
+                                "name": "role_a_prime",
+                                "status": "success",
+                                "output": str(candidate),
+                            }
+                        ),
+                        json.dumps(
+                            {
+                                "name": "role_a_prime",
+                                "status": "skipped",
+                                "output": str(candidate),
+                            }
+                        ),
+                    ]
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
+            report = module.summarize_generation(root)
+
+        self.assertEqual(report["status"], "accepted")
+        self.assertEqual(report["generated_count"], 1)
+        self.assertEqual(report["failures"], [])
+
+    def test_atomic_text_writes_utf8_file(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "nested" / "summary.md"
+
+            module._atomic_text(path, "# 摘要\n")
+
+            self.assertEqual(path.read_text(encoding="utf-8"), "# 摘要\n")
+
 
 if __name__ == "__main__":
     unittest.main()
