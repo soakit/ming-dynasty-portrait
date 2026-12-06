@@ -1,0 +1,1115 @@
+{
+  "schema_version": 1,
+  "library_id": "609_882",
+  "material": {
+    "anda_prime": {
+      "role_id": "anda",
+      "stage_id": "prime",
+      "first_episode": 672,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/anda_prime.png",
+      "status": "planned"
+    },
+    "atai_prime": {
+      "role_id": "atai",
+      "stage_id": "prime",
+      "first_episode": 794,
+      "reference_mode": "description",
+      "candidate_path": "candidates/atai_prime.png",
+      "status": "planned"
+    },
+    "cao_wenzhao_prime": {
+      "role_id": "cao_wenzhao",
+      "stage_id": "prime",
+      "first_episode": 866,
+      "reference_mode": "description",
+      "candidate_path": "candidates/cao_wenzhao_prime.png",
+      "status": "planned"
+    },
+    "chen_dong_prime": {
+      "role_id": "chen_dong",
+      "stage_id": "prime",
+      "first_episode": 626,
+      "reference_mode": "description",
+      "candidate_path": "candidates/chen_dong_prime.png",
+      "status": "planned"
+    },
+    "chen_lin_prime": {
+      "role_id": "chen_lin",
+      "stage_id": "prime",
+      "first_episode": 729,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/chen_lin_prime.png",
+      "status": "planned"
+    },
+    "chen_qiyu_prime": {
+      "role_id": "chen_qiyu",
+      "stage_id": "prime",
+      "first_episode": 869,
+      "reference_mode": "description",
+      "candidate_path": "candidates/chen_qiyu_prime.png",
+      "status": "planned"
+    },
+    "cui_chengxiu_prime": {
+      "role_id": "cui_chengxiu",
+      "stage_id": "prime",
+      "first_episode": 846,
+      "reference_mode": "description",
+      "candidate_path": "candidates/cui_chengxiu_prime.png",
+      "status": "planned"
+    },
+    "daishan_prime": {
+      "role_id": "daishan",
+      "stage_id": "prime",
+      "first_episode": 840,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/daishan_prime.png",
+      "status": "planned"
+    },
+    "deng_zilong_prime": {
+      "role_id": "deng_zilong",
+      "stage_id": "prime",
+      "first_episode": 729,
+      "reference_mode": "description",
+      "candidate_path": "candidates/deng_zilong_prime.png",
+      "status": "planned"
+    },
+    "dong_yiyuan_prime": {
+      "role_id": "dong_yiyuan",
+      "stage_id": "prime",
+      "first_episode": 728,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/dong_yiyuan_prime.png",
+      "status": "planned"
+    },
+    "dorgon_prime": {
+      "role_id": "dorgon",
+      "stage_id": "prime",
+      "first_episode": 840,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/dorgon_prime.png",
+      "status": "planned"
+    },
+    "du_song_prime": {
+      "role_id": "du_song",
+      "stage_id": "prime",
+      "first_episode": 801,
+      "reference_mode": "description",
+      "candidate_path": "candidates/du_song_prime.png",
+      "status": "planned"
+    },
+    "feng_bao_prime": {
+      "role_id": "feng_bao",
+      "stage_id": "prime",
+      "first_episode": 676,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/feng_bao_prime.png",
+      "status": "planned"
+    },
+    "gao_gong_elder": {
+      "role_id": "gao_gong",
+      "stage_id": "elder",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gao_gong_elder.png",
+      "status": "planned"
+    },
+    "gao_gong_prime": {
+      "role_id": "gao_gong",
+      "stage_id": "prime",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gao_gong_prime.png",
+      "status": "planned"
+    },
+    "gao_gong_young": {
+      "role_id": "gao_gong",
+      "stage_id": "young",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gao_gong_young.png",
+      "status": "planned"
+    },
+    "gao_panlong_prime": {
+      "role_id": "gao_panlong",
+      "stage_id": "prime",
+      "first_episode": 761,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gao_panlong_prime.png",
+      "status": "planned"
+    },
+    "gao_yingxiang_prime": {
+      "role_id": "gao_yingxiang",
+      "stage_id": "prime",
+      "first_episode": 870,
+      "reference_mode": "description",
+      "candidate_path": "candidates/gao_yingxiang_prime.png",
+      "status": "planned"
+    },
+    "giocangga_prime": {
+      "role_id": "giocangga",
+      "stage_id": "prime",
+      "first_episode": 794,
+      "reference_mode": "description",
+      "candidate_path": "candidates/giocangga_prime.png",
+      "status": "planned"
+    },
+    "gu_lin_prime": {
+      "role_id": "gu_lin",
+      "stage_id": "prime",
+      "first_episode": 658,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gu_lin_prime.png",
+      "status": "planned"
+    },
+    "gu_xiancheng_prime": {
+      "role_id": "gu_xiancheng",
+      "stage_id": "prime",
+      "first_episode": 760,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/gu_xiancheng_prime.png",
+      "status": "planned"
+    },
+    "hai_rui_prime": {
+      "role_id": "hai_rui",
+      "stage_id": "prime",
+      "first_episode": 653,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/hai_rui_prime.png",
+      "status": "planned"
+    },
+    "he_xinyi_prime": {
+      "role_id": "he_xinyi",
+      "stage_id": "prime",
+      "first_episode": 648,
+      "reference_mode": "description",
+      "candidate_path": "candidates/he_xinyi_prime.png",
+      "status": "planned"
+    },
+    "hong_chengchou_prime": {
+      "role_id": "hong_chengchou",
+      "stage_id": "prime",
+      "first_episode": 866,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/hong_chengchou_prime.png",
+      "status": "planned"
+    },
+    "hong_taiji_prime": {
+      "role_id": "hong_taiji",
+      "stage_id": "prime",
+      "first_episode": 840,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/hong_taiji_prime.png",
+      "status": "planned"
+    },
+    "hu_zongxian_prime": {
+      "role_id": "hu_zongxian",
+      "stage_id": "prime",
+      "first_episode": 620,
+      "reference_mode": "description",
+      "candidate_path": "candidates/hu_zongxian_prime.png",
+      "status": "planned"
+    },
+    "huang_daozhou_prime": {
+      "role_id": "huang_daozhou",
+      "stage_id": "prime",
+      "first_episode": 877,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/huang_daozhou_prime.png",
+      "status": "planned"
+    },
+    "jiao_shengguang_prime": {
+      "role_id": "jiao_shengguang",
+      "stage_id": "prime",
+      "first_episode": 769,
+      "reference_mode": "description",
+      "candidate_path": "candidates/jiao_shengguang_prime.png",
+      "status": "planned"
+    },
+    "jingwen_prime": {
+      "role_id": "jingwen",
+      "stage_id": "prime",
+      "first_episode": 882,
+      "reference_mode": "description",
+      "candidate_path": "candidates/jingwen_prime.png",
+      "status": "planned"
+    },
+    "kato_kiyomasa_prime": {
+      "role_id": "kato_kiyomasa",
+      "stage_id": "prime",
+      "first_episode": 699,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/kato_kiyomasa_prime.png",
+      "status": "planned"
+    },
+    "ke_shi_prime": {
+      "role_id": "ke_shi",
+      "stage_id": "prime",
+      "first_episode": 828,
+      "reference_mode": "description",
+      "candidate_path": "candidates/ke_shi_prime.png",
+      "status": "planned"
+    },
+    "kong_youde_prime": {
+      "role_id": "kong_youde",
+      "stage_id": "prime",
+      "first_episode": 864,
+      "reference_mode": "description",
+      "candidate_path": "candidates/kong_youde_prime.png",
+      "status": "planned"
+    },
+    "konishi_yukinaga_prime": {
+      "role_id": "konishi_yukinaga",
+      "stage_id": "prime",
+      "first_episode": 699,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/konishi_yukinaga_prime.png",
+      "status": "planned"
+    },
+    "li_chengliang_prime": {
+      "role_id": "li_chengliang",
+      "stage_id": "prime",
+      "first_episode": 792,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/li_chengliang_prime.png",
+      "status": "planned"
+    },
+    "li_rubai_prime": {
+      "role_id": "li_rubai",
+      "stage_id": "prime",
+      "first_episode": 705,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/li_rubai_prime.png",
+      "status": "planned"
+    },
+    "li_rusong_prime": {
+      "role_id": "li_rusong",
+      "stage_id": "prime",
+      "first_episode": 705,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/li_rusong_prime.png",
+      "status": "planned"
+    },
+    "li_sancai_prime": {
+      "role_id": "li_sancai",
+      "stage_id": "prime",
+      "first_episode": 774,
+      "reference_mode": "description",
+      "candidate_path": "candidates/li_sancai_prime.png",
+      "status": "planned"
+    },
+    "li_taihou_prime": {
+      "role_id": "li_taihou",
+      "stage_id": "prime",
+      "first_episode": 679,
+      "reference_mode": "description",
+      "candidate_path": "candidates/li_taihou_prime.png",
+      "status": "planned"
+    },
+    "li_tianchong_prime": {
+      "role_id": "li_tianchong",
+      "stage_id": "prime",
+      "first_episode": 619,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/li_tianchong_prime.png",
+      "status": "planned"
+    },
+    "li_xuanshi_prime": {
+      "role_id": "li_xuanshi",
+      "stage_id": "prime",
+      "first_episode": 810,
+      "reference_mode": "description",
+      "candidate_path": "candidates/li_xuanshi_prime.png",
+      "status": "planned"
+    },
+    "li_zicheng_prime": {
+      "role_id": "li_zicheng",
+      "stage_id": "prime",
+      "first_episode": 865,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/li_zicheng_prime.png",
+      "status": "planned"
+    },
+    "lin_run_prime": {
+      "role_id": "lin_run",
+      "stage_id": "prime",
+      "first_episode": 651,
+      "reference_mode": "description",
+      "candidate_path": "candidates/lin_run_prime.png",
+      "status": "planned"
+    },
+    "liu_ting_prime": {
+      "role_id": "liu_ting",
+      "stage_id": "prime",
+      "first_episode": 727,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/liu_ting_prime.png",
+      "status": "planned"
+    },
+    "longqing_prime": {
+      "role_id": "longqing",
+      "stage_id": "prime",
+      "first_episode": 663,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/longqing_prime.png",
+      "status": "planned"
+    },
+    "lu_xiangsheng_prime": {
+      "role_id": "lu_xiangsheng",
+      "stage_id": "prime",
+      "first_episode": 871,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/lu_xiangsheng_prime.png",
+      "status": "planned"
+    },
+    "luo_longwen_prime": {
+      "role_id": "luo_longwen",
+      "stage_id": "prime",
+      "first_episode": 626,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/luo_longwen_prime.png",
+      "status": "planned"
+    },
+    "ma_gui_prime": {
+      "role_id": "ma_gui",
+      "stage_id": "prime",
+      "first_episode": 723,
+      "reference_mode": "description",
+      "candidate_path": "candidates/ma_gui_prime.png",
+      "status": "planned"
+    },
+    "ma_lin_prime": {
+      "role_id": "ma_lin",
+      "stage_id": "prime",
+      "first_episode": 805,
+      "reference_mode": "description",
+      "candidate_path": "candidates/ma_lin_prime.png",
+      "status": "planned"
+    },
+    "ma_ye_prime": {
+      "role_id": "ma_ye",
+      "stage_id": "prime",
+      "first_episode": 626,
+      "reference_mode": "description",
+      "candidate_path": "candidates/ma_ye_prime.png",
+      "status": "planned"
+    },
+    "man_gui_prime": {
+      "role_id": "man_gui",
+      "stage_id": "prime",
+      "first_episode": 824,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/man_gui_prime.png",
+      "status": "planned"
+    },
+    "mao_haifeng_prime": {
+      "role_id": "mao_haifeng",
+      "stage_id": "prime",
+      "first_episode": 627,
+      "reference_mode": "description",
+      "candidate_path": "candidates/mao_haifeng_prime.png",
+      "status": "planned"
+    },
+    "mao_wenlong_prime": {
+      "role_id": "mao_wenlong",
+      "stage_id": "prime",
+      "first_episode": 823,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/mao_wenlong_prime.png",
+      "status": "planned"
+    },
+    "nikan_wailan_prime": {
+      "role_id": "nikan_wailan",
+      "stage_id": "prime",
+      "first_episode": 796,
+      "reference_mode": "description",
+      "candidate_path": "candidates/nikan_wailan_prime.png",
+      "status": "planned"
+    },
+    "nurhaci_prime": {
+      "role_id": "nurhaci",
+      "stage_id": "prime",
+      "first_episode": 794,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/nurhaci_prime.png",
+      "status": "planned"
+    },
+    "qi_jiguang_elder": {
+      "role_id": "qi_jiguang",
+      "stage_id": "elder",
+      "first_episode": 630,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/qi_jiguang_elder.png",
+      "status": "planned"
+    },
+    "qi_jiguang_prime": {
+      "role_id": "qi_jiguang",
+      "stage_id": "prime",
+      "first_episode": 630,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/qi_jiguang_prime.png",
+      "status": "planned"
+    },
+    "qian_qianyi_prime": {
+      "role_id": "qian_qianyi",
+      "stage_id": "prime",
+      "first_episode": 862,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/qian_qianyi_prime.png",
+      "status": "planned"
+    },
+    "ryu_seong_ryong_prime": {
+      "role_id": "ryu_seong_ryong",
+      "stage_id": "prime",
+      "first_episode": 703,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/ryu_seong_ryong_prime.png",
+      "status": "planned"
+    },
+    "seonjo_prime": {
+      "role_id": "seonjo",
+      "stage_id": "prime",
+      "first_episode": 701,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/seonjo_prime.png",
+      "status": "planned"
+    },
+    "shao_daxia_prime": {
+      "role_id": "shao_daxia",
+      "stage_id": "prime",
+      "first_episode": 665,
+      "reference_mode": "description",
+      "candidate_path": "candidates/shao_daxia_prime.png",
+      "status": "planned"
+    },
+    "shen_lian_prime": {
+      "role_id": "shen_lian",
+      "stage_id": "prime",
+      "first_episode": 615,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/shen_lian_prime.png",
+      "status": "planned"
+    },
+    "shen_shixing_prime": {
+      "role_id": "shen_shixing",
+      "stage_id": "prime",
+      "first_episode": 697,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/shen_shixing_prime.png",
+      "status": "planned"
+    },
+    "shen_weijing_prime": {
+      "role_id": "shen_weijing",
+      "stage_id": "prime",
+      "first_episode": 703,
+      "reference_mode": "description",
+      "candidate_path": "candidates/shen_weijing_prime.png",
+      "status": "planned"
+    },
+    "shen_yiguan_prime": {
+      "role_id": "shen_yiguan",
+      "stage_id": "prime",
+      "first_episode": 763,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/shen_yiguan_prime.png",
+      "status": "planned"
+    },
+    "shi_xing_prime": {
+      "role_id": "shi_xing",
+      "stage_id": "prime",
+      "first_episode": 701,
+      "reference_mode": "description",
+      "candidate_path": "candidates/shi_xing_prime.png",
+      "status": "planned"
+    },
+    "shimazu_yoshihiro_prime": {
+      "role_id": "shimazu_yoshihiro",
+      "stage_id": "prime",
+      "first_episode": 699,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/shimazu_yoshihiro_prime.png",
+      "status": "planned"
+    },
+    "song_yingchang_prime": {
+      "role_id": "song_yingchang",
+      "stage_id": "prime",
+      "first_episode": 704,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/song_yingchang_prime.png",
+      "status": "planned"
+    },
+    "sun_chengzong_prime": {
+      "role_id": "sun_chengzong",
+      "stage_id": "prime",
+      "first_episode": 820,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/sun_chengzong_prime.png",
+      "status": "planned"
+    },
+    "sun_chuanting_prime": {
+      "role_id": "sun_chuanting",
+      "stage_id": "prime",
+      "first_episode": 873,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/sun_chuanting_prime.png",
+      "status": "planned"
+    },
+    "taksi_prime": {
+      "role_id": "taksi",
+      "stage_id": "prime",
+      "first_episode": 794,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/taksi_prime.png",
+      "status": "planned"
+    },
+    "tan_lun_prime": {
+      "role_id": "tan_lun",
+      "stage_id": "prime",
+      "first_episode": 632,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/tan_lun_prime.png",
+      "status": "planned"
+    },
+    "tang_shunzhi_prime": {
+      "role_id": "tang_shunzhi",
+      "stage_id": "prime",
+      "first_episode": 634,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/tang_shunzhi_prime.png",
+      "status": "planned"
+    },
+    "tang_xianzu_prime": {
+      "role_id": "tang_xianzu",
+      "stage_id": "prime",
+      "first_episode": 750,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/tang_xianzu_prime.png",
+      "status": "planned"
+    },
+    "toyotomi_hideyoshi_prime": {
+      "role_id": "toyotomi_hideyoshi",
+      "stage_id": "prime",
+      "first_episode": 698,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/toyotomi_hideyoshi_prime.png",
+      "status": "planned"
+    },
+    "wang_an_prime": {
+      "role_id": "wang_an",
+      "stage_id": "prime",
+      "first_episode": 815,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_an_prime.png",
+      "status": "planned"
+    },
+    "wang_bengu_prime": {
+      "role_id": "wang_bengu",
+      "stage_id": "prime",
+      "first_episode": 629,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_bengu_prime.png",
+      "status": "planned"
+    },
+    "wang_chonggu_prime": {
+      "role_id": "wang_chonggu",
+      "stage_id": "prime",
+      "first_episode": 672,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_chonggu_prime.png",
+      "status": "planned"
+    },
+    "wang_cuiqiao_prime": {
+      "role_id": "wang_cuiqiao",
+      "stage_id": "prime",
+      "first_episode": 626,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_cuiqiao_prime.png",
+      "status": "planned"
+    },
+    "wang_dachen_prime": {
+      "role_id": "wang_dachen",
+      "stage_id": "prime",
+      "first_episode": 683,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_dachen_prime.png",
+      "status": "planned"
+    },
+    "wang_furen_prime": {
+      "role_id": "wang_furen",
+      "stage_id": "prime",
+      "first_episode": 635,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_furen_prime.png",
+      "status": "planned"
+    },
+    "wang_gao_prime": {
+      "role_id": "wang_gao",
+      "stage_id": "prime",
+      "first_episode": 793,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_gao_prime.png",
+      "status": "planned"
+    },
+    "wang_huazhen_prime": {
+      "role_id": "wang_huazhen",
+      "stage_id": "prime",
+      "first_episode": 818,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_huazhen_prime.png",
+      "status": "planned"
+    },
+    "wang_jiabing_prime": {
+      "role_id": "wang_jiabing",
+      "stage_id": "prime",
+      "first_episode": 748,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wang_jiabing_prime.png",
+      "status": "planned"
+    },
+    "wang_shizhen_prime": {
+      "role_id": "wang_shizhen",
+      "stage_id": "prime",
+      "first_episode": 643,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wang_shizhen_prime.png",
+      "status": "planned"
+    },
+    "wang_xijue_prime": {
+      "role_id": "wang_xijue",
+      "stage_id": "prime",
+      "first_episode": 688,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_xijue_prime.png",
+      "status": "planned"
+    },
+    "wang_zhi_prime": {
+      "role_id": "wang_zhi",
+      "stage_id": "prime",
+      "first_episode": 624,
+      "reference_mode": "description",
+      "candidate_path": "candidates/wang_zhi_prime.png",
+      "status": "planned"
+    },
+    "wang_zhicai_prime": {
+      "role_id": "wang_zhicai",
+      "stage_id": "prime",
+      "first_episode": 780,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wang_zhicai_prime.png",
+      "status": "planned"
+    },
+    "wanli_prime": {
+      "role_id": "wanli",
+      "stage_id": "prime",
+      "first_episode": 677,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wanli_prime.png",
+      "status": "planned"
+    },
+    "wei_zhongxian_prime": {
+      "role_id": "wei_zhongxian",
+      "stage_id": "prime",
+      "first_episode": 827,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wei_zhongxian_prime.png",
+      "status": "planned"
+    },
+    "wen_tiren_prime": {
+      "role_id": "wen_tiren",
+      "stage_id": "prime",
+      "first_episode": 862,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wen_tiren_prime.png",
+      "status": "planned"
+    },
+    "wu_weizhong_prime": {
+      "role_id": "wu_weizhong",
+      "stage_id": "prime",
+      "first_episode": 712,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/wu_weizhong_prime.png",
+      "status": "planned"
+    },
+    "xia_zheng_prime": {
+      "role_id": "xia_zheng",
+      "stage_id": "prime",
+      "first_episode": 628,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xia_zheng_prime.png",
+      "status": "planned"
+    },
+    "xiong_tingbi_prime": {
+      "role_id": "xiong_tingbi",
+      "stage_id": "prime",
+      "first_episode": 807,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xiong_tingbi_prime.png",
+      "status": "planned"
+    },
+    "xiong_wencan_prime": {
+      "role_id": "xiong_wencan",
+      "stage_id": "prime",
+      "first_episode": 877,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xiong_wencan_prime.png",
+      "status": "planned"
+    },
+    "xu_hai_prime": {
+      "role_id": "xu_hai",
+      "stage_id": "prime",
+      "first_episode": 624,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xu_hai_prime.png",
+      "status": "planned"
+    },
+    "xu_hong_prime": {
+      "role_id": "xu_hong",
+      "stage_id": "prime",
+      "first_episode": 628,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xu_hong_prime.png",
+      "status": "planned"
+    },
+    "xu_jie_elder": {
+      "role_id": "xu_jie",
+      "stage_id": "elder",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xu_jie_elder.png",
+      "status": "planned"
+    },
+    "xu_jie_prime": {
+      "role_id": "xu_jie",
+      "stage_id": "prime",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xu_jie_prime.png",
+      "status": "planned"
+    },
+    "xu_jie_young": {
+      "role_id": "xu_jie",
+      "stage_id": "young",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xu_jie_young.png",
+      "status": "planned"
+    },
+    "xu_qianxue_prime": {
+      "role_id": "xu_qianxue",
+      "stage_id": "prime",
+      "first_episode": 625,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xu_qianxue_prime.png",
+      "status": "planned"
+    },
+    "xu_wei_late": {
+      "role_id": "xu_wei",
+      "stage_id": "late",
+      "first_episode": 623,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xu_wei_late.png",
+      "status": "planned"
+    },
+    "xu_wei_prime": {
+      "role_id": "xu_wei",
+      "stage_id": "prime",
+      "first_episode": 623,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xu_wei_prime.png",
+      "status": "planned"
+    },
+    "xu_weixue_prime": {
+      "role_id": "xu_weixue",
+      "stage_id": "prime",
+      "first_episode": 624,
+      "reference_mode": "description",
+      "candidate_path": "candidates/xu_weixue_prime.png",
+      "status": "planned"
+    },
+    "xu_xiake_prime": {
+      "role_id": "xu_xiake",
+      "stage_id": "prime",
+      "first_episode": 882,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/xu_xiake_prime.png",
+      "status": "planned"
+    },
+    "yang_bo_prime": {
+      "role_id": "yang_bo",
+      "stage_id": "prime",
+      "first_episode": 611,
+      "reference_mode": "description",
+      "candidate_path": "candidates/yang_bo_prime.png",
+      "status": "planned"
+    },
+    "yang_hao_prime": {
+      "role_id": "yang_hao",
+      "stage_id": "prime",
+      "first_episode": 802,
+      "reference_mode": "description",
+      "candidate_path": "candidates/yang_hao_prime.png",
+      "status": "planned"
+    },
+    "yang_jisheng_prime": {
+      "role_id": "yang_jisheng",
+      "stage_id": "prime",
+      "first_episode": 616,
+      "reference_mode": "description",
+      "candidate_path": "candidates/yang_jisheng_prime.png",
+      "status": "planned"
+    },
+    "yang_lian_prime": {
+      "role_id": "yang_lian",
+      "stage_id": "prime",
+      "first_episode": 811,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yang_lian_prime.png",
+      "status": "planned"
+    },
+    "yang_sichang_prime": {
+      "role_id": "yang_sichang",
+      "stage_id": "prime",
+      "first_episode": 876,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yang_sichang_prime.png",
+      "status": "planned"
+    },
+    "ye_xianggao_prime": {
+      "role_id": "ye_xianggao",
+      "stage_id": "prime",
+      "first_episode": 776,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/ye_xianggao_prime.png",
+      "status": "planned"
+    },
+    "yi_sun_sin_prime": {
+      "role_id": "yi_sun_sin",
+      "stage_id": "prime",
+      "first_episode": 700,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yi_sun_sin_prime.png",
+      "status": "planned"
+    },
+    "yin_shidan_prime": {
+      "role_id": "yin_shidan",
+      "stage_id": "prime",
+      "first_episode": 661,
+      "reference_mode": "description",
+      "candidate_path": "candidates/yin_shidan_prime.png",
+      "status": "planned"
+    },
+    "yu_dayou_elder": {
+      "role_id": "yu_dayou",
+      "stage_id": "elder",
+      "first_episode": 622,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yu_dayou_elder.png",
+      "status": "planned"
+    },
+    "yu_dayou_prime": {
+      "role_id": "yu_dayou",
+      "stage_id": "prime",
+      "first_episode": 622,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yu_dayou_prime.png",
+      "status": "planned"
+    },
+    "yuan_chonghuan_prime": {
+      "role_id": "yuan_chonghuan",
+      "stage_id": "prime",
+      "first_episode": 822,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/yuan_chonghuan_prime.png",
+      "status": "planned"
+    },
+    "zhang_cha_prime": {
+      "role_id": "zhang_cha",
+      "stage_id": "prime",
+      "first_episode": 778,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhang_cha_prime.png",
+      "status": "planned"
+    },
+    "zhang_jing_prime": {
+      "role_id": "zhang_jing",
+      "stage_id": "prime",
+      "first_episode": 619,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhang_jing_prime.png",
+      "status": "planned"
+    },
+    "zhang_juzheng_elder": {
+      "role_id": "zhang_juzheng",
+      "stage_id": "elder",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhang_juzheng_elder.png",
+      "status": "planned"
+    },
+    "zhang_juzheng_prime": {
+      "role_id": "zhang_juzheng",
+      "stage_id": "prime",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhang_juzheng_prime.png",
+      "status": "planned"
+    },
+    "zhang_juzheng_young": {
+      "role_id": "zhang_juzheng",
+      "stage_id": "young",
+      "first_episode": 611,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhang_juzheng_young.png",
+      "status": "planned"
+    },
+    "zhang_siwei_prime": {
+      "role_id": "zhang_siwei",
+      "stage_id": "prime",
+      "first_episode": 694,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhang_siwei_prime.png",
+      "status": "planned"
+    },
+    "zhang_wenda_prime": {
+      "role_id": "zhang_wenda",
+      "stage_id": "prime",
+      "first_episode": 786,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhang_wenda_prime.png",
+      "status": "planned"
+    },
+    "zhang_xianzhong_prime": {
+      "role_id": "zhang_xianzhong",
+      "stage_id": "prime",
+      "first_episode": 865,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhang_xianzhong_prime.png",
+      "status": "planned"
+    },
+    "zhao_nanxing_prime": {
+      "role_id": "zhao_nanxing",
+      "stage_id": "prime",
+      "first_episode": 761,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhao_nanxing_prime.png",
+      "status": "planned"
+    },
+    "zhao_quan_prime": {
+      "role_id": "zhao_quan",
+      "stage_id": "prime",
+      "first_episode": 672,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhao_quan_prime.png",
+      "status": "planned"
+    },
+    "zhao_wenhua_prime": {
+      "role_id": "zhao_wenhua",
+      "stage_id": "prime",
+      "first_episode": 619,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhao_wenhua_prime.png",
+      "status": "planned"
+    },
+    "zhao_zhenji_prime": {
+      "role_id": "zhao_zhenji",
+      "stage_id": "prime",
+      "first_episode": 667,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhao_zhenji_prime.png",
+      "status": "planned"
+    },
+    "zheng_guifei_prime": {
+      "role_id": "zheng_guifei",
+      "stage_id": "prime",
+      "first_episode": 746,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zheng_guifei_prime.png",
+      "status": "planned"
+    },
+    "zheng_guotai_prime": {
+      "role_id": "zheng_guotai",
+      "stage_id": "prime",
+      "first_episode": 770,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zheng_guotai_prime.png",
+      "status": "planned"
+    },
+    "zhou_yanru_prime": {
+      "role_id": "zhou_yanru",
+      "stage_id": "prime",
+      "first_episode": 875,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zhou_yanru_prime.png",
+      "status": "planned"
+    },
+    "zhu_changluo_prime": {
+      "role_id": "zhu_changluo",
+      "stage_id": "prime",
+      "first_episode": 746,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhu_changluo_prime.png",
+      "status": "planned"
+    },
+    "zhu_changxun_prime": {
+      "role_id": "zhu_changxun",
+      "stage_id": "prime",
+      "first_episode": 763,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhu_changxun_prime.png",
+      "status": "planned"
+    },
+    "zhu_youjian_prime": {
+      "role_id": "zhu_youjian",
+      "stage_id": "prime",
+      "first_episode": 845,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhu_youjian_prime.png",
+      "status": "planned"
+    },
+    "zhu_youxiao_prime": {
+      "role_id": "zhu_youxiao",
+      "stage_id": "prime",
+      "first_episode": 814,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zhu_youxiao_prime.png",
+      "status": "planned"
+    },
+    "zou_yinglong_prime": {
+      "role_id": "zou_yinglong",
+      "stage_id": "prime",
+      "first_episode": 644,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zou_yinglong_prime.png",
+      "status": "planned"
+    },
+    "zu_chengxun_prime": {
+      "role_id": "zu_chengxun",
+      "stage_id": "prime",
+      "first_episode": 702,
+      "reference_mode": "description",
+      "candidate_path": "candidates/zu_chengxun_prime.png",
+      "status": "planned"
+    },
+    "zu_dashou_prime": {
+      "role_id": "zu_dashou",
+      "stage_id": "prime",
+      "first_episode": 823,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zu_dashou_prime.png",
+      "status": "planned"
+    },
+    "zuo_guangdou_prime": {
+      "role_id": "zuo_guangdou",
+      "stage_id": "prime",
+      "first_episode": 816,
+      "reference_mode": "historical_reference",
+      "candidate_path": "candidates/zuo_guangdou_prime.png",
+      "status": "planned"
+    }
+  },
+  "presentation_reuse": {
+    "chou_luan_decline": "chou_luan_prime",
+    "shen_lian_exile": "shen_lian_prime",
+    "yan_shifan_fall": "yan_shifan_prime"
+  }
+}
