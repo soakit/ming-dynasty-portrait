@@ -317,6 +317,31 @@ class CandidateAuditTests(unittest.TestCase):
 
             self.assertEqual(path.read_text(encoding="utf-8"), "# 摘要\n")
 
+    def test_refresh_inventory_records_actual_candidate_state(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            plan = fixture_plan(root)
+            qa = {
+                "candidates": {
+                    "role_a_prime": {
+                        "status": "accepted_for_review",
+                        "sha256": "a" * 64,
+                        "width": 96,
+                        "height": 64,
+                    }
+                }
+            }
+            path = root / "reports" / "candidate_inventory.json"
+
+            module.refresh_candidate_inventory(plan, qa, path)
+
+            value = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(
+            value["material"]["role_a_prime"]["status"],
+            "accepted_for_review",
+        )
+        self.assertEqual(value["material"]["role_a_prime"]["sha256"], "a" * 64)
+
 
 if __name__ == "__main__":
     unittest.main()

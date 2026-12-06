@@ -515,6 +515,11 @@ def run_audit(
     )
     qa["contact_sheets"] = contacts
     _write_json(output_dir / "reports" / "qa.json", qa)
+    refresh_candidate_inventory(
+        plan,
+        qa,
+        output_dir / "reports" / "candidate_inventory.json",
+    )
     figures = write_figure_plan(
         plan,
         output_dir,
@@ -534,6 +539,36 @@ def run_audit(
         render_summary_markdown(summary),
     )
     return summary
+
+
+def refresh_candidate_inventory(
+    plan: Mapping[str, Any],
+    qa: Mapping[str, Any],
+    path: Path,
+) -> dict[str, Any]:
+    inventory = plan.get("inventory")
+    qa_candidates = qa.get("candidates")
+    if not isinstance(inventory, Mapping) or not isinstance(
+        qa_candidates, Mapping
+    ):
+        raise CandidateAuditError("inventory refresh requires plan and QA candidates")
+    material: dict[str, Any] = {}
+    for base, raw in sorted(inventory.items()):
+        record = dict(raw)
+        qa_item = qa_candidates.get(base)
+        if isinstance(qa_item, Mapping):
+            for field in ("status", "sha256", "width", "height", "face_count", "error"):
+                if field in qa_item:
+                    record[field] = qa_item[field]
+        material[base] = record
+    value = {
+        "schema_version": 1,
+        "library_id": plan.get("library_id", "609_882"),
+        "material": material,
+        "presentation_reuse": plan.get("presentation_reuse", {}),
+    }
+    _write_json(path, value)
+    return value
 
 
 def summarize_generation(root: Path) -> dict[str, Any]:
