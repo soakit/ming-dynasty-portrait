@@ -103,3 +103,71 @@ use the crop as the identity reference. The generated pilot was not installed.
    geometry locks.
 5. Re-run this audit until all hard gates pass or remaining cases are explicitly
    marked for human review.
+
+## Transport Incident
+
+Symptom: repeated `unexpected status 413 Payload Too Large` while continuing
+the remediation workflow.
+
+Failed endpoint: `http://127.0.0.1:57321/v1/responses`.
+
+Upstream: supplier `deepseek-flash`, `chatCompletions`.
+
+Project image API involved: no. Generation logs contain no HTTP 413 from the
+New API image endpoint.
+
+Evidence: the local endpoint is served by `codex-plus-plus.exe --autostart`; the
+failure is an nginx body-limit response before project tools run. A clean visual
+review child also failed before project work with the separate upstream protocol
+error `reasoning_content in thinking mode must be passed back to the API`.
+
+Root cause: the local Codex++ model proxy replayed oversized conversation
+history, including inline image payloads, to the upstream gateway. The visual
+review child failure is a second, upstream protocol incompatibility and is not
+an image-generation failure.
+
+Containment: no image previews or data URLs were added to the main thread. All
+image work used file paths, manifests, state logs, dimensions, hashes, SFace
+embeddings, YuNet face counts, and local metadata-only checks.
+
+Recovery: generation continued through the project image API while the main
+thread avoided replaying image bytes. If the local proxy returns 413 again,
+continue in a fresh thread from the plan, manifests, candidates, reports, and
+state files in this repository rather than retrying the contaminated history.
+
+## Remediation v3 Result
+
+Production output:
+`D:\workspace\ming-dynasty-portrait\productions\identity_head_remediation_1_608_v3`
+
+The final run generated all 91 requested identity/stage candidates with
+`gpt-image-2.6-flare`; one real second-face result was regenerated and replaced.
+The approved style input is a single background-only crop with no detectable
+face:
+
+`assets/character_heads/_style_boards/609_style_reference_background_only.png`
+
+Validation:
+
+- 91/91 files valid PNGs with recorded dimensions and SHA-256 hashes
+- face gate: 82 one-face, 9 nested-duplicate warnings, 0 confirmed multi-face
+- full-cast audit: 143/143 heads measured, 0 missing
+- 49 candidate reference-ranking items require human judgment because SFace is
+  being applied across photo-to-illustration media
+- 10 stage-continuity pairs require review
+- 946 unrelated-head pairs exceed the `0.55` cross-role similarity gate
+
+The candidate batch is therefore rejected by hard gates and was not promoted.
+The provider reproduces the requested 609 surface style but collapses unrelated
+identities toward a shared face archetype. Do not repeat this model with
+prompt-only diversity changes; switch the generation architecture or provider
+first.
+
+Reports:
+
+- `remediation_report.json` in the production output
+- `audit_proposed_1_608.json` in the production output
+- `selected_candidate_face_audit.json` in the production output
+- `review/batch_01_candidates.jpg` through `batch_04_candidates.jpg`
+- `review/batch_01_reference_pairs.jpg` through
+  `batch_04_reference_pairs.jpg`

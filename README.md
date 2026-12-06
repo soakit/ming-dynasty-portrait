@@ -20,8 +20,8 @@
 
 2026-12-06 已完成从 `D:\workspace\tools\ming` 的人物内容迁移：人物参考、
 manifest、身份模型、人物专用代码/测试、人物文档及人物生成成果均已归入本库。
-迁移清单、冲突隔离记录和验证结果见
-[`generated/migration_from_tools/README.md`](generated/migration_from_tools/README.md)。
+迁移结论和验证结果见
+[`docs/TOOLS_CHARACTER_MIGRATION_20261206.md`](docs/TOOLS_CHARACTER_MIGRATION_20261206.md)。
 
 ## 发布契约
 

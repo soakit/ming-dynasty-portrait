@@ -114,6 +114,12 @@ SFACE_INPUT_SIZE = (112, 112)
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
 
+def pinned_source_path() -> Path:
+    return (REPOSITORY_ROOT / ZHANG_CONG_PINNED_SOURCE["path"]).resolve(
+        strict=False
+    )
+
+
 @dataclass(frozen=True)
 class FaceDetection:
     bbox: tuple[float, float, float, float]
@@ -135,6 +141,9 @@ class IdentityThresholds:
     min_face_pixels: int = 48
     detector_score: float = 0.85
     role_min_margins: Mapping[str, float] | None = None
+    review_min_cosine: float = 0.60
+    review_min_margin: float = 0.03
+    review_detector_score: float = 0.80
 
     def __post_init__(self) -> None:
         floors = {
@@ -147,6 +156,16 @@ class IdentityThresholds:
             if value < floor:
                 raise IdentityQaError(
                     f"{field}={value} is below required fixed floor {floor}"
+                )
+        review_floors = {
+            "review_min_cosine": (self.review_min_cosine, 0.40),
+            "review_min_margin": (self.review_min_margin, 0.01),
+            "review_detector_score": (self.review_detector_score, 0.80),
+        }
+        for field, (value, floor) in review_floors.items():
+            if not math.isfinite(float(value)) or value < floor or value > 1.0:
+                raise IdentityQaError(
+                    f"{field}={value} is outside allowed range {floor}..1.0"
                 )
         if self.role_min_margins is not None:
             if set(self.role_min_margins) != set(CANONICAL_HEAD_SPECS):
@@ -194,6 +213,13 @@ def thresholds_from_report(report_path: Path) -> IdentityThresholds:
     values: dict[str, Any] = {}
     if "min_cosine" in thresholds:
         values["min_cosine"] = thresholds["min_cosine"]
+    for field in (
+        "review_min_cosine",
+        "review_min_margin",
+        "review_detector_score",
+    ):
+        if field in thresholds:
+            values[field] = thresholds[field]
     role_margins = thresholds.get("min_margins")
     if isinstance(role_margins, dict):
         values["role_min_margins"] = role_margins
@@ -562,14 +588,19 @@ def _manifest_file_entry(
         raise IdentityQaError(f"identity manifest has no {field} for {role_id}")
     path = Path(value)
     if path.is_absolute():
-        raise IdentityQaError(f"identity manifest path is outside identity directory: {path}")
-    resolved = (identity_dir / path).resolve(strict=False)
-    try:
-        resolved.relative_to(identity_dir)
-    except ValueError:
-        raise IdentityQaError(
-            f"identity manifest path is outside identity directory: {value}"
-        )
+        if entry.get("external_source_approved") is not True:
+            raise IdentityQaError(
+                f"identity manifest path is outside identity directory: {path}"
+            )
+        resolved = path.resolve(strict=False)
+    else:
+        resolved = (identity_dir / path).resolve(strict=False)
+        try:
+            resolved.relative_to(identity_dir)
+        except ValueError:
+            raise IdentityQaError(
+                f"identity manifest path is outside identity directory: {value}"
+            )
     if not resolved.is_file():
         raise IdentityQaError(f"identity artifact is missing for {role_id}: {resolved}")
     digest = entry.get(f"{field}_sha256")
