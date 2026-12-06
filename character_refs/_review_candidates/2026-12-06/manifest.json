@@ -16,6 +16,21 @@
       "identity_basis": "来源文章的图片标题和文章主题明确指向邓子龙；画面为身披甲胄、手执卷轴的纪念铜像。",
       "decision": "candidate-only",
       "reason": "分辨率明显高于原隔离图，但来源等级为 B/C 级，未直接写回生产参考清单。"
+    },
+    {
+      "role_id": "wang_zhi",
+      "display_name": "汪直",
+      "file": "character_refs/_review_candidates/2026-12-06/wang_zhi_hirado_official_1800x1200.jpg",
+      "width": 1800,
+      "height": 1200,
+      "sha256": "88ead11e73ca5c04e691738f8b244a8058ce5d5823a6b9ce18101e1675000b26",
+      "image_url": "https://www.hirado-net.com/facility/img/rekishinomichi_02.jpg",
+      "source_page": "https://www.hirado-net.com/area/detail.php?id=39",
+      "identity_basis": "平户观光协会确认“历史之道”沿线陈列平户相关人物铜像；九州国立博物馆振兴财团资料按广场到松浦史料博物馆的顺序明确列出王直，画面中的手势、衣冠和佩刀与现有王直像一致。",
+      "identity_corroboration": "https://www.kyukoku.or.jp/road/20101207.html",
+      "image_type": "commemorative-bronze-statue",
+      "decision": "candidate-only",
+      "reason": "官方观光协会原图为 1800×1200，替代当前 660×860 的现代彩绘；进入生产前仍需决定保留原图还是裁切雕像区域，并复核站点图片使用条款。"
     }
   ],
   "contact_sheets": [
@@ -26,6 +41,14 @@
     {
       "file": "character_refs/_review_candidates/2026-12-06/media_recheck_contact.jpg",
       "sha256": "5946cf3016395381e9cfb2e3aae675c3785239c35456a2098e99df514d6fc953"
+    },
+    {
+      "file": "character_refs/_review_candidates/2026-12-06/statue_candidates_round2_contact.jpg",
+      "sha256": "66d3a8c97f59ae7780b5124d7b090306973c2aff2769c9cfcb4b80b79a20faf9"
+    },
+    {
+      "file": "character_refs/_review_candidates/2026-12-06/media_recheck_round2_contact.jpg",
+      "sha256": "6ff989b4e3f1500e2acc385c9b2188046721f77255a234fb8727582149928611"
     }
   ]
 }
