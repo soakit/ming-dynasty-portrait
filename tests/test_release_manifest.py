@@ -11,6 +11,8 @@ from typing import Any
 
 from PIL import Image
 
+from scripts import release_manifest as module
+
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = REPOSITORY_ROOT / "scripts" / "release_manifest.py"
@@ -427,6 +429,201 @@ class ReleaseManifestCliTests(unittest.TestCase):
                     "assets/character_heads_1_608/xu_da_prime.png",
                     "assets/character_figures_v1_1_608/xu_da_prime.png",
                 },
+            )
+
+
+class SelectionValidationTests(unittest.TestCase):
+    def test_accepts_approved_subset_while_global_release_is_unready(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            bible, approvals, _, _, _ = make_fixture(root, second_role=True)
+            manifest = root / "character_refs" / "_release_manifest.json"
+            report = root / "character_refs" / "_release_manifest_report.json"
+            build = run_cli(
+                "build",
+                "--root",
+                root,
+                "--bible",
+                bible,
+                "--approvals",
+                approvals,
+                "--output",
+                manifest,
+                "--report",
+                report,
+            )
+            self.assertEqual(build.returncode, 0, build.stderr)
+            requirements = root / "requirements.json"
+            write_json(
+                requirements,
+                {
+                    "schema_version": 1,
+                    "assets": [
+                        {
+                            "library_id": "primary",
+                            "role_id": "yan_song",
+                            "stage_id": "elder",
+                            "kind": "head",
+                        }
+                    ],
+                },
+            )
+
+            summary = module.validate_release_selection(
+                root,
+                None,
+                manifest,
+                requirements,
+            )
+
+        self.assertEqual(summary["status"], "accepted")
+        self.assertEqual(summary["requested_count"], 1)
+        self.assertFalse(summary["global_ready"])
+        self.assertEqual(summary["missing"], [])
+
+    def test_reports_every_missing_requested_key(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            bible, approvals, _, _, _ = make_fixture(root, second_role=True)
+            manifest = root / "character_refs" / "_release_manifest.json"
+            report = root / "character_refs" / "_release_manifest_report.json"
+            build = run_cli(
+                "build",
+                "--root",
+                root,
+                "--bible",
+                bible,
+                "--approvals",
+                approvals,
+                "--output",
+                manifest,
+                "--report",
+                report,
+            )
+            self.assertEqual(build.returncode, 0, build.stderr)
+            requirements = root / "requirements.json"
+            write_json(
+                requirements,
+                {
+                    "schema_version": 1,
+                    "assets": [
+                        {
+                            "library_id": "primary",
+                            "role_id": "yan_song",
+                            "stage_id": "elder",
+                            "kind": "head",
+                        },
+                        {
+                            "library_id": "primary",
+                            "role_id": "zhang_cong",
+                            "stage_id": "elder",
+                            "kind": "head",
+                        },
+                        {
+                            "library_id": "primary",
+                            "role_id": "zhang_cong",
+                            "stage_id": "elder",
+                            "kind": "figure",
+                        },
+                    ],
+                },
+            )
+
+            summary = module.validate_release_selection(
+                root,
+                None,
+                manifest,
+                requirements,
+            )
+
+        self.assertEqual(summary["status"], "rejected")
+        self.assertEqual(summary["requested_count"], 3)
+        self.assertEqual(
+            summary["missing"],
+            [
+                "primary:zhang_cong:elder:figure",
+                "primary:zhang_cong:elder:head",
+            ],
+        )
+
+    def test_rejects_duplicate_requirement_key(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            requirements = Path(directory) / "requirements.json"
+            item = {
+                "library_id": "primary",
+                "role_id": "yan_song",
+                "stage_id": "elder",
+                "kind": "head",
+            }
+            write_json(
+                requirements,
+                {
+                    "schema_version": 1,
+                    "assets": [item, dict(item)],
+                },
+            )
+
+            with self.assertRaisesRegex(
+                module.ReleaseManifestError,
+                "duplicate selection requirement",
+            ):
+                module.load_selection_requirements(requirements)
+
+    def test_cli_writes_rejected_selection_report(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            bible, approvals, _, _, _ = make_fixture(root, second_role=True)
+            manifest = root / "character_refs" / "_release_manifest.json"
+            release_report = root / "character_refs" / "_release_manifest_report.json"
+            build = run_cli(
+                "build",
+                "--root",
+                root,
+                "--bible",
+                bible,
+                "--approvals",
+                approvals,
+                "--output",
+                manifest,
+                "--report",
+                release_report,
+            )
+            self.assertEqual(build.returncode, 0, build.stderr)
+            requirements = root / "requirements.json"
+            write_json(
+                requirements,
+                {
+                    "schema_version": 1,
+                    "assets": [
+                        {
+                            "library_id": "primary",
+                            "role_id": "zhang_cong",
+                            "stage_id": "elder",
+                            "kind": "head",
+                        }
+                    ],
+                },
+            )
+            selection_report = root / "selection-report.json"
+
+            result = run_cli(
+                "validate-selection",
+                "--root",
+                root,
+                "--manifest",
+                manifest,
+                "--requirements",
+                requirements,
+                "--report",
+                selection_report,
+            )
+
+            self.assertEqual(result.returncode, 2)
+            value = json.loads(selection_report.read_text(encoding="utf-8"))
+            self.assertEqual(value["status"], "rejected")
+            self.assertEqual(
+                value["missing"],
+                ["primary:zhang_cong:elder:head"],
             )
 
 

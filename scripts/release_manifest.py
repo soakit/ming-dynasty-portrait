@@ -505,6 +505,86 @@ def validate_release_manifest(
     }
 
 
+def load_selection_requirements(
+    path: Path,
+) -> list[tuple[str, str, str, str]]:
+    document = _load_json_object(path, "selection requirements")
+    if document.get("schema_version") != SCHEMA_VERSION:
+        raise ReleaseManifestError(
+            f"selection requirements schema_version must be {SCHEMA_VERSION}"
+        )
+    entries = document.get("assets")
+    if not isinstance(entries, list) or not entries:
+        raise ReleaseManifestError(
+            "selection requirements must contain a non-empty assets list"
+        )
+    keys: list[tuple[str, str, str, str]] = []
+    seen: set[tuple[str, str, str, str]] = set()
+    for index, raw in enumerate(entries, start=1):
+        if not isinstance(raw, Mapping):
+            raise ReleaseManifestError(
+                f"selection requirement {index} must be an object"
+            )
+        context = f"selection requirement {index}"
+        library_id = _required_string(raw, "library_id", context=context)
+        role_id = _required_string(raw, "role_id", context=context)
+        stage_id = _required_string(raw, "stage_id", context=context)
+        kind = _required_string(raw, "kind", context=context)
+        if kind not in KINDS:
+            raise ReleaseManifestError(
+                f"selection requirement {index} has invalid kind: {kind}"
+            )
+        key = (library_id, role_id, stage_id, kind)
+        if key in seen:
+            raise ReleaseManifestError(
+                "duplicate selection requirement: " + ":".join(key)
+            )
+        seen.add(key)
+        keys.append(key)
+    return keys
+
+
+def validate_release_selection(
+    root: Path,
+    libraries_path: Path | None,
+    manifest_path: Path,
+    requirements_path: Path,
+) -> dict[str, Any]:
+    root = root.resolve(strict=True)
+    default_bible_path = root / "character_refs" / "_character_bible.json"
+    summary = validate_release_manifest(
+        root,
+        libraries_path,
+        default_bible_path,
+        manifest_path,
+    )
+    manifest = _load_json_object(manifest_path, "release manifest")
+    assets = manifest.get("assets")
+    if not isinstance(assets, list):
+        raise ReleaseManifestError("release manifest has no assets list")
+    available = {
+        (
+            _required_string(raw, "library_id", context=f"release asset {index}"),
+            *_asset_identity(raw, context=f"release asset {index}"),
+        )
+        for index, raw in enumerate(assets, start=1)
+        if isinstance(raw, Mapping)
+    }
+    requested = load_selection_requirements(requirements_path)
+    missing = sorted(
+        ":".join(key) for key in requested if key not in available
+    )
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "status": "accepted" if not missing else "rejected",
+        "global_ready": bool(summary["ready_for_release"]),
+        "requested_count": len(requested),
+        "missing": missing,
+        "manifest": _portable_relative(root, manifest_path),
+        "requirements": _portable_relative(root, requirements_path),
+    }
+
+
 def _write_json_atomic(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(value, ensure_ascii=False, indent=2) + "\n"
@@ -551,6 +631,16 @@ def _parser() -> argparse.ArgumentParser:
     validate.add_argument("--bible")
     validate.add_argument("--manifest")
     validate.add_argument("--require-ready", action="store_true")
+
+    selection = subparsers.add_parser(
+        "validate-selection",
+        help="Validate an exact subset of release asset keys",
+    )
+    selection.add_argument("--root", type=Path, default=ROOT)
+    selection.add_argument("--libraries")
+    selection.add_argument("--manifest")
+    selection.add_argument("--requirements", type=Path, required=True)
+    selection.add_argument("--report", type=Path)
     return parser
 
 
@@ -599,7 +689,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                     "release is not ready: "
                     + ", ".join(summary["missing"][:10])
                 )
-        else:
+        elif args.command == "validate":
             bible = _path_argument(
                 root,
                 args.bible,
@@ -624,6 +714,31 @@ def main(argv: Sequence[str] | None = None) -> int:
                 f"validated {summary['approved_count']} approved assets; "
                 f"ready_for_release={str(summary['ready_for_release']).lower()}"
             )
+        else:
+            libraries = (
+                _path_argument(root, args.libraries, "") if args.libraries else None
+            )
+            manifest = _path_argument(
+                root,
+                args.manifest,
+                "character_refs/_release_manifest.json",
+            )
+            requirements = _path_argument(
+                root,
+                str(args.requirements),
+                "",
+            )
+            summary = validate_release_selection(
+                root,
+                libraries,
+                manifest,
+                requirements,
+            )
+            if args.report:
+                report = _path_argument(root, str(args.report), "")
+                _write_json_atomic(report, summary)
+            print(json.dumps(summary, ensure_ascii=False))
+            return 0 if summary["status"] == "accepted" else 2
     except (ReleaseManifestError, OSError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 2
