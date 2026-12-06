@@ -197,6 +197,19 @@ py -3 scripts\audit_stage_consistency.py
 
 审计报告中的 `ready_for_release=true` 才表示 149 个阶段全部齐备、元数据完整、阶段一致性通过。
 
+### 非 609 参考图产物清理
+
+`scripts/cleanup_non609_reference_style.py` 只处理 `first_episode != 609`、有现存参考图且已有头像或全身图的阶段。头像同时检查参考相似度、参考排名、单脸、脸区占比和 609 风格；全身图继承同阶段头像结论并检查 609 全身图风格。不合格文件移动到项目外隔离区，609 本尊不参与清理。
+
+```powershell
+py -3 scripts\cleanup_non609_reference_style.py
+py -3 scripts\cleanup_non609_reference_style.py --execute
+```
+
+2026-12-06 当前结果：113 个阶段、226 个产物中，保留待审核 3 个，隔离 223 个。审核清单见
+`docs/NON609_REFERENCE_STYLE_CLEANUP_2026-12-06.md`，机器报告见
+`character_refs/_non609_reference_style_cleanup.json`。
+
 ### 413 处理
 
 2026-12-05 出现的 `413 Payload Too Large` 来自本地模型代理
@@ -216,5 +229,6 @@ py -3 scripts\build_character_reference_table.py
 py -3 -m unittest tests.test_collect_character_references
 py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
+py -3 -m unittest tests.test_cleanup_non609_reference_style
 py -3 -m unittest discover -s tests
 ```

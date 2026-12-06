@@ -15,9 +15,9 @@ DEFAULT_HEAD_SOURCE_MANIFEST = ROOT / "ai_manifests" / "character_reference_head
 DEFAULT_HEAD_DIR = ROOT / "assets" / "character_heads"
 DEFAULT_FIGURE_DIR = ROOT / "assets" / "character_figures_v1"
 DEFAULT_OUTPUT_DIR = ROOT / "generated" / "stage_completion"
-DEFAULT_STYLE_HEAD = ROOT / "assets" / "character_heads" / "hu_zongxian_prime.png"
+DEFAULT_STYLE_HEAD = ROOT / "assets" / "style" / "609_style_board_no_face.png"
 DEFAULT_STYLE_FIGURE = (
-    ROOT / "assets" / "character_figures_v1" / "hu_zongxian_prime.png"
+    ROOT / "assets" / "style" / "609_style_board_no_face.png"
 )
 HEAD_NEGATIVE = (
     "different person, identity drift, multiple people, duplicate faces, "

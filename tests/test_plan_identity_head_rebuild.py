@@ -107,7 +107,7 @@ class IdentityHeadRebuildPlanTests(unittest.TestCase):
         self.assertEqual(len(zeng_refs), 1)
         self.assertTrue(
             zeng_refs[0].endswith(
-                "assets\\character_heads\\hu_zongxian_prime.png"
+                "assets\\style\\609_style_board_no_face.png"
             )
         )
         self.assertIn("Preserve the source portrait", rows[0]["prompt"])
@@ -221,7 +221,7 @@ class IdentityHeadRebuildPlanTests(unittest.TestCase):
         self.assertTrue(
             all(
                 json.loads(row["ref_images_json"])[0].endswith(
-                    "hu_zongxian_prime.png"
+                    "609_style_board_no_face.png"
                 )
                 for row in rows.values()
             )

@@ -24,6 +24,35 @@
 
 有明确血缘关系的角色允许保留相承的面部特征，例外组包括明朝朱氏皇族、努尔哈赤家族、严嵩／严世蕃、李成梁／李如松／李如柏、徐达／徐辉祖。无明显血缘关系的角色仍执行跨人物硬阈值。
 
+### 非 609 参考图产物清理
+
+`scripts/cleanup_non609_reference_style.py` 对 `first_episode != 609`、角色圣经中存在参考图且已经生成头像或全身图的阶段执行统一复核：
+
+- 头像参考相似度阈值 `0.30`。
+- 目标角色参考排名必须为第 1。
+- 头像 609 风格相似度阈值 `0.50`。
+- 头像脸区占比阈值 `3%`，且必须恰好检测到一张可用脸。
+- 全身图继承同阶段头像的参考结论，并以 609 全身图为风格基线。
+- 任何参考图不可测、低相似、非第一名、多脸、小脸或风格不达标的产物均隔离。
+- `first_episode=609` 的资产不进入清理范围。
+
+2026-12-06 执行结果为 113 个阶段、226 个产物：
+
+- 高相似度且风格一致、保留待人工审核：3 个产物，其中 2 个头像、1 张全身图。
+- 隔离：223 个产物，其中 111 个头像、112 张全身图。
+- 报告：`character_refs/_non609_reference_style_cleanup.json`
+- 人工审核清单：`docs/NON609_REFERENCE_STYLE_CLEANUP_2026-12-06.md`
+- 审核接触表：`character_refs/_non609_reference_style_review_contact.jpg`
+- 隔离接触表：`character_refs/_non609_reference_style_quarantine_contact.jpg`
+- 隔离目录：`D:\workspace\ming-dynasty-portrait_quarantine\20261206_non609_reference_style_cleanup`
+
+复现命令：
+
+```powershell
+py -3 scripts\cleanup_non609_reference_style.py
+py -3 scripts\cleanup_non609_reference_style.py --execute
+```
+
 ## 目标
 
 所有角色都必须先取得可追溯的网络视觉资料，再进入头像、全身图和视频生成。禁止把文字 DNA、旧生成图、影视剧照或同名搜索结果直接当成历史人物依据。

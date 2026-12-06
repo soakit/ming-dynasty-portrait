@@ -23,7 +23,7 @@ except ImportError:  # Direct CLI execution.
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MODEL_DIR = ROOT / "tmp" / "identity_models"
-DEFAULT_STYLE_EXEMPLAR = ROOT / "assets" / "character_heads" / "hu_zongxian_prime.png"
+DEFAULT_STYLE_EXEMPLAR = ROOT / "assets" / "character_heads" / "jiajing_prime.png"
 DEFAULT_DESCRIPTION_STYLE_REFERENCE = (
     ROOT / "assets" / "style" / "609_style_board_no_face.png"
 )

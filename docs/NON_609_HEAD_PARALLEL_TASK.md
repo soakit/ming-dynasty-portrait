@@ -24,7 +24,7 @@ face-compositing gates. Only failures are repaired.
 - Existing 1-608 report:
   `character_refs/_character_heads_1_608_report.json`
 - Identity models: `tmp/identity_models`
-- Style exemplar: `assets/character_heads/hu_zongxian_prime.png`
+- Style exemplar: `assets/style/609_style_board_no_face.png`
 
 Write only inside the assigned batch output directory. Never modify
 `assets/character_heads`, the shared character bible, canonical manifests, or

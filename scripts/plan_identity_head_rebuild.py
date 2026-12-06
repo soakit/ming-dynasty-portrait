@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT_DIR = (
     ROOT / "productions" / "609_quality_v3" / "identity_rebuild"
 )
-STYLE_EXEMPLAR = "assets/character_heads/hu_zongxian_prime.png"
+STYLE_EXEMPLAR = "assets/style/609_style_board_no_face.png"
 DEFAULT_REBUILD_ROLES = (
     "yan_song",
     "zhang_cong",
