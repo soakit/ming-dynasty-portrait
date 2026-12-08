@@ -621,6 +621,23 @@
         "non_generic_detail": "iron wrist guards are hidden beneath the wide red cuffs"
       }
     },
+    "chou_luan": {
+      "review_zh": "仇鸾不能被画成粗壮猛将：他的识别点是短额、宽脸和下垂厚颊组成的软重轮廓，粗斜眉压着一双大小略有差异的半眯眼，短宽扁鼻下是上翘、带轻蔑感的厚唇，干净下巴配浓黑短髭。黑纱帽与暗红武官袍、宽皮带形成胸腹前顶的权重；他肩并不夸张，却总把胸部先送出去。到失势阶段，胡须夹灰、眼下带汗与失眠阴影，傲慢转成警觉和畏缩。",
+      "rationale_zh": "仇鸾的身份是世袭侯爵出身、靠谄媚与冒功维持权势却缺乏实战判断的武将，年龄在四十多岁至五十岁之间；黑纱帽、暗红武官袍和宽皮带构成军中显贵却非重甲的服饰轮廓，短额软厚面颊与短颈来自养尊处优，胸腹前顶、下巴高抬来自骄横性格，失势后的灰胡、汗痕和游移目光来自恐惧与病弱。这些细节只服务项目化造型，不主张历史真人长相。",
+      "anchors": {
+        "structure": "squat rounded-square face with sagging heavy jowls and a short strong neck",
+        "surface": "soft ruddy skin under uneven half-lidded eyes and a dense black moustache",
+        "bearing": "chest-forward pomp that contracts into a guarded stoop after disgrace"
+      },
+      "visual_basis": {
+        "identity_pressure": "hereditary rank masks weak field judgment",
+        "social_silhouette": "squat chest-forward military official silhouette",
+        "age_and_weathering": "ruddy face with grey-flecked sleepless decline",
+        "costume_construction": "dark red robe and broad leather belt",
+        "habitual_motion": "he lifts his chest before speaking",
+        "non_generic_detail": "brass belt fitting sits off-center"
+      }
+    },
     "ma_lin": {
       "review_zh": "马林要像被战事拖住的文官：长窄脸、极高而露出的额头、浅薄面颊、内端上挑的细眉和小而迟疑的眼睛组成不安的纵向结构，鼻窄、下唇弱，稀薄黑须和后缩下巴削弱武将威势。蓝色实战甲罩在层叠文官袍外，肩线偏窄而向前垮，手总先找地图或笔筒，表现纸上谋略面对真实战场的失控。",
       "rationale_zh": "马林的身份是学识充足却缺乏独立野战决断的辽东统帅，年龄在四十多岁后期；蓝色明甲叠穿文官袍形成错位服饰轮廓，行政型干燥肤、稀薄胡须与高露额头来自案牍经历，内挑眉、迟疑眼、后缩下巴和塌肩来自谨慎、受制于上级及临阵犹豫的性格。",

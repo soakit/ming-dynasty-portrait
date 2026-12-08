@@ -24,14 +24,14 @@ class ReferenceAuditTests(unittest.TestCase):
 
     def test_audit_manifest_is_complete_and_internally_consistent(self) -> None:
         references = self.audit["references"]
-        self.assertEqual(len(references), 165)
+        self.assertEqual(len(references), 166)
         self.assertEqual(
             sum(record["status"] == "verified" for record in references),
             128,
         )
         self.assertEqual(
             sum(record["status"] == "rejected" for record in references),
-            37,
+            38,
         )
         for record in references:
             self.assertIn(record["status"], {"verified", "rejected"})

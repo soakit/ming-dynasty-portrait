@@ -82,3 +82,17 @@ py -3 -m unittest tests.test_build_character_reference_table
 py -3 scripts\curate_no_reference_portraits.py
 py -3 scripts\curate_no_reference_portraits.py --execute
 ```
+
+## 2026-12-08 追加复核
+
+仇鸾原先使用的 `character_refs/web_source/chou_luan_reference.webp` 是腾讯新闻页面中的影视人物剧照，
+不能作为历史人物参考。该角色现统一标记为 `no-reliable-portrait`：
+
+- 两套角色圣经已清空 `reference_file`、`reference_url` 和参考图哈希。
+- 采集清单保留旧来源元数据与拒绝原因，但活动字段已清空。
+- 头像和全身图生成清单的 `ref_image` 已清空。
+- 总表参考类型已改为“无参考图”。
+- 原图已移至可恢复隔离区：
+  `D:\workspace\ming-dynasty-portrait_quarantine\20261206_reference_quality_rejection\chou_luan_reference.webp`。
+- 仇鸾已补齐项目化身份卡，当前身份卡总数为 `60`，无参考图人物为 `38`。
+- 当前审计状态为 `166` 条记录、`128` 张已验证图、`38` 条拒绝记录、`211` 张原始网络参考图。

@@ -2928,12 +2928,32 @@
       "rejection_code": "non-portrait-reference",
       "rejection_reason": "原图为战争场景画，不能作为祖承训的单人身份参考",
       "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zu_chengxun_reference.webp"
+    },
+    {
+      "role_ids": [
+        "chou_luan"
+      ],
+      "person": "",
+      "local_file": "",
+      "sha256": "",
+      "status": "rejected",
+      "person_or_statue": false,
+      "identity_confirmed": false,
+      "source_confirmed": false,
+      "source_kind": "",
+      "source_title": "",
+      "verified_source_page": "",
+      "verification_method": "2026-12-08 visual and source-content review",
+      "reviewed_at": "2026-12-08",
+      "rejection_code": "modern-media-image",
+      "rejection_reason": "原图为腾讯新闻页面中的影视人物剧照，违反禁用演员照与影视剧照的规则，且不能作为仇鸾的可靠身份参考",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\chou_luan_reference.webp"
     }
   ],
   "summary": {
     "available_reference_rows": 128,
     "verified_references": 128,
-    "rejected_references": 37,
+    "rejected_references": 38,
     "person_or_statue_confirmed": 128,
     "source_confirmed": 128,
     "source_kind_counts": {

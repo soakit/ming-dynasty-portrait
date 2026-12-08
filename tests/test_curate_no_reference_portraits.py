@@ -170,6 +170,7 @@ class DocumentApplicationTests(unittest.TestCase):
                 "xia_zheng": {
                     "reason_code": "modern-media-image",
                     "reason": "影视剧截图不是夏正肖像",
+                    "reviewed_at": "2026-12-08",
                     "identity_dna": (
                         "compact square face, flat brows, steady direct eyes, "
                         "broad nose and close-cropped beard"
@@ -206,7 +207,19 @@ class DocumentApplicationTests(unittest.TestCase):
             role["rejected_reference"]["reason_code"],
             "modern-media-image",
         )
+        self.assertEqual(
+            role["rejected_reference"]["local_file"],
+            "character_refs/web_source/xia_zheng_reference.jpg",
+        )
+        self.assertEqual(
+            role["rejected_reference"]["reviewed_at"],
+            "2026-12-08",
+        )
         self.assertEqual(result.reference_audit["references"][0]["status"], "rejected")
+        self.assertEqual(
+            result.reference_audit["references"][0]["reviewed_at"],
+            "2026-12-08",
+        )
         self.assertFalse(result.reference_audit["references"][0]["identity_confirmed"])
         self.assertEqual(result.source_manifest["roles"][0]["local_file"], "")
         self.assertEqual(
@@ -254,7 +267,8 @@ class DefaultCurationTests(unittest.TestCase):
         document = curation.load_curation(curation.DEFAULT_CURATION)
 
         self.assertEqual(set(document["roles"]), set(curation.HIGH_RISK_ROLE_IDS))
-        self.assertEqual(len(document["roles"]), 37)
+        self.assertEqual(len(document["roles"]), 38)
+        self.assertIn("chou_luan", document["roles"])
         for role_id, entry in document["roles"].items():
             self.assertTrue(entry["reason_code"], role_id)
             self.assertTrue(entry["display_name"], role_id)

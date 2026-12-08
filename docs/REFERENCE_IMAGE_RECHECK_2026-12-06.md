@@ -110,8 +110,12 @@
 另一次 `400 reasoning_content must be passed back` 属于 DeepSeek thinking
 模式的协议兼容错误，与 413 不同。它出现在代理/子线程调用链，不应被误诊为人物图来源问题。
 
-完整审计报告：
-[`413-session-audit.json`](../tmp/413-session-audit.json)
+完整审计报告可通过以下命令重新生成到临时目录：
+
+```powershell
+py -3 C:\Users\Administrator\.codex\skills\prevent-codex-413\scripts\audit_session_payloads.py `
+  --days 3 --latest 20 --fail-on-risk --output .\tmp\413-session-audit.json
+```
 
 ## 验证
 

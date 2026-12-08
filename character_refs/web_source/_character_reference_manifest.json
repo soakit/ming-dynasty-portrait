@@ -11,10 +11,10 @@
   },
   "source_policy": "One verified primary reference per role. Prefer Wikidata P18 and Wikimedia Commons; then the relevant Wikipedia page image; then a name-matched Bing image search result as an explicitly unverified private research reference. Every downloaded file records its source page, license label, dimensions and SHA-256.",
   "summary": {
-    "collected": 212,
-    "missing": 37,
+    "collected": 211,
+    "missing": 38,
     "by_source": {
-      "360-image-search": 62,
+      "360-image-search": 61,
       "baidu-baike": 145,
       "existing-reference": 5
     }
@@ -3188,9 +3188,9 @@
         "decline",
         "prime"
       ],
-      "local_file": "character_refs/web_source/chou_luan_reference.webp",
+      "local_file": "",
       "title": "仇鸾:明朝将领,虚报战功,被嘉靖开棺戮尸",
-      "image_url": "http://inews.gtimg.com/newsapp_bt/0/15247401197/641",
+      "image_url": "",
       "source_page": "https://news.qq.com/rain/a/20220914A0812P00",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 604,
@@ -3200,12 +3200,25 @@
       "description": "news.qq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t042ff8dd55ce2eb78d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 44040,
-      "sha256": "c230e22d1d1f0bfc7cb7ff1b0a3b0c3638cf726734ba4dff8a7518f814465eb3",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "modern-media-image",
+        "reason": "原图为腾讯新闻页面中的影视人物剧照，违反禁用演员照与影视剧照的规则，且不能作为仇鸾的可靠身份参考",
+        "reviewed_at": "2026-12-08",
+        "previous_local_file": "character_refs/web_source/chou_luan_reference.webp",
+        "previous_image_url": "http://inews.gtimg.com/newsapp_bt/0/15247401197/641",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t042ff8dd55ce2eb78d.jpg",
+        "previous_bytes": 44040,
+        "previous_sha256": "c230e22d1d1f0bfc7cb7ff1b0a3b0c3638cf726734ba4dff8a7518f814465eb3",
+        "previous_source_page": "https://news.qq.com/rain/a/20220914A0812P00",
+        "previous_source_title": "仇鸾:明朝将领,虚报战功,被嘉靖开棺戮尸",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\chou_luan_reference.webp"
+      }
     },
     {
       "key": "xi_shu",

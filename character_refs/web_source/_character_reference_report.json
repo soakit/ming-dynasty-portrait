@@ -11,10 +11,10 @@
     "stages": 278
   },
   "summary": {
-    "collected": 212,
-    "missing": 37,
+    "collected": 211,
+    "missing": 38,
     "by_source": {
-      "360-image-search": 62,
+      "360-image-search": 61,
       "baidu-baike": 145,
       "existing-reference": 5
     }
@@ -22,6 +22,7 @@
   "missing": [
     "atai",
     "chen_dong",
+    "chou_luan",
     "cui_chengxiu",
     "deng_zilong",
     "du_song",

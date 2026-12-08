@@ -109,6 +109,7 @@ HIGH_RISK_ROLE_IDS = (
     "zhang_zhong",
     "ma_lin",
     "shao_daxia",
+    "chou_luan",
 )
 
 
@@ -297,7 +298,9 @@ def _update_reference_audit(
     audit: dict[str, Any],
     curation_doc: Mapping[str, Any],
 ) -> None:
-    reviewed_at = str(curation_doc.get("reviewed_at") or date.today().isoformat())
+    default_reviewed_at = str(
+        curation_doc.get("reviewed_at") or date.today().isoformat()
+    )
     roles = curation_doc.get("roles")
     if not isinstance(roles, Mapping):
         raise ValueError("curation roles must be an object")
@@ -317,6 +320,7 @@ def _update_reference_audit(
             continue
         role_id = role_ids[0]
         entry = roles[role_id]
+        reviewed_at = str(entry.get("reviewed_at") or default_reviewed_at)
         matched.update(role_ids)
         record["status"] = "rejected"
         record["person_or_statue"] = False
@@ -329,6 +333,7 @@ def _update_reference_audit(
     if missing:
         for role_id in sorted(missing):
             entry = roles[role_id]
+            reviewed_at = str(entry.get("reviewed_at") or default_reviewed_at)
             records.append(
                 {
                     "role_ids": [role_id],
@@ -342,7 +347,7 @@ def _update_reference_audit(
                     "source_kind": "",
                     "source_title": "",
                     "verified_source_page": "",
-                    "verification_method": "2026-12-06 visual and source-content review",
+                    "verification_method": f"{reviewed_at} visual and source-content review",
                     "reviewed_at": reviewed_at,
                     "rejection_code": str(entry["reason_code"]),
                     "rejection_reason": str(entry["reason"]),
@@ -426,7 +431,9 @@ def _update_source_manifest(
         record["rejection"] = {
             "reason_code": str(entry["reason_code"]),
             "reason": str(entry["reason"]),
-            "reviewed_at": str(curation_doc.get("reviewed_at") or ""),
+            "reviewed_at": str(
+                entry.get("reviewed_at") or curation_doc.get("reviewed_at") or ""
+            ),
             "previous_local_file": previous_paths[role_id]["local_file"],
             "previous_image_url": previous_paths[role_id]["image_url"],
             "previous_thumbnail_url": previous_paths[role_id]["thumbnail_url"],
@@ -562,10 +569,12 @@ def apply_curation_to_documents(
                                 "previous_local_file",
                                 "",
                             )
+                            or record.get("local_file", "")
+                            or previous.get("reference_file", "")
                             for record in source_manifest.get("roles", [])
                             if isinstance(record, dict) and record.get("key") == role_id
                         ),
-                        previous.get("reference_file", ""),
+                        "",
                     )
                     or existing_rejection.get("local_file", "")
                 ),
@@ -584,7 +593,9 @@ def apply_curation_to_documents(
                 "reason_code": str(entry["reason_code"]),
                 "reason": str(entry["reason"]),
                 "reviewed_at": str(
-                    curation.get("reviewed_at") or date.today().isoformat()
+                    entry.get("reviewed_at")
+                    or curation.get("reviewed_at")
+                    or date.today().isoformat()
                 ),
                 "quarantine_path": str(
                     existing_rejection.get("quarantine_path") or ""

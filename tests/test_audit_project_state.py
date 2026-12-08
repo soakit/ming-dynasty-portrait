@@ -23,8 +23,8 @@ class ProjectStateAuditTests(unittest.TestCase):
         self.assertEqual(report["scope"]["unique_roles"], 249)
         self.assertEqual(report["scope"]["deduplicated_people"], 248)
         self.assertEqual(report["references"]["verified_records"], 128)
-        self.assertEqual(report["references"]["rejected_role_ids"], 37)
-        self.assertEqual(report["references"]["web_image_metadata_entries"], 212)
+        self.assertEqual(report["references"]["rejected_role_ids"], 38)
+        self.assertEqual(report["references"]["web_image_metadata_entries"], 211)
         self.assertEqual(
             report["references"]["web_image_metadata_absolute_paths"],
             0,
@@ -34,14 +34,14 @@ class ProjectStateAuditTests(unittest.TestCase):
             report["references"]["web_image_metadata_hash_mismatches"],
             0,
         )
-        self.assertEqual(report["identity_cards"]["cards"], 59)
-        self.assertEqual(report["identity_cards"]["no_reference_roles"], 37)
+        self.assertEqual(report["identity_cards"]["cards"], 60)
+        self.assertEqual(report["identity_cards"]["no_reference_roles"], 38)
         self.assertEqual(report["identity_cards"]["missing_no_reference_cards"], 0)
         self.assertEqual(
             report["identity_cards"]["no_reference_card_audit_status"],
             "accepted",
         )
-        self.assertEqual(report["identity_cards"]["no_reference_cards_checked"], 37)
+        self.assertEqual(report["identity_cards"]["no_reference_cards_checked"], 38)
         self.assertLessEqual(
             report["identity_cards"]["max_visual_basis_similarity"],
             0.30,
@@ -77,8 +77,8 @@ class ProjectStateAuditTests(unittest.TestCase):
         for expected in (
             "249 个角色记录、292 个年龄/状态阶段",
             "合并后为 248 个去重人物",
-            "128 条已验证图像记录、37 个无参考图人物",
-            "59 张身份卡",
+            "128 条已验证图像记录、38 个无参考图人物",
+            "60 张身份卡",
             "13 张头像、12 张全身图",
             "584 项，已批准 16 项，缺失 568 项",
         ):

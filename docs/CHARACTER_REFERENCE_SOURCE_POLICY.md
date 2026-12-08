@@ -102,7 +102,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 审计报告：`character_refs/_identity_cards_audit.json`
 - 中文审阅表：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
 
-当前 37 个无参考图人物均有完整身份卡；共 59 张身份卡参与跨角色差异审计。
+当前 38 个无参考图人物均有完整身份卡；共 60 张身份卡参与跨角色差异审计。
 
 ## 目标
 
@@ -127,7 +127,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 当前已在 Wikimedia/Wikidata 批量核查并替换 52 个角色为 A 级来源，其中 7 条元数据明确注明来自故宫博物院、南京博物院或其他博物馆馆藏。
 
-2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图；当前汇总为 165 条审计记录、128 条已验证图像记录、37 个无参考图人物。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md` 和 `docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`。
+2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图，2026-12-08 再移除仇鸾的影视人物剧照；当前汇总为 166 条审计记录、128 条已验证图像记录、38 个无参考图人物。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md` 和 `docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`。
 
 表格生成器默认读取核验清单并采用 fail-closed 策略：核验状态不是 `verified`、画面确认字段不是 `true`，或本地文件路径与清单不一致时，图片不会进入总表。
 

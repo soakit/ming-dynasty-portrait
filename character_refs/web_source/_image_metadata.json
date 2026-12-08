@@ -1,5 +1,5 @@
 {
-  "image_count": 212,
+  "image_count": 211,
   "images": [
     {
       "path": "character_refs/web_source/anda_reference.webp",
@@ -143,24 +143,6 @@
           246
         ],
         "near_white_fraction": 0.4996
-      }
-    },
-    {
-      "path": "character_refs/web_source/chou_luan_reference.webp",
-      "bytes": 44040,
-      "sha256": "c230e22d1d1f0bfc7cb7ff1b0a3b0c3638cf726734ba4dff8a7518f814465eb3",
-      "format": "WEBP",
-      "mode": "RGB",
-      "width": 604,
-      "height": 395,
-      "aspect_ratio": 1.529114,
-      "border_background": {
-        "median_rgb": [
-          77,
-          72,
-          63
-        ],
-        "near_white_fraction": 0.0001
       }
     },
     {
