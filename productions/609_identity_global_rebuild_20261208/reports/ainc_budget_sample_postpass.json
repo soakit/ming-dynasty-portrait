@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "count": 2,
+  "min_identity": 0.25,
+  "source_dir": "productions\\609_identity_global_rebuild_20261208\\ainc_budget_sample_candidates",
+  "output_dir": "productions\\609_identity_global_rebuild_20261208\\ainc_budget_sample_postpass",
+  "records": [
+    {
+      "base_name": "liang_fang_prime__ainc_budget_fixed",
+      "selected_variant": "flat_a",
+      "status": "selected",
+      "identity_similarity": 0.49228355288505554,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          28.0,
+          26.0,
+          25.0
+        ],
+        "border_abs_rgb": 6.8328,
+        "mean_luma": 51.334,
+        "median_luma": 27.0,
+        "mean_saturation": 0.1794,
+        "edge_density": 0.0504,
+        "laplacian_energy": 4993.8896,
+        "flat_ratio": 0.8367,
+        "palette_80": 3,
+        "distinct_colors": 68
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.682282567024231,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              26.0,
+              25.0
+            ],
+            "border_abs_rgb": 7.318,
+            "mean_luma": 51.0287,
+            "median_luma": 27.0,
+            "mean_saturation": 0.1746,
+            "edge_density": 0.0513,
+            "laplacian_energy": 5671.8838,
+            "flat_ratio": 0.8314,
+            "palette_80": 3,
+            "distinct_colors": 68
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.49228355288505554,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              28.0,
+              26.0,
+              25.0
+            ],
+            "border_abs_rgb": 6.8328,
+            "mean_luma": 51.334,
+            "median_luma": 27.0,
+            "mean_saturation": 0.1794,
+            "edge_density": 0.0504,
+            "laplacian_energy": 4993.8896,
+            "flat_ratio": 0.8367,
+            "palette_80": 3,
+            "distinct_colors": 68
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              26.0,
+              25.0
+            ],
+            "border_abs_rgb": 5.6526,
+            "mean_luma": 40.3067,
+            "median_luma": 28.0,
+            "mean_saturation": 0.1358,
+            "edge_density": 0.045,
+            "laplacian_energy": 2033.5825,
+            "flat_ratio": 0.8344,
+            "palette_80": 2,
+            "distinct_colors": 43
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\ainc_budget_sample_postpass\\liang_fang_prime__ainc_budget_fixed.png",
+      "output_sha256": "44dfb9de903701a894297dac6df9e4ceca01cf0466f8b351109fbec0aa039f70"
+    },
+    {
+      "base_name": "tie_xuan_prime__ainc_budget_fixed",
+      "selected_variant": "source_fallback",
+      "status": "identity_guard_fallback",
+      "identity_similarity": null,
+      "style_metrics": null,
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              25.0,
+              25.0
+            ],
+            "border_abs_rgb": 11.3695,
+            "mean_luma": 36.967,
+            "median_luma": 27.0,
+            "mean_saturation": 0.3009,
+            "edge_density": 0.0628,
+            "laplacian_energy": 1171.7465,
+            "flat_ratio": 0.7518,
+            "palette_80": 5,
+            "distinct_colors": 66
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              25.0,
+              25.0
+            ],
+            "border_abs_rgb": 10.6334,
+            "mean_luma": 37.7667,
+            "median_luma": 26.0,
+            "mean_saturation": 0.2869,
+            "edge_density": 0.0488,
+            "laplacian_energy": 1126.9692,
+            "flat_ratio": 0.7655,
+            "palette_80": 6,
+            "distinct_colors": 59
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              24.0,
+              25.0
+            ],
+            "border_abs_rgb": 11.7565,
+            "mean_luma": 36.258,
+            "median_luma": 25.0,
+            "mean_saturation": 0.2757,
+            "edge_density": 0.0558,
+            "laplacian_energy": 584.3689,
+            "flat_ratio": 0.7693,
+            "palette_80": 3,
+            "distinct_colors": 38
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\ainc_budget_sample_postpass\\tie_xuan_prime__ainc_budget_fixed.png",
+      "output_sha256": "57af8bbff74b49a87427acfc9047d5566167eeca70741e9cb74912f55a7e694a"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "liu_ji_prime": 0,
+    "liu_jian_minister_prime": 0,
+    "sun_sui_prime": 0,
+    "yan_song_elder": 0,
+    "zhu_biao_prime": 0
+  },
+  "rejected": {
+    "liu_ji_prime": [
+      {
+        "name": "refanchor_postpass__liu_ji_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "liu_jian_minister_prime": [
+      {
+        "name": "refanchor_postpass__liu_jian_minister_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "sun_sui_prime": [
+      {
+        "name": "refanchor_postpass__sun_sui_prime",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yan_song_elder": [
+      {
+        "name": "refanchor_postpass__yan_song_elder",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_biao_prime": [
+      {
+        "name": "refanchor_postpass__zhu_biao_prime",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "sun_sui_prime",
+    "yan_song_elder",
+    "zhu_biao_prime"
+  ],
+  "measurement_count": 5,
+  "expected_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "sun_sui_prime",
+    "yan_song_elder",
+    "zhu_biao_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "liu_ji_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "refanchor_postpass__liu_ji_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "refanchor_postpass__liu_jian_minister_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "sun_sui_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "refanchor_postpass__sun_sui_prime",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_song_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "refanchor_postpass__yan_song_elder",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_biao_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "refanchor_postpass__zhu_biao_prime",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

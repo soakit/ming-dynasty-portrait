@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 1,
+  "selected_count": 1,
+  "accepted": true,
+  "selected": {
+    "yan_song_minister": {
+      "role_id": "yan_song",
+      "base_name": "yan_song_minister",
+      "name": "yan_stage_clone_flat2",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\edge_fix_candidates\\yan_song_minister__stage_clone_flat2.png",
+      "sha256": "c1ee7e4de0b4dd1c27e2f61984dbcc0380e2e93234a4348b80802c9adfc2591d",
+      "face_count": 1,
+      "face_area": 135670,
+      "detection_score": 0.8938510849103652,
+      "quality": 1.0438510849103653,
+      "issues": [],
+      "identity_similarity": 0.253037,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          44.0,
+          37.0,
+          30.0
+        ],
+        "border_abs_rgb": 5.8092,
+        "mean_luma": 46.1503,
+        "median_luma": 36.0,
+        "mean_saturation": 0.3717,
+        "edge_density": 0.0296,
+        "laplacian_energy": 838.2434,
+        "flat_ratio": 0.8921,
+        "palette_80": 3,
+        "distinct_colors": 75
+      }
+    }
+  },
+  "selected_pairs": [],
+  "cross_max": 0.0,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0438510849103653,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "yan_song_minister": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 1,
+  "expected_bases": [
+    "yan_song_minister"
+  ],
+  "identity_optional_bases": [
+    "yan_song_minister"
+  ],
+  "eligible_candidate_count": 1
+}

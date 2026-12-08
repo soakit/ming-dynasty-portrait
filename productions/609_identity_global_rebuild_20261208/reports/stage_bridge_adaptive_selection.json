@@ -1,0 +1,56 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "yan_song_minister": 0,
+    "zhu_zhanji_prince": 1
+  },
+  "rejected": {
+    "yan_song_minister": [
+      {
+        "name": "stage_bridge_adaptive__yan_song_minister__stage_bridge",
+        "reasons": [
+          "flat_ratio_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "yan_song_minister"
+  ],
+  "measurement_count": 2,
+  "expected_bases": [
+    "yan_song_minister",
+    "zhu_zhanji_prince"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "yan_song_minister",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "stage_bridge_adaptive__yan_song_minister__stage_bridge",
+          "reasons": [
+            "flat_ratio_below_floor"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

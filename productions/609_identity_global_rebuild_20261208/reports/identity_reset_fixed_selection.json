@@ -1,0 +1,250 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chen_youliang_prime": 1,
+    "chen_zuyi_prime": 2,
+    "fang_xiaoru_prime": 1,
+    "feng_sheng_prime": 1,
+    "fu_youde_prime": 2,
+    "gu_dayong_prime": 1,
+    "gui_e_prime": 2,
+    "guo_zixing_prime": 2,
+    "han_yong_prime": 2,
+    "hu_guang_prime": 2,
+    "hu_weiyong_prime": 0,
+    "hu_zongxian_prime": 2,
+    "huo_tao_prime": 2,
+    "jiang_bin_prime": 2,
+    "jiang_taihou_prime": 0,
+    "kang_maocai_prime": 0,
+    "li_menyang_prime": 2,
+    "li_tianchong_prime": 2,
+    "liang_fang_prime": 0,
+    "liu_yangzheng_prime": 2,
+    "lu_bing_prime": 2,
+    "qi_tai_prime": 2,
+    "qiu_fu_prime": 1
+  },
+  "rejected": {
+    "chen_youliang_prime": [
+      {
+        "name": "reset_fixed__chen_youliang_prime__identity_reset",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "fang_xiaoru_prime": [
+      {
+        "name": "reset_fixed__fang_xiaoru_prime__identity_reset",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "feng_sheng_prime": [
+      {
+        "name": "reset_fixed__feng_sheng_prime__identity_reset",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "gu_dayong_prime": [
+      {
+        "name": "reset_fixed__gu_dayong_prime__identity_reset_ainc",
+        "reasons": [
+          "identity_below_floor",
+          "flat_ratio_below_floor"
+        ]
+      }
+    ],
+    "hu_weiyong_prime": [
+      {
+        "name": "reset_fixed__hu_weiyong_prime__identity_reset",
+        "reasons": [
+          "flat_ratio_below_floor"
+        ]
+      },
+      {
+        "name": "reset_fixed__hu_weiyong_prime__identity_reset_ainc",
+        "reasons": [
+          "flat_ratio_below_floor"
+        ]
+      }
+    ],
+    "jiang_taihou_prime": [
+      {
+        "name": "reset_fixed__jiang_taihou_prime__identity_reset",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "reset_fixed__jiang_taihou_prime__identity_reset_ainc",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "kang_maocai_prime": [
+      {
+        "name": "reset_fixed__kang_maocai_prime__identity_reset",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "reset_fixed__kang_maocai_prime__identity_reset_ainc",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "liang_fang_prime": [
+      {
+        "name": "reset_fixed__liang_fang_prime__identity_reset",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "reset_fixed__liang_fang_prime__identity_reset_ainc",
+        "reasons": [
+          "identity_below_floor",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "hu_weiyong_prime",
+    "jiang_taihou_prime",
+    "kang_maocai_prime",
+    "liang_fang_prime"
+  ],
+  "measurement_count": 45,
+  "expected_bases": [
+    "chen_youliang_prime",
+    "chen_zuyi_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gu_dayong_prime",
+    "gui_e_prime",
+    "guo_zixing_prime",
+    "han_yong_prime",
+    "hu_guang_prime",
+    "hu_weiyong_prime",
+    "hu_zongxian_prime",
+    "huo_tao_prime",
+    "jiang_bin_prime",
+    "jiang_taihou_prime",
+    "kang_maocai_prime",
+    "li_menyang_prime",
+    "li_tianchong_prime",
+    "liang_fang_prime",
+    "liu_yangzheng_prime",
+    "lu_bing_prime",
+    "qi_tai_prime",
+    "qiu_fu_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "hu_weiyong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "reset_fixed__hu_weiyong_prime__identity_reset",
+          "reasons": [
+            "flat_ratio_below_floor"
+          ]
+        },
+        {
+          "name": "reset_fixed__hu_weiyong_prime__identity_reset_ainc",
+          "reasons": [
+            "flat_ratio_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "jiang_taihou_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "reset_fixed__jiang_taihou_prime__identity_reset",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        },
+        {
+          "name": "reset_fixed__jiang_taihou_prime__identity_reset_ainc",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "kang_maocai_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "reset_fixed__kang_maocai_prime__identity_reset",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "reset_fixed__kang_maocai_prime__identity_reset_ainc",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liang_fang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "reset_fixed__liang_fang_prime__identity_reset",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "reset_fixed__liang_fang_prime__identity_reset_ainc",
+          "reasons": [
+            "identity_below_floor",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

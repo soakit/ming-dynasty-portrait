@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "count": 3,
+  "min_identity": 0.4,
+  "source_dir": "productions\\609_identity_global_rebuild_20261208\\singleton_conflict_portrait_candidates",
+  "output_dir": "productions\\609_identity_global_rebuild_20261208\\singleton_conflict_portrait_adaptive_candidates",
+  "records": [
+    {
+      "base_name": "shi_heng_prime__conflict_portrait",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6590371131896973,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          52.0,
+          43.0,
+          37.0
+        ],
+        "border_abs_rgb": 5.7001,
+        "mean_luma": 40.6204,
+        "median_luma": 45.0,
+        "mean_saturation": 0.3464,
+        "edge_density": 0.032,
+        "laplacian_energy": 323.9027,
+        "flat_ratio": 0.6845,
+        "palette_80": 4,
+        "distinct_colors": 58
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7817103266716003,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "palette_80_above_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              46.0,
+              42.0,
+              36.0
+            ],
+            "border_abs_rgb": 7.0728,
+            "mean_luma": 41.217,
+            "median_luma": 43.0,
+            "mean_saturation": 0.3219,
+            "edge_density": 0.078,
+            "laplacian_energy": 902.0169,
+            "flat_ratio": 0.5014,
+            "palette_80": 11,
+            "distinct_colors": 80
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7252253890037537,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              46.0,
+              42.0,
+              38.0
+            ],
+            "border_abs_rgb": 6.1557,
+            "mean_luma": 41.8653,
+            "median_luma": 43.0,
+            "mean_saturation": 0.313,
+            "edge_density": 0.0624,
+            "laplacian_energy": 624.0272,
+            "flat_ratio": 0.5974,
+            "palette_80": 6,
+            "distinct_colors": 68
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6590371131896973,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              52.0,
+              43.0,
+              37.0
+            ],
+            "border_abs_rgb": 5.7001,
+            "mean_luma": 40.6204,
+            "median_luma": 45.0,
+            "mean_saturation": 0.3464,
+            "edge_density": 0.032,
+            "laplacian_energy": 323.9027,
+            "flat_ratio": 0.6845,
+            "palette_80": 4,
+            "distinct_colors": 58
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\singleton_conflict_portrait_adaptive_candidates\\shi_heng_prime__conflict_portrait.png",
+      "output_sha256": "8371f6e0f04751c24cb0ab14777f815f6f44e482a1e7b2708a425caa9ddc78aa"
+    },
+    {
+      "base_name": "sun_sui_prime__conflict_portrait",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.4706078767776489,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          82.0,
+          63.0,
+          48.0
+        ],
+        "border_abs_rgb": 10.9285,
+        "mean_luma": 63.1459,
+        "median_luma": 74.0,
+        "mean_saturation": 0.3792,
+        "edge_density": 0.0276,
+        "laplacian_energy": 559.0071,
+        "flat_ratio": 0.8324,
+        "palette_80": 3,
+        "distinct_colors": 80
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6460341811180115,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              81.0,
+              63.0,
+              50.0
+            ],
+            "border_abs_rgb": 11.2198,
+            "mean_luma": 63.2295,
+            "median_luma": 73.0,
+            "mean_saturation": 0.3722,
+            "edge_density": 0.0354,
+            "laplacian_energy": 823.0278,
+            "flat_ratio": 0.8072,
+            "palette_80": 5,
+            "distinct_colors": 115
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.5401943325996399,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              82.0,
+              63.0,
+              48.0
+            ],
+            "border_abs_rgb": 11.0883,
+            "mean_luma": 63.492,
+            "median_luma": 73.0,
+            "mean_saturation": 0.3774,
+            "edge_density": 0.0308,
+            "laplacian_energy": 691.4094,
+            "flat_ratio": 0.8515,
+            "palette_80": 5,
+            "distinct_colors": 92
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.4706078767776489,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              82.0,
+              63.0,
+              48.0
+            ],
+            "border_abs_rgb": 10.9285,
+            "mean_luma": 63.1459,
+            "median_luma": 74.0,
+            "mean_saturation": 0.3792,
+            "edge_density": 0.0276,
+            "laplacian_energy": 559.0071,
+            "flat_ratio": 0.8324,
+            "palette_80": 3,
+            "distinct_colors": 80
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\singleton_conflict_portrait_adaptive_candidates\\sun_sui_prime__conflict_portrait.png",
+      "output_sha256": "4fd48f5c6812551e46fe844aa68b39a76476a55639fa5985e9042914ee987abd"
+    },
+    {
+      "base_name": "xu_tai_prime__conflict_portrait",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.525675892829895,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          56.0,
+          34.0,
+          29.0
+        ],
+        "border_abs_rgb": 8.2096,
+        "mean_luma": 45.9052,
+        "median_luma": 49.0,
+        "mean_saturation": 0.3274,
+        "edge_density": 0.0687,
+        "laplacian_energy": 763.5095,
+        "flat_ratio": 0.6704,
+        "palette_80": 4,
+        "distinct_colors": 80
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7656899690628052,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "palette_80_above_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              44.0,
+              37.0,
+              34.0
+            ],
+            "border_abs_rgb": 9.7074,
+            "mean_luma": 45.6395,
+            "median_luma": 46.0,
+            "mean_saturation": 0.3235,
+            "edge_density": 0.102,
+            "laplacian_energy": 2267.428,
+            "flat_ratio": 0.5104,
+            "palette_80": 12,
+            "distinct_colors": 137
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.710515558719635,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              44.0,
+              37.0,
+              34.0
+            ],
+            "border_abs_rgb": 8.4918,
+            "mean_luma": 46.289,
+            "median_luma": 48.0,
+            "mean_saturation": 0.323,
+            "edge_density": 0.0845,
+            "laplacian_energy": 1402.3429,
+            "flat_ratio": 0.6045,
+            "palette_80": 9,
+            "distinct_colors": 109
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.525675892829895,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              56.0,
+              34.0,
+              29.0
+            ],
+            "border_abs_rgb": 8.2096,
+            "mean_luma": 45.9052,
+            "median_luma": 49.0,
+            "mean_saturation": 0.3274,
+            "edge_density": 0.0687,
+            "laplacian_energy": 763.5095,
+            "flat_ratio": 0.6704,
+            "palette_80": 4,
+            "distinct_colors": 80
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\singleton_conflict_portrait_adaptive_candidates\\xu_tai_prime__conflict_portrait.png",
+      "output_sha256": "7641d5902b3d8e850c4ce005f85a08b57d68742fbd034095f60e0b7db564ead9"
+    }
+  ]
+}

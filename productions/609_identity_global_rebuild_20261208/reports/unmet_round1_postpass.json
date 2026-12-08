@@ -1,0 +1,1901 @@
+{
+  "schema_version": 1,
+  "count": 15,
+  "min_identity": 0.191077,
+  "source_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_sources",
+  "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates",
+  "records": [
+    {
+      "base_name": "cao_jixiang_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6912453770637512,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          31.0,
+          27.0,
+          25.0
+        ],
+        "border_abs_rgb": 15.722,
+        "mean_luma": 47.8653,
+        "median_luma": 28.0,
+        "mean_saturation": 0.3312,
+        "edge_density": 0.0837,
+        "laplacian_energy": 1715.5314,
+        "flat_ratio": 0.7066,
+        "palette_80": 3,
+        "distinct_colors": 67
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7660542726516724,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              33.0,
+              31.0,
+              28.0
+            ],
+            "border_abs_rgb": 13.7635,
+            "mean_luma": 47.1909,
+            "median_luma": 31.0,
+            "mean_saturation": 0.3305,
+            "edge_density": 0.1022,
+            "laplacian_energy": 3352.6077,
+            "flat_ratio": 0.6514,
+            "palette_80": 8,
+            "distinct_colors": 124
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7910844087600708,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              30.0,
+              28.0,
+              26.0
+            ],
+            "border_abs_rgb": 13.2879,
+            "mean_luma": 46.8921,
+            "median_luma": 30.0,
+            "mean_saturation": 0.3304,
+            "edge_density": 0.0927,
+            "laplacian_energy": 2557.3142,
+            "flat_ratio": 0.6697,
+            "palette_80": 6,
+            "distinct_colors": 106
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6912453770637512,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              31.0,
+              27.0,
+              25.0
+            ],
+            "border_abs_rgb": 15.722,
+            "mean_luma": 47.8653,
+            "median_luma": 28.0,
+            "mean_saturation": 0.3312,
+            "edge_density": 0.0837,
+            "laplacian_energy": 1715.5314,
+            "flat_ratio": 0.7066,
+            "palette_80": 3,
+            "distinct_colors": 67
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\cao_jixiang_prime.png",
+      "output_sha256": "ff18521570035e133794b207a593523a576ada400c16b85f46ededf2b2526cb8"
+    },
+    {
+      "base_name": "liu_ji_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.3956945836544037,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          27.0,
+          27.0,
+          27.0
+        ],
+        "border_abs_rgb": 3.2134,
+        "mean_luma": 31.1368,
+        "median_luma": 29.0,
+        "mean_saturation": 0.036,
+        "edge_density": 0.0199,
+        "laplacian_energy": 137.0966,
+        "flat_ratio": 0.8793,
+        "palette_80": 2,
+        "distinct_colors": 67
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6102696657180786,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              25.0,
+              25.0,
+              26.0
+            ],
+            "border_abs_rgb": 3.5549,
+            "mean_luma": 34.2005,
+            "median_luma": 29.0,
+            "mean_saturation": 0.0602,
+            "edge_density": 0.0218,
+            "laplacian_energy": 937.7509,
+            "flat_ratio": 0.8176,
+            "palette_80": 2,
+            "distinct_colors": 106
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.5670782923698425,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              26.0,
+              26.0,
+              27.0
+            ],
+            "border_abs_rgb": 2.2361,
+            "mean_luma": 32.3567,
+            "median_luma": 29.0,
+            "mean_saturation": 0.05,
+            "edge_density": 0.0241,
+            "laplacian_energy": 397.3544,
+            "flat_ratio": 0.8756,
+            "palette_80": 2,
+            "distinct_colors": 80
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.3956945836544037,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              27.0,
+              27.0
+            ],
+            "border_abs_rgb": 3.2134,
+            "mean_luma": 31.1368,
+            "median_luma": 29.0,
+            "mean_saturation": 0.036,
+            "edge_density": 0.0199,
+            "laplacian_energy": 137.0966,
+            "flat_ratio": 0.8793,
+            "palette_80": 2,
+            "distinct_colors": 67
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\liu_ji_prime.png",
+      "output_sha256": "0588cfd74b2b3ea4b907130a47c8e70dfdb36f35acadef54dfcdf06be01f4e83"
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.7348718643188477,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          20.0,
+          20.0,
+          20.0
+        ],
+        "border_abs_rgb": 13.9936,
+        "mean_luma": 47.516,
+        "median_luma": 20.0,
+        "mean_saturation": 0.1048,
+        "edge_density": 0.0685,
+        "laplacian_energy": 5003.2627,
+        "flat_ratio": 0.7553,
+        "palette_80": 3,
+        "distinct_colors": 145
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8361417651176453,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              21.0,
+              21.0,
+              21.0
+            ],
+            "border_abs_rgb": 15.9145,
+            "mean_luma": 50.4305,
+            "median_luma": 21.0,
+            "mean_saturation": 0.1324,
+            "edge_density": 0.0881,
+            "laplacian_energy": 7456.4585,
+            "flat_ratio": 0.7096,
+            "palette_80": 4,
+            "distinct_colors": 183
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.8146357536315918,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              21.0,
+              21.0,
+              19.0
+            ],
+            "border_abs_rgb": 15.6867,
+            "mean_luma": 51.9748,
+            "median_luma": 21.0,
+            "mean_saturation": 0.1356,
+            "edge_density": 0.0841,
+            "laplacian_energy": 7439.6929,
+            "flat_ratio": 0.7153,
+            "palette_80": 4,
+            "distinct_colors": 176
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.7348718643188477,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              20.0,
+              20.0,
+              20.0
+            ],
+            "border_abs_rgb": 13.9936,
+            "mean_luma": 47.516,
+            "median_luma": 20.0,
+            "mean_saturation": 0.1048,
+            "edge_density": 0.0685,
+            "laplacian_energy": 5003.2627,
+            "flat_ratio": 0.7553,
+            "palette_80": 3,
+            "distinct_colors": 145
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\liu_jian_minister_prime.png",
+      "output_sha256": "6e372ef6e2426fbf2b9e35c488db0db6393cdd3a2c14cfedcc06ec0388602f73"
+    },
+    {
+      "base_name": "sun_sui_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6659770011901855,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          39.0,
+          36.0,
+          35.0
+        ],
+        "border_abs_rgb": 2.4944,
+        "mean_luma": 37.5877,
+        "median_luma": 37.0,
+        "mean_saturation": 0.1043,
+        "edge_density": 0.0438,
+        "laplacian_energy": 479.5127,
+        "flat_ratio": 0.8263,
+        "palette_80": 2,
+        "distinct_colors": 63
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6797913908958435,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              38.0,
+              35.0,
+              34.0
+            ],
+            "border_abs_rgb": 3.5393,
+            "mean_luma": 39.6404,
+            "median_luma": 37.0,
+            "mean_saturation": 0.0972,
+            "edge_density": 0.0459,
+            "laplacian_energy": 1548.2726,
+            "flat_ratio": 0.8018,
+            "palette_80": 3,
+            "distinct_colors": 74
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.6847483515739441,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              38.0,
+              36.0,
+              35.0
+            ],
+            "border_abs_rgb": 3.2664,
+            "mean_luma": 39.6918,
+            "median_luma": 37.0,
+            "mean_saturation": 0.098,
+            "edge_density": 0.0456,
+            "laplacian_energy": 1327.5017,
+            "flat_ratio": 0.8102,
+            "palette_80": 2,
+            "distinct_colors": 72
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6659770011901855,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              39.0,
+              36.0,
+              35.0
+            ],
+            "border_abs_rgb": 2.4944,
+            "mean_luma": 37.5877,
+            "median_luma": 37.0,
+            "mean_saturation": 0.1043,
+            "edge_density": 0.0438,
+            "laplacian_energy": 479.5127,
+            "flat_ratio": 0.8263,
+            "palette_80": 2,
+            "distinct_colors": 63
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\sun_sui_prime.png",
+      "output_sha256": "5e353176148d195831f79cb2ac925870e650b1f1ac4e6f530473954be33c9c30"
+    },
+    {
+      "base_name": "wang_baobao_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6429510712623596,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          33.0,
+          31.0
+        ],
+        "border_abs_rgb": 12.885,
+        "mean_luma": 48.3449,
+        "median_luma": 35.0,
+        "mean_saturation": 0.0817,
+        "edge_density": 0.0888,
+        "laplacian_energy": 2899.8413,
+        "flat_ratio": 0.7102,
+        "palette_80": 4,
+        "distinct_colors": 77
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8270673751831055,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              33.0,
+              33.0,
+              32.0
+            ],
+            "border_abs_rgb": 14.7213,
+            "mean_luma": 48.2215,
+            "median_luma": 34.0,
+            "mean_saturation": 0.0834,
+            "edge_density": 0.0926,
+            "laplacian_energy": 3998.5408,
+            "flat_ratio": 0.6552,
+            "palette_80": 6,
+            "distinct_colors": 115
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.8004543781280518,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              33.0,
+              33.0,
+              32.0
+            ],
+            "border_abs_rgb": 14.5532,
+            "mean_luma": 48.557,
+            "median_luma": 34.0,
+            "mean_saturation": 0.0877,
+            "edge_density": 0.0899,
+            "laplacian_energy": 3281.7744,
+            "flat_ratio": 0.671,
+            "palette_80": 5,
+            "distinct_colors": 110
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6429510712623596,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              33.0,
+              33.0,
+              31.0
+            ],
+            "border_abs_rgb": 12.885,
+            "mean_luma": 48.3449,
+            "median_luma": 35.0,
+            "mean_saturation": 0.0817,
+            "edge_density": 0.0888,
+            "laplacian_energy": 2899.8413,
+            "flat_ratio": 0.7102,
+            "palette_80": 4,
+            "distinct_colors": 77
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\wang_baobao_prime.png",
+      "output_sha256": "248a7ec27d2979034533ae5f637e324efeb671eb913c150a9cafd306c4305ca4"
+    },
+    {
+      "base_name": "yan_shifan_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.592481255531311,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          34.0,
+          33.0
+        ],
+        "border_abs_rgb": 6.916,
+        "mean_luma": 52.8313,
+        "median_luma": 34.0,
+        "mean_saturation": 0.2076,
+        "edge_density": 0.0565,
+        "laplacian_energy": 3133.8584,
+        "flat_ratio": 0.7524,
+        "palette_80": 5,
+        "distinct_colors": 69
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8215444087982178,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              34.0,
+              33.0,
+              33.0
+            ],
+            "border_abs_rgb": 6.8399,
+            "mean_luma": 52.2182,
+            "median_luma": 34.0,
+            "mean_saturation": 0.203,
+            "edge_density": 0.0678,
+            "laplacian_energy": 3626.6533,
+            "flat_ratio": 0.6687,
+            "palette_80": 5,
+            "distinct_colors": 105
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.6415675282478333,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              34.0,
+              33.0,
+              33.0
+            ],
+            "border_abs_rgb": 7.4093,
+            "mean_luma": 52.3612,
+            "median_luma": 34.0,
+            "mean_saturation": 0.2025,
+            "edge_density": 0.059,
+            "laplacian_energy": 3483.7388,
+            "flat_ratio": 0.7044,
+            "palette_80": 5,
+            "distinct_colors": 75
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.592481255531311,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              36.0,
+              34.0,
+              33.0
+            ],
+            "border_abs_rgb": 6.916,
+            "mean_luma": 52.8313,
+            "median_luma": 34.0,
+            "mean_saturation": 0.2076,
+            "edge_density": 0.0565,
+            "laplacian_energy": 3133.8584,
+            "flat_ratio": 0.7524,
+            "palette_80": 5,
+            "distinct_colors": 69
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\yan_shifan_prime.png",
+      "output_sha256": "06eb9688adf50f0ccd30c7671458d0c096426f75364cedfbca565ccb67c8d1fb"
+    },
+    {
+      "base_name": "yan_song_elder",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.5251924395561218,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          36.0,
+          33.0
+        ],
+        "border_abs_rgb": 12.448,
+        "mean_luma": 50.6618,
+        "median_luma": 38.0,
+        "mean_saturation": 0.3538,
+        "edge_density": 0.0486,
+        "laplacian_energy": 673.7133,
+        "flat_ratio": 0.8448,
+        "palette_80": 2,
+        "distinct_colors": 69
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7502036094665527,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              41.0,
+              36.0,
+              33.0
+            ],
+            "border_abs_rgb": 14.0375,
+            "mean_luma": 53.4754,
+            "median_luma": 37.0,
+            "mean_saturation": 0.364,
+            "edge_density": 0.0672,
+            "laplacian_energy": 1964.1677,
+            "flat_ratio": 0.7594,
+            "palette_80": 4,
+            "distinct_colors": 125
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.6903772950172424,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              41.0,
+              36.0,
+              33.0
+            ],
+            "border_abs_rgb": 14.151,
+            "mean_luma": 53.8381,
+            "median_luma": 37.0,
+            "mean_saturation": 0.3609,
+            "edge_density": 0.0651,
+            "laplacian_energy": 1641.6033,
+            "flat_ratio": 0.7749,
+            "palette_80": 4,
+            "distinct_colors": 110
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.5251924395561218,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              41.0,
+              36.0,
+              33.0
+            ],
+            "border_abs_rgb": 12.448,
+            "mean_luma": 50.6618,
+            "median_luma": 38.0,
+            "mean_saturation": 0.3538,
+            "edge_density": 0.0486,
+            "laplacian_energy": 673.7133,
+            "flat_ratio": 0.8448,
+            "palette_80": 2,
+            "distinct_colors": 69
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\yan_song_elder.png",
+      "output_sha256": "29a794e81a73ade842a7708e33bd09361f0e083a433cade4a267f1dda9208b97"
+    },
+    {
+      "base_name": "yang_yiqing_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.7361838817596436,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          27.0,
+          27.0,
+          27.0
+        ],
+        "border_abs_rgb": 10.4298,
+        "mean_luma": 44.0827,
+        "median_luma": 27.0,
+        "mean_saturation": 0.0822,
+        "edge_density": 0.0548,
+        "laplacian_energy": 2208.8984,
+        "flat_ratio": 0.7489,
+        "palette_80": 3,
+        "distinct_colors": 118
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8178671598434448,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              26.0,
+              26.0,
+              26.0
+            ],
+            "border_abs_rgb": 10.9374,
+            "mean_luma": 44.84,
+            "median_luma": 26.0,
+            "mean_saturation": 0.0808,
+            "edge_density": 0.0766,
+            "laplacian_energy": 3344.9075,
+            "flat_ratio": 0.6926,
+            "palette_80": 4,
+            "distinct_colors": 129
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.8349043726921082,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              27.0,
+              27.0
+            ],
+            "border_abs_rgb": 10.9869,
+            "mean_luma": 44.6394,
+            "median_luma": 27.0,
+            "mean_saturation": 0.0707,
+            "edge_density": 0.0575,
+            "laplacian_energy": 2604.2327,
+            "flat_ratio": 0.7258,
+            "palette_80": 3,
+            "distinct_colors": 120
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.7361838817596436,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              27.0,
+              27.0
+            ],
+            "border_abs_rgb": 10.4298,
+            "mean_luma": 44.0827,
+            "median_luma": 27.0,
+            "mean_saturation": 0.0822,
+            "edge_density": 0.0548,
+            "laplacian_energy": 2208.8984,
+            "flat_ratio": 0.7489,
+            "palette_80": 3,
+            "distinct_colors": 118
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\yang_yiqing_prime.png",
+      "output_sha256": "eae7e02e9cdce0cb80b3f32970d0626e5b61a4c3ef6848392c1f9cb9a783e823"
+    },
+    {
+      "base_name": "yuan_shundi_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.5458347201347351,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          34.0,
+          29.0
+        ],
+        "border_abs_rgb": 22.7391,
+        "mean_luma": 63.0551,
+        "median_luma": 34.0,
+        "mean_saturation": 0.402,
+        "edge_density": 0.0577,
+        "laplacian_energy": 2137.3035,
+        "flat_ratio": 0.7702,
+        "palette_80": 4,
+        "distinct_colors": 78
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7330171465873718,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              38.0,
+              34.0,
+              30.0
+            ],
+            "border_abs_rgb": 19.1098,
+            "mean_luma": 61.8802,
+            "median_luma": 35.0,
+            "mean_saturation": 0.3921,
+            "edge_density": 0.0918,
+            "laplacian_energy": 2737.6667,
+            "flat_ratio": 0.6873,
+            "palette_80": 5,
+            "distinct_colors": 137
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7259559631347656,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              38.0,
+              34.0,
+              30.0
+            ],
+            "border_abs_rgb": 19.6052,
+            "mean_luma": 62.619,
+            "median_luma": 35.0,
+            "mean_saturation": 0.4002,
+            "edge_density": 0.0682,
+            "laplacian_energy": 2264.7625,
+            "flat_ratio": 0.7407,
+            "palette_80": 4,
+            "distinct_colors": 121
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.5458347201347351,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              37.0,
+              34.0,
+              29.0
+            ],
+            "border_abs_rgb": 22.7391,
+            "mean_luma": 63.0551,
+            "median_luma": 34.0,
+            "mean_saturation": 0.402,
+            "edge_density": 0.0577,
+            "laplacian_energy": 2137.3035,
+            "flat_ratio": 0.7702,
+            "palette_80": 4,
+            "distinct_colors": 78
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\yuan_shundi_prime.png",
+      "output_sha256": "d0a1c845c66bc79ca0f41e605c5ae0d7cda6374955b968e8a5525e9a24f34f84"
+    },
+    {
+      "base_name": "zhang_huanghou_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.8027826547622681,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          33.0,
+          29.0
+        ],
+        "border_abs_rgb": 18.313,
+        "mean_luma": 50.1244,
+        "median_luma": 33.0,
+        "mean_saturation": 0.2282,
+        "edge_density": 0.057,
+        "laplacian_energy": 2377.3855,
+        "flat_ratio": 0.8032,
+        "palette_80": 4,
+        "distinct_colors": 85
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8035833835601807,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              35.0,
+              32.0,
+              30.0
+            ],
+            "border_abs_rgb": 18.3518,
+            "mean_luma": 56.6166,
+            "median_luma": 32.0,
+            "mean_saturation": 0.2386,
+            "edge_density": 0.0767,
+            "laplacian_energy": 5427.4019,
+            "flat_ratio": 0.7498,
+            "palette_80": 6,
+            "distinct_colors": 240
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.814216673374176,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              36.0,
+              33.0,
+              31.0
+            ],
+            "border_abs_rgb": 21.9263,
+            "mean_luma": 56.5828,
+            "median_luma": 32.0,
+            "mean_saturation": 0.2357,
+            "edge_density": 0.0707,
+            "laplacian_energy": 5683.3594,
+            "flat_ratio": 0.761,
+            "palette_80": 5,
+            "distinct_colors": 139
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.8027826547622681,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              35.0,
+              33.0,
+              29.0
+            ],
+            "border_abs_rgb": 18.313,
+            "mean_luma": 50.1244,
+            "median_luma": 33.0,
+            "mean_saturation": 0.2282,
+            "edge_density": 0.057,
+            "laplacian_energy": 2377.3855,
+            "flat_ratio": 0.8032,
+            "palette_80": 4,
+            "distinct_colors": 85
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhang_huanghou_prime.png",
+      "output_sha256": "0d5030bd856d2bda2ec9489552eb043148f11283f4d3ba00e031b002ab362b78"
+    },
+    {
+      "base_name": "zhang_yong_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.7791763544082642,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          42.0,
+          33.0,
+          32.0
+        ],
+        "border_abs_rgb": 9.5107,
+        "mean_luma": 46.0737,
+        "median_luma": 36.0,
+        "mean_saturation": 0.284,
+        "edge_density": 0.0547,
+        "laplacian_energy": 1135.288,
+        "flat_ratio": 0.7175,
+        "palette_80": 4,
+        "distinct_colors": 65
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.8149574398994446,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              37.0,
+              32.0,
+              32.0
+            ],
+            "border_abs_rgb": 7.0467,
+            "mean_luma": 47.5115,
+            "median_luma": 34.0,
+            "mean_saturation": 0.2651,
+            "edge_density": 0.0602,
+            "laplacian_energy": 2074.5474,
+            "flat_ratio": 0.7272,
+            "palette_80": 6,
+            "distinct_colors": 114
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.744845449924469,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              36.0,
+              33.0,
+              33.0
+            ],
+            "border_abs_rgb": 6.992,
+            "mean_luma": 47.7578,
+            "median_luma": 34.0,
+            "mean_saturation": 0.2583,
+            "edge_density": 0.0542,
+            "laplacian_energy": 1784.0564,
+            "flat_ratio": 0.7368,
+            "palette_80": 5,
+            "distinct_colors": 105
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.7791763544082642,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              42.0,
+              33.0,
+              32.0
+            ],
+            "border_abs_rgb": 9.5107,
+            "mean_luma": 46.0737,
+            "median_luma": 36.0,
+            "mean_saturation": 0.284,
+            "edge_density": 0.0547,
+            "laplacian_energy": 1135.288,
+            "flat_ratio": 0.7175,
+            "palette_80": 4,
+            "distinct_colors": 65
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhang_yong_prime.png",
+      "output_sha256": "9d82ab06119e770226cd8fa6db8e5e1ce59b996b2a06d2644437f99dbe9eba25"
+    },
+    {
+      "base_name": "zhang_zhong_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.7188500165939331,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          29.0,
+          27.0
+        ],
+        "border_abs_rgb": 17.935,
+        "mean_luma": 54.6926,
+        "median_luma": 31.0,
+        "mean_saturation": 0.3688,
+        "edge_density": 0.0597,
+        "laplacian_energy": 1719.0842,
+        "flat_ratio": 0.7466,
+        "palette_80": 4,
+        "distinct_colors": 110
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7893224358558655,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              34.0,
+              32.0,
+              30.0
+            ],
+            "border_abs_rgb": 15.1461,
+            "mean_luma": 52.773,
+            "median_luma": 32.0,
+            "mean_saturation": 0.3509,
+            "edge_density": 0.0694,
+            "laplacian_energy": 2878.4973,
+            "flat_ratio": 0.7205,
+            "palette_80": 6,
+            "distinct_colors": 211
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7289899587631226,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              32.0,
+              30.0,
+              27.0
+            ],
+            "border_abs_rgb": 15.4493,
+            "mean_luma": 50.9608,
+            "median_luma": 32.0,
+            "mean_saturation": 0.3629,
+            "edge_density": 0.0565,
+            "laplacian_energy": 1759.1274,
+            "flat_ratio": 0.7722,
+            "palette_80": 5,
+            "distinct_colors": 161
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.7188500165939331,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              35.0,
+              29.0,
+              27.0
+            ],
+            "border_abs_rgb": 17.935,
+            "mean_luma": 54.6926,
+            "median_luma": 31.0,
+            "mean_saturation": 0.3688,
+            "edge_density": 0.0597,
+            "laplacian_energy": 1719.0842,
+            "flat_ratio": 0.7466,
+            "palette_80": 4,
+            "distinct_colors": 110
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhang_zhong_prime.png",
+      "output_sha256": "0b8d3f29918eb7cc05321d152b1df4719020d050549be0841d77d0b76ca4ef36"
+    },
+    {
+      "base_name": "zhu_biao_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.8973962068557739,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          50.0,
+          46.0,
+          45.0
+        ],
+        "border_abs_rgb": 31.9875,
+        "mean_luma": 90.5216,
+        "median_luma": 47.0,
+        "mean_saturation": 0.2912,
+        "edge_density": 0.0643,
+        "laplacian_energy": 6427.5581,
+        "flat_ratio": 0.7805,
+        "palette_80": 3,
+        "distinct_colors": 55
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.9421706199645996,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              50.0,
+              46.0,
+              45.0
+            ],
+            "border_abs_rgb": 38.7449,
+            "mean_luma": 99.8554,
+            "median_luma": 47.0,
+            "mean_saturation": 0.3118,
+            "edge_density": 0.0718,
+            "laplacian_energy": 7047.2388,
+            "flat_ratio": 0.7523,
+            "palette_80": 3,
+            "distinct_colors": 64
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.8516961932182312,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              50.0,
+              46.0,
+              45.0
+            ],
+            "border_abs_rgb": 37.9445,
+            "mean_luma": 101.2662,
+            "median_luma": 47.0,
+            "mean_saturation": 0.3107,
+            "edge_density": 0.0716,
+            "laplacian_energy": 6028.748,
+            "flat_ratio": 0.7581,
+            "palette_80": 3,
+            "distinct_colors": 66
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.8973962068557739,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              50.0,
+              46.0,
+              45.0
+            ],
+            "border_abs_rgb": 31.9875,
+            "mean_luma": 90.5216,
+            "median_luma": 47.0,
+            "mean_saturation": 0.2912,
+            "edge_density": 0.0643,
+            "laplacian_energy": 6427.5581,
+            "flat_ratio": 0.7805,
+            "palette_80": 3,
+            "distinct_colors": 55
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhu_biao_prime.png",
+      "output_sha256": "b679f40127a181f28e5614161e2f87e915088a81d91ae3b57dcb780a6209caab"
+    },
+    {
+      "base_name": "zhu_chenhao_prime",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.5571474432945251,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          29.0,
+          27.0,
+          27.0
+        ],
+        "border_abs_rgb": 17.1248,
+        "mean_luma": 47.5788,
+        "median_luma": 28.0,
+        "mean_saturation": 0.2859,
+        "edge_density": 0.0882,
+        "laplacian_energy": 1827.214,
+        "flat_ratio": 0.7011,
+        "palette_80": 3,
+        "distinct_colors": 86
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.763790488243103,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              29.0,
+              28.0,
+              26.0
+            ],
+            "border_abs_rgb": 17.0076,
+            "mean_luma": 47.5699,
+            "median_luma": 29.0,
+            "mean_saturation": 0.312,
+            "edge_density": 0.1083,
+            "laplacian_energy": 3142.1572,
+            "flat_ratio": 0.6287,
+            "palette_80": 7,
+            "distinct_colors": 136
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7071666717529297,
+          "style_status": "review_required",
+          "style_reasons": [
+            "flat_ratio_below_609",
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              29.5,
+              28.0,
+              27.0
+            ],
+            "border_abs_rgb": 16.8195,
+            "mean_luma": 47.4518,
+            "median_luma": 28.0,
+            "mean_saturation": 0.3104,
+            "edge_density": 0.1008,
+            "laplacian_energy": 2286.2144,
+            "flat_ratio": 0.667,
+            "palette_80": 5,
+            "distinct_colors": 124
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.5571474432945251,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              29.0,
+              27.0,
+              27.0
+            ],
+            "border_abs_rgb": 17.1248,
+            "mean_luma": 47.5788,
+            "median_luma": 28.0,
+            "mean_saturation": 0.2859,
+            "edge_density": 0.0882,
+            "laplacian_energy": 1827.214,
+            "flat_ratio": 0.7011,
+            "palette_80": 3,
+            "distinct_colors": 86
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhu_chenhao_prime.png",
+      "output_sha256": "e860c8f90d90bfd68cb5672afac8aeb3f62bc0ad9f1c50c221b09f7e283e64df"
+    },
+    {
+      "base_name": "zhu_zhanji_emperor",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6272613406181335,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          33.0,
+          31.0
+        ],
+        "border_abs_rgb": 30.5818,
+        "mean_luma": 71.1998,
+        "median_luma": 34.0,
+        "mean_saturation": 0.373,
+        "edge_density": 0.048,
+        "laplacian_energy": 3947.7231,
+        "flat_ratio": 0.8276,
+        "palette_80": 3,
+        "distinct_colors": 132
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6493855118751526,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              35.0,
+              33.0,
+              30.0
+            ],
+            "border_abs_rgb": 29.8547,
+            "mean_luma": 72.4554,
+            "median_luma": 33.0,
+            "mean_saturation": 0.3502,
+            "edge_density": 0.0813,
+            "laplacian_energy": 5979.6382,
+            "flat_ratio": 0.7155,
+            "palette_80": 5,
+            "distinct_colors": 272
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7056512832641602,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              34.0,
+              33.0,
+              30.0
+            ],
+            "border_abs_rgb": 29.8824,
+            "mean_luma": 72.8718,
+            "median_luma": 33.0,
+            "mean_saturation": 0.3512,
+            "edge_density": 0.0791,
+            "laplacian_energy": 5263.376,
+            "flat_ratio": 0.7265,
+            "palette_80": 4,
+            "distinct_colors": 236
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6272613406181335,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              36.0,
+              33.0,
+              31.0
+            ],
+            "border_abs_rgb": 30.5818,
+            "mean_luma": 71.1998,
+            "median_luma": 34.0,
+            "mean_saturation": 0.373,
+            "edge_density": 0.048,
+            "laplacian_energy": 3947.7231,
+            "flat_ratio": 0.8276,
+            "palette_80": 3,
+            "distinct_colors": 132
+          }
+        }
+      ],
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_round1_postpass_candidates\\zhu_zhanji_emperor.png",
+      "output_sha256": "c8b9bb202e9d06297b08c78db9415f4a1cace4f59baff8a609567b28446cf326"
+    }
+  ]
+}

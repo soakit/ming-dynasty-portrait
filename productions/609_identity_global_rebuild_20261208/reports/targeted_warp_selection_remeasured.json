@@ -1,0 +1,432 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chang_yuchun_prime": 4,
+    "chen_zuyi_prime": 5,
+    "feng_sheng_prime": 4,
+    "fu_youde_prime": 6,
+    "huo_tao_prime": 1,
+    "jiang_bin_prime": 5,
+    "li_menyang_prime": 5,
+    "tang_yin_prime": 7,
+    "tie_xuan_prime": 4,
+    "xu_huizu_prime": 5,
+    "yan_song_elder": 0,
+    "yan_song_minister": 0,
+    "yang_bo_prime": 0,
+    "yang_xian_prime": 5,
+    "zhang_cong_prime": 6,
+    "zhang_fu_prime": 5,
+    "zheng_he_prime": 5,
+    "zhu_di_elder": 4,
+    "zhu_di_emperor": 6,
+    "zhu_di_prince": 3,
+    "zhu_gaochi_prime": 6,
+    "zhu_neng_prime": 5,
+    "zhu_yuanzhang_elder": 6,
+    "zhu_yuanzhang_emperor": 5,
+    "zhu_yuanzhang_monk": 1,
+    "zhu_yuanzhang_rebel": 4,
+    "zhu_zhanji_emperor": 4,
+    "zhu_zhanji_prince": 5
+  },
+  "rejected": {
+    "li_menyang_prime": [
+      {
+        "name": "targeted_warp__li_menyang_prime__x145",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__li_menyang_prime__x165",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__li_menyang_prime__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "tie_xuan_prime": [
+      {
+        "name": "targeted_warp__tie_xuan_prime__rm18",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_huizu_prime": [
+      {
+        "name": "targeted_warp__xu_huizu_prime__x065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yan_song_elder": [
+      {
+        "name": "targeted_warp__yan_song_elder__x145",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_elder__x165",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_elder__y065",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_elder__y135",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_elder__r18",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "yan_song_minister": [
+      {
+        "name": "targeted_warp__yan_song_minister__x145",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_minister__x165",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_minister__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_minister__r18",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__yan_song_minister__rm18",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_bo_prime": [
+      {
+        "name": "targeted_warp__yang_bo_prime__x065",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__x145",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__x165",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__y065",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__y135",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__r18",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "targeted_warp__yang_bo_prime__rm18",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "zhang_cong_prime": [
+      {
+        "name": "targeted_warp__zhang_cong_prime__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhang_fu_prime": [
+      {
+        "name": "targeted_warp__zhang_fu_prime__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zheng_he_prime": [
+      {
+        "name": "targeted_warp__zheng_he_prime__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_yuanzhang_emperor": [
+      {
+        "name": "targeted_warp__zhu_yuanzhang_emperor__x145",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__zhu_yuanzhang_emperor__x165",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__zhu_yuanzhang_emperor__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_yuanzhang_monk": [
+      {
+        "name": "targeted_warp__zhu_yuanzhang_monk__x145",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__zhu_yuanzhang_monk__x165",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__zhu_yuanzhang_monk__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "targeted_warp__zhu_yuanzhang_monk__y135",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_zhanji_prince": [
+      {
+        "name": "targeted_warp__zhu_zhanji_prince__y065",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "yan_song_elder",
+    "yan_song_minister",
+    "yang_bo_prime"
+  ],
+  "measurement_count": 149,
+  "expected_bases": [
+    "chang_yuchun_prime",
+    "chen_zuyi_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "huo_tao_prime",
+    "jiang_bin_prime",
+    "li_menyang_prime",
+    "tang_yin_prime",
+    "tie_xuan_prime",
+    "xu_huizu_prime",
+    "yan_song_elder",
+    "yan_song_minister",
+    "yang_bo_prime",
+    "yang_xian_prime",
+    "zhang_cong_prime",
+    "zhang_fu_prime",
+    "zheng_he_prime",
+    "zhu_di_elder",
+    "zhu_di_emperor",
+    "zhu_di_prince",
+    "zhu_gaochi_prime",
+    "zhu_neng_prime",
+    "zhu_yuanzhang_elder",
+    "zhu_yuanzhang_emperor",
+    "zhu_yuanzhang_monk",
+    "zhu_yuanzhang_rebel",
+    "zhu_zhanji_emperor",
+    "zhu_zhanji_prince"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "yan_song_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "targeted_warp__yan_song_elder__x145",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_elder__x165",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_elder__y065",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_elder__y135",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_elder__r18",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_song_minister",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "targeted_warp__yan_song_minister__x145",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_minister__x165",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_minister__y065",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_minister__r18",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "targeted_warp__yan_song_minister__rm18",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yang_bo_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "targeted_warp__yang_bo_prime__x065",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__x145",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__x165",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__y065",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__y135",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__r18",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "targeted_warp__yang_bo_prime__rm18",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

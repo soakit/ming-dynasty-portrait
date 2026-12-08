@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 2,
+  "selected_count": 2,
+  "accepted": true,
+  "selected": {
+    "liu_ji_prime": {
+      "role_id": "liu_ji",
+      "base_name": "liu_ji_prime",
+      "name": "portrait_conflict_v3_adaptive__liu_ji_prime__portrait_v3",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\portrait_conflict_v3_adaptive_candidates\\liu_ji_prime__portrait_v3.png",
+      "sha256": "779ed2808efcb017734b02f8f7a105959400245fad1e8fc0b4f5d2c659a7b2a7",
+      "face_count": 1,
+      "face_area": 189645,
+      "detection_score": 0.9111820350601926,
+      "quality": 1.0611820350601926,
+      "issues": [],
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          36.0,
+          36.0
+        ],
+        "border_abs_rgb": 3.4295,
+        "mean_luma": 42.844,
+        "median_luma": 38.0,
+        "mean_saturation": 0.0467,
+        "edge_density": 0.0227,
+        "laplacian_energy": 576.2003,
+        "flat_ratio": 0.8538,
+        "palette_80": 3,
+        "distinct_colors": 75
+      }
+    },
+    "liu_jian_minister_prime": {
+      "role_id": "liu_jian_minister",
+      "base_name": "liu_jian_minister_prime",
+      "name": "portrait_conflict_v3_adaptive__liu_jian_minister_prime__portrait_v3",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\portrait_conflict_v3_adaptive_candidates\\liu_jian_minister_prime__portrait_v3.png",
+      "sha256": "08549eadbe49a7f708ea0d27ca3488cd5e9644a36b013a522fa3196ba94a8cd2",
+      "face_count": 1,
+      "face_area": 208485,
+      "detection_score": 0.8712699898187768,
+      "quality": 1.0212699898187767,
+      "issues": [],
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          31.0,
+          31.0,
+          30.0
+        ],
+        "border_abs_rgb": 5.4401,
+        "mean_luma": 41.0044,
+        "median_luma": 34.0,
+        "mean_saturation": 0.0626,
+        "edge_density": 0.0206,
+        "laplacian_energy": 553.9065,
+        "flat_ratio": 0.8335,
+        "palette_80": 2,
+        "distinct_colors": 65
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "first": "liu_ji_prime",
+      "second": "liu_jian_minister_prime",
+      "similarity": 0.5380843877792358,
+      "relation": "different_roles",
+      "passed": true
+    }
+  ],
+  "cross_max": 0.5380843877792358,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0212699898187767,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "liu_ji_prime": 1,
+    "liu_jian_minister_prime": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 2,
+  "expected_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime"
+  ],
+  "identity_optional_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime"
+  ],
+  "eligible_candidate_count": 2
+}

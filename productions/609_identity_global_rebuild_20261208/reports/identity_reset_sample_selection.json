@@ -1,0 +1,114 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chen_youliang_prime": 0,
+    "chen_zuyi_prime": 1,
+    "fang_xiaoru_prime": 0,
+    "feng_sheng_prime": 0,
+    "fu_youde_prime": 1,
+    "gu_dayong_prime": 1,
+    "gui_e_prime": 1,
+    "guo_zixing_prime": 1,
+    "han_yong_prime": 1,
+    "huo_tao_prime": 1
+  },
+  "rejected": {
+    "chen_youliang_prime": [
+      {
+        "name": "identity_reset_sample__chen_youliang_prime",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "fang_xiaoru_prime": [
+      {
+        "name": "identity_reset_sample__fang_xiaoru_prime",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "feng_sheng_prime": [
+      {
+        "name": "identity_reset_sample__feng_sheng_prime",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "chen_youliang_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime"
+  ],
+  "measurement_count": 10,
+  "expected_bases": [
+    "chen_youliang_prime",
+    "chen_zuyi_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gu_dayong_prime",
+    "gui_e_prime",
+    "guo_zixing_prime",
+    "han_yong_prime",
+    "huo_tao_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "chen_youliang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "identity_reset_sample__chen_youliang_prime",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "fang_xiaoru_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "identity_reset_sample__fang_xiaoru_prime",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "feng_sheng_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "identity_reset_sample__feng_sheng_prime",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

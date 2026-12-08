@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 2,
+  "selected_count": 2,
+  "accepted": true,
+  "selected": {
+    "sun_sui_prime": {
+      "role_id": "sun_sui",
+      "base_name": "sun_sui_prime",
+      "name": "refanchor__sun_sui_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\sun_sui_prime__ainc.png",
+      "sha256": "2a1ebd629bae12af3731bc79ba0a94befaf4c00677aaca2e333e5a8e23f88848",
+      "face_count": 1,
+      "face_area": 136831,
+      "detection_score": 0.8806652879669737,
+      "quality": 1.0306652879669738,
+      "issues": [],
+      "identity_similarity": 0.231937,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          39.0,
+          38.0,
+          36.0
+        ],
+        "border_abs_rgb": 5.1109,
+        "mean_luma": 45.1973,
+        "median_luma": 38.0,
+        "mean_saturation": 0.1223,
+        "edge_density": 0.0508,
+        "laplacian_energy": 3039.0479,
+        "flat_ratio": 0.7693,
+        "palette_80": 6,
+        "distinct_colors": 248
+      }
+    },
+    "zhu_biao_prime": {
+      "role_id": "zhu_biao",
+      "base_name": "zhu_biao_prime",
+      "name": "refanchor__zhu_biao_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_biao_prime__ainc.png",
+      "sha256": "9402304af22abf9e946b3b774294b24ba2f6573e686e2a21643eb3651bca019e",
+      "face_count": 1,
+      "face_area": 342891,
+      "detection_score": 0.9175360222904737,
+      "quality": 1.0675360222904737,
+      "issues": [],
+      "identity_similarity": 0.200343,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          50.0,
+          45.0,
+          43.0
+        ],
+        "border_abs_rgb": 32.9059,
+        "mean_luma": 96.638,
+        "median_luma": 47.0,
+        "mean_saturation": 0.3217,
+        "edge_density": 0.0741,
+        "laplacian_energy": 8854.5352,
+        "flat_ratio": 0.7406,
+        "palette_80": 10,
+        "distinct_colors": 557
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "first": "sun_sui_prime",
+      "second": "zhu_biao_prime",
+      "similarity": 0.3708457350730896,
+      "relation": "different_roles",
+      "passed": true
+    }
+  ],
+  "cross_max": 0.3708457350730896,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0306652879669738,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "sun_sui_prime": 1,
+    "zhu_biao_prime": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 2,
+  "expected_bases": [
+    "sun_sui_prime",
+    "zhu_biao_prime"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 2
+}

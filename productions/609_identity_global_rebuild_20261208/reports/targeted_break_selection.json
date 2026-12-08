@@ -1,0 +1,58 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chang_yuchun_prime": 1,
+    "xingxian_wang_prime": 0,
+    "zhu_gaoxu_rebel": 1
+  },
+  "rejected": {
+    "xingxian_wang_prime": [
+      {
+        "name": "targeted_break__xingxian_wang_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "xingxian_wang_prime"
+  ],
+  "measurement_count": 3,
+  "expected_bases": [
+    "chang_yuchun_prime",
+    "xingxian_wang_prime",
+    "zhu_gaoxu_rebel"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "xingxian_wang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "targeted_break__xingxian_wang_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "historical_reset_generated": 42,
+  "generation_failures": 0,
+  "original_measurements": {
+    "count": 42,
+    "single_face": 42,
+    "identity_pass": 34,
+    "fully_qualified": 16
+  },
+  "postpass_measurements": {
+    "count": 42,
+    "single_face": 42,
+    "identity_pass": 32,
+    "fully_qualified": 32
+  },
+  "minimum_violations_before": 22,
+  "minimum_violations_after": 4,
+  "remaining_violations": [
+    {
+      "first": "chang_yuchun_prime",
+      "second": "lan_yu_prime",
+      "first_role": "chang_yuchun",
+      "second_role": "lan_yu",
+      "similarity": 0.557858,
+      "kind": "cross"
+    },
+    {
+      "first": "guo_xun_prime",
+      "second": "zhu_liangzu_prime",
+      "first_role": "guo_xun",
+      "second_role": "zhu_liangzu",
+      "similarity": 0.553579,
+      "kind": "cross"
+    },
+    {
+      "first": "xu_tai_prime",
+      "second": "zhu_zhanji_prince",
+      "first_role": "xu_tai",
+      "second_role": "zhu_zhanji",
+      "similarity": 0.604951,
+      "kind": "cross"
+    },
+    {
+      "first": "zhu_di_elder",
+      "second": "zhu_di_prince",
+      "first_role": "zhu_di",
+      "second_role": "zhu_di",
+      "similarity": 0.317157,
+      "kind": "stage"
+    }
+  ],
+  "remaining_bases": [
+    "chang_yuchun_prime",
+    "guo_xun_prime",
+    "lan_yu_prime",
+    "xu_tai_prime",
+    "zhu_di_elder",
+    "zhu_di_prince",
+    "zhu_liangzu_prime",
+    "zhu_zhanji_prince"
+  ],
+  "next_round_manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\manifests\\ainc_targeted_round2.csv",
+  "notes": [
+    "All 42 original and 42 postpass images have exactly one measurable face.",
+    "All 42 postpass images pass the style envelope.",
+    "32 of 42 postpass images pass the formal identity floor against canonical masters."
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "cao_jixiang_prime": 0,
+    "liu_ji_prime": 0,
+    "liu_jian_minister_prime": 0,
+    "sun_sui_prime": 0,
+    "wang_baobao_prime": 0,
+    "wang_zhen_prime": 1,
+    "yan_shifan_prime": 0,
+    "yan_song_elder": 0,
+    "yang_yiqing_prime": 0,
+    "yuan_shundi_prime": 0,
+    "zhang_huanghou_prime": 0,
+    "zhang_yong_prime": 0,
+    "zhang_zhong_prime": 0,
+    "zhu_biao_prime": 0,
+    "zhu_chenhao_prime": 0,
+    "zhu_zhanji_emperor": 0
+  },
+  "rejected": {
+    "cao_jixiang_prime": [
+      {
+        "name": "master__cao_jixiang_prime",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "liu_ji_prime": [
+      {
+        "name": "master__liu_ji_prime",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "liu_jian_minister_prime": [
+      {
+        "name": "master__liu_jian_minister_prime",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "sun_sui_prime": [
+      {
+        "name": "master__sun_sui_prime",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "wang_baobao_prime": [
+      {
+        "name": "master__wang_baobao_prime",
+        "reasons": [
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "yan_shifan_prime": [
+      {
+        "name": "master__yan_shifan_prime",
+        "reasons": [
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "yan_song_elder": [
+      {
+        "name": "master__yan_song_elder",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "yang_yiqing_prime": [
+      {
+        "name": "master__yang_yiqing_prime",
+        "reasons": [
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "yuan_shundi_prime": [
+      {
+        "name": "master__yuan_shundi_prime",
+        "reasons": [
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhang_huanghou_prime": [
+      {
+        "name": "master__zhang_huanghou_prime",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhang_yong_prime": [
+      {
+        "name": "master__zhang_yong_prime",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhang_zhong_prime": [
+      {
+        "name": "master__zhang_zhong_prime",
+        "reasons": [
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_biao_prime": [
+      {
+        "name": "master__zhu_biao_prime",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_chenhao_prime": [
+      {
+        "name": "master__zhu_chenhao_prime",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_zhanji_emperor": [
+      {
+        "name": "master__zhu_zhanji_emperor",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "cao_jixiang_prime",
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "sun_sui_prime",
+    "wang_baobao_prime",
+    "yan_shifan_prime",
+    "yan_song_elder",
+    "yang_yiqing_prime",
+    "yuan_shundi_prime",
+    "zhang_huanghou_prime",
+    "zhang_yong_prime",
+    "zhang_zhong_prime",
+    "zhu_biao_prime",
+    "zhu_chenhao_prime",
+    "zhu_zhanji_emperor"
+  ],
+  "measurement_count": 16,
+  "expected_bases": [
+    "cao_jixiang_prime",
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "sun_sui_prime",
+    "wang_baobao_prime",
+    "wang_zhen_prime",
+    "yan_shifan_prime",
+    "yan_song_elder",
+    "yang_yiqing_prime",
+    "yuan_shundi_prime",
+    "zhang_huanghou_prime",
+    "zhang_yong_prime",
+    "zhang_zhong_prime",
+    "zhu_biao_prime",
+    "zhu_chenhao_prime",
+    "zhu_zhanji_emperor"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "cao_jixiang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__cao_jixiang_prime",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_ji_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__liu_ji_prime",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__liu_jian_minister_prime",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "sun_sui_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__sun_sui_prime",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "wang_baobao_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__wang_baobao_prime",
+          "reasons": [
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_shifan_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__yan_shifan_prime",
+          "reasons": [
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_song_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__yan_song_elder",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yang_yiqing_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__yang_yiqing_prime",
+          "reasons": [
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yuan_shundi_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__yuan_shundi_prime",
+          "reasons": [
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhang_huanghou_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhang_huanghou_prime",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhang_yong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhang_yong_prime",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhang_zhong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhang_zhong_prime",
+          "reasons": [
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_biao_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhu_biao_prime",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_chenhao_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhu_chenhao_prime",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_zhanji_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "master__zhu_zhanji_emperor",
+          "reasons": [
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

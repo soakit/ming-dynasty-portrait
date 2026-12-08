@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 1,
+  "selected_count": 1,
+  "accepted": true,
+  "selected": {
+    "sun_sui_prime": {
+      "role_id": "sun_sui",
+      "base_name": "sun_sui_prime",
+      "name": "conflictpair_rawanchor__sun_sui_prime__ainc",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\conflictpair_sample_candidates\\conflictpair__sun_sui_prime__ainc.png",
+      "sha256": "636e7692fff80f0eaa8fd1339d216a4e1c67f9dbe0b10c7f4f30f9634f6e6e52",
+      "face_count": 1,
+      "face_area": 128832,
+      "detection_score": 0.8881365081202357,
+      "quality": 1.0381365081202356,
+      "issues": [],
+      "identity_similarity": 0.200511,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          37.0,
+          37.0
+        ],
+        "border_abs_rgb": 7.629,
+        "mean_luma": 46.8326,
+        "median_luma": 37.0,
+        "mean_saturation": 0.0952,
+        "edge_density": 0.0605,
+        "laplacian_energy": 3363.0513,
+        "flat_ratio": 0.7465,
+        "palette_80": 5,
+        "distinct_colors": 259
+      }
+    }
+  },
+  "selected_pairs": [],
+  "cross_max": 0.0,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0381365081202356,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "sun_sui_prime": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 1,
+  "expected_bases": [
+    "sun_sui_prime"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 1
+}

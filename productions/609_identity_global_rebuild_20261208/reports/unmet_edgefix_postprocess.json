@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "source_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_sources",
+  "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_candidates",
+  "count": 3,
+  "face_original_weight": 0.7,
+  "colors": 10,
+  "face_mask_scale": 1.0,
+  "median_kernel": 5,
+  "edge_soften": 0.9,
+  "mean_shift_spatial": 8.0,
+  "mean_shift_color": 20.0,
+  "records": [
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_sources\\cao_jixiang_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_candidates\\cao_jixiang_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.7,
+      "colors": 10,
+      "face_mask_scale": 1.0,
+      "median_kernel": 5,
+      "edge_soften": 0.9,
+      "mean_shift_spatial": 8.0,
+      "mean_shift_color": 20.0,
+      "face_box": [
+        687,
+        47,
+        1082,
+        479
+      ],
+      "source_sha256": "ff18521570035e133794b207a593523a576ada400c16b85f46ededf2b2526cb8",
+      "output_sha256": "051ed26a51f7fbd4ba6b276075e86c0d69d0b84ae6f3511df7a373ec34d96a98"
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_sources\\wang_baobao_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_candidates\\wang_baobao_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.7,
+      "colors": 10,
+      "face_mask_scale": 1.0,
+      "median_kernel": 5,
+      "edge_soften": 0.9,
+      "mean_shift_spatial": 8.0,
+      "mean_shift_color": 20.0,
+      "face_box": [
+        678,
+        165,
+        1071,
+        651
+      ],
+      "source_sha256": "248a7ec27d2979034533ae5f637e324efeb671eb913c150a9cafd306c4305ca4",
+      "output_sha256": "50908dd1bbe67db053c00c5ff427600ca697f5aca9b49c33377993a7a748ee72"
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_sources\\zhu_chenhao_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\unmet_edgefix_candidates\\zhu_chenhao_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.7,
+      "colors": 10,
+      "face_mask_scale": 1.0,
+      "median_kernel": 5,
+      "edge_soften": 0.9,
+      "mean_shift_spatial": 8.0,
+      "mean_shift_color": 20.0,
+      "face_box": [
+        731,
+        91,
+        1135,
+        587
+      ],
+      "source_sha256": "e860c8f90d90bfd68cb5672afac8aeb3f62bc0ad9f1c50c221b09f7e283e64df",
+      "output_sha256": "8d2ccad09ac02e0a7b5246a91557c3ec434758949c0d1d8f8afe6c00bbbfb7d6"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chen_zuyi_prime": 2,
+    "fang_xiaoru_prime": 0,
+    "feng_sheng_prime": 2,
+    "fu_youde_prime": 2,
+    "gui_e_prime": 2,
+    "hu_zongxian_prime": 2,
+    "huo_tao_prime": 2,
+    "kang_maocai_prime": 0,
+    "lu_bing_prime": 2,
+    "shen_lian_prime": 2,
+    "shi_heng_prime": 2,
+    "tie_xuan_prime": 2,
+    "wang_shouren_general": 2,
+    "wang_shouren_philosopher": 2,
+    "xie_jin_prime": 2,
+    "xu_huizu_prime": 2,
+    "xu_jie_elder": 1,
+    "xu_jie_prime": 1,
+    "yang_jisheng_prime": 2,
+    "yang_shiqi_prime": 1,
+    "ye_xian_prime": 2,
+    "zhang_cong_prime": 2,
+    "zheng_he_prime": 2,
+    "zhu_di_elder": 2,
+    "zhu_di_emperor": 0,
+    "zhu_di_prince": 2,
+    "zhu_houcong_emperor": 0,
+    "zhu_houcong_young": 2,
+    "zhu_houzhao_emperor": 0,
+    "zhu_houzhao_general": 0,
+    "zhu_jianshen_elder": 0,
+    "zhu_jianshen_emperor": 2,
+    "zhu_qiyu_emperor": 0,
+    "zhu_qiyu_regent": 2,
+    "zhu_qizhen_captive": 2,
+    "zhu_qizhen_restored": 0,
+    "zhu_qizhen_young_emperor": 2,
+    "zhu_wenzheng_prime": 2,
+    "zhu_yuanzhang_elder": 2,
+    "zhu_yuanzhang_emperor": 2,
+    "zhu_yuanzhang_monk": 0,
+    "zhu_yuanzhang_rebel": 2
+  },
+  "rejected": {
+    "fang_xiaoru_prime": [
+      {
+        "name": "postpass__fang_xiaoru_prime",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "fang_xiaoru_prime__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "kang_maocai_prime": [
+      {
+        "name": "postpass__kang_maocai_prime",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "kang_maocai_prime__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_di_emperor": [
+      {
+        "name": "postpass__zhu_di_emperor",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_di_emperor__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_houcong_emperor": [
+      {
+        "name": "postpass__zhu_houcong_emperor",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_houcong_emperor__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_houzhao_emperor": [
+      {
+        "name": "postpass__zhu_houzhao_emperor",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_houzhao_emperor__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_houzhao_general": [
+      {
+        "name": "postpass__zhu_houzhao_general",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_houzhao_general__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_jianshen_elder": [
+      {
+        "name": "postpass__zhu_jianshen_elder",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_jianshen_elder__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qiyu_emperor": [
+      {
+        "name": "postpass__zhu_qiyu_emperor",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_qiyu_emperor__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qizhen_restored": [
+      {
+        "name": "postpass__zhu_qizhen_restored",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_qizhen_restored__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_yuanzhang_monk": [
+      {
+        "name": "postpass__zhu_yuanzhang_monk",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "zhu_yuanzhang_monk__historical_reset__historical_reset_postpass",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "fang_xiaoru_prime",
+    "kang_maocai_prime",
+    "zhu_di_emperor",
+    "zhu_houcong_emperor",
+    "zhu_houzhao_emperor",
+    "zhu_houzhao_general",
+    "zhu_jianshen_elder",
+    "zhu_qiyu_emperor",
+    "zhu_qizhen_restored",
+    "zhu_yuanzhang_monk"
+  ],
+  "measurement_count": 81,
+  "expected_bases": [
+    "chen_zuyi_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gui_e_prime",
+    "hu_zongxian_prime",
+    "huo_tao_prime",
+    "kang_maocai_prime",
+    "lu_bing_prime",
+    "shen_lian_prime",
+    "shi_heng_prime",
+    "tie_xuan_prime",
+    "wang_shouren_general",
+    "wang_shouren_philosopher",
+    "xie_jin_prime",
+    "xu_huizu_prime",
+    "xu_jie_elder",
+    "xu_jie_prime",
+    "yang_jisheng_prime",
+    "yang_shiqi_prime",
+    "ye_xian_prime",
+    "zhang_cong_prime",
+    "zheng_he_prime",
+    "zhu_di_elder",
+    "zhu_di_emperor",
+    "zhu_di_prince",
+    "zhu_houcong_emperor",
+    "zhu_houcong_young",
+    "zhu_houzhao_emperor",
+    "zhu_houzhao_general",
+    "zhu_jianshen_elder",
+    "zhu_jianshen_emperor",
+    "zhu_qiyu_emperor",
+    "zhu_qiyu_regent",
+    "zhu_qizhen_captive",
+    "zhu_qizhen_restored",
+    "zhu_qizhen_young_emperor",
+    "zhu_wenzheng_prime",
+    "zhu_yuanzhang_elder",
+    "zhu_yuanzhang_emperor",
+    "zhu_yuanzhang_monk",
+    "zhu_yuanzhang_rebel"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "fang_xiaoru_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__fang_xiaoru_prime",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "fang_xiaoru_prime__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "kang_maocai_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__kang_maocai_prime",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "kang_maocai_prime__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_di_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_di_emperor",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_di_emperor__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_houcong_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_houcong_emperor",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_houcong_emperor__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_houzhao_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_houzhao_emperor",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_houzhao_emperor__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_houzhao_general",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_houzhao_general",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_houzhao_general__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_jianshen_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_jianshen_elder",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_jianshen_elder__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_qiyu_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_qiyu_emperor",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_qiyu_emperor__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_qizhen_restored",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_qizhen_restored",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_qizhen_restored__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_yuanzhang_monk",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "postpass__zhu_yuanzhang_monk",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "zhu_yuanzhang_monk__historical_reset__historical_reset_postpass",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\wang_baobao_edgefix2_source",
+  "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\wang_baobao_edgefix3_candidates",
+  "count": 1,
+  "face_original_weight": 0.9,
+  "colors": 6,
+  "face_mask_scale": 1.0,
+  "median_kernel": 7,
+  "edge_soften": 2.5,
+  "mean_shift_spatial": 10.0,
+  "mean_shift_color": 24.0,
+  "records": [
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\wang_baobao_edgefix2_source\\wang_baobao_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\wang_baobao_edgefix3_candidates\\wang_baobao_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.9,
+      "colors": 6,
+      "face_mask_scale": 1.0,
+      "median_kernel": 7,
+      "edge_soften": 2.5,
+      "mean_shift_spatial": 10.0,
+      "mean_shift_color": 24.0,
+      "face_box": [
+        678,
+        165,
+        1071,
+        651
+      ],
+      "source_sha256": "248a7ec27d2979034533ae5f637e324efeb671eb913c150a9cafd306c4305ca4",
+      "output_sha256": "1b6db7393b21c774f8a2b0f9076d15c31979994cf673b6083b7b53da3c7bcc38"
+    }
+  ]
+}

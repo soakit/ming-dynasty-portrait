@@ -1,0 +1,1121 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chou_luan_prime": 0,
+    "guo_xun_prime": 0,
+    "hu_zongxian_prime": 3,
+    "jiang_bin_prime": 5,
+    "li_jinglong_prime": 0,
+    "li_xian_prime": 2,
+    "liu_qiu_prime": 0,
+    "qian_huanghou_prime": 2,
+    "sheng_yong_prime": 0,
+    "wan_guifei_prime": 0,
+    "wang_shouren_philosopher": 7,
+    "xia_yuanji_prime": 2,
+    "xu_jie_elder": 3,
+    "yan_song_elder": 0,
+    "yang_rong_prime": 2,
+    "yao_guangxiao_prime": 2,
+    "zhang_cai_prime": 1,
+    "zhang_min_prime": 2,
+    "zheng_he_prime": 8,
+    "zhu_gaochi_prime": 8,
+    "zhu_houzhao_general": 2,
+    "zhu_qiyu_regent": 2,
+    "zhu_yuanzhang_elder": 6,
+    "zhu_zhanji_prince": 12
+  },
+  "rejected": {
+    "chou_luan_prime": [
+      {
+        "name": "inventory__chou_luan_prime__65be713a155f",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__chou_luan_prime__b2d2f2a005c3",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__chou_luan_prime__8aa4f70356f0",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "guo_xun_prime": [
+      {
+        "name": "inventory__guo_xun_prime__942db24df442",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__b79cc7bfb358",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__ae4034e93d98",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__10782713ecca",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__3c86edc3b4d7",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__cdb970b21524",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__18e24c3753e0",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__b4fb6f438c50",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__b372f5892071",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__733f05f76bb9",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__3acf329ab58c",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__guo_xun_prime__a59c29b98848",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "jiang_bin_prime": [
+      {
+        "name": "inventory__jiang_bin_prime__7eb53d6b8b36",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__05a1f7ab42cc",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__e328ec109f36",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__08d1a00ee192",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__7e19c11138ac",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__79f5c03c236e",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__jiang_bin_prime__7fcfc5850904",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "li_jinglong_prime": [
+      {
+        "name": "inventory__li_jinglong_prime__239b54b14a79",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__li_jinglong_prime__e793baad39e9",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "liu_qiu_prime": [
+      {
+        "name": "inventory__liu_qiu_prime__4f36571a3f07",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__liu_qiu_prime__3e50f5dc0053",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__liu_qiu_prime__cf5d981bdc51",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__liu_qiu_prime__3afd87e42d73",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "sheng_yong_prime": [
+      {
+        "name": "inventory__sheng_yong_prime__9dea44240d0c",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__sheng_yong_prime__05c79f2aded4",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__sheng_yong_prime__bbc609353ecc",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "wan_guifei_prime": [
+      {
+        "name": "inventory__wan_guifei_prime__d5271327e502",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__wan_guifei_prime__9879dd063731",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__wan_guifei_prime__b602d4f122af",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "wang_shouren_philosopher": [
+      {
+        "name": "inventory__wang_shouren_philosopher__372070e16d40",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__wang_shouren_philosopher__340e9f068193",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "yan_song_elder": [
+      {
+        "name": "inventory__yan_song_elder__1d5bf6c9d818",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__0e99ca4ed22d",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__4795e559a2ca",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__af18e6b22466",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__0fe96b43cadd",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__a23260afd24e",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__324db43138b6",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__e3300c83b6f6",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__2c6f6ff75ff5",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__235df3bb15df",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "inventory__yan_song_elder__1b9a65747193",
+        "reasons": [
+          "identity_unmeasurable",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhang_cai_prime": [
+      {
+        "name": "inventory__zhang_cai_prime__3ff1cc1de74a",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhang_min_prime": [
+      {
+        "name": "inventory__zhang_min_prime__dfcca0b168c9",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zheng_he_prime": [
+      {
+        "name": "inventory__zheng_he_prime__18221f88268e",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zheng_he_prime__80716f854953",
+        "reasons": [
+          "identity_below_floor",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zheng_he_prime__510d975f749d",
+        "reasons": [
+          "identity_below_floor",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zheng_he_prime__d4af8006bf7f",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_gaochi_prime": [
+      {
+        "name": "inventory__zhu_gaochi_prime__049a3bf1c76f",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_gaochi_prime__91362d1cbe05",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_gaochi_prime__41a380ace53d",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_houzhao_general": [
+      {
+        "name": "inventory__zhu_houzhao_general__14b449306a02",
+        "reasons": [
+          "flat_ratio_below_floor"
+        ]
+      }
+    ],
+    "zhu_yuanzhang_elder": [
+      {
+        "name": "inventory__zhu_yuanzhang_elder__7e9e2ee31a56",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_yuanzhang_elder__cc54a2221582",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_yuanzhang_elder__ac5fb70b8271",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_yuanzhang_elder__15df773a3daa",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_yuanzhang_elder__572c8528d87e",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_zhanji_prince": [
+      {
+        "name": "inventory__zhu_zhanji_prince__ad276a774680",
+        "reasons": [
+          "face_count_not_one",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_zhanji_prince__1141364a35bd",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_zhanji_prince__6018a1d2b5b1",
+        "reasons": [
+          "identity_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "inventory__zhu_zhanji_prince__9e22f71bda36",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "inventory__zhu_zhanji_prince__f37ca62df260",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "chou_luan_prime",
+    "guo_xun_prime",
+    "li_jinglong_prime",
+    "liu_qiu_prime",
+    "sheng_yong_prime",
+    "wan_guifei_prime",
+    "yan_song_elder"
+  ],
+  "measurement_count": 136,
+  "expected_bases": [
+    "chou_luan_prime",
+    "guo_xun_prime",
+    "hu_zongxian_prime",
+    "jiang_bin_prime",
+    "li_jinglong_prime",
+    "li_xian_prime",
+    "liu_qiu_prime",
+    "qian_huanghou_prime",
+    "sheng_yong_prime",
+    "wan_guifei_prime",
+    "wang_shouren_philosopher",
+    "xia_yuanji_prime",
+    "xu_jie_elder",
+    "yan_song_elder",
+    "yang_rong_prime",
+    "yao_guangxiao_prime",
+    "zhang_cai_prime",
+    "zhang_min_prime",
+    "zheng_he_prime",
+    "zhu_gaochi_prime",
+    "zhu_houzhao_general",
+    "zhu_qiyu_regent",
+    "zhu_yuanzhang_elder",
+    "zhu_zhanji_prince"
+  ],
+  "identity_optional_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime"
+  ],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "chou_luan_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__chou_luan_prime__65be713a155f",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__chou_luan_prime__b2d2f2a005c3",
+          "reasons": [
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__chou_luan_prime__8aa4f70356f0",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "guo_xun_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__guo_xun_prime__942db24df442",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__b79cc7bfb358",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__ae4034e93d98",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__10782713ecca",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__3c86edc3b4d7",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__cdb970b21524",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__18e24c3753e0",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__b4fb6f438c50",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__b372f5892071",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__733f05f76bb9",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__3acf329ab58c",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__guo_xun_prime__a59c29b98848",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "li_jinglong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__li_jinglong_prime__239b54b14a79",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__li_jinglong_prime__e793baad39e9",
+          "reasons": [
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_qiu_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__liu_qiu_prime__4f36571a3f07",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__liu_qiu_prime__3e50f5dc0053",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__liu_qiu_prime__cf5d981bdc51",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__liu_qiu_prime__3afd87e42d73",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "sheng_yong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__sheng_yong_prime__9dea44240d0c",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__sheng_yong_prime__05c79f2aded4",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__sheng_yong_prime__bbc609353ecc",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "wan_guifei_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__wan_guifei_prime__d5271327e502",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__wan_guifei_prime__9879dd063731",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__wan_guifei_prime__b602d4f122af",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_song_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "inventory__yan_song_elder__1d5bf6c9d818",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__0e99ca4ed22d",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__4795e559a2ca",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__af18e6b22466",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__0fe96b43cadd",
+          "reasons": [
+            "face_count_not_one",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__a23260afd24e",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__324db43138b6",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__e3300c83b6f6",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__2c6f6ff75ff5",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__235df3bb15df",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "inventory__yan_song_elder__1b9a65747193",
+          "reasons": [
+            "identity_unmeasurable",
+            "palette_80_above_ceiling"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

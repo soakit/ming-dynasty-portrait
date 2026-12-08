@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\yan_song_palette_source",
+  "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\yan_song_palette_candidates",
+  "count": 1,
+  "face_original_weight": 0.95,
+  "colors": 18,
+  "face_mask_scale": 1.0,
+  "median_kernel": 1,
+  "edge_soften": 0.2,
+  "mean_shift_spatial": 2.0,
+  "mean_shift_color": 8.0,
+  "records": [
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\yan_song_palette_source\\yan_song_elder.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\yan_song_palette_candidates\\yan_song_elder.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.95,
+      "colors": 18,
+      "face_mask_scale": 1.0,
+      "median_kernel": 1,
+      "edge_soften": 0.2,
+      "mean_shift_spatial": 2.0,
+      "mean_shift_color": 8.0,
+      "face_box": [
+        728,
+        168,
+        1051,
+        587
+      ],
+      "source_sha256": "45b1c100edcb8b84547a4548fbaeb35d82a9ea9cf25957a43dd4b4f55647ff02",
+      "output_sha256": "235df3bb15df65938866bda1bb9741d9bcf31edc4980b4e752977eede0e0a21e"
+    }
+  ]
+}

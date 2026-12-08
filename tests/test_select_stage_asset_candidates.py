@@ -142,6 +142,28 @@ class StageCandidateSelectionTests(unittest.TestCase):
             ],
         )
 
+    def test_candidate_manifest_preserves_explicit_path(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            image = root / "round" / "role_a_prime__c01.png"
+            image.parent.mkdir(parents=True)
+            image.write_bytes(b"image")
+            manifest = root / "candidates.csv"
+            manifest.write_text(
+                "name,base_name,path\n"
+                f"role_a_prime__c01,role_a_prime,{image}\n",
+                encoding="utf-8",
+            )
+
+            rows = module.read_candidate_manifest(manifest)
+            resolved = module.resolve_manifest_candidate_path(
+                rows[0],
+                root / "empty-candidates-dir",
+            )
+
+        self.assertEqual(rows[0]["path"], str(image))
+        self.assertEqual(resolved, image.resolve())
+
 
 if __name__ == "__main__":
     unittest.main()

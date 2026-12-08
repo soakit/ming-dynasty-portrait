@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 1,
+  "selected_count": 1,
+  "accepted": true,
+  "selected": {
+    "yan_song_elder": {
+      "role_id": "yan_song",
+      "base_name": "yan_song_elder",
+      "name": "palettefix2__yan_song_elder",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\yan_song_palette2_candidates\\yan_song_elder.png",
+      "sha256": "c8e3a0d3c30aa3841aad2f062710d3c7bf9008ee5cc285c8e114bc7b56e356a3",
+      "face_count": 1,
+      "face_area": 125040,
+      "detection_score": 0.8549336518953062,
+      "quality": 1.0049336518953063,
+      "issues": [],
+      "identity_similarity": 0.217928,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          42.0,
+          36.0,
+          32.0
+        ],
+        "border_abs_rgb": 14.3125,
+        "mean_luma": 53.8987,
+        "median_luma": 38.0,
+        "mean_saturation": 0.3836,
+        "edge_density": 0.0694,
+        "laplacian_energy": 3348.1064,
+        "flat_ratio": 0.7173,
+        "palette_80": 6,
+        "distinct_colors": 314
+      }
+    }
+  },
+  "selected_pairs": [],
+  "cross_max": 0.0,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0049336518953063,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "yan_song_elder": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 1,
+  "expected_bases": [
+    "yan_song_elder"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 1
+}

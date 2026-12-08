@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "count": 2,
+  "min_identity": 0.4,
+  "source_dir": "productions\\609_identity_global_rebuild_20261208\\stage_bridge_candidates",
+  "output_dir": "productions\\609_identity_global_rebuild_20261208\\stage_bridge_adaptive_candidates",
+  "records": [
+    {
+      "base_name": "yan_song_minister__stage_bridge",
+      "selected_variant": "source_fallback",
+      "status": "identity_guard_fallback",
+      "identity_similarity": null,
+      "style_metrics": null,
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              28.0,
+              24.0,
+              21.0
+            ],
+            "border_abs_rgb": 13.2407,
+            "mean_luma": 44.0816,
+            "median_luma": 27.0,
+            "mean_saturation": 0.3783,
+            "edge_density": 0.0536,
+            "laplacian_energy": 1800.6304,
+            "flat_ratio": 0.7461,
+            "palette_80": 5,
+            "distinct_colors": 76
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              28.0,
+              24.0,
+              21.0
+            ],
+            "border_abs_rgb": 13.284,
+            "mean_luma": 44.088,
+            "median_luma": 26.0,
+            "mean_saturation": 0.3893,
+            "edge_density": 0.0515,
+            "laplacian_energy": 1540.2649,
+            "flat_ratio": 0.7615,
+            "palette_80": 5,
+            "distinct_colors": 76
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 0,
+          "identity_similarity": null,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              24.0,
+              21.0
+            ],
+            "border_abs_rgb": 10.0797,
+            "mean_luma": 39.7139,
+            "median_luma": 25.0,
+            "mean_saturation": 0.3565,
+            "edge_density": 0.0476,
+            "laplacian_energy": 995.1495,
+            "flat_ratio": 0.8135,
+            "palette_80": 4,
+            "distinct_colors": 50
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\stage_bridge_adaptive_candidates\\yan_song_minister__stage_bridge.png",
+      "output_sha256": "15decdf20394aa31861bf67490117b9f13ff7d5e206f6ae613865be09f5b76c7"
+    },
+    {
+      "base_name": "zhu_zhanji_prince__stage_bridge",
+      "selected_variant": "flat_b",
+      "status": "selected",
+      "identity_similarity": 0.6869430541992188,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          48.0,
+          39.0,
+          33.0
+        ],
+        "border_abs_rgb": 16.9842,
+        "mean_luma": 59.8353,
+        "median_luma": 41.0,
+        "mean_saturation": 0.4052,
+        "edge_density": 0.0426,
+        "laplacian_energy": 1370.5825,
+        "flat_ratio": 0.8411,
+        "palette_80": 4,
+        "distinct_colors": 63
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.7948485612869263,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              48.0,
+              39.0,
+              34.0
+            ],
+            "border_abs_rgb": 13.5511,
+            "mean_luma": 58.0029,
+            "median_luma": 41.0,
+            "mean_saturation": 0.4079,
+            "edge_density": 0.0623,
+            "laplacian_energy": 2180.5334,
+            "flat_ratio": 0.7904,
+            "palette_80": 5,
+            "distinct_colors": 83
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.7237487435340881,
+          "style_status": "review_required",
+          "style_reasons": [
+            "edge_density_above_609"
+          ],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              48.0,
+              39.0,
+              33.0
+            ],
+            "border_abs_rgb": 13.8961,
+            "mean_luma": 57.9961,
+            "median_luma": 41.0,
+            "mean_saturation": 0.4057,
+            "edge_density": 0.0559,
+            "laplacian_energy": 1621.8665,
+            "flat_ratio": 0.8071,
+            "palette_80": 4,
+            "distinct_colors": 77
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.6869430541992188,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              48.0,
+              39.0,
+              33.0
+            ],
+            "border_abs_rgb": 16.9842,
+            "mean_luma": 59.8353,
+            "median_luma": 41.0,
+            "mean_saturation": 0.4052,
+            "edge_density": 0.0426,
+            "laplacian_energy": 1370.5825,
+            "flat_ratio": 0.8411,
+            "palette_80": 4,
+            "distinct_colors": 63
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\stage_bridge_adaptive_candidates\\zhu_zhanji_prince__stage_bridge.png",
+      "output_sha256": "37580ab7740864a0e1b208e074ff6a880f4bcec9965bf213ac7a0535c987362a"
+    }
+  ]
+}

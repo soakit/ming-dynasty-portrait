@@ -1,0 +1,113 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "liu_ji_prime": 0,
+    "liu_jian_minister_prime": 0
+  },
+  "rejected": {
+    "liu_ji_prime": [
+      {
+        "name": "anchor_preferred__liu_ji_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "anchor_websource__liu_ji_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "anchor_figurev1__liu_ji_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "liu_jian_minister_prime": [
+      {
+        "name": "anchor_websource__liu_jian_minister_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "anchor_figurev1__liu_jian_minister_prime",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime"
+  ],
+  "measurement_count": 5,
+  "expected_bases": [
+    "liu_ji_prime",
+    "liu_jian_minister_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "liu_ji_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "anchor_preferred__liu_ji_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "anchor_websource__liu_ji_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "anchor_figurev1__liu_ji_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "anchor_websource__liu_jian_minister_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "anchor_figurev1__liu_jian_minister_prime",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

@@ -1,0 +1,2181 @@
+{
+  "schema_version": 1,
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "measured_stage_count": 128,
+  "role_count": 114,
+  "cross_role_violation_count": 266,
+  "blood_related_similar_pair_count": 8,
+  "stage_violation_count": 12,
+  "conflict_role_count": 90,
+  "greedy_role_cover": [
+    "wang_shouren",
+    "zhu_wenzheng",
+    "fu_youde",
+    "jiang_bin",
+    "fang_xiaoru",
+    "han_yong",
+    "zhu_di",
+    "tie_xuan",
+    "hu_weiyong",
+    "xu_huizu",
+    "li_menyang",
+    "xie_jin",
+    "xu_jie",
+    "li_tianchong",
+    "zhu_yuanzhang",
+    "feng_sheng",
+    "zhao_wenhua",
+    "gu_dayong",
+    "gui_e",
+    "guo_zixing",
+    "liu_yangzheng",
+    "chen_youliang",
+    "shen_lian",
+    "hu_guang",
+    "kang_maocai",
+    "qiu_fu",
+    "shi_heng",
+    "zheng_he",
+    "chen_zuyi",
+    "liang_fang",
+    "lu_bing",
+    "shang_ming",
+    "tang_yin",
+    "xu_shouhui",
+    "yang_shiqi",
+    "ye_xian",
+    "zhang_cong",
+    "zhu_houzhao",
+    "hu_zongxian",
+    "huo_tao",
+    "jiang_taihou",
+    "qi_tai",
+    "wang_hua",
+    "wang_qiong",
+    "wang_yue",
+    "yang_jisheng"
+  ],
+  "stage_roles": [
+    "xu_jie",
+    "zhu_houcong",
+    "zhu_houzhao",
+    "zhu_jianshen",
+    "zhu_qiyu",
+    "zhu_qizhen",
+    "zhu_yuanzhang"
+  ],
+  "rebuild_roles": [
+    "chen_youliang",
+    "chen_zuyi",
+    "fang_xiaoru",
+    "feng_sheng",
+    "fu_youde",
+    "gu_dayong",
+    "gui_e",
+    "guo_zixing",
+    "han_yong",
+    "hu_guang",
+    "hu_weiyong",
+    "hu_zongxian",
+    "huo_tao",
+    "jiang_bin",
+    "jiang_taihou",
+    "kang_maocai",
+    "li_menyang",
+    "li_tianchong",
+    "liang_fang",
+    "liu_yangzheng",
+    "lu_bing",
+    "qi_tai",
+    "qiu_fu",
+    "shang_ming",
+    "shen_lian",
+    "shi_heng",
+    "tang_yin",
+    "tie_xuan",
+    "wang_hua",
+    "wang_qiong",
+    "wang_shouren",
+    "wang_yue",
+    "xie_jin",
+    "xu_huizu",
+    "xu_jie",
+    "xu_shouhui",
+    "yang_jisheng",
+    "yang_shiqi",
+    "ye_xian",
+    "zhang_cong",
+    "zhao_wenhua",
+    "zheng_he",
+    "zhu_di",
+    "zhu_houcong",
+    "zhu_houzhao",
+    "zhu_jianshen",
+    "zhu_qiyu",
+    "zhu_qizhen",
+    "zhu_wenzheng",
+    "zhu_yuanzhang"
+  ],
+  "rebuild_bases": [
+    "chen_youliang_prime",
+    "chen_zuyi_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gu_dayong_prime",
+    "gui_e_prime",
+    "guo_zixing_prime",
+    "han_yong_prime",
+    "hu_guang_prime",
+    "hu_weiyong_prime",
+    "hu_zongxian_prime",
+    "huo_tao_prime",
+    "jiang_bin_prime",
+    "jiang_taihou_prime",
+    "kang_maocai_prime",
+    "li_menyang_prime",
+    "li_tianchong_prime",
+    "liang_fang_prime",
+    "liu_yangzheng_prime",
+    "lu_bing_prime",
+    "qi_tai_prime",
+    "qiu_fu_prime",
+    "shang_ming_prime",
+    "shen_lian_prime",
+    "shi_heng_prime",
+    "tang_yin_prime",
+    "tie_xuan_prime",
+    "wang_hua_prime",
+    "wang_qiong_prime",
+    "wang_shouren_general",
+    "wang_shouren_philosopher",
+    "wang_yue_prime",
+    "xie_jin_prime",
+    "xu_huizu_prime",
+    "xu_jie_elder",
+    "xu_jie_prime",
+    "xu_shouhui_prime",
+    "yang_jisheng_prime",
+    "yang_shiqi_prime",
+    "ye_xian_prime",
+    "zhang_cong_prime",
+    "zhao_wenhua_prime",
+    "zheng_he_prime",
+    "zhu_di_elder",
+    "zhu_di_emperor",
+    "zhu_di_prince",
+    "zhu_houcong_emperor",
+    "zhu_houcong_young",
+    "zhu_houzhao_emperor",
+    "zhu_houzhao_general",
+    "zhu_jianshen_elder",
+    "zhu_jianshen_emperor",
+    "zhu_qiyu_emperor",
+    "zhu_qiyu_regent",
+    "zhu_qizhen_captive",
+    "zhu_qizhen_restored",
+    "zhu_qizhen_young_emperor",
+    "zhu_wenzheng_prime",
+    "zhu_yuanzhang_elder",
+    "zhu_yuanzhang_emperor",
+    "zhu_yuanzhang_monk",
+    "zhu_yuanzhang_rebel"
+  ],
+  "cross_pairs": [
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_gaochi_prime",
+      "first_role": "liang_fang",
+      "second_role": "zhu_gaochi",
+      "similarity": 0.761756
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "lan_yu_prime",
+      "first_role": "chen_youliang",
+      "second_role": "lan_yu",
+      "similarity": 0.717983
+    },
+    {
+      "first": "zhu_di_elder",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "zhu_di",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.714322
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "wang_shouren_general",
+      "first_role": "gui_e",
+      "second_role": "wang_shouren",
+      "similarity": 0.706318
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "tie_xuan_prime",
+      "first_role": "feng_sheng",
+      "second_role": "tie_xuan",
+      "similarity": 0.689215
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "liang_fang_prime",
+      "first_role": "li_tianchong",
+      "second_role": "liang_fang",
+      "similarity": 0.6777
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "chen_zuyi",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.673552
+    },
+    {
+      "first": "xie_jin_prime",
+      "second": "zhu_di_elder",
+      "first_role": "xie_jin",
+      "second_role": "zhu_di",
+      "similarity": 0.669278
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhu_liangzu_prime",
+      "first_role": "tie_xuan",
+      "second_role": "zhu_liangzu",
+      "similarity": 0.666253
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "li_menyang_prime",
+      "first_role": "han_yong",
+      "second_role": "li_menyang",
+      "similarity": 0.665101
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "yang_xian_prime",
+      "first_role": "shen_lian",
+      "second_role": "yang_xian",
+      "similarity": 0.659479
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "tie_xuan",
+      "second_role": "xu_huizu",
+      "similarity": 0.659445
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "shi_heng_prime",
+      "first_role": "li_menyang",
+      "second_role": "shi_heng",
+      "similarity": 0.656112
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "jiang_bin",
+      "second_role": "xu_huizu",
+      "similarity": 0.654897
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "hu_zongxian_prime",
+      "first_role": "han_yong",
+      "second_role": "hu_zongxian",
+      "similarity": 0.653595
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "gui_e",
+      "second_role": "zhang_cong",
+      "similarity": 0.652136
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_gaochi_prime",
+      "first_role": "li_tianchong",
+      "second_role": "zhu_gaochi",
+      "similarity": 0.651737
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "wang_shouren_general",
+      "first_role": "lu_bing",
+      "second_role": "wang_shouren",
+      "similarity": 0.649524
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "jiang_bin",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.648796
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "xu_tai_prime",
+      "first_role": "tie_xuan",
+      "second_role": "xu_tai",
+      "similarity": 0.648697
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "tie_xuan_prime",
+      "first_role": "chen_zuyi",
+      "second_role": "tie_xuan",
+      "similarity": 0.647715
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "lu_bing_prime",
+      "first_role": "li_menyang",
+      "second_role": "lu_bing",
+      "similarity": 0.647532
+    },
+    {
+      "first": "huo_tao_prime",
+      "second": "zhu_gaochi_prime",
+      "first_role": "huo_tao",
+      "second_role": "zhu_gaochi",
+      "similarity": 0.646756
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "yang_tinghe_prime",
+      "first_role": "fu_youde",
+      "second_role": "yang_tinghe",
+      "similarity": 0.643363
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "xu_jie_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "xu_jie",
+      "similarity": 0.641824
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "qi_tai_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "qi_tai",
+      "similarity": 0.641688
+    },
+    {
+      "first": "gu_dayong_prime",
+      "second": "xie_qian_prime",
+      "first_role": "gu_dayong",
+      "second_role": "xie_qian",
+      "similarity": 0.638653
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "kang_maocai",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.635823
+    },
+    {
+      "first": "shi_heng_prime",
+      "second": "zhu_chenhao_prime",
+      "first_role": "shi_heng",
+      "second_role": "zhu_chenhao",
+      "similarity": 0.634275
+    },
+    {
+      "first": "lan_yu_prime",
+      "second": "tie_xuan_prime",
+      "first_role": "lan_yu",
+      "second_role": "tie_xuan",
+      "similarity": 0.632381
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_jianshen_emperor",
+      "first_role": "li_tianchong",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.632092
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "yang_xian_prime",
+      "first_role": "li_menyang",
+      "second_role": "yang_xian",
+      "similarity": 0.630014
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "gui_e_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "gui_e",
+      "similarity": 0.629884
+    },
+    {
+      "first": "wang_yue_prime",
+      "second": "xie_jin_prime",
+      "first_role": "wang_yue",
+      "second_role": "xie_jin",
+      "similarity": 0.628593
+    },
+    {
+      "first": "xie_jin_prime",
+      "second": "zhang_yu_prime",
+      "first_role": "xie_jin",
+      "second_role": "zhang_yu",
+      "similarity": 0.62662
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "zhu_gaoxu_prince",
+      "first_role": "chen_zuyi",
+      "second_role": "zhu_gaoxu",
+      "similarity": 0.626096
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "feng_sheng",
+      "second_role": "yang_yiqing",
+      "similarity": 0.625509
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhang_cong_prime",
+      "first_role": "wang_shouren",
+      "second_role": "zhang_cong",
+      "similarity": 0.623751
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "qiu_fu",
+      "second_role": "xu_huizu",
+      "similarity": 0.623721
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhang_dingbian_prime",
+      "first_role": "tie_xuan",
+      "second_role": "zhang_dingbian",
+      "similarity": 0.623619
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "ma_shun_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "ma_shun",
+      "similarity": 0.622978
+    },
+    {
+      "first": "wang_yue_prime",
+      "second": "zhu_qizhen_captive",
+      "first_role": "wang_yue",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.618532
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "han_yong",
+      "second_role": "zhang_cong",
+      "similarity": 0.618234
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "xu_jie_prime",
+      "first_role": "shang_ming",
+      "second_role": "xu_jie",
+      "similarity": 0.617176
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "wang_shouren_general",
+      "first_role": "han_yong",
+      "second_role": "wang_shouren",
+      "similarity": 0.616306
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "zhu_yuanzhang_rebel",
+      "first_role": "li_menyang",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.616281
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhu_liangzu_prime",
+      "first_role": "jiang_bin",
+      "second_role": "zhu_liangzu",
+      "similarity": 0.615794
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "zhu_di_elder",
+      "first_role": "fu_youde",
+      "second_role": "zhu_di",
+      "similarity": 0.615345
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "qiu_fu_prime",
+      "first_role": "jiang_bin",
+      "second_role": "qiu_fu",
+      "similarity": 0.614192
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "tie_xuan_prime",
+      "first_role": "qiu_fu",
+      "second_role": "tie_xuan",
+      "similarity": 0.612917
+    },
+    {
+      "first": "yang_xian_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "yang_xian",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.612644
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "li_menyang_prime",
+      "first_role": "hu_zongxian",
+      "second_role": "li_menyang",
+      "similarity": 0.612602
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "tie_xuan_prime",
+      "first_role": "jiang_bin",
+      "second_role": "tie_xuan",
+      "similarity": 0.61183
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zheng_he_prime",
+      "first_role": "li_tianchong",
+      "second_role": "zheng_he",
+      "similarity": 0.611818
+    },
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_qiyu_regent",
+      "first_role": "liang_fang",
+      "second_role": "zhu_qiyu",
+      "similarity": 0.610846
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "tie_xuan",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.610485
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "yang_xian_prime",
+      "first_role": "lu_bing",
+      "second_role": "yang_xian",
+      "similarity": 0.610339
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "guo_zixing",
+      "second_role": "yang_yiqing",
+      "similarity": 0.609987
+    },
+    {
+      "first": "zhu_di_elder",
+      "second": "zhu_neng_prime",
+      "first_role": "zhu_di",
+      "second_role": "zhu_neng",
+      "similarity": 0.608443
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "xu_huizu",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.607897
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "xie_jin_prime",
+      "first_role": "liu_yangzheng",
+      "second_role": "xie_jin",
+      "similarity": 0.607703
+    },
+    {
+      "first": "huai_en_prime",
+      "second": "yang_shiqi_prime",
+      "first_role": "huai_en",
+      "second_role": "yang_shiqi",
+      "similarity": 0.607008
+    },
+    {
+      "first": "yu_qian_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "yu_qian",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.606719
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_yuanzhang_monk",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.606089
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "zhang_cai_prime",
+      "first_role": "gui_e",
+      "second_role": "zhang_cai",
+      "similarity": 0.605811
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "zhu_gaoxu_prince",
+      "first_role": "feng_sheng",
+      "second_role": "zhu_gaoxu",
+      "similarity": 0.605687
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "xu_jie",
+      "second_role": "zhang_cong",
+      "similarity": 0.605343
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.604202
+    },
+    {
+      "first": "lan_yu_prime",
+      "second": "zhu_yuanzhang_monk",
+      "first_role": "lan_yu",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.603959
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "yang_xian_prime",
+      "first_role": "han_yong",
+      "second_role": "yang_xian",
+      "similarity": 0.602707
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "zhang_yong_prime",
+      "first_role": "shen_lian",
+      "second_role": "zhang_yong",
+      "similarity": 0.602469
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "xie_jin_prime",
+      "first_role": "han_yong",
+      "second_role": "xie_jin",
+      "similarity": 0.60122
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "wang_shouren_general",
+      "first_role": "guo_zixing",
+      "second_role": "wang_shouren",
+      "similarity": 0.600595
+    },
+    {
+      "first": "wang_qiong_prime",
+      "second": "zhu_gaoxu_prince",
+      "first_role": "wang_qiong",
+      "second_role": "zhu_gaoxu",
+      "similarity": 0.60034
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "chen_zuyi",
+      "second_role": "xu_huizu",
+      "similarity": 0.600263
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "hu_weiyong_prime",
+      "first_role": "han_yong",
+      "second_role": "hu_weiyong",
+      "similarity": 0.599748
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "xu_tai_prime",
+      "first_role": "xu_huizu",
+      "second_role": "xu_tai",
+      "similarity": 0.598742
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "wang_shouren_general",
+      "first_role": "fu_youde",
+      "second_role": "wang_shouren",
+      "similarity": 0.598623
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhang_dingbian_prime",
+      "first_role": "jiang_bin",
+      "second_role": "zhang_dingbian",
+      "similarity": 0.596988
+    },
+    {
+      "first": "wang_qiong_prime",
+      "second": "zhu_di_emperor",
+      "first_role": "wang_qiong",
+      "second_role": "zhu_di",
+      "similarity": 0.59681
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "yang_shen_prime",
+      "first_role": "wang_shouren",
+      "second_role": "yang_shen",
+      "similarity": 0.595985
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "li_menyang_prime",
+      "first_role": "fu_youde",
+      "second_role": "li_menyang",
+      "similarity": 0.595543
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "qiu_fu",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.595483
+    },
+    {
+      "first": "shang_lu_prime",
+      "second": "xie_jin_prime",
+      "first_role": "shang_lu",
+      "second_role": "xie_jin",
+      "similarity": 0.5953
+    },
+    {
+      "first": "zhu_gaoxu_prince",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "zhu_gaoxu",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.595011
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhang_fu_prime",
+      "first_role": "jiang_bin",
+      "second_role": "zhang_fu",
+      "similarity": 0.594599
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "xu_jie_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "xu_jie",
+      "similarity": 0.594584
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "shen_lian_prime",
+      "first_role": "li_menyang",
+      "second_role": "shen_lian",
+      "similarity": 0.59377
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "lan_yu_prime",
+      "first_role": "jiang_bin",
+      "second_role": "lan_yu",
+      "similarity": 0.593346
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhu_jianshen_elder",
+      "first_role": "xu_jie",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.592637
+    },
+    {
+      "first": "qi_tai_prime",
+      "second": "xie_jin_prime",
+      "first_role": "qi_tai",
+      "second_role": "xie_jin",
+      "similarity": 0.592526
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "li_menyang_prime",
+      "first_role": "jiang_bin",
+      "second_role": "li_menyang",
+      "similarity": 0.592204
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "tang_yin_prime",
+      "first_role": "kang_maocai",
+      "second_role": "tang_yin",
+      "similarity": 0.589806
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "jiang_bin_prime",
+      "first_role": "fu_youde",
+      "second_role": "jiang_bin",
+      "similarity": 0.58971
+    },
+    {
+      "first": "ye_xian_prime",
+      "second": "zhang_dingbian_prime",
+      "first_role": "ye_xian",
+      "second_role": "zhang_dingbian",
+      "similarity": 0.589563
+    },
+    {
+      "first": "lan_yu_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "lan_yu",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.589182
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_qiyu_regent",
+      "first_role": "li_tianchong",
+      "second_role": "zhu_qiyu",
+      "similarity": 0.58894
+    },
+    {
+      "first": "gu_dayong_prime",
+      "second": "yang_shiqi_prime",
+      "first_role": "gu_dayong",
+      "second_role": "yang_shiqi",
+      "similarity": 0.5889
+    },
+    {
+      "first": "ye_xian_prime",
+      "second": "zhu_neng_prime",
+      "first_role": "ye_xian",
+      "second_role": "zhu_neng",
+      "similarity": 0.588781
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "zheng_he_prime",
+      "first_role": "xu_huizu",
+      "second_role": "zheng_he",
+      "similarity": 0.58867
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "yang_jisheng_prime",
+      "first_role": "li_tianchong",
+      "second_role": "yang_jisheng",
+      "similarity": 0.588601
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "tie_xuan",
+      "second_role": "yang_yiqing",
+      "similarity": 0.588385
+    },
+    {
+      "first": "xu_tai_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "xu_tai",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.588081
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "shang_ming_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "shang_ming",
+      "similarity": 0.587762
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "qi_tai_prime",
+      "first_role": "kang_maocai",
+      "second_role": "qi_tai",
+      "similarity": 0.587691
+    },
+    {
+      "first": "xie_jin_prime",
+      "second": "zhu_jianshen_elder",
+      "first_role": "xie_jin",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.587548
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "fu_youde_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "fu_youde",
+      "similarity": 0.587488
+    },
+    {
+      "first": "gu_dayong_prime",
+      "second": "zheng_he_prime",
+      "first_role": "gu_dayong",
+      "second_role": "zheng_he",
+      "similarity": 0.586828
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhu_di_elder",
+      "first_role": "jiang_bin",
+      "second_role": "zhu_di",
+      "similarity": 0.586514
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "xu_tai_prime",
+      "first_role": "fu_youde",
+      "second_role": "xu_tai",
+      "similarity": 0.586145
+    },
+    {
+      "first": "gu_dayong_prime",
+      "second": "liu_jin_prime",
+      "first_role": "gu_dayong",
+      "second_role": "liu_jin",
+      "similarity": 0.586033
+    },
+    {
+      "first": "li_shizhen_prime",
+      "second": "liu_yangzheng_prime",
+      "first_role": "li_shizhen",
+      "second_role": "liu_yangzheng",
+      "similarity": 0.585407
+    },
+    {
+      "first": "wang_baobao_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "wang_baobao",
+      "second_role": "xu_huizu",
+      "similarity": 0.585366
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "xie_jin_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "xie_jin",
+      "similarity": 0.58521
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "zhu_jianshen_emperor",
+      "first_role": "shang_ming",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.584795
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "zhang_fu_prime",
+      "first_role": "fu_youde",
+      "second_role": "zhang_fu",
+      "similarity": 0.584667
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_gaoxu_prince",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_gaoxu",
+      "similarity": 0.583988
+    },
+    {
+      "first": "ji_gang_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "ji_gang",
+      "second_role": "zhang_cong",
+      "similarity": 0.583648
+    },
+    {
+      "first": "zhao_wenhua_prime",
+      "second": "zhu_jianshen_emperor",
+      "first_role": "zhao_wenhua",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.583221
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "han_yong",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.582582
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "jiang_bin_prime",
+      "first_role": "chen_zuyi",
+      "second_role": "jiang_bin",
+      "similarity": 0.582146
+    },
+    {
+      "first": "li_shizhen_prime",
+      "second": "zheng_he_prime",
+      "first_role": "li_shizhen",
+      "second_role": "zheng_he",
+      "similarity": 0.581832
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "chen_youliang",
+      "second_role": "xu_huizu",
+      "similarity": 0.580942
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "qiu_fu_prime",
+      "first_role": "fu_youde",
+      "second_role": "qiu_fu",
+      "similarity": 0.58007
+    },
+    {
+      "first": "lan_yu_prime",
+      "second": "xu_huizu_prime",
+      "first_role": "lan_yu",
+      "second_role": "xu_huizu",
+      "similarity": 0.580052
+    },
+    {
+      "first": "ji_gang_prime",
+      "second": "zhu_yuanzhang_monk",
+      "first_role": "ji_gang",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.579856
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.579767
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "wang_shouren_general",
+      "first_role": "kang_maocai",
+      "second_role": "wang_shouren",
+      "similarity": 0.579671
+    },
+    {
+      "first": "xie_jin_prime",
+      "second": "zheng_he_prime",
+      "first_role": "xie_jin",
+      "second_role": "zheng_he",
+      "similarity": 0.579289
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "zhu_di_elder",
+      "first_role": "li_menyang",
+      "second_role": "zhu_di",
+      "similarity": 0.579164
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "zhu_di_elder",
+      "first_role": "qiu_fu",
+      "second_role": "zhu_di",
+      "similarity": 0.579106
+    },
+    {
+      "first": "zhang_dingbian_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "zhang_dingbian",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.57895
+    },
+    {
+      "first": "wang_zhi_eunuch_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "wang_zhi_eunuch",
+      "second_role": "zhang_cong",
+      "similarity": 0.578774
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "li_menyang",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.578553
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "guo_zixing_prime",
+      "first_role": "feng_sheng",
+      "second_role": "guo_zixing",
+      "similarity": 0.5784
+    },
+    {
+      "first": "zheng_he_prime",
+      "second": "zhu_di_elder",
+      "first_role": "zheng_he",
+      "second_role": "zhu_di",
+      "similarity": 0.578262
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "zhang_shicheng_prime",
+      "first_role": "guo_zixing",
+      "second_role": "zhang_shicheng",
+      "similarity": 0.577943
+    },
+    {
+      "first": "qian_ning_prime",
+      "second": "wang_shouren_general",
+      "first_role": "qian_ning",
+      "second_role": "wang_shouren",
+      "similarity": 0.577852
+    },
+    {
+      "first": "yang_jisheng_prime",
+      "second": "zhu_di_elder",
+      "first_role": "yang_jisheng",
+      "second_role": "zhu_di",
+      "similarity": 0.577573
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhu_houzhao_general",
+      "first_role": "wang_shouren",
+      "second_role": "zhu_houzhao",
+      "similarity": 0.577296
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "zhu_neng_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "zhu_neng",
+      "similarity": 0.577041
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "zhang_dingbian_prime",
+      "first_role": "feng_sheng",
+      "second_role": "zhang_dingbian",
+      "similarity": 0.577012
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "xie_jin_prime",
+      "first_role": "gui_e",
+      "second_role": "xie_jin",
+      "similarity": 0.576845
+    },
+    {
+      "first": "zhu_wenzheng_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "zhu_wenzheng",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.576451
+    },
+    {
+      "first": "xu_tai_prime",
+      "second": "zhu_di_elder",
+      "first_role": "xu_tai",
+      "second_role": "zhu_di",
+      "similarity": 0.575398
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhu_houcong_emperor",
+      "first_role": "wang_shouren",
+      "second_role": "zhu_houcong",
+      "similarity": 0.575363
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhu_di_elder",
+      "first_role": "wang_shouren",
+      "second_role": "zhu_di",
+      "similarity": 0.574775
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "yang_tinghe_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "yang_tinghe",
+      "similarity": 0.574719
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "zhu_jianshen_elder",
+      "first_role": "shang_ming",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.574717
+    },
+    {
+      "first": "xu_da_prime",
+      "second": "xu_shouhui_prime",
+      "first_role": "xu_da",
+      "second_role": "xu_shouhui",
+      "similarity": 0.574379
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "xu_tai_prime",
+      "first_role": "jiang_bin",
+      "second_role": "xu_tai",
+      "similarity": 0.574325
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "zhang_yong_prime",
+      "first_role": "guo_zixing",
+      "second_role": "zhang_yong",
+      "similarity": 0.574226
+    },
+    {
+      "first": "zhang_cong_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "zhang_cong",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.573691
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "wang_yue_prime",
+      "first_role": "liu_yangzheng",
+      "second_role": "wang_yue",
+      "similarity": 0.57336
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "zhu_di_elder",
+      "first_role": "xu_huizu",
+      "second_role": "zhu_di",
+      "similarity": 0.573166
+    },
+    {
+      "first": "qian_ning_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "qian_ning",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.572708
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "wang_shouren_general",
+      "first_role": "fang_xiaoru",
+      "second_role": "wang_shouren",
+      "similarity": 0.572518
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhu_zhanji_emperor",
+      "first_role": "xu_jie",
+      "second_role": "zhu_zhanji",
+      "similarity": 0.57244
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "huai_en_prime",
+      "first_role": "fu_youde",
+      "second_role": "huai_en",
+      "similarity": 0.572296
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "li_jinglong_prime",
+      "first_role": "kang_maocai",
+      "second_role": "li_jinglong",
+      "similarity": 0.572089
+    },
+    {
+      "first": "shi_heng_prime",
+      "second": "zhu_neng_prime",
+      "first_role": "shi_heng",
+      "second_role": "zhu_neng",
+      "similarity": 0.571489
+    },
+    {
+      "first": "wang_hua_prime",
+      "second": "zhang_cai_prime",
+      "first_role": "wang_hua",
+      "second_role": "zhang_cai",
+      "similarity": 0.571163
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "yuan_shundi_prime",
+      "first_role": "wang_shouren",
+      "second_role": "yuan_shundi",
+      "similarity": 0.571089
+    },
+    {
+      "first": "yang_pu_prime",
+      "second": "yang_shiqi_prime",
+      "first_role": "yang_pu",
+      "second_role": "yang_shiqi",
+      "similarity": 0.570909
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "qi_tai_prime",
+      "first_role": "liu_yangzheng",
+      "second_role": "qi_tai",
+      "similarity": 0.570323
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "li_menyang_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "li_menyang",
+      "similarity": 0.57027
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "zhu_zhanji_emperor",
+      "first_role": "han_yong",
+      "second_role": "zhu_zhanji",
+      "similarity": 0.569974
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "zheng_he_prime",
+      "first_role": "liu_yangzheng",
+      "second_role": "zheng_he",
+      "similarity": 0.569966
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhu_di_elder",
+      "first_role": "tie_xuan",
+      "second_role": "zhu_di",
+      "similarity": 0.569889
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "shen_lian_prime",
+      "first_role": "han_yong",
+      "second_role": "shen_lian",
+      "similarity": 0.56986
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "hu_zongxian_prime",
+      "first_role": "fu_youde",
+      "second_role": "hu_zongxian",
+      "similarity": 0.569361
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhu_qizhen_captive",
+      "first_role": "li_tianchong",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.569296
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "xu_tai_prime",
+      "first_role": "feng_sheng",
+      "second_role": "xu_tai",
+      "similarity": 0.569012
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "shang_ming",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.569007
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "kang_maocai_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "kang_maocai",
+      "similarity": 0.568967
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "yuan_shundi_prime",
+      "first_role": "hu_zongxian",
+      "second_role": "yuan_shundi",
+      "similarity": 0.568762
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "ye_xian_prime",
+      "first_role": "shen_lian",
+      "second_role": "ye_xian",
+      "similarity": 0.568411
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "han_yong_prime",
+      "first_role": "fu_youde",
+      "second_role": "han_yong",
+      "similarity": 0.568282
+    },
+    {
+      "first": "wang_yue_prime",
+      "second": "zheng_he_prime",
+      "first_role": "wang_yue",
+      "second_role": "zheng_he",
+      "similarity": 0.568052
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "yang_xian_prime",
+      "first_role": "wang_shouren",
+      "second_role": "yang_xian",
+      "similarity": 0.567965
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhang_yu_prime",
+      "first_role": "wang_shouren",
+      "second_role": "zhang_yu",
+      "similarity": 0.567944
+    },
+    {
+      "first": "tang_yin_prime",
+      "second": "zhu_houcong_young",
+      "first_role": "tang_yin",
+      "second_role": "zhu_houcong",
+      "similarity": 0.567866
+    },
+    {
+      "first": "qi_tai_prime",
+      "second": "zhang_yu_prime",
+      "first_role": "qi_tai",
+      "second_role": "zhang_yu",
+      "similarity": 0.567462
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "zhu_liangzu_prime",
+      "first_role": "fu_youde",
+      "second_role": "zhu_liangzu",
+      "similarity": 0.566608
+    },
+    {
+      "first": "tang_yin_prime",
+      "second": "xu_jie_prime",
+      "first_role": "tang_yin",
+      "second_role": "xu_jie",
+      "similarity": 0.566544
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "fu_youde",
+      "second_role": "yang_yiqing",
+      "similarity": 0.566516
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhu_zhanji_emperor",
+      "first_role": "wang_shouren",
+      "second_role": "zhu_zhanji",
+      "similarity": 0.566466
+    },
+    {
+      "first": "hu_guang_prime",
+      "second": "yang_rong_prime",
+      "first_role": "hu_guang",
+      "second_role": "yang_rong",
+      "similarity": 0.566272
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "qiu_fu_prime",
+      "first_role": "feng_sheng",
+      "second_role": "qiu_fu",
+      "similarity": 0.565949
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "yang_tinghe_prime",
+      "first_role": "gui_e",
+      "second_role": "yang_tinghe",
+      "similarity": 0.565943
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "xu_tai_prime",
+      "first_role": "li_menyang",
+      "second_role": "xu_tai",
+      "similarity": 0.565794
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "lu_bing",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.565788
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "zhang_zhong_prime",
+      "first_role": "jiang_bin",
+      "second_role": "zhang_zhong",
+      "similarity": 0.565518
+    },
+    {
+      "first": "wang_qiong_prime",
+      "second": "zheng_he_prime",
+      "first_role": "wang_qiong",
+      "second_role": "zheng_he",
+      "similarity": 0.565471
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "wang_baobao_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "wang_baobao",
+      "similarity": 0.565447
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "qiu_fu_prime",
+      "first_role": "hu_zongxian",
+      "second_role": "qiu_fu",
+      "similarity": 0.56504
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "han_yong_prime",
+      "first_role": "gui_e",
+      "second_role": "han_yong",
+      "similarity": 0.564893
+    },
+    {
+      "first": "qian_ning_prime",
+      "second": "zhu_houzhao_emperor",
+      "first_role": "qian_ning",
+      "second_role": "zhu_houzhao",
+      "similarity": 0.563736
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "zhu_qiyu_regent",
+      "first_role": "shang_ming",
+      "second_role": "zhu_qiyu",
+      "similarity": 0.563688
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "zhu_houzhao_general",
+      "first_role": "guo_zixing",
+      "second_role": "zhu_houzhao",
+      "similarity": 0.563523
+    },
+    {
+      "first": "lan_yu_prime",
+      "second": "zhu_yuanzhang_rebel",
+      "first_role": "lan_yu",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.563434
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "xu_jie_prime",
+      "first_role": "han_yong",
+      "second_role": "xu_jie",
+      "similarity": 0.563113
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "tang_yin_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "tang_yin",
+      "similarity": 0.563083
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "zhu_youtang_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "zhu_youtang",
+      "similarity": 0.563049
+    },
+    {
+      "first": "yang_jisheng_prime",
+      "second": "zhang_dingbian_prime",
+      "first_role": "yang_jisheng",
+      "second_role": "zhang_dingbian",
+      "similarity": 0.563031
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "fu_youde",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.562058
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "yuan_shundi_prime",
+      "first_role": "han_yong",
+      "second_role": "yuan_shundi",
+      "similarity": 0.561927
+    },
+    {
+      "first": "jiang_taihou_prime",
+      "second": "zhu_jianshen_emperor",
+      "first_role": "jiang_taihou",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.56178
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "zhu_liangzu_prime",
+      "first_role": "xu_huizu",
+      "second_role": "zhu_liangzu",
+      "similarity": 0.561639
+    },
+    {
+      "first": "gu_dayong_prime",
+      "second": "zhang_jing_prime",
+      "first_role": "gu_dayong",
+      "second_role": "zhang_jing",
+      "similarity": 0.561275
+    },
+    {
+      "first": "jiang_bin_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "jiang_bin",
+      "second_role": "yang_yiqing",
+      "similarity": 0.560992
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "ye_xian_prime",
+      "first_role": "xu_huizu",
+      "second_role": "ye_xian",
+      "similarity": 0.560788
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "liu_yangzheng_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "liu_yangzheng",
+      "similarity": 0.560237
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "yang_yiqing_prime",
+      "first_role": "qiu_fu",
+      "second_role": "yang_yiqing",
+      "similarity": 0.560183
+    },
+    {
+      "first": "guo_zixing_prime",
+      "second": "zhu_qizhen_restored",
+      "first_role": "guo_zixing",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.560161
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "xie_jin_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "xie_jin",
+      "similarity": 0.559276
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "zhang_fu_prime",
+      "first_role": "li_menyang",
+      "second_role": "zhang_fu",
+      "similarity": 0.559261
+    },
+    {
+      "first": "feng_sheng_prime",
+      "second": "jiang_bin_prime",
+      "first_role": "feng_sheng",
+      "second_role": "jiang_bin",
+      "similarity": 0.558867
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "li_tianchong",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.558726
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "ji_gang_prime",
+      "first_role": "gui_e",
+      "second_role": "ji_gang",
+      "similarity": 0.55847
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhu_houcong_emperor",
+      "first_role": "xu_jie",
+      "second_role": "zhu_houcong",
+      "similarity": 0.558222
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "hu_zongxian_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "hu_zongxian",
+      "similarity": 0.558218
+    },
+    {
+      "first": "shi_heng_prime",
+      "second": "xu_tai_prime",
+      "first_role": "shi_heng",
+      "second_role": "xu_tai",
+      "similarity": 0.557864
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "shi_heng_prime",
+      "first_role": "fu_youde",
+      "second_role": "shi_heng",
+      "similarity": 0.557647
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "xu_jie",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.557186
+    },
+    {
+      "first": "zhu_liangzu_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "zhu_liangzu",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.556986
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "hu_weiyong_prime",
+      "first_role": "gui_e",
+      "second_role": "hu_weiyong",
+      "similarity": 0.556953
+    },
+    {
+      "first": "hu_guang_prime",
+      "second": "zhu_qiyu_emperor",
+      "first_role": "hu_guang",
+      "second_role": "zhu_qiyu",
+      "similarity": 0.556556
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "wang_shouren_general",
+      "first_role": "shen_lian",
+      "second_role": "wang_shouren",
+      "similarity": 0.556541
+    },
+    {
+      "first": "li_menyang_prime",
+      "second": "qian_ning_prime",
+      "first_role": "li_menyang",
+      "second_role": "qian_ning",
+      "similarity": 0.555916
+    },
+    {
+      "first": "wang_zhi_eunuch_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "wang_zhi_eunuch",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.555912
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "hu_weiyong",
+      "second_role": "zhang_cong",
+      "similarity": 0.555557
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "zhu_jianshen_elder",
+      "first_role": "han_yong",
+      "second_role": "zhu_jianshen",
+      "similarity": 0.555529
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_houzhao_general",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_houzhao",
+      "similarity": 0.555034
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhao_wenhua_prime",
+      "first_role": "wang_shouren",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.554791
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "yang_tinghe_prime",
+      "first_role": "wang_shouren",
+      "second_role": "yang_tinghe",
+      "similarity": 0.554627
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "zhu_wenzheng_prime",
+      "first_role": "shen_lian",
+      "second_role": "zhu_wenzheng",
+      "similarity": 0.554501
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "zhu_di_elder",
+      "first_role": "chen_zuyi",
+      "second_role": "zhu_di",
+      "similarity": 0.554286
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "xu_jie_prime",
+      "first_role": "shen_lian",
+      "second_role": "xu_jie",
+      "similarity": 0.553766
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "kang_maocai_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "kang_maocai",
+      "similarity": 0.553542
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "zhu_di_elder",
+      "first_role": "lu_bing",
+      "second_role": "zhu_di",
+      "similarity": 0.553507
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhang_yong_prime",
+      "first_role": "tie_xuan",
+      "second_role": "zhang_yong",
+      "similarity": 0.553452
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_qizhen_captive",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.553185
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "xu_huizu",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.552828
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "yu_qian_prime",
+      "first_role": "chen_zuyi",
+      "second_role": "yu_qian",
+      "similarity": 0.552686
+    },
+    {
+      "first": "fu_youde_prime",
+      "second": "guo_zixing_prime",
+      "first_role": "fu_youde",
+      "second_role": "guo_zixing",
+      "similarity": 0.55261
+    },
+    {
+      "first": "hu_zongxian_prime",
+      "second": "zhu_yuanzhang_monk",
+      "first_role": "hu_zongxian",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.552435
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "xu_youzhen_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "xu_youzhen",
+      "similarity": 0.552362
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "zhu_yuanzhang_monk",
+      "first_role": "liu_yangzheng",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.552355
+    },
+    {
+      "first": "yan_shifan_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "yan_shifan",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.552156
+    },
+    {
+      "first": "huang_zicheng_prime",
+      "second": "liu_yangzheng_prime",
+      "first_role": "huang_zicheng",
+      "second_role": "liu_yangzheng",
+      "similarity": 0.552148
+    },
+    {
+      "first": "xie_jin_prime",
+      "second": "zhao_wenhua_prime",
+      "first_role": "xie_jin",
+      "second_role": "zhao_wenhua",
+      "similarity": 0.551914
+    },
+    {
+      "first": "lu_bing_prime",
+      "second": "qian_ning_prime",
+      "first_role": "lu_bing",
+      "second_role": "qian_ning",
+      "similarity": 0.551823
+    },
+    {
+      "first": "yang_xian_prime",
+      "second": "zhu_houzhao_emperor",
+      "first_role": "yang_xian",
+      "second_role": "zhu_houzhao",
+      "similarity": 0.551802
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "shen_lian_prime",
+      "first_role": "gui_e",
+      "second_role": "shen_lian",
+      "similarity": 0.551779
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "hu_weiyong_prime",
+      "first_role": "fang_xiaoru",
+      "second_role": "hu_weiyong",
+      "similarity": 0.551678
+    },
+    {
+      "first": "wang_yue_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "wang_yue",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.551476
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_yuanzhang_rebel",
+      "first_role": "chen_youliang",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.551462
+    },
+    {
+      "first": "xu_jie_prime",
+      "second": "zhu_qizhen_young_emperor",
+      "first_role": "xu_jie",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.551409
+    },
+    {
+      "first": "tang_yin_prime",
+      "second": "wang_hua_prime",
+      "first_role": "tang_yin",
+      "second_role": "wang_hua",
+      "similarity": 0.550693
+    },
+    {
+      "first": "tie_xuan_prime",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "tie_xuan",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.550672
+    },
+    {
+      "first": "zhang_cong_prime",
+      "second": "zhu_di_elder",
+      "first_role": "zhang_cong",
+      "second_role": "zhu_di",
+      "similarity": 0.550611
+    },
+    {
+      "first": "xu_shouhui_prime",
+      "second": "yang_shen_prime",
+      "first_role": "xu_shouhui",
+      "second_role": "yang_shen",
+      "similarity": 0.550401
+    },
+    {
+      "first": "shen_lian_prime",
+      "second": "zhang_cong_prime",
+      "first_role": "shen_lian",
+      "second_role": "zhang_cong",
+      "similarity": 0.550168
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "yang_tinghe_prime",
+      "first_role": "qiu_fu",
+      "second_role": "yang_tinghe",
+      "similarity": 0.550157
+    },
+    {
+      "first": "hu_guang_prime",
+      "second": "wang_yue_prime",
+      "first_role": "hu_guang",
+      "second_role": "wang_yue",
+      "similarity": 0.550111
+    }
+  ],
+  "blood_related_pairs": [
+    {
+      "first": "zhu_di_elder",
+      "second": "zhu_yuanzhang_elder",
+      "first_role": "zhu_di",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.61146
+    },
+    {
+      "first": "zhu_gaochi_prime",
+      "second": "zhu_qiyu_regent",
+      "first_role": "zhu_gaochi",
+      "second_role": "zhu_qiyu",
+      "similarity": 0.579778
+    },
+    {
+      "first": "zhu_di_elder",
+      "second": "zhu_yuanzhang_emperor",
+      "first_role": "zhu_di",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.575735
+    },
+    {
+      "first": "zhu_di_emperor",
+      "second": "zhu_gaoxu_prince",
+      "first_role": "zhu_di",
+      "second_role": "zhu_gaoxu",
+      "similarity": 0.571269
+    },
+    {
+      "first": "zhu_houzhao_emperor",
+      "second": "zhu_zhanji_prince",
+      "first_role": "zhu_houzhao",
+      "second_role": "zhu_zhanji",
+      "similarity": 0.571151
+    },
+    {
+      "first": "zhu_di_emperor",
+      "second": "zhu_qizhen_captive",
+      "first_role": "zhu_di",
+      "second_role": "zhu_qizhen",
+      "similarity": 0.567189
+    },
+    {
+      "first": "zhu_gaoxu_prince",
+      "second": "zhu_yuanzhang_rebel",
+      "first_role": "zhu_gaoxu",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.562798
+    },
+    {
+      "first": "zhu_di_emperor",
+      "second": "zhu_yuanzhang_rebel",
+      "first_role": "zhu_di",
+      "second_role": "zhu_yuanzhang",
+      "similarity": 0.55125
+    }
+  ],
+  "stage_pairs": [
+    {
+      "role_id": "zhu_qiyu",
+      "first": "zhu_qiyu_emperor",
+      "second": "zhu_qiyu_regent",
+      "similarity": 0.290231
+    },
+    {
+      "role_id": "zhu_houcong",
+      "first": "zhu_houcong_emperor",
+      "second": "zhu_houcong_young",
+      "similarity": 0.331961
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "first": "zhu_qizhen_restored",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.333326
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.335014
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_emperor",
+      "second": "zhu_yuanzhang_monk",
+      "similarity": 0.350646
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_monk",
+      "similarity": 0.399138
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "first": "zhu_qizhen_captive",
+      "second": "zhu_qizhen_restored",
+      "similarity": 0.442641
+    },
+    {
+      "role_id": "zhu_houzhao",
+      "first": "zhu_houzhao_emperor",
+      "second": "zhu_houzhao_general",
+      "similarity": 0.444149
+    },
+    {
+      "role_id": "zhu_jianshen",
+      "first": "zhu_jianshen_elder",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.451363
+    },
+    {
+      "role_id": "xu_jie",
+      "first": "xu_jie_elder",
+      "second": "xu_jie_prime",
+      "similarity": 0.472302
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_emperor",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.485268
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_emperor",
+      "similarity": 0.492757
+    }
+  ]
+}

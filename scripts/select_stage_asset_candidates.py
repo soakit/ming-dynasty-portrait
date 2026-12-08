@@ -255,6 +255,18 @@ def select_beam(
         raise ValueError("beam_width must be positive")
     if not 0 <= cross_threshold <= 1 or not 0 <= stage_threshold <= 1:
         raise ValueError("similarity thresholds must be between 0 and 1")
+    similarity_cache: dict[tuple[str, str], float] = {}
+
+    def pair_similarity(
+        first: CandidateMeasurement,
+        second: CandidateMeasurement,
+    ) -> float:
+        key = tuple(sorted((first.name, second.name)))
+        cached = similarity_cache.get(key)
+        if cached is None:
+            cached = _cosine(first, second)
+            similarity_cache[key] = cached
+        return cached
 
     groups = sorted(
         candidate_groups,
@@ -307,7 +319,7 @@ def select_beam(
                     nonlocal cross_max, cross_violations, stage_min
                     if other.base_name == candidate.base_name:
                         return
-                    similarity = _cosine(candidate, other)
+                    similarity = pair_similarity(second=candidate, first=other)
                     if candidate.role_id == other.role_id:
                         stage_min = min(stage_min, similarity)
                         return
@@ -368,19 +380,21 @@ def select_beam(
         for second in selected_values[index + 1 :]:
             if first.role_id == second.role_id:
                 relation = "same_role"
-                allowed = _cosine(first, second) >= stage_threshold
+                similarity_value = pair_similarity(first, second)
+                allowed = similarity_value >= stage_threshold
             else:
                 blood = audit_cross_identity.is_blood_related(
                     first.role_id,
                     second.role_id,
                 )
                 relation = "blood_related" if blood else "different_roles"
-                allowed = blood or _cosine(first, second) <= cross_threshold
+                similarity_value = pair_similarity(first, second)
+                allowed = blood or similarity_value <= cross_threshold
             selected_pairs.append(
                 {
                     "first": first.base_name,
                     "second": second.base_name,
-                    "similarity": _cosine(first, second),
+                    "similarity": similarity_value,
                     "relation": relation,
                     "passed": allowed,
                 }
@@ -420,6 +434,17 @@ def resolve_candidate_path(
     return matches[0] if len(matches) == 1 else None
 
 
+def resolve_manifest_candidate_path(
+    row: Mapping[str, str],
+    candidates_dir: Path,
+) -> Path | None:
+    explicit = str(row.get("path") or "").strip()
+    if explicit:
+        path = Path(explicit).resolve()
+        return path if path.is_file() else None
+    return resolve_candidate_path(row["name"], candidates_dir)
+
+
 def run_selection(
     *,
     manifest: Path,
@@ -455,7 +480,7 @@ def run_selection(
         name = row["name"]
         base_name = row["base_name"]
         role_id = role_for_base(base_name, stage_index)
-        path = resolve_candidate_path(name, candidates_dir)
+        path = resolve_manifest_candidate_path(row, candidates_dir)
         if path is None:
             missing_candidates.append(name)
             continue
@@ -553,7 +578,11 @@ def read_candidate_manifest(path: Path) -> list[dict[str, str]]:
                 )
             base_name = match.group("base")
             base_name = re.sub(r"^\d+_", "", base_name)
-        result.append({"name": name, "base_name": base_name})
+        result_row = {"name": name, "base_name": base_name}
+        explicit_path = str(row.get("path") or "").strip()
+        if explicit_path:
+            result_row["path"] = explicit_path
+        result.append(result_row)
     if not result:
         raise CandidateSelectionError(f"candidate manifest has no rows: {path}")
     return result

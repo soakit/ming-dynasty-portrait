@@ -1,0 +1,118 @@
+[
+  {
+    "name": "chang_yuchun_prime",
+    "faces": 1,
+    "identity": 0.739595,
+    "identity_pass": true,
+    "style": "review_required",
+    "style_metrics": {
+      "flat_ratio": 0.5659,
+      "edge_density": 0.0473,
+      "palette_80": 11
+    },
+    "eligible": false,
+    "reasons": [
+      "flat_ratio_below_pilot_positive_floor"
+    ]
+  },
+  {
+    "name": "liu_ji_prime",
+    "faces": 0,
+    "identity": null,
+    "identity_pass": false,
+    "style": "measurement_failed",
+    "style_metrics": {},
+    "eligible": false,
+    "reasons": [
+      "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\face_retry_candidates\\liu_ji_prime__ainc.png"
+    ]
+  },
+  {
+    "name": "zhu_gaoxu_rebel",
+    "faces": 1,
+    "identity": 0.520081,
+    "identity_pass": true,
+    "style": "review_required",
+    "style_metrics": {
+      "flat_ratio": 0.4597,
+      "edge_density": 0.1345,
+      "palette_80": 37
+    },
+    "eligible": false,
+    "reasons": [
+      "flat_ratio_below_pilot_positive_floor",
+      "palette_80_above_pilot_positive_ceiling",
+      "edge_density_above_pilot_positive_ceiling"
+    ]
+  },
+  {
+    "name": "zhang_min_prime",
+    "faces": 1,
+    "identity": 0.764026,
+    "identity_pass": true,
+    "style": "accepted_for_review",
+    "style_metrics": {
+      "flat_ratio": 0.8044,
+      "edge_density": 0.0543,
+      "palette_80": 5
+    },
+    "eligible": true,
+    "reasons": []
+  },
+  {
+    "name": "liu_qiu_prime",
+    "faces": 1,
+    "identity": 0.769945,
+    "identity_pass": true,
+    "style": "accepted_for_review",
+    "style_metrics": {
+      "flat_ratio": 0.7224,
+      "edge_density": 0.0548,
+      "palette_80": 7
+    },
+    "eligible": true,
+    "reasons": []
+  },
+  {
+    "name": "jiao_fang_prime",
+    "faces": 0,
+    "identity": null,
+    "identity_pass": false,
+    "style": "measurement_failed",
+    "style_metrics": {},
+    "eligible": false,
+    "reasons": [
+      "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\face_retry_candidates\\jiao_fang_prime__ainc.png"
+    ]
+  },
+  {
+    "name": "wang_ao_prime",
+    "faces": 0,
+    "identity": null,
+    "identity_pass": false,
+    "style": "measurement_failed",
+    "style_metrics": {},
+    "eligible": false,
+    "reasons": [
+      "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\face_retry_candidates\\wang_ao_prime__ainc.png"
+    ]
+  },
+  {
+    "name": "guo_xun_prime",
+    "faces": 1,
+    "identity": 0.594866,
+    "identity_pass": true,
+    "style": "review_required",
+    "style_metrics": {
+      "flat_ratio": 0.567,
+      "edge_density": 0.096,
+      "palette_80": 55
+    },
+    "eligible": false,
+    "reasons": [
+      "flat_ratio_below_pilot_positive_floor",
+      "palette_80_above_pilot_positive_ceiling",
+      "edge_density_above_pilot_positive_ceiling"
+    ]
+  }
+]

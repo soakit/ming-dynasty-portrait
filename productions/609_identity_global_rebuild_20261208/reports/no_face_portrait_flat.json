@@ -1,0 +1,62 @@
+[
+  {
+    "base_name": "liu_ji_prime",
+    "source_path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\portrait_base_candidates\\liu_ji_prime__portrait.png",
+    "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\edge_fix_candidates\\liu_ji_prime__portrait_flat.png",
+    "detector_score": 0.9066887497901917,
+    "face_box": [
+      884.3661727905273,
+      226.29461669921875,
+      1074.5980834960938,
+      716.9199829101562
+    ],
+    "style_metrics": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        25.0,
+        25.0,
+        26.0
+      ],
+      "border_abs_rgb": 2.2023,
+      "mean_luma": 30.8127,
+      "median_luma": 28.0,
+      "mean_saturation": 0.0364,
+      "edge_density": 0.0118,
+      "laplacian_energy": 133.3871,
+      "flat_ratio": 0.9281,
+      "palette_80": 1,
+      "distinct_colors": 83
+    }
+  },
+  {
+    "base_name": "liu_jian_minister_prime",
+    "source_path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\portrait_base_candidates\\liu_jian_minister_prime__portrait.png",
+    "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\edge_fix_candidates\\liu_jian_minister_prime__portrait_flat.png",
+    "detector_score": 0.8595420718193054,
+    "face_box": [
+      883.8222427368164,
+      215.25608825683594,
+      1101.7322692871094,
+      721.488525390625
+    ],
+    "style_metrics": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        28.0,
+        28.0,
+        27.0
+      ],
+      "border_abs_rgb": 3.7452,
+      "mean_luma": 37.8576,
+      "median_luma": 33.0,
+      "mean_saturation": 0.0402,
+      "edge_density": 0.014,
+      "laplacian_energy": 180.2591,
+      "flat_ratio": 0.9168,
+      "palette_80": 2,
+      "distinct_colors": 63
+    }
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 1,
+  "selected_count": 1,
+  "accepted": true,
+  "selected": {
+    "xu_tai_prime": {
+      "role_id": "xu_tai",
+      "base_name": "xu_tai_prime",
+      "name": "edgefix__xu_tai_positive_strong2",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\edge_fix_candidates\\xu_tai_positive_strong2.png",
+      "sha256": "62b8832fd7c22ff05c9ebc77930c17fcb015d00d489df604ac345ca8a4175f47",
+      "face_count": 1,
+      "face_area": 284215,
+      "detection_score": 0.8694862863468311,
+      "quality": 1.019486286346831,
+      "issues": [],
+      "identity_similarity": 0.433643,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          40.0,
+          33.0,
+          30.0
+        ],
+        "border_abs_rgb": 18.3861,
+        "mean_luma": 46.7909,
+        "median_luma": 31.0,
+        "mean_saturation": 0.3226,
+        "edge_density": 0.0788,
+        "laplacian_energy": 983.6564,
+        "flat_ratio": 0.7207,
+        "palette_80": 2,
+        "distinct_colors": 44
+      }
+    }
+  },
+  "selected_pairs": [],
+  "cross_max": 0.0,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.019486286346831,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "xu_tai_prime": 1
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 1,
+  "expected_bases": [
+    "xu_tai_prime"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 1
+}

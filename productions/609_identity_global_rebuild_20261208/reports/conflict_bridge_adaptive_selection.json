@@ -1,0 +1,158 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "chang_yuchun_prime": 1,
+    "xingxian_wang_prime": 0,
+    "yan_song_elder": 0,
+    "yan_song_minister": 1,
+    "yang_bo_prime": 0,
+    "zhu_zhanji_emperor": 0,
+    "zhu_zhanji_prince": 0
+  },
+  "rejected": {
+    "xingxian_wang_prime": [
+      {
+        "name": "conflict_bridge_adaptive__xingxian_wang_prime__conflict_bridge",
+        "reasons": [
+          "identity_unmeasurable",
+          "flat_ratio_below_floor"
+        ]
+      }
+    ],
+    "yan_song_elder": [
+      {
+        "name": "conflict_bridge_adaptive__yan_song_elder__conflict_bridge",
+        "reasons": [
+          "identity_unmeasurable",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      }
+    ],
+    "yang_bo_prime": [
+      {
+        "name": "conflict_bridge_adaptive__yang_bo_prime__conflict_bridge",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "zhu_zhanji_emperor": [
+      {
+        "name": "conflict_bridge_adaptive__zhu_zhanji_emperor__conflict_bridge",
+        "reasons": [
+          "flat_ratio_below_floor"
+        ]
+      }
+    ],
+    "zhu_zhanji_prince": [
+      {
+        "name": "conflict_bridge_adaptive__zhu_zhanji_prince__conflict_bridge",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "xingxian_wang_prime",
+    "yan_song_elder",
+    "yang_bo_prime",
+    "zhu_zhanji_emperor",
+    "zhu_zhanji_prince"
+  ],
+  "measurement_count": 7,
+  "expected_bases": [
+    "chang_yuchun_prime",
+    "xingxian_wang_prime",
+    "yan_song_elder",
+    "yan_song_minister",
+    "yang_bo_prime",
+    "zhu_zhanji_emperor",
+    "zhu_zhanji_prince"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "xingxian_wang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "conflict_bridge_adaptive__xingxian_wang_prime__conflict_bridge",
+          "reasons": [
+            "identity_unmeasurable",
+            "flat_ratio_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yan_song_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "conflict_bridge_adaptive__yan_song_elder__conflict_bridge",
+          "reasons": [
+            "identity_unmeasurable",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yang_bo_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "conflict_bridge_adaptive__yang_bo_prime__conflict_bridge",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_zhanji_emperor",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "conflict_bridge_adaptive__zhu_zhanji_emperor__conflict_bridge",
+          "reasons": [
+            "flat_ratio_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zhu_zhanji_prince",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "conflict_bridge_adaptive__zhu_zhanji_prince__conflict_bridge",
+          "reasons": [
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

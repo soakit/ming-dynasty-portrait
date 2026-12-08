@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "count": 2,
+  "min_identity": 0.4,
+  "source_dir": "productions\\609_identity_global_rebuild_20261208\\portrait_base_candidates",
+  "output_dir": "productions\\609_identity_global_rebuild_20261208\\portrait_base_adaptive_candidates",
+  "records": [
+    {
+      "base_name": "liu_ji_prime__portrait",
+      "selected_variant": "flat_a",
+      "status": "selected",
+      "identity_similarity": 0.5698906183242798,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          26.0,
+          26.0,
+          27.0
+        ],
+        "border_abs_rgb": 2.2361,
+        "mean_luma": 32.3468,
+        "median_luma": 29.0,
+        "mean_saturation": 0.05,
+        "edge_density": 0.0239,
+        "laplacian_energy": 396.7836,
+        "flat_ratio": 0.8758,
+        "palette_80": 2,
+        "distinct_colors": 81
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6323695778846741,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              25.0,
+              25.0,
+              26.0
+            ],
+            "border_abs_rgb": 3.5549,
+            "mean_luma": 34.1969,
+            "median_luma": 29.0,
+            "mean_saturation": 0.0602,
+            "edge_density": 0.0217,
+            "laplacian_energy": 936.8398,
+            "flat_ratio": 0.8183,
+            "palette_80": 2,
+            "distinct_colors": 107
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.5698906183242798,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              26.0,
+              26.0,
+              27.0
+            ],
+            "border_abs_rgb": 2.2361,
+            "mean_luma": 32.3468,
+            "median_luma": 29.0,
+            "mean_saturation": 0.05,
+            "edge_density": 0.0239,
+            "laplacian_energy": 396.7836,
+            "flat_ratio": 0.8758,
+            "palette_80": 2,
+            "distinct_colors": 81
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.3830869793891907,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              27.0,
+              27.0,
+              27.0
+            ],
+            "border_abs_rgb": 3.2134,
+            "mean_luma": 31.1247,
+            "median_luma": 29.0,
+            "mean_saturation": 0.0359,
+            "edge_density": 0.0199,
+            "laplacian_energy": 137.6337,
+            "flat_ratio": 0.8795,
+            "palette_80": 2,
+            "distinct_colors": 72
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\portrait_base_adaptive_candidates\\liu_ji_prime__portrait.png",
+      "output_sha256": "0282e339d98be39802497954111a84fad62bb46765fea22caca0f6b1a4a38fd8"
+    },
+    {
+      "base_name": "liu_jian_minister_prime__portrait",
+      "selected_variant": "flat_a",
+      "status": "selected",
+      "identity_similarity": 0.5572729706764221,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          31.0,
+          31.0,
+          30.0
+        ],
+        "border_abs_rgb": 4.9783,
+        "mean_luma": 42.0107,
+        "median_luma": 31.0,
+        "mean_saturation": 0.0656,
+        "edge_density": 0.0177,
+        "laplacian_energy": 584.6061,
+        "flat_ratio": 0.8596,
+        "palette_80": 3,
+        "distinct_colors": 69
+      },
+      "candidates": [
+        {
+          "variant": "balanced",
+          "strength": 1,
+          "colors": 8,
+          "mask_scale": 0.65,
+          "spatial": 10.0,
+          "color": 32.0,
+          "soften": 0.8,
+          "face_count": 1,
+          "identity_similarity": 0.6025084853172302,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              30.0,
+              30.0,
+              29.0
+            ],
+            "border_abs_rgb": 5.3389,
+            "mean_luma": 41.7987,
+            "median_luma": 32.0,
+            "mean_saturation": 0.0632,
+            "edge_density": 0.0194,
+            "laplacian_energy": 734.4817,
+            "flat_ratio": 0.8216,
+            "palette_80": 5,
+            "distinct_colors": 73
+          }
+        },
+        {
+          "variant": "flat_a",
+          "strength": 2,
+          "colors": 6,
+          "mask_scale": 0.55,
+          "spatial": 14.0,
+          "color": 40.0,
+          "soften": 1.5,
+          "face_count": 1,
+          "identity_similarity": 0.5572729706764221,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              31.0,
+              31.0,
+              30.0
+            ],
+            "border_abs_rgb": 4.9783,
+            "mean_luma": 42.0107,
+            "median_luma": 31.0,
+            "mean_saturation": 0.0656,
+            "edge_density": 0.0177,
+            "laplacian_energy": 584.6061,
+            "flat_ratio": 0.8596,
+            "palette_80": 3,
+            "distinct_colors": 69
+          }
+        },
+        {
+          "variant": "flat_b",
+          "strength": 3,
+          "colors": 4,
+          "mask_scale": 0.5,
+          "spatial": 18.0,
+          "color": 48.0,
+          "soften": 2.0,
+          "face_count": 1,
+          "identity_similarity": 0.3700619637966156,
+          "style_status": "accepted_for_review",
+          "style_reasons": [],
+          "metrics": {
+            "width": 1792,
+            "height": 1024,
+            "border_rgb": [
+              31.0,
+              31.0,
+              29.0
+            ],
+            "border_abs_rgb": 3.5143,
+            "mean_luma": 38.1903,
+            "median_luma": 31.0,
+            "mean_saturation": 0.0538,
+            "edge_density": 0.0133,
+            "laplacian_energy": 197.1254,
+            "flat_ratio": 0.9268,
+            "palette_80": 2,
+            "distinct_colors": 52
+          }
+        }
+      ],
+      "output": "productions\\609_identity_global_rebuild_20261208\\portrait_base_adaptive_candidates\\liu_jian_minister_prime__portrait.png",
+      "output_sha256": "0f5ab63545558a798d47b54aa0860ffde10b730702872d7b1da005671d8c0935"
+    }
+  ]
+}
