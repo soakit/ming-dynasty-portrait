@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="明朝人物 1—882 集头图与全身图审阅定稿工作台"
+    />
+    <title>明代人物 · 造型定稿台</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.mjs"></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="返回头图定稿台首页">
+        <span class="brand-seal" aria-hidden="true">明</span>
+        <span class="brand-copy">
+          <strong>人物造型库</strong>
+          <small>IDENTITY REVIEW</small>
+        </span>
+      </a>
+
+      <nav class="asset-tabs" aria-label="人物图类型">
+        <button class="asset-tab active" data-asset-kind="head" type="button">
+          <span>头图</span>
+          <small id="asset-count-head">载入中</small>
+        </button>
+        <button class="asset-tab" data-asset-kind="figure" type="button">
+          <span>全身图</span>
+          <small id="asset-count-figure">载入中</small>
+        </button>
+      </nav>
+
+      <div class="topbar-progress">
+        <div class="progress-copy">
+          <span>本轮进度</span>
+          <strong id="header-progress-text">-- / --</strong>
+        </div>
+        <div
+          class="progress-ring"
+          id="header-progress-ring"
+          role="progressbar"
+          aria-label="头图定稿进度"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <span id="header-progress-percent">0%</span>
+        </div>
+      </div>
+    </header>
+
+    <button
+      class="mobile-filter-toggle"
+      id="mobile-filter-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="filter-panel"
+    >
+      <span class="filter-toggle-icon" aria-hidden="true"></span>
+      筛选人物
+      <b id="mobile-filter-count">全部</b>
+    </button>
+
+    <div class="workspace">
+      <aside class="filter-panel" id="filter-panel">
+        <div class="filter-heading">
+          <div>
+            <p class="eyebrow">REVIEW FILTER</p>
+            <h2>审片筛选</h2>
+          </div>
+          <button class="text-button" id="reset-filters" type="button">
+            重置
+          </button>
+        </div>
+
+        <section class="filter-section">
+          <div class="filter-section-title">
+            <span>剧集范围</span>
+            <button class="mini-button" id="reset-episode-range" type="button">
+              全部
+            </button>
+          </div>
+          <div class="episode-range" aria-label="按剧集区间筛选">
+            <label>
+              <span>起始</span>
+              <input id="episode-start" type="number" inputmode="numeric" min="1" max="882" />
+            </label>
+            <i>—</i>
+            <label>
+              <span>结束</span>
+              <input id="episode-end" type="number" inputmode="numeric" min="1" max="882" />
+            </label>
+          </div>
+          <div class="range-presets" id="range-presets">
+            <button type="button" data-range-start="1" data-range-end="882">全部</button>
+            <button type="button" data-range-start="1" data-range-end="608">1–608</button>
+            <button type="button" data-range-start="609" data-range-end="882">609–882</button>
+            <button type="button" data-range-start="611" data-range-end="630">有分镜</button>
+          </div>
+          <p class="filter-note" id="episode-range-note"></p>
+        </section>
+
+        <section class="filter-section">
+          <label class="filter-section-title" for="people-search">
+            <span>检索</span>
+            <kbd>/</kbd>
+          </label>
+          <div class="search-field">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input
+              id="people-search"
+              type="search"
+              placeholder="姓名、身份、服饰或描述"
+              autocomplete="off"
+            />
+            <button
+              class="clear-search"
+              id="clear-search"
+              type="button"
+              aria-label="清空检索"
+              hidden
+            >
+              ×
+            </button>
+          </div>
+        </section>
+
+        <section class="filter-section">
+          <div class="filter-section-title"><span>定稿状态</span></div>
+          <div class="status-stack" id="status-filters">
+            <button class="status-filter active" data-status="all" type="button">
+              <span class="status-dot all"></span>
+              全部阶段
+              <b id="status-count-all">0</b>
+            </button>
+            <button class="status-filter" data-status="pending" type="button">
+              <span class="status-dot pending"></span>
+              待定稿
+              <b id="status-count-pending">0</b>
+            </button>
+            <button class="status-filter" data-status="finalized" type="button">
+              <span class="status-dot finalized"></span>
+              已定稿
+              <b id="status-count-finalized">0</b>
+            </button>
+          </div>
+        </section>
+
+        <section class="filter-section legend-section">
+          <div class="filter-section-title"><span>操作提示</span></div>
+          <ul class="legend-list">
+            <li><i class="legend-radio"></i> 点候选图即选中定稿图</li>
+            <li><i class="legend-check"></i> 勾选阶段可批量重新生成</li>
+            <li><i class="legend-zoom"></i> 点放大镜与参考图对照</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">MING DYNASTY · 1—882</p>
+            <h1>人物造型<br /><em>定稿工作台</em></h1>
+            <p class="hero-description">
+              以历史参考图为锚点，逐类审阅头图与全身图。
+              没有现有资产的阶段不会显示；定稿会记录来源与 SHA-256。
+            </p>
+            <div class="hero-ribbon">
+              <span>参考图</span>
+              <i></i>
+              <span>候选审阅</span>
+              <i></i>
+              <span>定稿归档</span>
+            </div>
+          </div>
+          <div class="hero-stats" id="hero-stats" aria-label="本轮统计">
+            <div class="hero-stat skeleton-block"></div>
+            <div class="hero-stat skeleton-block"></div>
+            <div class="hero-stat skeleton-block"></div>
+            <div class="hero-stat skeleton-block"></div>
+          </div>
+        </section>
+
+        <section class="result-toolbar">
+          <div>
+            <p class="eyebrow">SELECTED RANGE</p>
+            <h2 id="result-title">正在载入人物…</h2>
+            <p id="result-subtitle">读取角色圣经、分镜清单与头图候选。</p>
+          </div>
+          <div class="toolbar-actions">
+            <button class="secondary-button" id="select-visible-pending" type="button">
+              选中当前待定阶段
+            </button>
+            <button class="secondary-button" id="clear-regen-selection" type="button">
+              清空生成勾选
+            </button>
+          </div>
+        </section>
+
+        <section id="role-list" class="role-list" aria-live="polite">
+          <div class="loading-state">
+            <div class="loading-mark"><span>明</span></div>
+            <p>正在整理人物档案与候选图…</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="selection-dock" id="selection-dock" hidden>
+      <div class="dock-selection">
+        <span class="dock-icon selected" aria-hidden="true"></span>
+        <span>
+          <strong id="dock-selected-count">0</strong>
+          <small>个候选待定稿</small>
+        </span>
+      </div>
+      <div class="dock-divider"></div>
+      <div class="dock-selection">
+        <span class="dock-icon regenerate" aria-hidden="true"></span>
+        <span>
+          <strong id="dock-regen-count">0</strong>
+          <small>个阶段待重生成</small>
+        </span>
+      </div>
+      <div class="dock-actions">
+        <button class="quiet-button" id="clear-dock" type="button">清空</button>
+        <button class="secondary-button compact" id="bulk-regenerate" type="button">
+          批量重生成
+        </button>
+        <button class="primary-button" id="bulk-finalize" type="button">
+          批量提交定稿
+        </button>
+      </div>
+    </div>
+
+    <div class="modal" id="image-modal" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" type="button" data-close-modal aria-label="关闭">
+          ×
+        </button>
+        <div class="modal-visual">
+          <img id="modal-candidate-image" alt="" />
+        </div>
+        <div class="modal-copy">
+          <p class="eyebrow">CANDIDATE INSPECTION</p>
+          <h2 id="modal-title">候选图</h2>
+          <p class="modal-role" id="modal-role"></p>
+          <div class="modal-reference" id="modal-reference"></div>
+          <dl class="modal-meta" id="modal-meta"></dl>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-actions">
+            <button class="primary-button" id="modal-select" type="button">
+              选为定稿候选
+            </button>
+            <button class="secondary-button" id="modal-open-folder" type="button">
+              打开文件夹
+            </button>
+            <a
+              class="secondary-button"
+              id="modal-open-full"
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              查看原图
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="job-tray" id="job-tray" hidden aria-live="assertive">
+      <div class="job-head">
+        <span class="job-spinner" aria-hidden="true"></span>
+        <div>
+          <strong id="job-title">正在重新生成</strong>
+          <small id="job-subtitle">生成任务已进入队列</small>
+        </div>
+        <button id="dismiss-job" type="button" aria-label="收起任务提示">×</button>
+      </div>
+      <div class="job-track"><span id="job-progress"></span></div>
+    </div>
+
+    <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+    <noscript>
+      <div class="noscript">此页面需要启用 JavaScript 才能审阅和提交头图。</div>
+    </noscript>
+  </body>
+</html>

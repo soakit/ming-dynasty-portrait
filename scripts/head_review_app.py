@@ -1,0 +1,1449 @@
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import io
+import json
+import mimetypes
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+import threading
+import uuid
+import webbrowser
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Iterable, Mapping
+from urllib.parse import parse_qs, unquote, urlparse
+
+from PIL import Image, UnidentifiedImageError
+
+
+ROOT = Path(__file__).resolve().parents[1]
+LIBRARY_ID = "609_882"
+EPISODE_START = 1
+EPISODE_END = 882
+STATE_ROOT = Path("review/head_review/state")
+FINALIZED_ROOT = Path("review/head_review/finalized_heads")
+REGENERATED_ROOT = Path("review/head_review/candidates")
+JOBS_ROOT = Path("review/head_review/jobs")
+JOBS_STATE_ROOT = Path("review/head_review/state/jobs")
+THUMBNAIL_ROOT = Path("review/head_review/.cache/thumbs")
+CANDIDATE_QUALITY_MANIFEST = Path("review/head_review/candidate_quality.json")
+
+HEAD_CANDIDATE_SOURCES_609_882 = (
+    ("当前正式版", Path("assets/character_heads")),
+    (
+        "609 定稿风格",
+        Path(
+            "productions/609_882_head_style_postpass_20261207/"
+            "heads_style_balanced_final_1792x1024"
+        ),
+    ),
+    (
+        "重建修正",
+        Path("productions/non_609_head_rebuild/planned/heads_1792x1024"),
+    ),
+    (
+        "初轮候选",
+        Path("productions/609_882_head_candidates_20261206/candidates"),
+    ),
+    (
+        "风格重绘候选",
+        Path("productions/609_882_head_style_refinement_20261207/candidates"),
+    ),
+    (
+        "身份重建候选",
+        Path("productions/609_identity_global_rebuild_20261208/candidates"),
+    ),
+    ("页面重生成", REGENERATED_ROOT),
+)
+FIGURE_CANDIDATE_SOURCES_609_882 = (
+    ("当前正式版", Path("assets/character_figures_v1")),
+)
+HEAD_CANDIDATE_SOURCES_1_608 = (
+    (
+        "609 定稿风格",
+        Path(
+            "productions/609_style_heads_1_608_20261207/"
+            "heads_final_1792x1024"
+        ),
+    ),
+    (
+        "构图安全版",
+        Path(
+            "productions/609_style_heads_1_608_20261207/"
+            "heads_face_safe_1792x1024"
+        ),
+    ),
+    (
+        "AINC 全量候选",
+        Path("productions/609_style_heads_1_608_pilot_20261207/candidates"),
+    ),
+    (
+        "本地混合候选",
+        Path(
+            "productions/609_style_heads_1_608_pilot_20261207/"
+            "local_hybrid/candidates"
+        ),
+    ),
+    (
+        "定向返工",
+        Path("productions/609_style_heads_1_608_retry_20261207/candidates"),
+    ),
+    (
+        "第三轮返工",
+        Path("productions/609_style_heads_1_608_round3_20261207/candidates"),
+    ),
+    (
+        "第四轮返工",
+        Path("productions/609_style_heads_1_608_round4_20261207/candidates"),
+    ),
+    (
+        "第五轮返工",
+        Path("productions/609_style_heads_1_608_round5_20261207/candidates"),
+    ),
+    (
+        "第六轮返工",
+        Path("productions/609_style_heads_1_608_round6_20261207/candidates"),
+    ),
+)
+LIBRARY_CONFIGS = {
+    "1_608": {
+        "label": "1–608",
+        "bible": Path("character_refs/_character_bible_1_608.json"),
+        "sources": {
+            "head": HEAD_CANDIDATE_SOURCES_1_608,
+            "figure": (
+                ("当前正式版", Path("assets/character_figures_v1_1_608")),
+            ),
+        },
+        "can_regenerate_head": False,
+    },
+    "609_882": {
+        "label": "609–882",
+        "bible": Path("character_refs/_character_bible.json"),
+        "sources": {
+            "head": HEAD_CANDIDATE_SOURCES_609_882,
+            "figure": FIGURE_CANDIDATE_SOURCES_609_882,
+        },
+        "head_candidate_subdir_sources": (
+            (
+                "身份重建",
+                Path("productions/609_identity_global_rebuild_20261208"),
+            ),
+        ),
+        "can_regenerate_head": True,
+    },
+}
+ASSET_KIND_CONFIGS = {
+    "head": {
+        "label": "头图",
+        "finalized_root": FINALIZED_ROOT,
+    },
+    "figure": {
+        "label": "全身图",
+        "finalized_root": Path("review/head_review/finalized_figures"),
+    },
+}
+PRESENTATION_REUSE = {
+    "chou_luan_decline": "chou_luan_prime",
+    "shen_lian_exile": "shen_lian_prime",
+    "yan_shifan_fall": "yan_shifan_prime",
+}
+
+
+class ReviewDataError(RuntimeError):
+    pass
+
+
+def _read_json(path: Path, default: Any) -> Any:
+    if not path.is_file():
+        return default
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def _write_json_atomic(path: Path, value: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        "w",
+        encoding="utf-8",
+        dir=path.parent,
+        prefix=f".{path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as handle:
+        json.dump(value, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+        temporary = Path(handle.name)
+    os.replace(temporary, path)
+
+
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def _image_size(path: Path) -> tuple[int, int]:
+    try:
+        with Image.open(path) as image:
+            return image.size
+    except (OSError, UnidentifiedImageError):
+        return (0, 0)
+
+
+def _media_id(prefix: str, value: str) -> str:
+    digest = hashlib.sha256(value.encode("utf-8")).hexdigest()[:20]
+    return f"{prefix}-{digest}"
+
+
+def _relative(root: Path, path: Path) -> str:
+    return path.resolve().relative_to(root.resolve()).as_posix()
+
+
+def _candidate_record(
+    root: Path,
+    path: Path,
+    source: str,
+    quality_index: Mapping[str, Mapping[str, Any]] | None = None,
+) -> dict[str, Any]:
+    relative_path = _relative(root, path)
+    sha256 = _sha256(path)
+    width, height = _image_size(path)
+    candidate_id = _media_id("candidate", f"{relative_path}:{sha256}")
+    quality = None
+    if quality_index is not None:
+        quality = quality_index.get(sha256) or quality_index.get(
+            relative_path.casefold()
+        )
+    return {
+        "id": candidate_id,
+        "source": source,
+        "filename": path.name,
+        "relative_path": relative_path,
+        "sha256": sha256,
+        "width": width,
+        "height": height,
+        "bytes": path.stat().st_size,
+        "modified_at": datetime.fromtimestamp(
+            path.stat().st_mtime,
+            tz=timezone.utc,
+        ).isoformat(),
+        "quality": dict(quality) if isinstance(quality, Mapping) else None,
+        "thumb_url": f"/media/{candidate_id}?variant=thumb",
+        "full_url": f"/media/{candidate_id}?variant=full",
+    }
+
+
+def _candidate_paths(directory: Path, base_name: str) -> list[Path]:
+    if not directory.is_dir():
+        return []
+    paths = {
+        directory / f"{base_name}.png",
+        *directory.glob(f"{base_name}__*.png"),
+        *directory.glob(f"*__{base_name}__*.png"),
+    }
+    return sorted(path for path in paths if path.is_file())
+
+
+def _asset_candidates(
+    root: Path,
+    library_id: str,
+    base_name: str,
+    kind: str,
+    quality_index: Mapping[str, Mapping[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    library = LIBRARY_CONFIGS[library_id]
+    seen_hashes: set[str] = set()
+    candidates: list[dict[str, Any]] = []
+    for source, relative_dir in library["sources"][kind]:
+        for path in _candidate_paths(root / relative_dir, base_name):
+            record = _candidate_record(
+                root,
+                path,
+                source,
+                quality_index,
+            )
+            if record["sha256"] in seen_hashes:
+                continue
+            seen_hashes.add(record["sha256"])
+            candidates.append(record)
+
+    if kind == "head":
+        for source_prefix, relative_root in library.get(
+            "head_candidate_subdir_sources",
+            (),
+        ):
+            source_root = root / relative_root
+            if not source_root.is_dir():
+                continue
+            for directory in sorted(source_root.glob("*_candidates")):
+                if not directory.is_dir():
+                    continue
+                source = (
+                    f"{source_prefix}·"
+                    f"{directory.name.removesuffix('_candidates')}"
+                )
+                for path in _candidate_paths(directory, base_name):
+                    record = _candidate_record(
+                        root,
+                        path,
+                        source,
+                        quality_index,
+                    )
+                    if record["sha256"] in seen_hashes:
+                        continue
+                    seen_hashes.add(record["sha256"])
+                    candidates.append(record)
+
+    generated_dir = root / REGENERATED_ROOT
+    if kind == "head" and generated_dir.is_dir():
+        for path in generated_dir.glob(f"{base_name}__regen__*.png"):
+            record = _candidate_record(
+                root,
+                path,
+                "页面重生成",
+                quality_index,
+            )
+            if record["sha256"] in seen_hashes:
+                continue
+            seen_hashes.add(record["sha256"])
+            candidates.append(record)
+    return candidates
+
+
+def _stage_candidates(root: Path, base_name: str) -> list[dict[str, Any]]:
+    return _asset_candidates(root, LIBRARY_ID, base_name, "head")
+
+
+def _reference_record(root: Path, role: Mapping[str, Any]) -> dict[str, Any]:
+    value = str(role.get("reference_file") or "").strip()
+    path = root / value if value else None
+    if path is not None and path.is_file():
+        relative_path = _relative(root, path)
+        sha256 = _sha256(path)
+        reference_id = _media_id("reference", f"{relative_path}:{sha256}")
+        width, height = _image_size(path)
+        return {
+            "kind": "image",
+            "id": reference_id,
+            "relative_path": relative_path,
+            "sha256": sha256,
+            "width": width,
+            "height": height,
+            "thumb_url": f"/media/{reference_id}?variant=thumb",
+            "full_url": f"/media/{reference_id}?variant=full",
+            "status": role.get("reference_status") or "",
+            "source_url": role.get("reference_url") or "",
+        }
+    return {
+        "kind": "missing",
+        "status": role.get("reference_status") or "",
+        "reason": role.get("reference_audit_reason")
+        or "该角色没有通过核验的历史参考图",
+    }
+
+
+def _episode_texts(root: Path) -> dict[int, str]:
+    import csv
+
+    texts: dict[int, str] = {}
+    for path in sorted((root / "ai_manifests").glob("第*集_manifest.csv")):
+        match = re.fullmatch(r"第(\d+)集_manifest\.csv", path.name)
+        if match is None:
+            continue
+        episode = int(match.group(1))
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            rows = csv.DictReader(handle)
+            texts[episode] = "\n".join(str(row.get("prompt") or "") for row in rows)
+    return texts
+
+
+def _role_needles(role_id: str, role: Mapping[str, Any]) -> tuple[str, ...]:
+    values: list[str] = [str(role.get("display_name") or "")]
+    aliases = role.get("aliases")
+    if isinstance(aliases, list):
+        values.extend(str(value) for value in aliases)
+    display = str(role.get("display_name") or "")
+    if display.endswith("帝") and len(display) > 2:
+        values.append(display[:-1])
+    values.extend([role_id, role_id.replace("_", " "), role_id.title()])
+    seen: set[str] = set()
+    return tuple(
+        value
+        for value in (item.strip() for item in values)
+        if value and not (value in seen or seen.add(value))
+    )
+
+
+def _role_appearances(
+    role_id: str,
+    role: Mapping[str, Any],
+    episode_texts: Mapping[int, str],
+) -> list[int]:
+    first_episode = int(role.get("first_episode") or 0)
+    needles = _role_needles(role_id, role)
+    appearances = [
+        episode
+        for episode, text in sorted(episode_texts.items())
+        if any(needle in text for needle in needles)
+    ]
+    if first_episode > 0:
+        appearances.append(first_episode)
+    return sorted(set(appearances))
+
+
+def _load_finalization_state(root: Path) -> dict[str, Any]:
+    return _read_json(
+        root / STATE_ROOT / "finalizations.json",
+        {"schema_version": 1, "assets": {}},
+    )
+
+
+def _load_release_approvals(
+    root: Path,
+) -> dict[tuple[str, str, str, str], dict[str, Any]]:
+    value = _read_json(
+        root / "character_refs/_release_approvals.json",
+        {"approvals": []},
+    )
+    approvals = value.get("approvals", [])
+    if not isinstance(approvals, list):
+        return {}
+    result: dict[tuple[str, str, str, str], dict[str, Any]] = {}
+    for approval in approvals:
+        if not isinstance(approval, dict):
+            continue
+        library_id = str(approval.get("library_id") or "")
+        if library_id not in LIBRARY_CONFIGS:
+            continue
+        kind = str(approval.get("kind") or "")
+        if kind not in ASSET_KIND_CONFIGS:
+            continue
+        role_id = str(approval.get("role_id") or "")
+        stage_id = str(approval.get("stage_id") or "")
+        path = str(approval.get("path") or "").replace("\\", "/")
+        if role_id and stage_id and path:
+            result[(library_id, kind, role_id, stage_id)] = approval
+    return result
+
+
+def _build_asset_record(
+    root: Path,
+    *,
+    library_id: str,
+    role_id: str,
+    stage_id: str,
+    base_name: str,
+    kind: str,
+    finalized_assets: Mapping[str, Any],
+    release_approvals: Mapping[tuple[str, str, str, str], Mapping[str, Any]],
+    quality_index: Mapping[str, Mapping[str, Any]] | None = None,
+) -> dict[str, Any]:
+    asset_key = f"{library_id}:{role_id}:{stage_id}:{kind}"
+    candidates = _asset_candidates(
+        root,
+        library_id,
+        base_name,
+        kind,
+        quality_index,
+    )
+    finalization = finalized_assets.get(asset_key)
+    if isinstance(finalization, dict):
+        finalization = {
+            **finalization,
+            "approval_kind": "workspace_finalization",
+        }
+    approval = release_approvals.get((library_id, kind, role_id, stage_id))
+    if not finalization and approval is not None:
+        approved_path = str(approval.get("path") or "").replace("\\", "/")
+        candidate = next(
+            (
+                item
+                for item in candidates
+                if item["relative_path"] == approved_path
+                and item["sha256"] == approval.get("sha256")
+            ),
+            None,
+        )
+        if candidate is not None:
+            finalization = {
+                "approval_kind": "release_approval",
+                "candidate_id": candidate["id"],
+                "candidate_source": candidate["source"],
+                "source_path": candidate["relative_path"],
+                "finalized_path": approved_path,
+                "sha256": candidate["sha256"],
+                "finalized_at": approval.get("approved_at") or "",
+                "operator": approval.get("operator") or "",
+                "reason": approval.get("reason") or "",
+                "approval_report": approval.get("approval_report") or "",
+            }
+    candidates.sort(
+        key=lambda item: (
+            item["id"] != (finalization or {}).get("candidate_id"),
+            -float((item.get("quality") or {}).get("score") or -1),
+            item["source"],
+            item["relative_path"],
+        )
+    )
+    return {
+        "asset_key": asset_key,
+        "library_id": library_id,
+        "base_name": base_name,
+        "kind": kind,
+        "candidates": candidates,
+        "candidate_count": len(candidates),
+        "finalization": finalization,
+        "can_regenerate": bool(
+            kind == "head"
+            and LIBRARY_CONFIGS[library_id]["can_regenerate_head"]
+        ),
+    }
+
+
+def _load_candidate_quality(
+    root: Path,
+) -> dict[str, Mapping[str, Any]]:
+    value = _read_json(
+        root / CANDIDATE_QUALITY_MANIFEST,
+        {"candidates": []},
+    )
+    candidates = value.get("candidates", [])
+    if not isinstance(candidates, list):
+        return {}
+    index: dict[str, Mapping[str, Any]] = {}
+    for candidate in candidates:
+        if not isinstance(candidate, Mapping):
+            continue
+        sha256 = str(candidate.get("sha256") or "")
+        relative_path = str(candidate.get("relative_path") or "").replace(
+            "\\",
+            "/",
+        ).casefold()
+        if sha256:
+            index[sha256] = candidate
+        if relative_path:
+            index[relative_path] = candidate
+    return index
+
+
+def build_review_data(
+    root: Path = ROOT,
+    *,
+    start_episode: int = EPISODE_START,
+    end_episode: int = EPISODE_END,
+) -> dict[str, Any]:
+    root = root.resolve()
+    episode_texts = _episode_texts(root)
+    finalization_state = _load_finalization_state(root)
+    release_approvals = _load_release_approvals(root)
+    quality_index = _load_candidate_quality(root)
+    finalized_assets = finalization_state.get("assets", {})
+    if not isinstance(finalized_assets, dict):
+        finalized_assets = {}
+
+    roles: list[dict[str, Any]] = []
+    loaded_libraries: list[str] = []
+    bible_bounds: list[tuple[int, int]] = []
+    for library_id, library_config in LIBRARY_CONFIGS.items():
+        bible_path = root / library_config["bible"]
+        if not bible_path.is_file():
+            continue
+        bible = _read_json(bible_path, {})
+        bible_roles = bible.get("roles")
+        if not isinstance(bible_roles, dict):
+            raise ReviewDataError(f"character bible has no roles: {bible_path}")
+        batch = bible.get("batch")
+        if not isinstance(batch, dict):
+            batch = {}
+        bible_bounds.append(
+            (
+                int(batch.get("start_episode") or EPISODE_START),
+                int(batch.get("end_episode") or EPISODE_END),
+            )
+        )
+        loaded_libraries.append(library_id)
+        for role_id, role_value in bible_roles.items():
+            if not isinstance(role_value, dict):
+                continue
+            first_episode = int(role_value.get("first_episode") or 0)
+            if first_episode > end_episode:
+                continue
+            appearances = _role_appearances(role_id, role_value, episode_texts)
+            stages_value = role_value.get("stages")
+            if not isinstance(stages_value, dict):
+                continue
+            stages: list[dict[str, Any]] = []
+            for stage_id, stage_value in stages_value.items():
+                stage = stage_value if isinstance(stage_value, dict) else {}
+                base_name = f"{role_id}_{stage_id}"
+                asset_records = {
+                    kind: _build_asset_record(
+                        root,
+                        library_id=library_id,
+                        role_id=role_id,
+                        stage_id=stage_id,
+                        base_name=base_name,
+                        kind=kind,
+                        finalized_assets=finalized_assets,
+                        release_approvals=release_approvals,
+                        quality_index=quality_index,
+                    )
+                    for kind in ASSET_KIND_CONFIGS
+                }
+                stage_assets = {
+                    kind: value
+                    for kind, value in asset_records.items()
+                    if value["candidates"] or kind == "head"
+                }
+                head_asset = asset_records["head"]
+                stages.append(
+                    {
+                        "asset_key": head_asset["asset_key"],
+                        "library_id": library_id,
+                        "base_name": base_name,
+                        "stage_id": stage_id,
+                        "stage_label": stage.get("label") or stage_id,
+                        "age": stage.get("age") or "",
+                        "prompt": stage.get("prompt") or "",
+                        "appearances": appearances,
+                        "candidates": head_asset["candidates"],
+                        "candidate_count": head_asset["candidate_count"],
+                        "finalization": head_asset["finalization"],
+                        "assets": stage_assets,
+                    }
+                )
+            stages_by_id = {stage["stage_id"]: stage for stage in stages}
+            for stage in stages:
+                head_asset = stage["assets"].get("head")
+                if head_asset is None or head_asset["candidates"]:
+                    continue
+                base_name = PRESENTATION_REUSE.get(stage["base_name"])
+                if not base_name:
+                    continue
+                source_stage = next(
+                    (
+                        value
+                        for value in stages
+                        if value["base_name"] == base_name
+                    ),
+                    stages_by_id.get(base_name.removeprefix(f"{role_id}_")),
+                )
+                source_head = (
+                    source_stage["assets"].get("head") if source_stage else None
+                )
+                if not source_head or not source_head["candidates"]:
+                    continue
+                head_asset["candidates"] = [
+                    {
+                        **candidate,
+                        "source": f"复用「{source_stage['stage_label']}」身份",
+                        "reused_from": source_head["asset_key"],
+                    }
+                    for candidate in source_head["candidates"]
+                ]
+                head_asset["candidate_count"] = len(head_asset["candidates"])
+                head_asset["presentation_reuse"] = source_head["asset_key"]
+            for stage in stages:
+                head_asset = stage["assets"].get("head", {})
+                stage["asset_key"] = head_asset.get("asset_key", "")
+                stage["candidates"] = head_asset.get("candidates", [])
+                stage["candidate_count"] = head_asset.get("candidate_count", 0)
+                stage["finalization"] = head_asset.get("finalization")
+                stage["presentation_reuse"] = head_asset.get("presentation_reuse")
+            if not any(
+                asset["candidates"]
+                for stage in stages
+                for asset in stage["assets"].values()
+            ):
+                continue
+            identity_card = role_value.get("identity_card")
+            if not isinstance(identity_card, dict):
+                identity_card = {}
+            description = {
+                "identity_dna": role_value.get("identity_dna") or "",
+                "costume": role_value.get("costume") or "",
+                "archetype": role_value.get("archetype") or "",
+                "review_zh": identity_card.get("review_zh") or "",
+                "portrait_description": role_value.get("portrait_description") or "",
+                "reference_status": role_value.get("reference_status") or "",
+            }
+            roles.append(
+                {
+                    "library_id": library_id,
+                    "library_label": library_config["label"],
+                    "role_id": role_id,
+                    "display_name": role_value.get("display_name") or role_id,
+                    "first_episode": first_episode,
+                    "appearances": appearances,
+                    "reference": _reference_record(root, role_value),
+                    "description": description,
+                    "stages": stages,
+                }
+            )
+
+    if not loaded_libraries:
+        raise ReviewDataError("no character bible is available")
+
+    roles.sort(
+        key=lambda item: (
+            item["first_episode"],
+            item["library_id"],
+            item["display_name"],
+        )
+    )
+    manifest_episodes = sorted(episode_texts)
+    range_start = min(
+        [start_episode, *(value[0] for value in bible_bounds)],
+    )
+    range_end = max(
+        [end_episode, *(value[1] for value in bible_bounds)],
+    )
+    kind_summaries: dict[str, dict[str, int]] = {}
+    for kind, config in ASSET_KIND_CONFIGS.items():
+        matching = [
+            (role, stage, stage["assets"][kind])
+            for role in roles
+            for stage in role["stages"]
+            if kind in stage["assets"] and stage["assets"][kind]["candidates"]
+        ]
+        kind_summaries[kind] = {
+            "role_count": len(
+                {(role["library_id"], role["role_id"]) for role, _, _ in matching}
+            ),
+            "stage_count": len(matching),
+            "candidate_count": sum(
+                asset["candidate_count"] for _, _, asset in matching
+            ),
+            "finalized_count": sum(
+                1 for _, _, asset in matching if asset.get("finalization")
+            ),
+        }
+    head_summary = kind_summaries["head"]
+    return {
+        "schema_version": 1,
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "library_id": "all",
+        "library_ids": loaded_libraries,
+        "summary": dict(head_summary),
+        "kind_summaries": kind_summaries,
+        "asset_kinds": [
+            {
+                "id": kind,
+                "label": config["label"],
+                "available_count": kind_summaries[kind]["stage_count"],
+                **kind_summaries[kind],
+            }
+            for kind, config in ASSET_KIND_CONFIGS.items()
+        ],
+        "episode_range": {
+            "start": range_start,
+            "end": range_end,
+            "manifest_episodes": manifest_episodes,
+        },
+        "roles": roles,
+    }
+
+
+def _find_stage(
+    data: Mapping[str, Any],
+    asset_key: str,
+) -> tuple[Mapping[str, Any], Mapping[str, Any]]:
+    for role in data.get("roles", []):
+        for stage in role.get("stages", []):
+            if stage.get("asset_key") == asset_key:
+                return role, stage
+    raise ValueError(f"unknown asset key: {asset_key}")
+
+
+def _find_asset(
+    data: Mapping[str, Any],
+    asset_key: str,
+) -> tuple[Mapping[str, Any], Mapping[str, Any], Mapping[str, Any]]:
+    for role in data.get("roles", []):
+        for stage in role.get("stages", []):
+            for asset in stage.get("assets", {}).values():
+                if asset.get("asset_key") == asset_key:
+                    return role, stage, asset
+    raise ValueError(f"unknown asset key: {asset_key}")
+
+
+def finalize_selections(
+    root: Path = ROOT,
+    items: Iterable[Mapping[str, str]] = (),
+    *,
+    data: Mapping[str, Any] | None = None,
+) -> dict[str, Any]:
+    root = root.resolve()
+    review_data = data or build_review_data(root)
+    state = _load_finalization_state(root)
+    assets = state.setdefault("assets", {})
+    if not isinstance(assets, dict):
+        assets = {}
+        state["assets"] = assets
+
+    pending: list[tuple[str, dict[str, Any], Path]] = []
+    for item in items:
+        asset_key = str(item.get("asset_key") or "").strip()
+        candidate_id = str(item.get("candidate_id") or "").strip()
+        if not asset_key or not candidate_id:
+            raise ValueError("asset_key and candidate_id are required")
+        role, stage, asset = _find_asset(review_data, asset_key)
+        candidate = next(
+            (
+                value
+                for value in asset.get("candidates", [])
+                if value.get("id") == candidate_id
+            ),
+            None,
+        )
+        if candidate is None:
+            raise ValueError(
+                f"candidate does not belong to asset {asset_key}: {candidate_id}"
+            )
+        source_path = root / candidate["relative_path"]
+        if not source_path.is_file():
+            raise ValueError(f"candidate file is missing: {source_path}")
+        actual_sha256 = _sha256(source_path)
+        if actual_sha256 != candidate["sha256"]:
+            raise ValueError(
+                f"candidate changed since review data was built: {source_path}"
+            )
+        library_id = str(asset["library_id"])
+        final_name = f"{role['role_id']}_{stage['stage_id']}.png"
+        if library_id != LIBRARY_ID:
+            final_name = f"{library_id}__{final_name}"
+        kind = str(asset["kind"])
+        final_root = ASSET_KIND_CONFIGS[kind]["finalized_root"]
+        pending.append((asset_key, dict(candidate), source_path))
+        assets[asset_key] = {
+            "library_id": library_id,
+            "role_id": role["role_id"],
+            "display_name": role["display_name"],
+            "stage_id": stage["stage_id"],
+            "stage_label": stage["stage_label"],
+            "kind": kind,
+            "candidate_id": candidate["id"],
+            "candidate_source": candidate["source"],
+            "source_path": candidate["relative_path"],
+            "sha256": candidate["sha256"],
+            "finalized_path": (final_root / final_name).as_posix(),
+            "finalized_at": datetime.now(timezone.utc).isoformat(),
+        }
+
+    for asset_key, candidate, source_path in pending:
+        final_path = root / assets[asset_key]["finalized_path"]
+        final_path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(
+            dir=final_path.parent,
+            prefix=f".{final_path.stem}.",
+            suffix=final_path.suffix,
+            delete=False,
+        ) as handle:
+            temporary = Path(handle.name)
+            handle.close()
+        shutil.copyfile(source_path, temporary)
+        os.replace(temporary, final_path)
+
+    state["schema_version"] = 1
+    state["updated_at"] = datetime.now(timezone.utc).isoformat()
+    _write_json_atomic(root / STATE_ROOT / "finalizations.json", state)
+    return state
+
+
+def build_regeneration_rows(
+    root: Path = ROOT,
+    data: Mapping[str, Any] | None = None,
+    asset_keys: Iterable[str] = (),
+) -> list[dict[str, Any]]:
+    root = root.resolve()
+    review_data = data or build_review_data(root)
+    requested = list(dict.fromkeys(str(value) for value in asset_keys))
+    if not requested:
+        raise ValueError("at least one asset key is required")
+    plan_path = (
+        root
+        / "productions/609_882_head_candidates_20261206/plan.json"
+    )
+    plan = _read_json(plan_path, {})
+    plan_rows = plan.get("rows") if isinstance(plan, dict) else {}
+    if not isinstance(plan_rows, dict):
+        plan_rows = {}
+
+    output: list[dict[str, Any]] = []
+    for asset_key in requested:
+        role, stage = _find_stage(review_data, asset_key)
+        base_name = str(stage["base_name"])
+        source_base_name = base_name
+        reuse_key = str(stage.get("presentation_reuse") or "")
+        if plan_rows.get(base_name) is None and reuse_key:
+            _, source_stage = _find_stage(review_data, reuse_key)
+            source_base_name = str(source_stage["base_name"])
+        row = plan_rows.get(base_name)
+        if row is None and source_base_name != base_name:
+            row = plan_rows.get(source_base_name)
+        if not isinstance(row, dict):
+            raise ValueError(f"generation plan is missing {base_name}")
+        raw_references = row.get("ref_images_json")
+        references: list[str] = []
+        if isinstance(raw_references, str) and raw_references.strip():
+            parsed = json.loads(raw_references)
+            if isinstance(parsed, list):
+                references.extend(str(value) for value in parsed if value)
+        if not references and row.get("ref_image"):
+            references.append(str(row["ref_image"]))
+        normalized_references = [
+            str(
+                (Path(value) if Path(value).is_absolute() else root / value).resolve()
+            )
+            for value in references
+        ]
+        output.append(
+            {
+                "asset_key": asset_key,
+                "role_id": role["role_id"],
+                "display_name": role["display_name"],
+                "stage_id": stage["stage_id"],
+                "stage_label": stage["stage_label"],
+                "name": row.get("name") or base_name,
+                "source_base_name": row.get("name") or source_base_name,
+                "prompt": row.get("prompt") or "",
+                "negative_prompt": row.get("negative_prompt") or "",
+                "size": row.get("size") or "1792*1024",
+                "provider": row.get("provider") or "new-api-image",
+                "model": row.get("model") or "gpt-image-2.6-flare",
+                "reference_paths": normalized_references,
+            }
+        )
+    return output
+
+
+class MediaRegistry:
+    def __init__(self, root: Path, data: Mapping[str, Any]) -> None:
+        self.root = root.resolve()
+        self.paths: dict[str, Path] = {}
+        for role in data.get("roles", []):
+            reference = role.get("reference", {})
+            if reference.get("kind") == "image" and reference.get("id"):
+                self.paths[str(reference["id"])] = (
+                    self.root / str(reference["relative_path"])
+                ).resolve()
+            for stage in role.get("stages", []):
+                asset_records = stage.get("assets")
+                if not isinstance(asset_records, dict):
+                    asset_records = {"head": {"candidates": stage.get("candidates", [])}}
+                for asset in asset_records.values():
+                    for candidate in asset.get("candidates", []):
+                        self.paths[str(candidate["id"])] = (
+                            self.root / str(candidate["relative_path"])
+                        ).resolve()
+
+    def resolve(self, media_id: str) -> Path:
+        path = self.paths.get(media_id)
+        if path is None:
+            raise ValueError(f"unknown media id: {media_id}")
+        try:
+            path.relative_to(self.root)
+        except ValueError as error:
+            raise ValueError(f"unknown media id: {media_id}") from error
+        if not path.is_file():
+            raise ValueError(f"media file is missing: {media_id}")
+        return path
+
+
+def _json_safe_error(error: BaseException) -> str:
+    message = str(error).replace(str(ROOT), "<project>")
+    return message[:1200]
+
+
+def _open_file_in_explorer(path: Path) -> None:
+    if os.name != "nt":
+        raise RuntimeError("opening a local folder is supported on Windows only")
+    subprocess.Popen(
+        ["explorer.exe", f"/select,{path}"],
+        close_fds=True,
+    )
+
+
+def _default_generation_runner(
+    rows: list[dict[str, Any]],
+    output_dir: Path,
+    state_file: Path,
+) -> list[dict[str, Any]]:
+    try:
+        from scripts.generate_images import run_batch
+    except ImportError:
+        from generate_images import run_batch  # type: ignore[no-redef]
+
+    manifest_path = state_file.parent / "manifest.csv"
+    fieldnames = [
+        "name",
+        "prompt",
+        "size",
+        "negative_prompt",
+        "ref_images_json",
+        "provider",
+        "model",
+    ]
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    with manifest_path.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fieldnames)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow(
+                {
+                    "name": row["name"],
+                    "prompt": row["prompt"],
+                    "size": row["size"],
+                    "negative_prompt": row["negative_prompt"],
+                    "ref_images_json": json.dumps(
+                        row["reference_paths"],
+                        ensure_ascii=False,
+                    ),
+                    "provider": row["provider"],
+                    "model": row["model"],
+                }
+            )
+    return run_batch(
+        manifest_path,
+        output_dir,
+        dry_run=False,
+        overwrite=False,
+        retries=2,
+        timeout=300.0,
+        min_interval=15.0,
+        max_concurrent=1,
+        max_consecutive_failures=3,
+        state_file=state_file,
+    )
+
+
+class ReviewApplication:
+    def __init__(
+        self,
+        root: Path = ROOT,
+        *,
+        generation_runner: Any = None,
+        folder_opener: Any = None,
+    ) -> None:
+        self.root = root.resolve()
+        self.generation_runner = (
+            generation_runner or _default_generation_runner
+        )
+        self.folder_opener = folder_opener or _open_file_in_explorer
+        self._lock = threading.RLock()
+        self._jobs: dict[str, dict[str, Any]] = {}
+        self.data: dict[str, Any] = {}
+        self.media_registry = MediaRegistry(self.root, {"roles": []})
+        self.refresh()
+
+    def refresh(self) -> dict[str, Any]:
+        with self._lock:
+            self.data = build_review_data(self.root)
+            self.media_registry = MediaRegistry(self.root, self.data)
+            return self.data
+
+    def state(self) -> dict[str, Any]:
+        return _load_finalization_state(self.root)
+
+    def finalize(self, items: Iterable[Mapping[str, str]]) -> dict[str, Any]:
+        normalized = list(items)
+        if not normalized:
+            raise ValueError("items must contain at least one selection")
+        result = finalize_selections(
+            self.root,
+            normalized,
+            data=self.data,
+        )
+        self.refresh()
+        return result
+
+    def _persist_job(self, job: Mapping[str, Any]) -> None:
+        _write_json_atomic(
+            self.root / JOBS_STATE_ROOT / f"{job['id']}.json",
+            job,
+        )
+
+    def _update_job(self, job_id: str, **changes: Any) -> dict[str, Any]:
+        with self._lock:
+            job = self._jobs[job_id]
+            job.update(changes)
+            job["updated_at"] = datetime.now(timezone.utc).isoformat()
+            self._persist_job(job)
+            return dict(job)
+
+    def start_regeneration(self, asset_keys: Iterable[str]) -> dict[str, Any]:
+        requested = list(dict.fromkeys(str(value) for value in asset_keys))
+        if not requested:
+            raise ValueError("asset_keys must contain at least one asset")
+        self.refresh()
+        rows = build_regeneration_rows(self.root, self.data, requested)
+        job_id = uuid.uuid4().hex
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+        job_dir = self.root / JOBS_ROOT / job_id
+        output_dir = self.root / REGENERATED_ROOT
+        job_dir.mkdir(parents=True, exist_ok=True)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        for row in rows:
+            row["name"] = f"{row['name']}__regen__{stamp}"
+        now = datetime.now(timezone.utc).isoformat()
+        job = {
+            "id": job_id,
+            "status": "queued",
+            "created_at": now,
+            "updated_at": now,
+            "started_at": "",
+            "finished_at": "",
+            "asset_keys": requested,
+            "total": len(rows),
+            "completed": 0,
+            "results": [],
+            "error": "",
+        }
+        with self._lock:
+            self._jobs[job_id] = job
+        self._persist_job(job)
+        thread = threading.Thread(
+            target=self._run_generation_job,
+            args=(job_id, rows, output_dir, job_dir / "generation_state.jsonl"),
+            name=f"head-review-generation-{job_id[:8]}",
+            daemon=True,
+        )
+        thread.start()
+        return dict(job)
+
+    def _run_generation_job(
+        self,
+        job_id: str,
+        rows: list[dict[str, Any]],
+        output_dir: Path,
+        state_file: Path,
+    ) -> None:
+        self._update_job(
+            job_id,
+            status="running",
+            started_at=datetime.now(timezone.utc).isoformat(),
+        )
+        try:
+            results = self.generation_runner(rows, output_dir, state_file)
+            normalized_results = (
+                [dict(value) for value in results]
+                if isinstance(results, list)
+                else []
+            )
+            failures = [
+                value
+                for value in normalized_results
+                if str(value.get("status")) in {"failed", "invalid"}
+            ]
+            completed = len(normalized_results)
+            status = "succeeded" if not failures else "partial"
+            if not normalized_results and rows:
+                status = "failed"
+            self.refresh()
+            self._update_job(
+                job_id,
+                status=status,
+                completed=completed,
+                results=normalized_results,
+                finished_at=datetime.now(timezone.utc).isoformat(),
+                error=(
+                    ""
+                    if not failures
+                    else f"{len(failures)} of {len(rows)} generations failed"
+                ),
+            )
+        except Exception as error:  # The job must retain a reviewable error.
+            self._update_job(
+                job_id,
+                status="failed",
+                finished_at=datetime.now(timezone.utc).isoformat(),
+                error=_json_safe_error(error),
+            )
+
+    def get_job(self, job_id: str) -> dict[str, Any]:
+        with self._lock:
+            job = self._jobs.get(job_id)
+            if job is not None:
+                return dict(job)
+        path = self.root / JOBS_STATE_ROOT / f"{job_id}.json"
+        if not path.is_file():
+            raise ValueError(f"unknown generation job: {job_id}")
+        return _read_json(path, {})
+
+    def media_bytes(
+        self,
+        media_id: str,
+        *,
+        variant: str = "full",
+    ) -> tuple[bytes, str]:
+        path = self.media_registry.resolve(media_id)
+        if variant != "thumb":
+            content_type = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+            return path.read_bytes(), content_type
+        signature = f"{path.stat().st_mtime_ns}-{path.stat().st_size}"
+        cache_path = (
+            self.root
+            / THUMBNAIL_ROOT
+            / f"{media_id}-{signature}.jpg"
+        )
+        if not cache_path.is_file():
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            with Image.open(path) as source:
+                source.load()
+                image = source.convert("RGB")
+                image.thumbnail((960, 960), Image.Resampling.LANCZOS)
+                with tempfile.NamedTemporaryFile(
+                    dir=cache_path.parent,
+                    prefix=f".{cache_path.stem}.",
+                    suffix=".jpg",
+                    delete=False,
+                ) as handle:
+                    temporary = Path(handle.name)
+                image.save(temporary, format="JPEG", quality=86, optimize=True)
+                os.replace(temporary, cache_path)
+        return cache_path.read_bytes(), "image/jpeg"
+
+    def open_media_folder(self, media_id: str) -> dict[str, Any]:
+        path = self.media_registry.resolve(media_id)
+        self.folder_opener(path)
+        return {
+            "opened": True,
+            "filename": path.name,
+            "folder": str(path.parent),
+        }
+
+    def create_server(
+        self,
+        *,
+        host: str = "127.0.0.1",
+        port: int = 8765,
+    ) -> "HeadReviewHttpServer":
+        return HeadReviewHttpServer((host, port), self)
+
+
+class HeadReviewHttpServer(ThreadingHTTPServer):
+    daemon_threads = True
+
+    def __init__(
+        self,
+        server_address: tuple[str, int],
+        app: ReviewApplication,
+    ) -> None:
+        self.app = app
+        super().__init__(server_address, HeadReviewRequestHandler)
+
+
+class HeadReviewRequestHandler(BaseHTTPRequestHandler):
+    server: HeadReviewHttpServer
+
+    def log_message(self, format: str, *args: object) -> None:
+        print(
+            f"[head-review] {self.address_string()} {format % args}",
+            flush=True,
+        )
+
+    def _send(
+        self,
+        status: int,
+        body: bytes,
+        content_type: str,
+        *,
+        cache_control: str = "no-store",
+        extra_headers: Mapping[str, str] | None = None,
+    ) -> None:
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", cache_control)
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
+        if extra_headers:
+            for key, value in extra_headers.items():
+                self.send_header(key, value)
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _send_json(self, status: int, value: object) -> None:
+        body = json.dumps(value, ensure_ascii=False).encode("utf-8")
+        self._send(status, body, "application/json; charset=utf-8")
+
+    def _send_error_json(self, status: int, message: str) -> None:
+        self._send_json(status, {"error": message})
+
+    def _read_json_body(self) -> object:
+        raw_length = self.headers.get("Content-Length", "0")
+        try:
+            length = int(raw_length)
+        except ValueError as error:
+            raise ValueError("invalid Content-Length") from error
+        if length <= 0:
+            raise ValueError("request body is required")
+        if length > 1_000_000:
+            raise ValueError("request body is too large")
+        body = self.rfile.read(length)
+        try:
+            return json.loads(body.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            raise ValueError(f"invalid JSON body: {error}") from error
+
+    def do_GET(self) -> None:
+        parsed = urlparse(self.path)
+        try:
+            if parsed.path == "/api/data":
+                self._send_json(HTTPStatus.OK, self.server.app.refresh())
+                return
+            if parsed.path == "/api/state":
+                self._send_json(HTTPStatus.OK, self.server.app.state())
+                return
+            if parsed.path.startswith("/api/jobs/"):
+                job_id = unquote(parsed.path.removeprefix("/api/jobs/"))
+                self._send_json(HTTPStatus.OK, self.server.app.get_job(job_id))
+                return
+            if parsed.path.startswith("/media/"):
+                media_id = unquote(parsed.path.removeprefix("/media/"))
+                variant = parse_qs(parsed.query).get("variant", ["full"])[0]
+                body, content_type = self.server.app.media_bytes(
+                    media_id,
+                    variant=variant,
+                )
+                cache_control = (
+                    "public, max-age=31536000, immutable"
+                    if variant == "thumb"
+                    else "public, max-age=3600"
+                )
+                self._send(
+                    HTTPStatus.OK,
+                    body,
+                    content_type,
+                    cache_control=cache_control,
+                )
+                return
+            static_name = (
+                "index.html"
+                if parsed.path in {"", "/"}
+                else unquote(parsed.path.lstrip("/"))
+            )
+            if "/" in static_name or "\\" in static_name:
+                self._send_error_json(HTTPStatus.NOT_FOUND, "not found")
+                return
+            static_path = self.server.app.root / "review/head_review" / static_name
+            if not static_path.is_file():
+                self._send_error_json(HTTPStatus.NOT_FOUND, "not found")
+                return
+            content_type = mimetypes.guess_type(static_path.name)[0]
+            if content_type is None:
+                content_type = "application/octet-stream"
+            if content_type.startswith("text/") or content_type in {
+                "application/javascript",
+                "application/json",
+            }:
+                content_type += "; charset=utf-8"
+            self._send(
+                HTTPStatus.OK,
+                static_path.read_bytes(),
+                content_type,
+                cache_control="no-cache",
+            )
+        except ValueError as error:
+            status = (
+                HTTPStatus.NOT_FOUND
+                if "unknown" in str(error)
+                else HTTPStatus.BAD_REQUEST
+            )
+            self._send_error_json(status, str(error))
+        except Exception as error:
+            self._send_error_json(
+                HTTPStatus.INTERNAL_SERVER_ERROR,
+                _json_safe_error(error),
+            )
+
+    def do_POST(self) -> None:
+        parsed = urlparse(self.path)
+        try:
+            payload = self._read_json_body()
+            if not isinstance(payload, dict):
+                raise ValueError("JSON body must be an object")
+            if parsed.path == "/api/finalize":
+                items = payload.get("items")
+                if not isinstance(items, list):
+                    raise ValueError("items must be an array")
+                self._send_json(
+                    HTTPStatus.OK,
+                    self.server.app.finalize(items),
+                )
+                return
+            if parsed.path == "/api/regenerate":
+                asset_keys = payload.get("asset_keys")
+                if not isinstance(asset_keys, list):
+                    raise ValueError("asset_keys must be an array")
+                self._send_json(
+                    HTTPStatus.ACCEPTED,
+                    self.server.app.start_regeneration(asset_keys),
+                )
+                return
+            if parsed.path == "/api/open-folder":
+                media_id = payload.get("media_id")
+                if not isinstance(media_id, str) or not media_id:
+                    raise ValueError("media_id is required")
+                self._send_json(
+                    HTTPStatus.OK,
+                    self.server.app.open_media_folder(media_id),
+                )
+                return
+            self._send_error_json(HTTPStatus.NOT_FOUND, "not found")
+        except ValueError as error:
+            status = (
+                HTTPStatus.NOT_FOUND
+                if "unknown" in str(error)
+                else HTTPStatus.BAD_REQUEST
+            )
+            self._send_error_json(status, str(error))
+        except Exception as error:
+            self._send_error_json(
+                HTTPStatus.INTERNAL_SERVER_ERROR,
+                _json_safe_error(error),
+            )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Run the local Ming-dynasty head review workspace.",
+    )
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument(
+        "--no-browser",
+        action="store_true",
+        help="Do not open the review page automatically.",
+    )
+    args = parser.parse_args()
+    app = ReviewApplication(ROOT)
+    server = app.create_server(host=args.host, port=args.port)
+    host, port = server.server_address
+    browser_host = "127.0.0.1" if host in {"0.0.0.0", "::"} else host
+    url = f"http://{browser_host}:{port}/"
+    print(f"Head review workspace: {url}", flush=True)
+    print("Press Ctrl+C to stop.", flush=True)
+    if not args.no_browser:
+        threading.Timer(0.4, lambda: webbrowser.open(url)).start()
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopping head review workspace.", flush=True)
+    finally:
+        server.server_close()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

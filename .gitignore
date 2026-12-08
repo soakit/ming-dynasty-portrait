@@ -4,6 +4,8 @@ __pycache__/
 *.part
 *.tmp
 *.log
+*.pid
+*.pids
 .env
 .env.*
 generated/

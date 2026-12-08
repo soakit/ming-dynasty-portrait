@@ -1,0 +1,845 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T16:04:44.062173+00:00",
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "score_weights": {
+    "identity": 0.45,
+    "style": 0.4,
+    "face": 0.15
+  },
+  "style_only_weights": {
+    "style": 0.6,
+    "face": 0.4
+  },
+  "candidates": [
+    {
+      "sha256": "572c8528d87e26ade1a86763fcf47729204167adf7f915777d6a9517c58328b2",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/zhu_yuanzhang_elder.png",
+      "protected": true,
+      "score": 74.1,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 92.3,
+        "style": 47.3,
+        "face": 91.3
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8839,
+        "face_area": 96505,
+        "identity_similarity": 0.73833,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_elder.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6598,
+        "edge_density": 0.1034,
+        "palette_80": 10
+      },
+      "hard_failures": [
+        "edge_density_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "15df773a3daa3228ef77ad4e5e340c064ff21a908467af0de4a964183624c838",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_face_safe_1792x1024/zhu_yuanzhang_elder.png",
+      "protected": false,
+      "score": 68.1,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 23.5,
+        "face": 91.4
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8852,
+        "face_area": 104940,
+        "identity_similarity": 0.808562,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_elder.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6123,
+        "edge_density": 0.1094,
+        "palette_80": 23
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "dbd047baa21021aa39564b527c73fa98e860f338f3f985e4a2b24f38909eefd7",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_elder__ainc.png",
+      "protected": false,
+      "score": 67.9,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 99.2,
+        "style": 23.3,
+        "face": 93.0
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9073,
+        "face_area": 198460,
+        "identity_similarity": 0.793448,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6003,
+        "edge_density": 0.1026,
+        "palette_80": 39
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "f7898e10224ff9dd08fa8a7ea13e8ba5b9a80cffd6cd462c7b0b3d1c24e4b658",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_emperor__identity.png",
+      "protected": false,
+      "score": 74.9,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 54.8,
+        "style": 90.6,
+        "face": 93.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9081,
+        "face_area": 140456,
+        "identity_similarity": 0.438424,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7802,
+        "edge_density": 0.0404,
+        "palette_80": 3
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "cf2ac3fb64227b4ec49f6e616c592f3277570b9ae17602850e9d04379710083a",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_emperor__standard.png",
+      "protected": false,
+      "score": 68.0,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 46.3,
+        "style": 83.0,
+        "face": 93.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9077,
+        "face_area": 146910,
+        "identity_similarity": 0.370062,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7553,
+        "edge_density": 0.0541,
+        "palette_80": 4
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "08fe9cde0976c24ca91942479049ae3a7c9c86d3d7cd932722d2c5382dca6654",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_emperor__stylized.png",
+      "protected": false,
+      "score": 64.4,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 48.7,
+        "style": 71.0,
+        "face": 93.6
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9149,
+        "face_area": 169535,
+        "identity_similarity": 0.389879,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7431,
+        "edge_density": 0.0628,
+        "palette_80": 10
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "099af56a17a80383278022e78ce8fc116430749dd25972fa8fdb5b09ef57dd02",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_emperor__graphic.png",
+      "protected": false,
+      "score": 62.5,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 44.4,
+        "style": 71.2,
+        "face": 93.6
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9147,
+        "face_area": 165707,
+        "identity_similarity": 0.355362,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7347,
+        "edge_density": 0.0773,
+        "palette_80": 5
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "291ee27600afd8453f01f1a5c30ad115267700c81aa08793f017541e81ee5312",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_emperor__identity.png",
+      "protected": false,
+      "score": 60.8,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 47.0,
+        "style": 64.0,
+        "face": 93.4
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9116,
+        "face_area": 144956,
+        "identity_similarity": 0.376174,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7052,
+        "edge_density": 0.0632,
+        "palette_80": 12
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "2c4472a4eaf194654a5b7cd396d7988b28f1529abcb59e5334075491c249e82b",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_emperor__geometry.png",
+      "protected": false,
+      "score": 59.9,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 42.4,
+        "style": 67.0,
+        "face": 93.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9081,
+        "face_area": 169827,
+        "identity_similarity": 0.33951,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7479,
+        "edge_density": 0.0545,
+        "palette_80": 16
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "c98159ad77514574a9dd81822021e2079b253e7d5f683a432c0f410cb53d6142",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/zhu_yuanzhang_emperor.png",
+      "protected": true,
+      "score": 58.6,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 0.0,
+        "face": 90.5
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8734,
+        "face_area": 205662,
+        "identity_similarity": 0.853986,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.4081,
+        "edge_density": 0.1412,
+        "palette_80": 27
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "96f6b868e42178910687dc9b2ee505ffa0ceae735a756ab1ad2cbdfd48ba9c18",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_face_safe_1792x1024/zhu_yuanzhang_emperor.png",
+      "protected": false,
+      "score": 58.5,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 0.0,
+        "face": 89.9
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8652,
+        "face_area": 202211,
+        "identity_similarity": 0.863522,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.3518,
+        "edge_density": 0.1513,
+        "palette_80": 47
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "4c1703ac1cbb21b9565175ec62a20fa2bee8b423b708019a6792c4aa6d43f1ad",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_emperor__balanced.png",
+      "protected": false,
+      "score": 57.2,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 40.3,
+        "style": 63.0,
+        "face": 92.3
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8968,
+        "face_area": 209626,
+        "identity_similarity": 0.322265,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.717,
+        "edge_density": 0.0699,
+        "palette_80": 12
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "9a0dfc55db8656b9188486d6163f234012ae7e9d818bea6b5131e87258f7b943",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_emperor__standard.png",
+      "protected": false,
+      "score": 56.8,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 43.0,
+        "style": 58.6,
+        "face": 93.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9082,
+        "face_area": 140303,
+        "identity_similarity": 0.343831,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7134,
+        "edge_density": 0.0742,
+        "palette_80": 14
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "3b0ed986650a093378a5bf6b3bd09e1091e91474ef56eeab9a5ec7f4d7167e53",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_emperor__ainc.png",
+      "protected": false,
+      "score": 56.6,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 86.9,
+        "style": 9.5,
+        "face": 91.0
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8805,
+        "face_area": 229196,
+        "identity_similarity": 0.694887,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.5096,
+        "edge_density": 0.1122,
+        "palette_80": 77
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "24f67437f27595b40a73f959d9eae04aa76d3bba8ce19287b89a81629c5bebe0",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_emperor__graphic.png",
+      "protected": false,
+      "score": 56.0,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 47.4,
+        "style": 51.5,
+        "face": 93.5
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9138,
+        "face_area": 158929,
+        "identity_similarity": 0.379425,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6915,
+        "edge_density": 0.0838,
+        "palette_80": 15
+      },
+      "hard_failures": [
+        "edge_density_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "909050ecd8c4e41716954bfe33c22ee1672c3fdd7f9f581daf8754f9c15e4da4",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_monk__ainc.png",
+      "protected": false,
+      "score": 78.6,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 49.5,
+        "face": 91.7
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8888,
+        "face_area": 197363,
+        "identity_similarity": 0.799887,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7253,
+        "edge_density": 0.0684,
+        "palette_80": 25
+      },
+      "hard_failures": [
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "87d850c06b3bd352063156ca883d4c3f2e9755241da392001ec4930ef59104f7",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_monk__standard.png",
+      "protected": false,
+      "score": 70.2,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 50.0,
+        "style": 83.8,
+        "face": 94.5
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9265,
+        "face_area": 158537,
+        "identity_similarity": 0.399884,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7967,
+        "edge_density": 0.0653,
+        "palette_80": 4
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "e9ed39cb0ac3064ddc2d9339552ab2f9faa50a0be2d554a877add43a3992986f",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_monk__identity.png",
+      "protected": false,
+      "score": 68.0,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 44.9,
+        "style": 84.2,
+        "face": 94.3
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9241,
+        "face_area": 172811,
+        "identity_similarity": 0.359344,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.784,
+        "edge_density": 0.06,
+        "palette_80": 4
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "141a2dc12510f330c1dd7ac090e969991b5e39ee338fccae4e3fbce73570a98f",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_monk__stylized.png",
+      "protected": false,
+      "score": 64.4,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 51.0,
+        "style": 68.2,
+        "face": 94.7
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9291,
+        "face_area": 275202,
+        "identity_similarity": 0.407914,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7575,
+        "edge_density": 0.0685,
+        "palette_80": 12
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "c70942c54b7876c4f269f11f7c257d468e5229a4cd8b45a067bb5ca4c01597c1",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/local_hybrid/candidates/zhu_yuanzhang_monk__graphic.png",
+      "protected": false,
+      "score": 63.4,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 37.7,
+        "style": 80.8,
+        "face": 93.9
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.918,
+        "face_area": 134188,
+        "identity_similarity": 0.301401,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7725,
+        "edge_density": 0.0658,
+        "palette_80": 3
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "8a13504ca98d4ed2a7ad491cc2196037bc733f967b12b1963d06794e8122a929",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_monk__balanced.png",
+      "protected": false,
+      "score": 63.2,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 42.2,
+        "style": 75.2,
+        "face": 94.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9209,
+        "face_area": 165177,
+        "identity_similarity": 0.337309,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7532,
+        "edge_density": 0.0613,
+        "palette_80": 8
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "26904e9305fe41fb8dcf1870f9af1812b43f43e739bbf4dba0d446de6559f1f6",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_face_safe_1792x1024/zhu_yuanzhang_monk.png",
+      "protected": false,
+      "score": 60.4,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 4.4,
+        "face": 91.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8815,
+        "face_area": 141085,
+        "identity_similarity": 0.82503,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.4889,
+        "edge_density": 0.1624,
+        "palette_80": 28
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "92afd0091894c223b10b15941d040c620cbdd20252c8087df8cdd62ed1cfdfa1",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_monk__standard.png",
+      "protected": false,
+      "score": 60.4,
+      "grade": "good",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 40.5,
+        "style": 69.9,
+        "face": 94.8
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9312,
+        "face_area": 161873,
+        "identity_similarity": 0.323784,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7617,
+        "edge_density": 0.0543,
+        "palette_80": 15
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "aaf67acf0b28e27e1dfb3f86a269a52f0b63663d49b8211f6057a16422b43e45",
+      "relative_path": "productions/609_style_heads_1_608_retry_20261207/candidates/zhu_yuanzhang_monk__geometry.png",
+      "protected": false,
+      "score": 58.9,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 38.8,
+        "style": 68.3,
+        "face": 94.0
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9197,
+        "face_area": 197249,
+        "identity_similarity": 0.310054,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7393,
+        "edge_density": 0.0622,
+        "palette_80": 12
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "b19df2f91b50146db09b5836726ba4a54e72803bbfcab4aaf7ffc708a6d99cb9",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/zhu_yuanzhang_monk.png",
+      "protected": true,
+      "score": 57.5,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 93.4,
+        "style": 4.8,
+        "face": 90.1
+      },
+      "measurements": {
+        "face_count": 2,
+        "detection_score": 0.8676,
+        "face_area": 174747,
+        "identity_similarity": 0.746929,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.4924,
+        "edge_density": 0.1609,
+        "palette_80": 27
+      },
+      "hard_failures": [
+        "face_count_not_one",
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "8766586033339ab562f4cb4266a0021a0c4ecd5b0161f27fae0fdfaf6c7bde37",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_monk__graphic.png",
+      "protected": false,
+      "score": 52.2,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 32.6,
+        "style": 58.6,
+        "face": 94.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9215,
+        "face_area": 154241,
+        "identity_similarity": 0.260765,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.712,
+        "edge_density": 0.0703,
+        "palette_80": 15
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "b6a359e3f7bdf85463e0673718d9fa70245583c22df7a0c526ebb72af9d8dcfb",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_monk__identity.png",
+      "protected": false,
+      "score": 52.1,
+      "grade": "review",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 40.9,
+        "style": 49.0,
+        "face": 94.0
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9204,
+        "face_area": 181948,
+        "identity_similarity": 0.327532,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.655,
+        "edge_density": 0.0648,
+        "palette_80": 19
+      },
+      "hard_failures": []
+    },
+    {
+      "sha256": "8b0e63489e679b285c01a17d88ab642378bcd3408a0a7728b8f95fe34def16e7",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/zhu_yuanzhang_rebel.png",
+      "protected": true,
+      "score": 75.9,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 43.0,
+        "face": 91.6
+      },
+      "measurements": {
+        "face_count": 2,
+        "detection_score": 0.888,
+        "face_area": 173955,
+        "identity_similarity": 0.867412,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_rebel.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6325,
+        "edge_density": 0.0997,
+        "palette_80": 12
+      },
+      "hard_failures": [
+        "face_count_not_one",
+        "edge_density_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "c7292e28debbc126df87c09d25ed6af00d3a871b35f375a2df7974fee8b51d78",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhu_yuanzhang_rebel__ainc.png",
+      "protected": false,
+      "score": 72.7,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 34.8,
+        "face": 91.8
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8908,
+        "face_area": 224389,
+        "identity_similarity": 0.90112,
+        "identity_reference": "",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.6416,
+        "edge_density": 0.0831,
+        "palette_80": 31
+      },
+      "hard_failures": [
+        "palette_80_above_positive_ceiling"
+      ]
+    },
+    {
+      "sha256": "614556cac3eb5cdba077a26df84d796c918a5ac795b79e538e31caa0cf15710f",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_face_safe_1792x1024/zhu_yuanzhang_rebel.png",
+      "protected": false,
+      "score": 65.5,
+      "grade": "reject",
+      "score_basis": "identity_style_face",
+      "components": {
+        "identity": 100.0,
+        "style": 16.9,
+        "face": 92.0
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.8931,
+        "face_area": 191566,
+        "identity_similarity": 0.897829,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_rebel.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.5758,
+        "edge_density": 0.1208,
+        "palette_80": 22
+      },
+      "hard_failures": [
+        "flat_ratio_below_positive_floor",
+        "edge_density_above_positive_ceiling",
+        "palette_80_above_positive_ceiling"
+      ]
+    }
+  ]
+}
