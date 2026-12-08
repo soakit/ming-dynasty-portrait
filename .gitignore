@@ -14,3 +14,10 @@ productions/**/candidates/
 productions/**/selected_candidates/
 productions/**/proposed_heads_*/
 productions/**/reference_heads/
+productions/**/*.png
+review/head_review/.cache/
+review/head_review/candidates/
+review/head_review/finalized_heads/
+review/head_review/finalized_figures/
+review/head_review/jobs/
+review/head_review/state/
