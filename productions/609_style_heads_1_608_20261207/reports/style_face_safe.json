@@ -1,0 +1,2692 @@
+{
+  "count": 143,
+  "medians": {
+    "flat_ratio": 0.711,
+    "edge_density": 0.0712,
+    "palette_80": 9,
+    "distinct_colors": 278
+  },
+  "style_review_required": 104,
+  "flags": [
+    "cao_jixiang_prime",
+    "chang_yuchun_prime",
+    "chen_youliang_prime",
+    "chen_zuyi_prime",
+    "chou_luan_prime",
+    "fang_xiaoru_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gui_e_prime",
+    "guo_xun_prime",
+    "guo_zixing_prime",
+    "han_lin_er_prime",
+    "han_yong_prime",
+    "huai_en_prime",
+    "huo_tao_prime",
+    "hu_guang_prime",
+    "hu_weiyong_prime",
+    "hu_zongxian_prime",
+    "jiang_bin_prime",
+    "jiang_taihou_prime",
+    "jiao_fang_prime",
+    "ji_gang_prime",
+    "lan_yu_prime",
+    "liu_jian_minister_prime",
+    "liu_jin_prime",
+    "liu_qiu_prime",
+    "liu_yangzheng_prime",
+    "li_jinglong_prime",
+    "li_menyang_prime",
+    "li_shishi_prime",
+    "li_shizhen_prime",
+    "lu_bing_prime",
+    "ma_huanghou_prime",
+    "ma_shun_prime",
+    "qian_ning_prime",
+    "qiu_fu_prime",
+    "sheng_yong_prime",
+    "shen_lian_prime",
+    "shi_heng_prime",
+    "sun_sui_prime",
+    "sun_taihou_prime",
+    "tang_yin_prime",
+    "tie_xuan_prime",
+    "wang_ao_prime",
+    "wang_baobao_prime",
+    "wang_shouren_general",
+    "wang_shouren_philosopher",
+    "wang_yue_prime",
+    "wang_zhen_prime",
+    "wan_guifei_prime",
+    "xie_qian_prime",
+    "xingxian_wang_prime",
+    "xu_da_prime",
+    "xu_huizu_prime",
+    "xu_shouhui_prime",
+    "xu_tai_prime",
+    "yang_bo_prime",
+    "yang_hong_prime",
+    "yang_shiqi_prime",
+    "yang_tinghe_prime",
+    "yang_xian_prime",
+    "yang_yiqing_prime",
+    "yan_shifan_prime",
+    "yan_song_elder",
+    "ye_xian_prime",
+    "yuan_bin_prime",
+    "yuan_shundi_prime",
+    "yu_qian_prime",
+    "zeng_xian_prime",
+    "zhang_dingbian_prime",
+    "zhang_fu_prime",
+    "zhang_huanghou_prime",
+    "zhang_jing_prime",
+    "zhang_shicheng_prime",
+    "zhang_yong_prime",
+    "zhang_yu_prime",
+    "zhang_zhong_prime",
+    "zheng_he_prime",
+    "zhu_biao_prime",
+    "zhu_chenhao_prime",
+    "zhu_di_elder",
+    "zhu_di_emperor",
+    "zhu_di_prince",
+    "zhu_gaoxu_prince",
+    "zhu_gaoxu_rebel",
+    "zhu_houcong_emperor",
+    "zhu_houcong_young",
+    "zhu_houzhao_emperor",
+    "zhu_houzhao_general",
+    "zhu_jianshen_emperor",
+    "zhu_liangzu_prime",
+    "zhu_neng_prime",
+    "zhu_qizhen_captive",
+    "zhu_qizhen_restored",
+    "zhu_qizhen_young_emperor",
+    "zhu_wenzheng_prime",
+    "zhu_youtang_prime",
+    "zhu_yuanzhang_elder",
+    "zhu_yuanzhang_emperor",
+    "zhu_yuanzhang_monk",
+    "zhu_yuanzhang_rebel",
+    "zhu_yunwen_prime",
+    "zhu_zhanji_emperor",
+    "zhu_zhanji_prince"
+  ],
+  "metrics": {
+    "cao_jixiang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        23.0,
+        23.0,
+        23.0
+      ],
+      "border_abs_rgb": 11.4123,
+      "mean_luma": 39.2573,
+      "median_luma": 27.0,
+      "mean_saturation": 0.1697,
+      "edge_density": 0.0956,
+      "laplacian_energy": 3360.9075,
+      "flat_ratio": 0.6453,
+      "palette_80": 10,
+      "distinct_colors": 165
+    },
+    "chang_yuchun_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        163.0,
+        47.0,
+        30.0
+      ],
+      "border_abs_rgb": 27.8468,
+      "mean_luma": 68.3778,
+      "median_luma": 79.0,
+      "mean_saturation": 0.5557,
+      "edge_density": 0.0898,
+      "laplacian_energy": 4002.2512,
+      "flat_ratio": 0.5773,
+      "palette_80": 14,
+      "distinct_colors": 297
+    },
+    "chen_youliang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        44.0,
+        45.0,
+        47.0
+      ],
+      "border_abs_rgb": 14.4868,
+      "mean_luma": 48.9314,
+      "median_luma": 45.0,
+      "mean_saturation": 0.219,
+      "edge_density": 0.1157,
+      "laplacian_energy": 7271.6919,
+      "flat_ratio": 0.533,
+      "palette_80": 16,
+      "distinct_colors": 271
+    },
+    "chen_zuyi_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 31.0494,
+      "mean_luma": 40.962,
+      "median_luma": 17.0,
+      "mean_saturation": 0.2688,
+      "edge_density": 0.1499,
+      "laplacian_energy": 10973.457,
+      "flat_ratio": 0.5154,
+      "palette_80": 34,
+      "distinct_colors": 337
+    },
+    "chou_luan_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        12.0,
+        10.0
+      ],
+      "border_abs_rgb": 18.8144,
+      "mean_luma": 64.403,
+      "median_luma": 19.0,
+      "mean_saturation": 0.5512,
+      "edge_density": 0.0708,
+      "laplacian_energy": 9591.4619,
+      "flat_ratio": 0.6669,
+      "palette_80": 32,
+      "distinct_colors": 623
+    },
+    "fang_xiaoru_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 29.3249,
+      "mean_luma": 44.7607,
+      "median_luma": 2.0,
+      "mean_saturation": 0.1004,
+      "edge_density": 0.0717,
+      "laplacian_energy": 5934.1206,
+      "flat_ratio": 0.7109,
+      "palette_80": 8,
+      "distinct_colors": 429
+    },
+    "feng_sheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        20.0,
+        11.0,
+        10.0
+      ],
+      "border_abs_rgb": 42.9032,
+      "mean_luma": 44.6329,
+      "median_luma": 27.0,
+      "mean_saturation": 0.242,
+      "edge_density": 0.1282,
+      "laplacian_energy": 7696.146,
+      "flat_ratio": 0.486,
+      "palette_80": 29,
+      "distinct_colors": 338
+    },
+    "fu_youde_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        50.0,
+        48.0,
+        50.0
+      ],
+      "border_abs_rgb": 9.7163,
+      "mean_luma": 55.7618,
+      "median_luma": 55.0,
+      "mean_saturation": 0.1979,
+      "edge_density": 0.0886,
+      "laplacian_energy": 3245.842,
+      "flat_ratio": 0.6101,
+      "palette_80": 13,
+      "distinct_colors": 330
+    },
+    "gui_e_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        232.0,
+        218.0,
+        195.0
+      ],
+      "border_abs_rgb": 39.2117,
+      "mean_luma": 185.5128,
+      "median_luma": 226.0,
+      "mean_saturation": 0.1522,
+      "edge_density": 0.0551,
+      "laplacian_energy": 8439.9199,
+      "flat_ratio": 0.7591,
+      "palette_80": 9,
+      "distinct_colors": 309
+    },
+    "guo_xun_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 33.524,
+      "mean_luma": 43.4525,
+      "median_luma": 1.0,
+      "mean_saturation": 0.172,
+      "edge_density": 0.0937,
+      "laplacian_energy": 10162.0156,
+      "flat_ratio": 0.6146,
+      "palette_80": 14,
+      "distinct_colors": 343
+    },
+    "guo_zixing_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        21.0,
+        25.0,
+        24.0
+      ],
+      "border_abs_rgb": 17.4472,
+      "mean_luma": 50.5536,
+      "median_luma": 25.0,
+      "mean_saturation": 0.2574,
+      "edge_density": 0.1058,
+      "laplacian_energy": 8207.9336,
+      "flat_ratio": 0.612,
+      "palette_80": 17,
+      "distinct_colors": 336
+    },
+    "gu_dayong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        41.0,
+        42.0,
+        45.0
+      ],
+      "border_abs_rgb": 2.9014,
+      "mean_luma": 54.4863,
+      "median_luma": 42.0,
+      "mean_saturation": 0.1295,
+      "edge_density": 0.0489,
+      "laplacian_energy": 3358.3933,
+      "flat_ratio": 0.7687,
+      "palette_80": 4,
+      "distinct_colors": 234
+    },
+    "han_lin_er_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        224.0,
+        192.0,
+        146.0
+      ],
+      "border_abs_rgb": 29.4056,
+      "mean_luma": 182.7004,
+      "median_luma": 207.0,
+      "mean_saturation": 0.3566,
+      "edge_density": 0.064,
+      "laplacian_energy": 5531.4668,
+      "flat_ratio": 0.6094,
+      "palette_80": 11,
+      "distinct_colors": 227
+    },
+    "han_yong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 24.6885,
+      "mean_luma": 32.9172,
+      "median_luma": 30.0,
+      "mean_saturation": 0.1303,
+      "edge_density": 0.07,
+      "laplacian_energy": 3180.7551,
+      "flat_ratio": 0.7075,
+      "palette_80": 7,
+      "distinct_colors": 221
+    },
+    "huai_en_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        12.0,
+        10.0
+      ],
+      "border_abs_rgb": 15.4182,
+      "mean_luma": 42.9011,
+      "median_luma": 19.0,
+      "mean_saturation": 0.5289,
+      "edge_density": 0.0743,
+      "laplacian_energy": 5699.7725,
+      "flat_ratio": 0.7003,
+      "palette_80": 9,
+      "distinct_colors": 249
+    },
+    "huang_zicheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        221.0,
+        190.0,
+        146.0
+      ],
+      "border_abs_rgb": 11.7027,
+      "mean_luma": 187.7023,
+      "median_luma": 204.5,
+      "mean_saturation": 0.2662,
+      "edge_density": 0.0457,
+      "laplacian_energy": 2676.1025,
+      "flat_ratio": 0.8071,
+      "palette_80": 7,
+      "distinct_colors": 173
+    },
+    "huo_tao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        228.0,
+        218.0,
+        192.0
+      ],
+      "border_abs_rgb": 84.4921,
+      "mean_luma": 162.0117,
+      "median_luma": 208.0,
+      "mean_saturation": 0.2031,
+      "edge_density": 0.0672,
+      "laplacian_energy": 7351.8262,
+      "flat_ratio": 0.6318,
+      "palette_80": 37,
+      "distinct_colors": 677
+    },
+    "hu_guang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 41.5111,
+      "mean_luma": 47.7304,
+      "median_luma": 1.0,
+      "mean_saturation": 0.0489,
+      "edge_density": 0.06,
+      "laplacian_energy": 6709.6318,
+      "flat_ratio": 0.7838,
+      "palette_80": 3,
+      "distinct_colors": 299
+    },
+    "hu_weiyong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        245.0,
+        234.0,
+        214.0
+      ],
+      "border_abs_rgb": 49.1047,
+      "mean_luma": 187.3155,
+      "median_luma": 236.0,
+      "mean_saturation": 0.1692,
+      "edge_density": 0.0604,
+      "laplacian_energy": 6877.7793,
+      "flat_ratio": 0.7929,
+      "palette_80": 4,
+      "distinct_colors": 393
+    },
+    "hu_zongxian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        30.0,
+        26.0
+      ],
+      "border_abs_rgb": 6.2182,
+      "mean_luma": 44.2758,
+      "median_luma": 38.0,
+      "mean_saturation": 0.2965,
+      "edge_density": 0.0567,
+      "laplacian_energy": 1575.4312,
+      "flat_ratio": 0.737,
+      "palette_80": 7,
+      "distinct_colors": 119
+    },
+    "jiang_bin_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        3.0,
+        2.0,
+        2.0
+      ],
+      "border_abs_rgb": 41.9689,
+      "mean_luma": 47.5803,
+      "median_luma": 30.0,
+      "mean_saturation": 0.4494,
+      "edge_density": 0.1506,
+      "laplacian_energy": 10663.2432,
+      "flat_ratio": 0.4992,
+      "palette_80": 28,
+      "distinct_colors": 388
+    },
+    "jiang_taihou_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        66.0,
+        70.0,
+        64.0
+      ],
+      "border_abs_rgb": 36.3846,
+      "mean_luma": 89.0526,
+      "median_luma": 76.0,
+      "mean_saturation": 0.1994,
+      "edge_density": 0.0895,
+      "laplacian_energy": 9628.5371,
+      "flat_ratio": 0.6385,
+      "palette_80": 11,
+      "distinct_colors": 225
+    },
+    "jiao_fang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        56.0,
+        53.0,
+        52.0
+      ],
+      "border_abs_rgb": 16.1008,
+      "mean_luma": 71.5532,
+      "median_luma": 59.0,
+      "mean_saturation": 0.1232,
+      "edge_density": 0.0765,
+      "laplacian_energy": 16509.4199,
+      "flat_ratio": 0.7198,
+      "palette_80": 16,
+      "distinct_colors": 781
+    },
+    "ji_fei_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        38.0,
+        32.0,
+        33.0
+      ],
+      "border_abs_rgb": 26.982,
+      "mean_luma": 71.1147,
+      "median_luma": 34.0,
+      "mean_saturation": 0.1724,
+      "edge_density": 0.0397,
+      "laplacian_energy": 2192.1748,
+      "flat_ratio": 0.8351,
+      "palette_80": 5,
+      "distinct_colors": 167
+    },
+    "ji_gang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        10.0,
+        10.0,
+        10.0
+      ],
+      "border_abs_rgb": 10.9364,
+      "mean_luma": 23.4694,
+      "median_luma": 12.0,
+      "mean_saturation": 0.1047,
+      "edge_density": 0.0839,
+      "laplacian_energy": 3294.1394,
+      "flat_ratio": 0.675,
+      "palette_80": 6,
+      "distinct_colors": 158
+    },
+    "kang_maocai_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        99.0,
+        71.0,
+        63.0
+      ],
+      "border_abs_rgb": 4.686,
+      "mean_luma": 78.5272,
+      "median_luma": 77.0,
+      "mean_saturation": 0.3257,
+      "edge_density": 0.0284,
+      "laplacian_energy": 1044.4475,
+      "flat_ratio": 0.8064,
+      "palette_80": 4,
+      "distinct_colors": 124
+    },
+    "lan_yu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        7.0,
+        8.0,
+        10.0
+      ],
+      "border_abs_rgb": 17.8934,
+      "mean_luma": 29.6686,
+      "median_luma": 8.0,
+      "mean_saturation": 0.3854,
+      "edge_density": 0.0994,
+      "laplacian_energy": 3900.7769,
+      "flat_ratio": 0.6515,
+      "palette_80": 10,
+      "distinct_colors": 214
+    },
+    "liang_fang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        87.0,
+        3.0,
+        19.0
+      ],
+      "border_abs_rgb": 16.6736,
+      "mean_luma": 53.2363,
+      "median_luma": 31.0,
+      "mean_saturation": 0.7146,
+      "edge_density": 0.0462,
+      "laplacian_energy": 5219.584,
+      "flat_ratio": 0.8236,
+      "palette_80": 4,
+      "distinct_colors": 311
+    },
+    "liu_daxia_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        59.0,
+        46.0,
+        45.0
+      ],
+      "border_abs_rgb": 10.6766,
+      "mean_luma": 42.997,
+      "median_luma": 50.0,
+      "mean_saturation": 0.1457,
+      "edge_density": 0.0354,
+      "laplacian_energy": 1531.0909,
+      "flat_ratio": 0.8446,
+      "palette_80": 3,
+      "distinct_colors": 170
+    },
+    "liu_jian_minister_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "border_abs_rgb": 20.7012,
+      "mean_luma": 51.5615,
+      "median_luma": 16.0,
+      "mean_saturation": 0.0848,
+      "edge_density": 0.0938,
+      "laplacian_energy": 13892.8945,
+      "flat_ratio": 0.6413,
+      "palette_80": 37,
+      "distinct_colors": 798
+    },
+    "liu_jin_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        36.0,
+        34.0,
+        37.0
+      ],
+      "border_abs_rgb": 12.532,
+      "mean_luma": 60.0231,
+      "median_luma": 39.0,
+      "mean_saturation": 0.1812,
+      "edge_density": 0.0919,
+      "laplacian_energy": 4030.3281,
+      "flat_ratio": 0.6605,
+      "palette_80": 13,
+      "distinct_colors": 324
+    },
+    "liu_ji_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "border_abs_rgb": 10.3205,
+      "mean_luma": 20.5044,
+      "median_luma": 4.0,
+      "mean_saturation": 0.0491,
+      "edge_density": 0.0387,
+      "laplacian_energy": 3641.7969,
+      "flat_ratio": 0.8213,
+      "palette_80": 1,
+      "distinct_colors": 654
+    },
+    "liu_qiu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        8.0,
+        6.0,
+        7.0
+      ],
+      "border_abs_rgb": 11.5193,
+      "mean_luma": 28.6301,
+      "median_luma": 7.0,
+      "mean_saturation": 0.2402,
+      "edge_density": 0.0689,
+      "laplacian_energy": 5995.4609,
+      "flat_ratio": 0.6968,
+      "palette_80": 20,
+      "distinct_colors": 825
+    },
+    "liu_yangzheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        178.0,
+        46.0,
+        31.0
+      ],
+      "border_abs_rgb": 40.4013,
+      "mean_luma": 83.0992,
+      "median_luma": 83.0,
+      "mean_saturation": 0.5914,
+      "edge_density": 0.074,
+      "laplacian_energy": 5967.6504,
+      "flat_ratio": 0.6506,
+      "palette_80": 12,
+      "distinct_colors": 455
+    },
+    "li_dongyang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        45.0,
+        45.0,
+        52.0
+      ],
+      "border_abs_rgb": 8.6462,
+      "mean_luma": 63.6511,
+      "median_luma": 51.0,
+      "mean_saturation": 0.1648,
+      "edge_density": 0.0452,
+      "laplacian_energy": 2068.499,
+      "flat_ratio": 0.7698,
+      "palette_80": 8,
+      "distinct_colors": 241
+    },
+    "li_jinglong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "border_abs_rgb": 32.9649,
+      "mean_luma": 39.9418,
+      "median_luma": 2.0,
+      "mean_saturation": 0.259,
+      "edge_density": 0.0951,
+      "laplacian_energy": 4535.3491,
+      "flat_ratio": 0.6757,
+      "palette_80": 10,
+      "distinct_colors": 448
+    },
+    "li_menyang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        231.0,
+        213.0,
+        191.0
+      ],
+      "border_abs_rgb": 32.8563,
+      "mean_luma": 179.0829,
+      "median_luma": 221.0,
+      "mean_saturation": 0.1329,
+      "edge_density": 0.0599,
+      "laplacian_energy": 5270.1318,
+      "flat_ratio": 0.769,
+      "palette_80": 10,
+      "distinct_colors": 304
+    },
+    "li_shanzhang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        78.0,
+        67.0,
+        63.0
+      ],
+      "border_abs_rgb": 13.4289,
+      "mean_luma": 76.0788,
+      "median_luma": 70.0,
+      "mean_saturation": 0.2514,
+      "edge_density": 0.0423,
+      "laplacian_energy": 4253.626,
+      "flat_ratio": 0.8129,
+      "palette_80": 5,
+      "distinct_colors": 286
+    },
+    "li_shishi_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "border_abs_rgb": 52.6003,
+      "mean_luma": 61.1958,
+      "median_luma": 39.0,
+      "mean_saturation": 0.1849,
+      "edge_density": 0.1059,
+      "laplacian_energy": 5896.3135,
+      "flat_ratio": 0.5186,
+      "palette_80": 99,
+      "distinct_colors": 919
+    },
+    "li_shizhen_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        227.0,
+        206.0,
+        175.0
+      ],
+      "border_abs_rgb": 26.9623,
+      "mean_luma": 184.7862,
+      "median_luma": 214.0,
+      "mean_saturation": 0.1725,
+      "edge_density": 0.0578,
+      "laplacian_energy": 5682.1641,
+      "flat_ratio": 0.7402,
+      "palette_80": 10,
+      "distinct_colors": 293
+    },
+    "li_tianchong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        96.0,
+        21.0,
+        5.0
+      ],
+      "border_abs_rgb": 15.2142,
+      "mean_luma": 56.2239,
+      "median_luma": 42.0,
+      "mean_saturation": 0.8241,
+      "edge_density": 0.0265,
+      "laplacian_energy": 2192.2405,
+      "flat_ratio": 0.876,
+      "palette_80": 3,
+      "distinct_colors": 278
+    },
+    "li_xian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        73.0,
+        68.0,
+        63.0
+      ],
+      "border_abs_rgb": 11.6222,
+      "mean_luma": 69.8984,
+      "median_luma": 70.0,
+      "mean_saturation": 0.1883,
+      "edge_density": 0.0455,
+      "laplacian_energy": 3136.8489,
+      "flat_ratio": 0.808,
+      "palette_80": 4,
+      "distinct_colors": 212
+    },
+    "lu_bing_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        40.0,
+        24.0,
+        26.0
+      ],
+      "border_abs_rgb": 15.8695,
+      "mean_luma": 41.6443,
+      "median_luma": 33.0,
+      "mean_saturation": 0.3947,
+      "edge_density": 0.0612,
+      "laplacian_energy": 3169.6404,
+      "flat_ratio": 0.6382,
+      "palette_80": 10,
+      "distinct_colors": 272
+    },
+    "ma_huanghou_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "border_abs_rgb": 25.9916,
+      "mean_luma": 39.3295,
+      "median_luma": 2.0,
+      "mean_saturation": 0.131,
+      "edge_density": 0.0688,
+      "laplacian_energy": 5858.3628,
+      "flat_ratio": 0.7626,
+      "palette_80": 5,
+      "distinct_colors": 364
+    },
+    "ma_shun_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        53.0,
+        51.0,
+        57.0
+      ],
+      "border_abs_rgb": 9.4556,
+      "mean_luma": 59.8594,
+      "median_luma": 53.0,
+      "mean_saturation": 0.1836,
+      "edge_density": 0.0623,
+      "laplacian_energy": 2150.9849,
+      "flat_ratio": 0.7525,
+      "palette_80": 5,
+      "distinct_colors": 217
+    },
+    "qian_huanghou_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        202.0,
+        176.0,
+        143.0
+      ],
+      "border_abs_rgb": 21.1956,
+      "mean_luma": 163.2226,
+      "median_luma": 183.0,
+      "mean_saturation": 0.3246,
+      "edge_density": 0.0366,
+      "laplacian_energy": 2917.6199,
+      "flat_ratio": 0.8091,
+      "palette_80": 5,
+      "distinct_colors": 134
+    },
+    "qian_ning_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        8.0,
+        5.0,
+        3.0
+      ],
+      "border_abs_rgb": 42.0574,
+      "mean_luma": 46.5838,
+      "median_luma": 8.0,
+      "mean_saturation": 0.3118,
+      "edge_density": 0.1089,
+      "laplacian_energy": 7095.9541,
+      "flat_ratio": 0.5889,
+      "palette_80": 23,
+      "distinct_colors": 259
+    },
+    "qiu_fu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        10.0,
+        9.0,
+        15.0
+      ],
+      "border_abs_rgb": 30.4843,
+      "mean_luma": 48.951,
+      "median_luma": 25.0,
+      "mean_saturation": 0.3066,
+      "edge_density": 0.1066,
+      "laplacian_energy": 6659.9727,
+      "flat_ratio": 0.5649,
+      "palette_80": 13,
+      "distinct_colors": 204
+    },
+    "qi_tai_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        3.0,
+        3.0,
+        5.0
+      ],
+      "border_abs_rgb": 13.1744,
+      "mean_luma": 21.7736,
+      "median_luma": 4.0,
+      "mean_saturation": 0.1706,
+      "edge_density": 0.0405,
+      "laplacian_energy": 3254.5146,
+      "flat_ratio": 0.8372,
+      "palette_80": 3,
+      "distinct_colors": 166
+    },
+    "shang_lu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 22.3057,
+      "mean_luma": 41.7991,
+      "median_luma": 1.0,
+      "mean_saturation": 0.0635,
+      "edge_density": 0.0525,
+      "laplacian_energy": 5557.7314,
+      "flat_ratio": 0.8075,
+      "palette_80": 3,
+      "distinct_colors": 221
+    },
+    "shang_ming_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        25.0,
+        21.0
+      ],
+      "border_abs_rgb": 56.7961,
+      "mean_luma": 135.8983,
+      "median_luma": 218.0,
+      "mean_saturation": 0.2813,
+      "edge_density": 0.0436,
+      "laplacian_energy": 13138.5166,
+      "flat_ratio": 0.7512,
+      "palette_80": 7,
+      "distinct_colors": 230
+    },
+    "sheng_yong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        221.0,
+        202.0,
+        170.0
+      ],
+      "border_abs_rgb": 33.6536,
+      "mean_luma": 162.6555,
+      "median_luma": 204.0,
+      "mean_saturation": 0.2523,
+      "edge_density": 0.074,
+      "laplacian_energy": 5139.8931,
+      "flat_ratio": 0.5541,
+      "palette_80": 47,
+      "distinct_colors": 745
+    },
+    "shen_lian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 8.9583,
+      "mean_luma": 26.5934,
+      "median_luma": 0.0,
+      "mean_saturation": 0.0873,
+      "edge_density": 0.0648,
+      "laplacian_energy": 16995.4922,
+      "flat_ratio": 0.7597,
+      "palette_80": 1,
+      "distinct_colors": 277
+    },
+    "shi_heng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 21.3352,
+      "mean_luma": 28.7802,
+      "median_luma": 2.0,
+      "mean_saturation": 0.2528,
+      "edge_density": 0.0849,
+      "laplacian_energy": 2340.3389,
+      "flat_ratio": 0.6078,
+      "palette_80": 15,
+      "distinct_colors": 190
+    },
+    "sun_sui_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        102.0,
+        101.0,
+        99.0
+      ],
+      "border_abs_rgb": 31.0973,
+      "mean_luma": 125.8292,
+      "median_luma": 101.0,
+      "mean_saturation": 0.1051,
+      "edge_density": 0.0575,
+      "laplacian_energy": 7553.1953,
+      "flat_ratio": 0.7873,
+      "palette_80": 9,
+      "distinct_colors": 447
+    },
+    "sun_taihou_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        13.0,
+        11.0,
+        14.0
+      ],
+      "border_abs_rgb": 64.0815,
+      "mean_luma": 138.4055,
+      "median_luma": 133.0,
+      "mean_saturation": 0.3397,
+      "edge_density": 0.0713,
+      "laplacian_energy": 11929.5459,
+      "flat_ratio": 0.7413,
+      "palette_80": 5,
+      "distinct_colors": 354
+    },
+    "tang_yin_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        108.0,
+        45.0,
+        36.0
+      ],
+      "border_abs_rgb": 30.3607,
+      "mean_luma": 89.4765,
+      "median_luma": 63.0,
+      "mean_saturation": 0.548,
+      "edge_density": 0.0618,
+      "laplacian_energy": 9794.0762,
+      "flat_ratio": 0.7852,
+      "palette_80": 5,
+      "distinct_colors": 250
+    },
+    "tie_xuan_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        20.0,
+        20.0,
+        22.0
+      ],
+      "border_abs_rgb": 23.6364,
+      "mean_luma": 41.8687,
+      "median_luma": 23.0,
+      "mean_saturation": 0.2652,
+      "edge_density": 0.076,
+      "laplacian_energy": 3455.4001,
+      "flat_ratio": 0.5998,
+      "palette_80": 11,
+      "distinct_colors": 318
+    },
+    "wang_ao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        236.0,
+        219.0,
+        191.0
+      ],
+      "border_abs_rgb": 45.6565,
+      "mean_luma": 164.6502,
+      "median_luma": 220.0,
+      "mean_saturation": 0.2339,
+      "edge_density": 0.0738,
+      "laplacian_energy": 12425.1318,
+      "flat_ratio": 0.6763,
+      "palette_80": 16,
+      "distinct_colors": 350
+    },
+    "wang_baobao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        222.0,
+        200.0,
+        168.0
+      ],
+      "border_abs_rgb": 26.8025,
+      "mean_luma": 171.6703,
+      "median_luma": 209.0,
+      "mean_saturation": 0.1735,
+      "edge_density": 0.0867,
+      "laplacian_energy": 7366.0088,
+      "flat_ratio": 0.7045,
+      "palette_80": 11,
+      "distinct_colors": 251
+    },
+    "wang_hua_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        52.0,
+        35.0,
+        35.0
+      ],
+      "border_abs_rgb": 25.7165,
+      "mean_luma": 74.518,
+      "median_luma": 41.0,
+      "mean_saturation": 0.2676,
+      "edge_density": 0.0358,
+      "laplacian_energy": 4932.7866,
+      "flat_ratio": 0.8416,
+      "palette_80": 4,
+      "distinct_colors": 396
+    },
+    "wang_qiong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 21.1224,
+      "mean_luma": 63.9169,
+      "median_luma": 0.0,
+      "mean_saturation": 0.0631,
+      "edge_density": 0.0385,
+      "laplacian_energy": 13559.292,
+      "flat_ratio": 0.8502,
+      "palette_80": 3,
+      "distinct_colors": 282
+    },
+    "wang_shouren_general": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        16.0,
+        17.0,
+        19.0
+      ],
+      "border_abs_rgb": 22.5895,
+      "mean_luma": 36.3187,
+      "median_luma": 22.0,
+      "mean_saturation": 0.159,
+      "edge_density": 0.0712,
+      "laplacian_energy": 3363.6477,
+      "flat_ratio": 0.689,
+      "palette_80": 8,
+      "distinct_colors": 191
+    },
+    "wang_shouren_philosopher": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        2.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 23.5809,
+      "mean_luma": 31.9296,
+      "median_luma": 1.0,
+      "mean_saturation": 0.2295,
+      "edge_density": 0.0742,
+      "laplacian_energy": 3619.9951,
+      "flat_ratio": 0.743,
+      "palette_80": 4,
+      "distinct_colors": 164
+    },
+    "wang_yue_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        231.0,
+        226.0,
+        220.0
+      ],
+      "border_abs_rgb": 68.7602,
+      "mean_luma": 146.7576,
+      "median_luma": 202.0,
+      "mean_saturation": 0.1157,
+      "edge_density": 0.0904,
+      "laplacian_energy": 20548.4355,
+      "flat_ratio": 0.6963,
+      "palette_80": 10,
+      "distinct_colors": 303
+    },
+    "wang_zhen_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        240.0,
+        237.0,
+        230.0
+      ],
+      "border_abs_rgb": 21.8566,
+      "mean_luma": 191.357,
+      "median_luma": 237.0,
+      "mean_saturation": 0.1383,
+      "edge_density": 0.0645,
+      "laplacian_energy": 8260.8379,
+      "flat_ratio": 0.7612,
+      "palette_80": 4,
+      "distinct_colors": 243
+    },
+    "wang_zhi_eunuch_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        43.0,
+        43.0,
+        51.0
+      ],
+      "border_abs_rgb": 7.1978,
+      "mean_luma": 57.6254,
+      "median_luma": 47.0,
+      "mean_saturation": 0.1729,
+      "edge_density": 0.0498,
+      "laplacian_energy": 2558.4148,
+      "flat_ratio": 0.7266,
+      "palette_80": 8,
+      "distinct_colors": 222
+    },
+    "wan_guifei_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        79.0,
+        45.0,
+        51.0
+      ],
+      "border_abs_rgb": 28.7366,
+      "mean_luma": 60.6076,
+      "median_luma": 41.0,
+      "mean_saturation": 0.3186,
+      "edge_density": 0.1417,
+      "laplacian_energy": 10050.4648,
+      "flat_ratio": 0.4475,
+      "palette_80": 29,
+      "distinct_colors": 222
+    },
+    "xia_yan_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        9.0,
+        9.0,
+        9.0
+      ],
+      "border_abs_rgb": 4.2623,
+      "mean_luma": 25.6136,
+      "median_luma": 9.0,
+      "mean_saturation": 0.1247,
+      "edge_density": 0.0313,
+      "laplacian_energy": 1427.7485,
+      "flat_ratio": 0.805,
+      "palette_80": 3,
+      "distinct_colors": 156
+    },
+    "xia_yuanji_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        4.0,
+        2.0,
+        3.0
+      ],
+      "border_abs_rgb": 75.2082,
+      "mean_luma": 116.8804,
+      "median_luma": 67.0,
+      "mean_saturation": 0.2062,
+      "edge_density": 0.0371,
+      "laplacian_energy": 7418.9463,
+      "flat_ratio": 0.8473,
+      "palette_80": 5,
+      "distinct_colors": 215
+    },
+    "xie_jin_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 32.4065,
+      "mean_luma": 42.1366,
+      "median_luma": 0.0,
+      "mean_saturation": 0.0725,
+      "edge_density": 0.0483,
+      "laplacian_energy": 6358.9521,
+      "flat_ratio": 0.8164,
+      "palette_80": 4,
+      "distinct_colors": 218
+    },
+    "xie_qian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 22.2906,
+      "mean_luma": 36.2443,
+      "median_luma": 1.0,
+      "mean_saturation": 0.1105,
+      "edge_density": 0.0844,
+      "laplacian_energy": 4836.3101,
+      "flat_ratio": 0.711,
+      "palette_80": 6,
+      "distinct_colors": 203
+    },
+    "xingxian_wang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        205.0,
+        97.0,
+        69.0
+      ],
+      "border_abs_rgb": 17.7611,
+      "mean_luma": 114.9921,
+      "median_luma": 114.0,
+      "mean_saturation": 0.5736,
+      "edge_density": 0.0552,
+      "laplacian_energy": 13967.6953,
+      "flat_ratio": 0.7849,
+      "palette_80": 19,
+      "distinct_colors": 545
+    },
+    "xi_shu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        67.0,
+        54.0,
+        45.0
+      ],
+      "border_abs_rgb": 12.7451,
+      "mean_luma": 78.1179,
+      "median_luma": 57.0,
+      "mean_saturation": 0.31,
+      "edge_density": 0.0524,
+      "laplacian_energy": 3986.4661,
+      "flat_ratio": 0.7678,
+      "palette_80": 6,
+      "distinct_colors": 266
+    },
+    "xu_da_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        181.0,
+        153.0,
+        132.0
+      ],
+      "border_abs_rgb": 28.3604,
+      "mean_luma": 118.5467,
+      "median_luma": 158.0,
+      "mean_saturation": 0.3291,
+      "edge_density": 0.1192,
+      "laplacian_energy": 10284.8457,
+      "flat_ratio": 0.6204,
+      "palette_80": 10,
+      "distinct_colors": 189
+    },
+    "xu_huizu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        45.5,
+        27.0,
+        23.0
+      ],
+      "border_abs_rgb": 59.662,
+      "mean_luma": 54.435,
+      "median_luma": 21.0,
+      "mean_saturation": 0.5185,
+      "edge_density": 0.1257,
+      "laplacian_energy": 10829.21,
+      "flat_ratio": 0.5264,
+      "palette_80": 21,
+      "distinct_colors": 356
+    },
+    "xu_jie_elder": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 76.4863,
+      "mean_luma": 98.2939,
+      "median_luma": 7.0,
+      "mean_saturation": 0.0726,
+      "edge_density": 0.0492,
+      "laplacian_energy": 13808.3887,
+      "flat_ratio": 0.8168,
+      "palette_80": 4,
+      "distinct_colors": 352
+    },
+    "xu_jie_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        12.0,
+        10.0
+      ],
+      "border_abs_rgb": 20.6709,
+      "mean_luma": 45.6893,
+      "median_luma": 19.0,
+      "mean_saturation": 0.5815,
+      "edge_density": 0.0488,
+      "laplacian_energy": 4821.1895,
+      "flat_ratio": 0.8043,
+      "palette_80": 5,
+      "distinct_colors": 345
+    },
+    "xu_shouhui_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 42.3424,
+      "mean_luma": 48.4387,
+      "median_luma": 1.0,
+      "mean_saturation": 0.2166,
+      "edge_density": 0.0953,
+      "laplacian_energy": 12300.6631,
+      "flat_ratio": 0.6921,
+      "palette_80": 11,
+      "distinct_colors": 440
+    },
+    "xu_tai_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        56.0,
+        27.0,
+        22.0
+      ],
+      "border_abs_rgb": 31.6482,
+      "mean_luma": 37.2511,
+      "median_luma": 28.0,
+      "mean_saturation": 0.4189,
+      "edge_density": 0.1829,
+      "laplacian_energy": 8058.6182,
+      "flat_ratio": 0.351,
+      "palette_80": 50,
+      "distinct_colors": 338
+    },
+    "xu_youzhen_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        57.0,
+        44.0,
+        43.0
+      ],
+      "border_abs_rgb": 13.3851,
+      "mean_luma": 64.9714,
+      "median_luma": 48.0,
+      "mean_saturation": 0.2809,
+      "edge_density": 0.0485,
+      "laplacian_energy": 5262.1743,
+      "flat_ratio": 0.7941,
+      "palette_80": 3,
+      "distinct_colors": 275
+    },
+    "yang_bo_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 9.7882,
+      "mean_luma": 23.4991,
+      "median_luma": 16.0,
+      "mean_saturation": 0.3284,
+      "edge_density": 0.0615,
+      "laplacian_energy": 5609.0664,
+      "flat_ratio": 0.7766,
+      "palette_80": 7,
+      "distinct_colors": 557
+    },
+    "yang_hong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 20.1177,
+      "mean_luma": 38.0757,
+      "median_luma": 31.0,
+      "mean_saturation": 0.3581,
+      "edge_density": 0.1241,
+      "laplacian_energy": 3470.5044,
+      "flat_ratio": 0.5333,
+      "palette_80": 19,
+      "distinct_colors": 281
+    },
+    "yang_jisheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        126.0,
+        27.0,
+        0.0
+      ],
+      "border_abs_rgb": 4.9233,
+      "mean_luma": 57.8374,
+      "median_luma": 54.0,
+      "mean_saturation": 0.9425,
+      "edge_density": 0.0242,
+      "laplacian_energy": 2322.0989,
+      "flat_ratio": 0.865,
+      "palette_80": 5,
+      "distinct_colors": 208
+    },
+    "yang_pu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 9.848,
+      "mean_luma": 21.3962,
+      "median_luma": 0.0,
+      "mean_saturation": 0.0866,
+      "edge_density": 0.0444,
+      "laplacian_energy": 1675.3628,
+      "flat_ratio": 0.844,
+      "palette_80": 3,
+      "distinct_colors": 180
+    },
+    "yang_rong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        36.0,
+        36.0,
+        36.0
+      ],
+      "border_abs_rgb": 12.2563,
+      "mean_luma": 46.2489,
+      "median_luma": 37.0,
+      "mean_saturation": 0.1925,
+      "edge_density": 0.0469,
+      "laplacian_energy": 2451.7646,
+      "flat_ratio": 0.7952,
+      "palette_80": 3,
+      "distinct_colors": 239
+    },
+    "yang_shen_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        226.0,
+        196.0,
+        160.0
+      ],
+      "border_abs_rgb": 32.827,
+      "mean_luma": 178.2679,
+      "median_luma": 202.0,
+      "mean_saturation": 0.2486,
+      "edge_density": 0.0549,
+      "laplacian_energy": 6208.5132,
+      "flat_ratio": 0.7289,
+      "palette_80": 10,
+      "distinct_colors": 336
+    },
+    "yang_shiqi_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        6.0,
+        5.0,
+        6.0
+      ],
+      "border_abs_rgb": 17.3352,
+      "mean_luma": 44.1186,
+      "median_luma": 31.0,
+      "mean_saturation": 0.3344,
+      "edge_density": 0.0685,
+      "laplacian_energy": 6617.2915,
+      "flat_ratio": 0.6716,
+      "palette_80": 11,
+      "distinct_colors": 325
+    },
+    "yang_tinghe_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        228.0,
+        212.0,
+        187.0
+      ],
+      "border_abs_rgb": 47.5535,
+      "mean_luma": 159.225,
+      "median_luma": 214.0,
+      "mean_saturation": 0.2728,
+      "edge_density": 0.0684,
+      "laplacian_energy": 7300.4409,
+      "flat_ratio": 0.7186,
+      "palette_80": 11,
+      "distinct_colors": 455
+    },
+    "yang_xian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        211.0,
+        188.0,
+        157.0
+      ],
+      "border_abs_rgb": 54.6452,
+      "mean_luma": 120.4179,
+      "median_luma": 121.0,
+      "mean_saturation": 0.2405,
+      "edge_density": 0.1369,
+      "laplacian_energy": 9009.0713,
+      "flat_ratio": 0.4545,
+      "palette_80": 26,
+      "distinct_colors": 214
+    },
+    "yang_yiqing_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        32.0,
+        31.0,
+        29.0
+      ],
+      "border_abs_rgb": 20.3219,
+      "mean_luma": 44.1533,
+      "median_luma": 35.0,
+      "mean_saturation": 0.1197,
+      "edge_density": 0.0874,
+      "laplacian_energy": 4102.1499,
+      "flat_ratio": 0.6051,
+      "palette_80": 11,
+      "distinct_colors": 180
+    },
+    "yan_shifan_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        217.0,
+        190.0,
+        158.0
+      ],
+      "border_abs_rgb": 26.3313,
+      "mean_luma": 151.7496,
+      "median_luma": 192.0,
+      "mean_saturation": 0.2888,
+      "edge_density": 0.0815,
+      "laplacian_energy": 7277.6865,
+      "flat_ratio": 0.7004,
+      "palette_80": 8,
+      "distinct_colors": 157
+    },
+    "yan_song_elder": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        236.0,
+        226.0,
+        208.0
+      ],
+      "border_abs_rgb": 3.5113,
+      "mean_luma": 190.7236,
+      "median_luma": 226.0,
+      "mean_saturation": 0.2247,
+      "edge_density": 0.059,
+      "laplacian_energy": 5568.4956,
+      "flat_ratio": 0.8093,
+      "palette_80": 3,
+      "distinct_colors": 246
+    },
+    "yan_song_minister": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        8.0,
+        6.0,
+        9.0
+      ],
+      "border_abs_rgb": 8.9684,
+      "mean_luma": 24.8824,
+      "median_luma": 9.0,
+      "mean_saturation": 0.3972,
+      "edge_density": 0.0452,
+      "laplacian_energy": 1660.6205,
+      "flat_ratio": 0.8344,
+      "palette_80": 5,
+      "distinct_colors": 235
+    },
+    "yao_guangxiao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        236.0,
+        215.0,
+        184.0
+      ],
+      "border_abs_rgb": 23.3064,
+      "mean_luma": 180.3171,
+      "median_luma": 220.0,
+      "mean_saturation": 0.1857,
+      "edge_density": 0.0475,
+      "laplacian_energy": 5833.8359,
+      "flat_ratio": 0.8087,
+      "palette_80": 6,
+      "distinct_colors": 186
+    },
+    "ye_xian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        16.0,
+        19.0,
+        23.0
+      ],
+      "border_abs_rgb": 9.789,
+      "mean_luma": 35.831,
+      "median_luma": 20.0,
+      "mean_saturation": 0.3014,
+      "edge_density": 0.0779,
+      "laplacian_energy": 2851.1382,
+      "flat_ratio": 0.6545,
+      "palette_80": 9,
+      "distinct_colors": 184
+    },
+    "yuan_bin_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 25.4649,
+      "mean_luma": 39.5779,
+      "median_luma": 1.0,
+      "mean_saturation": 0.1688,
+      "edge_density": 0.1022,
+      "laplacian_energy": 6931.5356,
+      "flat_ratio": 0.6512,
+      "palette_80": 14,
+      "distinct_colors": 245
+    },
+    "yuan_shundi_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        14.0,
+        5.0,
+        3.0
+      ],
+      "border_abs_rgb": 14.2348,
+      "mean_luma": 36.2169,
+      "median_luma": 15.0,
+      "mean_saturation": 0.5956,
+      "edge_density": 0.0837,
+      "laplacian_energy": 3060.3494,
+      "flat_ratio": 0.6975,
+      "palette_80": 9,
+      "distinct_colors": 218
+    },
+    "yu_qian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        12.0,
+        10.0
+      ],
+      "border_abs_rgb": 22.0591,
+      "mean_luma": 41.6155,
+      "median_luma": 19.0,
+      "mean_saturation": 0.4823,
+      "edge_density": 0.0824,
+      "laplacian_energy": 6890.3604,
+      "flat_ratio": 0.7131,
+      "palette_80": 7,
+      "distinct_colors": 266
+    },
+    "zeng_xian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        120.0,
+        111.0,
+        101.0
+      ],
+      "border_abs_rgb": 23.2235,
+      "mean_luma": 87.4214,
+      "median_luma": 113.0,
+      "mean_saturation": 0.2186,
+      "edge_density": 0.0825,
+      "laplacian_energy": 10535.1289,
+      "flat_ratio": 0.7301,
+      "palette_80": 6,
+      "distinct_colors": 299
+    },
+    "zhang_cai_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        61.0,
+        44.0,
+        37.0
+      ],
+      "border_abs_rgb": 13.9258,
+      "mean_luma": 66.1563,
+      "median_luma": 48.0,
+      "mean_saturation": 0.4441,
+      "edge_density": 0.0343,
+      "laplacian_energy": 5052.8472,
+      "flat_ratio": 0.8502,
+      "palette_80": 3,
+      "distinct_colors": 599
+    },
+    "zhang_cong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        204.0,
+        198.0,
+        194.0
+      ],
+      "border_abs_rgb": 33.9983,
+      "mean_luma": 176.1477,
+      "median_luma": 200.0,
+      "mean_saturation": 0.116,
+      "edge_density": 0.0526,
+      "laplacian_energy": 6538.6187,
+      "flat_ratio": 0.7765,
+      "palette_80": 5,
+      "distinct_colors": 238
+    },
+    "zhang_dingbian_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        211.0,
+        184.0,
+        145.0
+      ],
+      "border_abs_rgb": 30.1202,
+      "mean_luma": 139.4918,
+      "median_luma": 183.0,
+      "mean_saturation": 0.3202,
+      "edge_density": 0.1183,
+      "laplacian_energy": 6820.6597,
+      "flat_ratio": 0.5025,
+      "palette_80": 25,
+      "distinct_colors": 338
+    },
+    "zhang_fu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        24.0,
+        14.0,
+        19.0
+      ],
+      "border_abs_rgb": 12.4668,
+      "mean_luma": 34.8125,
+      "median_luma": 17.0,
+      "mean_saturation": 0.4513,
+      "edge_density": 0.0945,
+      "laplacian_energy": 7654.4551,
+      "flat_ratio": 0.6604,
+      "palette_80": 12,
+      "distinct_colors": 263
+    },
+    "zhang_huanghou_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        133.0,
+        42.0,
+        35.0
+      ],
+      "border_abs_rgb": 14.5454,
+      "mean_luma": 76.7474,
+      "median_luma": 67.0,
+      "mean_saturation": 0.6435,
+      "edge_density": 0.0733,
+      "laplacian_energy": 5636.3887,
+      "flat_ratio": 0.6682,
+      "palette_80": 14,
+      "distinct_colors": 384
+    },
+    "zhang_jing_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_abs_rgb": 31.292,
+      "mean_luma": 34.8791,
+      "median_luma": 2.0,
+      "mean_saturation": 0.2409,
+      "edge_density": 0.071,
+      "laplacian_energy": 4960.0264,
+      "flat_ratio": 0.7526,
+      "palette_80": 4,
+      "distinct_colors": 334
+    },
+    "zhang_min_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        17.0,
+        13.0,
+        12.0
+      ],
+      "border_abs_rgb": 9.2956,
+      "mean_luma": 35.7412,
+      "median_luma": 14.0,
+      "mean_saturation": 0.2682,
+      "edge_density": 0.0428,
+      "laplacian_energy": 4535.5913,
+      "flat_ratio": 0.8418,
+      "palette_80": 2,
+      "distinct_colors": 158
+    },
+    "zhang_shicheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "border_abs_rgb": 24.455,
+      "mean_luma": 36.1765,
+      "median_luma": 0.0,
+      "mean_saturation": 0.1357,
+      "edge_density": 0.1115,
+      "laplacian_energy": 5843.3975,
+      "flat_ratio": 0.6161,
+      "palette_80": 14,
+      "distinct_colors": 277
+    },
+    "zhang_yong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        29.0,
+        26.0,
+        28.0
+      ],
+      "border_abs_rgb": 16.1835,
+      "mean_luma": 45.6687,
+      "median_luma": 38.0,
+      "mean_saturation": 0.3034,
+      "edge_density": 0.0827,
+      "laplacian_energy": 6259.5156,
+      "flat_ratio": 0.5713,
+      "palette_80": 15,
+      "distinct_colors": 289
+    },
+    "zhang_yu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        31.0,
+        23.0,
+        25.0
+      ],
+      "border_abs_rgb": 15.2742,
+      "mean_luma": 48.2648,
+      "median_luma": 36.0,
+      "mean_saturation": 0.1884,
+      "edge_density": 0.0798,
+      "laplacian_energy": 6097.9023,
+      "flat_ratio": 0.6453,
+      "palette_80": 14,
+      "distinct_colors": 248
+    },
+    "zhang_zhong_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        234.0,
+        216.0,
+        188.0
+      ],
+      "border_abs_rgb": 18.9787,
+      "mean_luma": 173.4942,
+      "median_luma": 222.0,
+      "mean_saturation": 0.316,
+      "edge_density": 0.0696,
+      "laplacian_energy": 6884.8979,
+      "flat_ratio": 0.7085,
+      "palette_80": 9,
+      "distinct_colors": 293
+    },
+    "zhao_wenhua_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        172.0,
+        132.0,
+        83.0
+      ],
+      "border_abs_rgb": 73.5603,
+      "mean_luma": 89.138,
+      "median_luma": 40.0,
+      "mean_saturation": 0.7015,
+      "edge_density": 0.0469,
+      "laplacian_energy": 6027.6001,
+      "flat_ratio": 0.8081,
+      "palette_80": 5,
+      "distinct_colors": 276
+    },
+    "zheng_he_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        3.0,
+        2.0,
+        7.0
+      ],
+      "border_abs_rgb": 44.9349,
+      "mean_luma": 67.7392,
+      "median_luma": 3.0,
+      "mean_saturation": 0.4924,
+      "edge_density": 0.0718,
+      "laplacian_energy": 14416.6045,
+      "flat_ratio": 0.7691,
+      "palette_80": 4,
+      "distinct_colors": 263
+    },
+    "zhu_biao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        56.0,
+        49.0,
+        49.0
+      ],
+      "border_abs_rgb": 29.2685,
+      "mean_luma": 100.3427,
+      "median_luma": 53.0,
+      "mean_saturation": 0.2722,
+      "edge_density": 0.0953,
+      "laplacian_energy": 10184.7656,
+      "flat_ratio": 0.6448,
+      "palette_80": 50,
+      "distinct_colors": 1017
+    },
+    "zhu_chenhao_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        11.0,
+        12.0,
+        14.0
+      ],
+      "border_abs_rgb": 16.5564,
+      "mean_luma": 32.4205,
+      "median_luma": 13.0,
+      "mean_saturation": 0.3423,
+      "edge_density": 0.0933,
+      "laplacian_energy": 4022.0552,
+      "flat_ratio": 0.654,
+      "palette_80": 9,
+      "distinct_colors": 220
+    },
+    "zhu_di_elder": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        38.0,
+        33.0,
+        30.0
+      ],
+      "border_abs_rgb": 55.7869,
+      "mean_luma": 80.6721,
+      "median_luma": 76.0,
+      "mean_saturation": 0.3514,
+      "edge_density": 0.136,
+      "laplacian_energy": 8252.7852,
+      "flat_ratio": 0.49,
+      "palette_80": 24,
+      "distinct_colors": 320
+    },
+    "zhu_di_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        76.0,
+        12.0,
+        16.0
+      ],
+      "border_abs_rgb": 40.0705,
+      "mean_luma": 87.0341,
+      "median_luma": 32.0,
+      "mean_saturation": 0.6466,
+      "edge_density": 0.0808,
+      "laplacian_energy": 9750.708,
+      "flat_ratio": 0.6771,
+      "palette_80": 9,
+      "distinct_colors": 535
+    },
+    "zhu_di_prince": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        4.0,
+        2.0,
+        3.0
+      ],
+      "border_abs_rgb": 46.746,
+      "mean_luma": 74.6591,
+      "median_luma": 62.0,
+      "mean_saturation": 0.3754,
+      "edge_density": 0.0721,
+      "laplacian_energy": 6506.8916,
+      "flat_ratio": 0.7398,
+      "palette_80": 6,
+      "distinct_colors": 236
+    },
+    "zhu_gaochi_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        76.0,
+        46.0,
+        42.0
+      ],
+      "border_abs_rgb": 26.86,
+      "mean_luma": 87.6206,
+      "median_luma": 56.0,
+      "mean_saturation": 0.4411,
+      "edge_density": 0.0409,
+      "laplacian_energy": 5035.7363,
+      "flat_ratio": 0.8509,
+      "palette_80": 5,
+      "distinct_colors": 230
+    },
+    "zhu_gaoxu_prince": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        49.0,
+        38.0,
+        36.0
+      ],
+      "border_abs_rgb": 28.514,
+      "mean_luma": 56.7402,
+      "median_luma": 45.0,
+      "mean_saturation": 0.3021,
+      "edge_density": 0.11,
+      "laplacian_energy": 6575.2197,
+      "flat_ratio": 0.4237,
+      "palette_80": 93,
+      "distinct_colors": 1048
+    },
+    "zhu_gaoxu_rebel": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        46.0,
+        39.0,
+        41.0
+      ],
+      "border_abs_rgb": 22.9633,
+      "mean_luma": 58.8957,
+      "median_luma": 50.0,
+      "mean_saturation": 0.2798,
+      "edge_density": 0.1228,
+      "laplacian_energy": 6205.5439,
+      "flat_ratio": 0.5127,
+      "palette_80": 96,
+      "distinct_colors": 1189
+    },
+    "zhu_houcong_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        70.0,
+        59.0,
+        45.0
+      ],
+      "border_abs_rgb": 29.3603,
+      "mean_luma": 82.1213,
+      "median_luma": 67.0,
+      "mean_saturation": 0.3604,
+      "edge_density": 0.0666,
+      "laplacian_energy": 6429.0928,
+      "flat_ratio": 0.747,
+      "palette_80": 8,
+      "distinct_colors": 494
+    },
+    "zhu_houcong_young": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        96.0,
+        28.0,
+        24.0
+      ],
+      "border_abs_rgb": 15.83,
+      "mean_luma": 75.6729,
+      "median_luma": 48.0,
+      "mean_saturation": 0.6919,
+      "edge_density": 0.0795,
+      "laplacian_energy": 10006.2051,
+      "flat_ratio": 0.711,
+      "palette_80": 11,
+      "distinct_colors": 492
+    },
+    "zhu_houzhao_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        45.0,
+        41.0,
+        38.0
+      ],
+      "border_abs_rgb": 24.0834,
+      "mean_luma": 70.3445,
+      "median_luma": 42.0,
+      "mean_saturation": 0.3293,
+      "edge_density": 0.0638,
+      "laplacian_energy": 5368.2832,
+      "flat_ratio": 0.6718,
+      "palette_80": 10,
+      "distinct_colors": 297
+    },
+    "zhu_houzhao_general": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        152.0,
+        70.0,
+        39.0
+      ],
+      "border_abs_rgb": 13.196,
+      "mean_luma": 90.2231,
+      "median_luma": 95.0,
+      "mean_saturation": 0.6804,
+      "edge_density": 0.0613,
+      "laplacian_energy": 4532.9546,
+      "flat_ratio": 0.5934,
+      "palette_80": 10,
+      "distinct_colors": 336
+    },
+    "zhu_jianshen_elder": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        43.0,
+        39.0,
+        40.0
+      ],
+      "border_abs_rgb": 36.5601,
+      "mean_luma": 86.9366,
+      "median_luma": 40.0,
+      "mean_saturation": 0.1773,
+      "edge_density": 0.0353,
+      "laplacian_energy": 6599.335,
+      "flat_ratio": 0.8749,
+      "palette_80": 4,
+      "distinct_colors": 172
+    },
+    "zhu_jianshen_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        119.0,
+        107.0,
+        97.0
+      ],
+      "border_abs_rgb": 21.9998,
+      "mean_luma": 119.9227,
+      "median_luma": 110.0,
+      "mean_saturation": 0.2661,
+      "edge_density": 0.0569,
+      "laplacian_energy": 7352.7915,
+      "flat_ratio": 0.8052,
+      "palette_80": 6,
+      "distinct_colors": 325
+    },
+    "zhu_liangzu_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        19.0,
+        12.0,
+        15.0
+      ],
+      "border_abs_rgb": 32.8163,
+      "mean_luma": 44.4737,
+      "median_luma": 37.0,
+      "mean_saturation": 0.4754,
+      "edge_density": 0.1621,
+      "laplacian_energy": 7494.8115,
+      "flat_ratio": 0.4629,
+      "palette_80": 20,
+      "distinct_colors": 252
+    },
+    "zhu_neng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        22.0,
+        19.0,
+        18.0
+      ],
+      "border_abs_rgb": 18.3766,
+      "mean_luma": 39.8798,
+      "median_luma": 31.0,
+      "mean_saturation": 0.2537,
+      "edge_density": 0.1199,
+      "laplacian_energy": 5457.5952,
+      "flat_ratio": 0.5679,
+      "palette_80": 26,
+      "distinct_colors": 275
+    },
+    "zhu_qiyu_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        3.0,
+        2.0,
+        8.0
+      ],
+      "border_abs_rgb": 28.6736,
+      "mean_luma": 41.5604,
+      "median_luma": 19.0,
+      "mean_saturation": 0.7142,
+      "edge_density": 0.0529,
+      "laplacian_energy": 9550.8428,
+      "flat_ratio": 0.8124,
+      "palette_80": 4,
+      "distinct_colors": 273
+    },
+    "zhu_qiyu_regent": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        232.0,
+        221.0,
+        204.0
+      ],
+      "border_abs_rgb": 3.7597,
+      "mean_luma": 215.351,
+      "median_luma": 222.0,
+      "mean_saturation": 0.2026,
+      "edge_density": 0.0326,
+      "laplacian_energy": 1753.2046,
+      "flat_ratio": 0.8805,
+      "palette_80": 2,
+      "distinct_colors": 198
+    },
+    "zhu_qizhen_captive": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        190.0,
+        173.0,
+        157.0
+      ],
+      "border_abs_rgb": 19.535,
+      "mean_luma": 164.7568,
+      "median_luma": 176.0,
+      "mean_saturation": 0.2433,
+      "edge_density": 0.0814,
+      "laplacian_energy": 10982.0244,
+      "flat_ratio": 0.7264,
+      "palette_80": 7,
+      "distinct_colors": 330
+    },
+    "zhu_qizhen_restored": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        35.0,
+        12.0,
+        10.0
+      ],
+      "border_abs_rgb": 16.6199,
+      "mean_luma": 46.0373,
+      "median_luma": 19.0,
+      "mean_saturation": 0.5561,
+      "edge_density": 0.0705,
+      "laplacian_energy": 4075.8359,
+      "flat_ratio": 0.715,
+      "palette_80": 10,
+      "distinct_colors": 290
+    },
+    "zhu_qizhen_young_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        168.0,
+        75.0,
+        58.0
+      ],
+      "border_abs_rgb": 30.6917,
+      "mean_luma": 125.5841,
+      "median_luma": 104.0,
+      "mean_saturation": 0.5599,
+      "edge_density": 0.0872,
+      "laplacian_energy": 16290.5381,
+      "flat_ratio": 0.7161,
+      "palette_80": 9,
+      "distinct_colors": 629
+    },
+    "zhu_wenzheng_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        39.5,
+        19.0,
+        16.0
+      ],
+      "border_abs_rgb": 24.1203,
+      "mean_luma": 41.0159,
+      "median_luma": 30.0,
+      "mean_saturation": 0.3975,
+      "edge_density": 0.1018,
+      "laplacian_energy": 3498.8447,
+      "flat_ratio": 0.5004,
+      "palette_80": 21,
+      "distinct_colors": 269
+    },
+    "zhu_youtang_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        75.0,
+        74.0,
+        74.0
+      ],
+      "border_abs_rgb": 30.6302,
+      "mean_luma": 106.9168,
+      "median_luma": 75.0,
+      "mean_saturation": 0.18,
+      "edge_density": 0.0607,
+      "laplacian_energy": 5153.9136,
+      "flat_ratio": 0.7929,
+      "palette_80": 3,
+      "distinct_colors": 241
+    },
+    "zhu_yuanzhang_elder": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        231.0,
+        217.0,
+        188.0
+      ],
+      "border_abs_rgb": 23.9013,
+      "mean_luma": 166.3706,
+      "median_luma": 217.0,
+      "mean_saturation": 0.3189,
+      "edge_density": 0.1094,
+      "laplacian_energy": 16088.9668,
+      "flat_ratio": 0.6123,
+      "palette_80": 23,
+      "distinct_colors": 532
+    },
+    "zhu_yuanzhang_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        232.0,
+        214.0,
+        184.0
+      ],
+      "border_abs_rgb": 66.7425,
+      "mean_luma": 105.4455,
+      "median_luma": 77.0,
+      "mean_saturation": 0.3002,
+      "edge_density": 0.1513,
+      "laplacian_energy": 9419.8477,
+      "flat_ratio": 0.3518,
+      "palette_80": 47,
+      "distinct_colors": 470
+    },
+    "zhu_yuanzhang_monk": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        10.0,
+        13.0,
+        17.0
+      ],
+      "border_abs_rgb": 32.4567,
+      "mean_luma": 84.5792,
+      "median_luma": 81.0,
+      "mean_saturation": 0.5089,
+      "edge_density": 0.1624,
+      "laplacian_energy": 17635.3457,
+      "flat_ratio": 0.4889,
+      "palette_80": 28,
+      "distinct_colors": 534
+    },
+    "zhu_yuanzhang_rebel": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        25.0,
+        32.0,
+        36.0
+      ],
+      "border_abs_rgb": 12.5691,
+      "mean_luma": 64.9985,
+      "median_luma": 33.0,
+      "mean_saturation": 0.4693,
+      "edge_density": 0.1208,
+      "laplacian_energy": 9129.6055,
+      "flat_ratio": 0.5758,
+      "palette_80": 22,
+      "distinct_colors": 503
+    },
+    "zhu_yunwen_prime": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        73.0,
+        69.0,
+        64.0
+      ],
+      "border_abs_rgb": 12.9264,
+      "mean_luma": 97.2888,
+      "median_luma": 72.0,
+      "mean_saturation": 0.2251,
+      "edge_density": 0.1025,
+      "laplacian_energy": 6659.2051,
+      "flat_ratio": 0.5961,
+      "palette_80": 14,
+      "distinct_colors": 250
+    },
+    "zhu_zhanji_emperor": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        237.0,
+        217.0,
+        174.0
+      ],
+      "border_abs_rgb": 46.3679,
+      "mean_luma": 190.056,
+      "median_luma": 229.0,
+      "mean_saturation": 0.3275,
+      "edge_density": 0.07,
+      "laplacian_energy": 6910.8892,
+      "flat_ratio": 0.7337,
+      "palette_80": 7,
+      "distinct_colors": 496
+    },
+    "zhu_zhanji_prince": {
+      "width": 1792,
+      "height": 1024,
+      "border_rgb": [
+        191.0,
+        47.0,
+        39.0
+      ],
+      "border_abs_rgb": 14.2968,
+      "mean_luma": 104.6332,
+      "median_luma": 90.0,
+      "mean_saturation": 0.7294,
+      "edge_density": 0.0856,
+      "laplacian_energy": 7664.3848,
+      "flat_ratio": 0.7177,
+      "palette_80": 9,
+      "distinct_colors": 700
+    }
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "count": 65,
+  "flagged": [
+    "anda_prime",
+    "atai_prime",
+    "chen_dong_prime",
+    "chen_lin_prime",
+    "daishan_prime",
+    "deng_zilong_prime",
+    "dong_yiyuan_prime",
+    "dorgon_prime",
+    "du_song_prime",
+    "feng_bao_prime",
+    "gao_yingxiang_prime",
+    "giocangga_prime",
+    "he_xinyi_prime",
+    "hong_chengchou_prime",
+    "hong_taiji_prime",
+    "jingwen_prime",
+    "kato_kiyomasa_prime",
+    "ke_shi_prime",
+    "kong_youde_prime",
+    "konishi_yukinaga_prime",
+    "li_chengliang_prime",
+    "li_rubai_prime",
+    "li_tianchong_prime",
+    "li_zicheng_prime",
+    "liu_ting_prime",
+    "longqing_prime",
+    "lu_xiangsheng_prime",
+    "luo_longwen_prime",
+    "ma_gui_prime",
+    "man_gui_prime",
+    "mao_haifeng_prime",
+    "nurhaci_prime",
+    "qi_jiguang_elder",
+    "qi_jiguang_prime",
+    "qian_qianyi_prime",
+    "ryu_seong_ryong_prime",
+    "shen_shixing_prime",
+    "shen_yiguan_prime",
+    "shimazu_yoshihiro_prime",
+    "sun_chuanting_prime",
+    "taksi_prime",
+    "tan_lun_prime",
+    "tang_shunzhi_prime",
+    "toyotomi_hideyoshi_prime",
+    "wang_dachen_prime",
+    "wang_gao_prime",
+    "wang_zhi_prime",
+    "wanli_prime",
+    "wei_zhongxian_prime",
+    "wu_weizhong_prime",
+    "xu_hai_prime",
+    "yu_dayou_elder",
+    "yu_dayou_prime",
+    "zhang_cha_prime",
+    "zhang_juzheng_elder",
+    "zhang_juzheng_prime",
+    "zhang_juzheng_young",
+    "zhang_xianzhong_prime",
+    "zhao_zhenji_prime",
+    "zheng_guifei_prime",
+    "zhu_changluo_prime",
+    "zhu_changxun_prime",
+    "zhu_youjian_prime",
+    "zu_chengxun_prime",
+    "zu_dashou_prime"
+  ],
+  "records": [
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\anda_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\anda_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        645,
+        224,
+        1057,
+        730
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\atai_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\atai_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        751,
+        200,
+        1065,
+        662
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\chen_dong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\chen_dong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        796,
+        143,
+        1064,
+        447
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\chen_lin_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\chen_lin_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        740,
+        251,
+        1030,
+        622
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\daishan_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\daishan_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        687,
+        233,
+        1054,
+        693
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\deng_zilong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\deng_zilong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        716,
+        159,
+        1066,
+        609
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\dong_yiyuan_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\dong_yiyuan_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        851,
+        317,
+        1090,
+        682
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\dorgon_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\dorgon_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        722,
+        197,
+        1032,
+        657
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\du_song_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\du_song_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        738,
+        220,
+        1054,
+        626
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\feng_bao_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\feng_bao_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        698,
+        317,
+        1057,
+        744
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\gao_yingxiang_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\gao_yingxiang_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        756,
+        86,
+        1053,
+        456
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\giocangga_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\giocangga_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        712,
+        159,
+        1061,
+        616
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\he_xinyi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\he_xinyi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        741,
+        171,
+        1084,
+        606
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\hong_chengchou_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\hong_chengchou_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        718,
+        292,
+        1068,
+        746
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\hong_taiji_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\hong_taiji_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        709,
+        283,
+        1065,
+        733
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\jingwen_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\jingwen_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        740,
+        190,
+        1018,
+        557
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\kato_kiyomasa_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\kato_kiyomasa_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": null
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\ke_shi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\ke_shi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        750,
+        202,
+        1058,
+        668
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\kong_youde_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\kong_youde_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        723,
+        170,
+        1056,
+        614
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\konishi_yukinaga_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\konishi_yukinaga_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        761,
+        199,
+        1105,
+        654
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\li_chengliang_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\li_chengliang_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        704,
+        277,
+        1090,
+        740
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\li_rubai_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\li_rubai_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        714,
+        287,
+        1019,
+        714
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\li_tianchong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\li_tianchong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        732,
+        254,
+        1042,
+        656
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\li_zicheng_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\li_zicheng_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        736,
+        213,
+        1054,
+        625
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\liu_ting_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\liu_ting_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        702,
+        224,
+        1065,
+        696
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\longqing_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\longqing_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        685,
+        304,
+        1072,
+        759
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\lu_xiangsheng_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\lu_xiangsheng_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        682,
+        249,
+        1082,
+        736
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\luo_longwen_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\luo_longwen_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        692,
+        279,
+        1058,
+        686
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\ma_gui_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\ma_gui_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        737,
+        200,
+        1057,
+        586
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\man_gui_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\man_gui_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        793,
+        210,
+        1081,
+        517
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\mao_haifeng_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\mao_haifeng_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        715,
+        182,
+        1062,
+        656
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\nurhaci_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\nurhaci_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        688,
+        287,
+        1046,
+        788
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\qi_jiguang_elder.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\qi_jiguang_elder.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        707,
+        246,
+        1067,
+        670
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\qi_jiguang_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\qi_jiguang_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        743,
+        264,
+        1060,
+        624
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\qian_qianyi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\qian_qianyi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        698,
+        186,
+        1067,
+        683
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\ryu_seong_ryong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\ryu_seong_ryong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        694,
+        228,
+        1046,
+        674
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\shen_shixing_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\shen_shixing_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        609,
+        170,
+        1136,
+        753
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\shen_yiguan_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\shen_yiguan_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": null
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\shimazu_yoshihiro_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\shimazu_yoshihiro_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        697,
+        262,
+        1066,
+        735
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\sun_chuanting_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\sun_chuanting_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        755,
+        261,
+        1068,
+        659
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\taksi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\taksi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        718,
+        287,
+        1079,
+        782
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\tan_lun_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\tan_lun_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        737,
+        266,
+        1022,
+        611
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\tang_shunzhi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\tang_shunzhi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        682,
+        264,
+        1074,
+        730
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\toyotomi_hideyoshi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\toyotomi_hideyoshi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        711,
+        304,
+        1022,
+        721
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wang_dachen_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_dachen_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        752,
+        208,
+        1045,
+        622
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wang_gao_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_gao_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        726,
+        116,
+        1076,
+        519
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wang_zhi_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_zhi_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        763,
+        99,
+        1057,
+        450
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wanli_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wanli_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        688,
+        264,
+        1096,
+        750
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wei_zhongxian_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wei_zhongxian_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        748,
+        313,
+        1064,
+        736
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wu_weizhong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wu_weizhong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        678,
+        260,
+        1072,
+        767
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xu_hai_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_hai_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        740,
+        194,
+        1043,
+        587
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\yu_dayou_elder.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\yu_dayou_elder.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        712,
+        261,
+        1038,
+        658
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\yu_dayou_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\yu_dayou_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        704,
+        299,
+        1050,
+        729
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhang_cha_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_cha_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        719,
+        160,
+        1044,
+        612
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhang_juzheng_elder.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_juzheng_elder.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        692,
+        208,
+        1087,
+        695
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhang_juzheng_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_juzheng_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        690,
+        187,
+        1071,
+        698
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhang_juzheng_young.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_juzheng_young.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        694,
+        209,
+        1106,
+        748
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhang_xianzhong_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_xianzhong_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        780,
+        132,
+        1090,
+        497
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhao_zhenji_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhao_zhenji_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        732,
+        219,
+        1079,
+        639
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zheng_guifei_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zheng_guifei_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        771,
+        182,
+        1074,
+        594
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhu_changluo_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhu_changluo_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        682,
+        231,
+        1084,
+        720
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhu_changxun_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhu_changxun_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        750,
+        254,
+        1080,
+        660
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zhu_youjian_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhu_youjian_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        713,
+        240,
+        1094,
+        694
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zu_chengxun_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zu_chengxun_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        792,
+        124,
+        1057,
+        471
+      ]
+    },
+    {
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\zu_dashou_prime.png",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zu_dashou_prime.png",
+      "width": 1792,
+      "height": 1024,
+      "face_original_weight": 0.5,
+      "colors": 8,
+      "face_box": [
+        726,
+        301,
+        1037,
+        701
+      ]
+    }
+  ]
+}

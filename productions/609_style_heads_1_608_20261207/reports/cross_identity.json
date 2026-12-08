@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "asset_type": "heads",
+  "asset_dir": "productions\\609_style_heads_1_608_20261207\\heads_1792x1024",
+  "heads_dir": "productions\\609_style_heads_1_608_20261207\\heads_1792x1024",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "summary": {
+    "embeddings": 126,
+    "errors": 17,
+    "cross_violations": 57,
+    "blood_related_similar_pairs": 7,
+    "stage_pairs_below_threshold": 19,
+    "ready_for_release": false
+  },
+  "cross_pairs": [
+    {
+      "first": "gui_e_prime",
+      "second": "yang_shen_prime",
+      "similarity": 0.6725032329559326,
+      "blood_related": false
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "lan_yu_prime",
+      "similarity": 0.6606743335723877,
+      "blood_related": false
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "xu_tai_prime",
+      "similarity": 0.6522773504257202,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_chenhao_prime",
+      "second": "zhu_neng_prime",
+      "similarity": 0.6456775665283203,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_qiyu_regent",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.6439653635025024,
+      "blood_related": true
+    },
+    {
+      "first": "zhao_wenhua_prime",
+      "second": "zhu_zhanji_prince",
+      "similarity": 0.6439262628555298,
+      "blood_related": false
+    },
+    {
+      "first": "wang_zhi_eunuch_prime",
+      "second": "zhao_wenhua_prime",
+      "similarity": 0.6375046968460083,
+      "blood_related": false
+    },
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_gaochi_prime",
+      "similarity": 0.6367406249046326,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_di_emperor",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.6313220858573914,
+      "blood_related": true
+    },
+    {
+      "first": "zhang_yong_prime",
+      "second": "zhu_liangzu_prime",
+      "similarity": 0.6306217312812805,
+      "blood_related": false
+    },
+    {
+      "first": "yu_qian_prime",
+      "second": "zhu_wenzheng_prime",
+      "similarity": 0.6261588335037231,
+      "blood_related": false
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "zhu_neng_prime",
+      "similarity": 0.6233646869659424,
+      "blood_related": false
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "zhang_fu_prime",
+      "similarity": 0.622209370136261,
+      "blood_related": false
+    },
+    {
+      "first": "wang_qiong_prime",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.6191256046295166,
+      "blood_related": false
+    },
+    {
+      "first": "qi_tai_prime",
+      "second": "wang_shouren_general",
+      "similarity": 0.6155833005905151,
+      "blood_related": false
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.6131300926208496,
+      "blood_related": false
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "yang_shen_prime",
+      "similarity": 0.6112380623817444,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_di_emperor",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.6080096960067749,
+      "blood_related": true
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "yang_jisheng_prime",
+      "similarity": 0.5993106365203857,
+      "blood_related": false
+    },
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.5960954427719116,
+      "blood_related": false
+    },
+    {
+      "first": "qiu_fu_prime",
+      "second": "yang_shen_prime",
+      "similarity": 0.5940037965774536,
+      "blood_related": false
+    },
+    {
+      "first": "yu_qian_prime",
+      "second": "zheng_he_prime",
+      "similarity": 0.5931748151779175,
+      "blood_related": false
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "tang_yin_prime",
+      "similarity": 0.5903200507164001,
+      "blood_related": false
+    },
+    {
+      "first": "liu_yangzheng_prime",
+      "second": "zhu_qiyu_regent",
+      "similarity": 0.590031623840332,
+      "blood_related": false
+    },
+    {
+      "first": "yang_tinghe_prime",
+      "second": "zhang_cong_prime",
+      "similarity": 0.5863921642303467,
+      "blood_related": false
+    },
+    {
+      "first": "yang_shen_prime",
+      "second": "zhu_di_emperor",
+      "similarity": 0.5859596729278564,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "zhu_yuanzhang_elder",
+      "similarity": 0.5842524170875549,
+      "blood_related": false
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "zhu_liangzu_prime",
+      "similarity": 0.580958902835846,
+      "blood_related": false
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "shi_heng_prime",
+      "similarity": 0.5802623629570007,
+      "blood_related": false
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "yang_tinghe_prime",
+      "similarity": 0.5775089263916016,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_jianshen_emperor",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.575491189956665,
+      "blood_related": true
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "shang_ming_prime",
+      "similarity": 0.5743318796157837,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_houcong_young",
+      "second": "zhu_youtang_prime",
+      "similarity": 0.5737731456756592,
+      "blood_related": true
+    },
+    {
+      "first": "zhu_di_prince",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.5721451640129089,
+      "blood_related": true
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "hu_weiyong_prime",
+      "similarity": 0.5707550048828125,
+      "blood_related": false
+    },
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_qiyu_regent",
+      "similarity": 0.5702067613601685,
+      "blood_related": false
+    },
+    {
+      "first": "han_yong_prime",
+      "second": "hu_zongxian_prime",
+      "similarity": 0.5698601007461548,
+      "blood_related": false
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "ma_shun_prime",
+      "similarity": 0.5689646005630493,
+      "blood_related": false
+    },
+    {
+      "first": "xu_huizu_prime",
+      "second": "xu_tai_prime",
+      "similarity": 0.5686411261558533,
+      "blood_related": false
+    },
+    {
+      "first": "chen_youliang_prime",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.5683410167694092,
+      "blood_related": false
+    },
+    {
+      "first": "xu_tai_prime",
+      "second": "yang_hong_prime",
+      "similarity": 0.5683119297027588,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "yang_shen_prime",
+      "similarity": 0.566007137298584,
+      "blood_related": false
+    },
+    {
+      "first": "yu_qian_prime",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.5659677982330322,
+      "blood_related": false
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "yang_xian_prime",
+      "similarity": 0.5640895962715149,
+      "blood_related": false
+    },
+    {
+      "first": "yang_tinghe_prime",
+      "second": "zhang_zhong_prime",
+      "similarity": 0.5634829998016357,
+      "blood_related": false
+    },
+    {
+      "first": "zhu_gaochi_prime",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.5632637143135071,
+      "blood_related": true
+    },
+    {
+      "first": "liang_fang_prime",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.5626388788223267,
+      "blood_related": false
+    },
+    {
+      "first": "wang_shouren_general",
+      "second": "yu_qian_prime",
+      "similarity": 0.5623345375061035,
+      "blood_related": false
+    },
+    {
+      "first": "chen_zuyi_prime",
+      "second": "xu_huizu_prime",
+      "similarity": 0.5621942281723022,
+      "blood_related": false
+    },
+    {
+      "first": "huai_en_prime",
+      "second": "wang_shouren_general",
+      "similarity": 0.5609826445579529,
+      "blood_related": false
+    },
+    {
+      "first": "yang_shen_prime",
+      "second": "yang_yiqing_prime",
+      "similarity": 0.559722900390625,
+      "blood_related": false
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "guo_zixing_prime",
+      "similarity": 0.5584433078765869,
+      "blood_related": false
+    },
+    {
+      "first": "yang_shen_prime",
+      "second": "yu_qian_prime",
+      "similarity": 0.5581459403038025,
+      "blood_related": false
+    },
+    {
+      "first": "hu_weiyong_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.556879997253418,
+      "blood_related": false
+    },
+    {
+      "first": "yang_shen_prime",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.5557200908660889,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zhao_wenhua_prime",
+      "similarity": 0.5554630160331726,
+      "blood_related": false
+    },
+    {
+      "first": "gui_e_prime",
+      "second": "zhu_zhanji_prince",
+      "similarity": 0.5543535947799683,
+      "blood_related": false
+    },
+    {
+      "first": "kang_maocai_prime",
+      "second": "sun_taihou_prime",
+      "similarity": 0.5534511804580688,
+      "blood_related": false
+    },
+    {
+      "first": "shang_ming_prime",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.5521020889282227,
+      "blood_related": false
+    },
+    {
+      "first": "yang_shen_prime",
+      "second": "yang_tinghe_prime",
+      "similarity": 0.5517908930778503,
+      "blood_related": false
+    },
+    {
+      "first": "li_tianchong_prime",
+      "second": "zheng_he_prime",
+      "similarity": 0.5516746044158936,
+      "blood_related": false
+    },
+    {
+      "first": "wang_yue_prime",
+      "second": "xu_shouhui_prime",
+      "similarity": 0.5515755414962769,
+      "blood_related": false
+    },
+    {
+      "first": "yu_qian_prime",
+      "second": "zhu_yuanzhang_elder",
+      "similarity": 0.5509976148605347,
+      "blood_related": false
+    },
+    {
+      "first": "fang_xiaoru_prime",
+      "second": "li_tianchong_prime",
+      "similarity": 0.5502432584762573,
+      "blood_related": false
+    }
+  ],
+  "stage_pairs": [
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_emperor",
+      "second": "zhu_yuanzhang_monk",
+      "similarity": 0.2335517555475235
+    },
+    {
+      "role_id": "wang_shouren",
+      "first": "wang_shouren_general",
+      "second": "wang_shouren_philosopher",
+      "similarity": 0.2436157464981079
+    },
+    {
+      "role_id": "zhu_di",
+      "first": "zhu_di_elder",
+      "second": "zhu_di_prince",
+      "similarity": 0.24532341957092285
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.28885072469711304
+    },
+    {
+      "role_id": "yan_song",
+      "first": "yan_song_elder",
+      "second": "yan_song_minister",
+      "similarity": 0.3236537277698517
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "first": "zhu_qizhen_restored",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.33142128586769104
+    },
+    {
+      "role_id": "zhu_houzhao",
+      "first": "zhu_houzhao_emperor",
+      "second": "zhu_houzhao_general",
+      "similarity": 0.3322869539260864
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_emperor",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.3607025444507599
+    },
+    {
+      "role_id": "zhu_qiyu",
+      "first": "zhu_qiyu_emperor",
+      "second": "zhu_qiyu_regent",
+      "similarity": 0.36210203170776367
+    },
+    {
+      "role_id": "xu_jie",
+      "first": "xu_jie_elder",
+      "second": "xu_jie_prime",
+      "similarity": 0.37322717905044556
+    },
+    {
+      "role_id": "zhu_houcong",
+      "first": "zhu_houcong_emperor",
+      "second": "zhu_houcong_young",
+      "similarity": 0.3965291678905487
+    },
+    {
+      "role_id": "zhu_di",
+      "first": "zhu_di_elder",
+      "second": "zhu_di_emperor",
+      "similarity": 0.39798587560653687
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_monk",
+      "similarity": 0.40410250425338745
+    },
+    {
+      "role_id": "zhu_di",
+      "first": "zhu_di_emperor",
+      "second": "zhu_di_prince",
+      "similarity": 0.4518637955188751
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_monk",
+      "second": "zhu_yuanzhang_rebel",
+      "similarity": 0.45827367901802063
+    },
+    {
+      "role_id": "zhu_yuanzhang",
+      "first": "zhu_yuanzhang_elder",
+      "second": "zhu_yuanzhang_emperor",
+      "similarity": 0.4618335962295532
+    },
+    {
+      "role_id": "zhu_jianshen",
+      "first": "zhu_jianshen_elder",
+      "second": "zhu_jianshen_emperor",
+      "similarity": 0.4707021713256836
+    },
+    {
+      "role_id": "zhu_zhanji",
+      "first": "zhu_zhanji_emperor",
+      "second": "zhu_zhanji_prince",
+      "similarity": 0.48112213611602783
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "first": "zhu_qizhen_captive",
+      "second": "zhu_qizhen_restored",
+      "similarity": 0.48400676250457764
+    }
+  ],
+  "errors": [
+    {
+      "base_name": "liu_ji_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_ji_prime.png"
+    },
+    {
+      "base_name": "zhu_biao_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_biao_prime.png"
+    },
+    {
+      "base_name": "sheng_yong_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\sheng_yong_prime.png"
+    },
+    {
+      "base_name": "zhu_gaoxu_prince",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_gaoxu_prince.png"
+    },
+    {
+      "base_name": "zhu_gaoxu_rebel",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_gaoxu_rebel.png"
+    },
+    {
+      "base_name": "liu_qiu_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_qiu_prime.png"
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_jian_minister_prime.png"
+    },
+    {
+      "base_name": "jiao_fang_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\jiao_fang_prime.png"
+    },
+    {
+      "base_name": "zhang_cai_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_cai_prime.png"
+    },
+    {
+      "base_name": "li_shishi_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_shishi_prime.png"
+    },
+    {
+      "base_name": "sun_sui_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\sun_sui_prime.png"
+    },
+    {
+      "base_name": "wang_hua_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_hua_prime.png"
+    },
+    {
+      "base_name": "wang_ao_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_ao_prime.png"
+    },
+    {
+      "base_name": "xingxian_wang_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xingxian_wang_prime.png"
+    },
+    {
+      "base_name": "huo_tao_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\huo_tao_prime.png"
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chou_luan_prime.png"
+    },
+    {
+      "base_name": "yang_bo_prime",
+      "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_bo_prime.png"
+    }
+  ]
+}

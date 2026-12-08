@@ -1,0 +1,1805 @@
+{
+  "schema_version": 2,
+  "status": "blocked_no_feasible_combination",
+  "candidate_count": 30,
+  "available_count": 30,
+  "calibration": {
+    "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\reports\\calibration.json",
+    "gate_manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\reports\\gate_manifest.json",
+    "sample_count": 10,
+    "pilot_thresholds": {
+      "min_identity_similarity": 0.191077,
+      "style": {
+        "min_flat_ratio": 0.6125,
+        "max_edge_density": 0.0833,
+        "max_palette_80": 20
+      },
+      "derivation": "identity floor equals the weakest approved positive sample; style thresholds equal the inclusive observed positive range"
+    },
+    "release_thresholds": {
+      "max_cross_role_similarity": 0.55,
+      "min_stage_similarity": 0.5,
+      "mutable_by_pilot_calibration": false
+    },
+    "metric_stats": {
+      "identity_similarity": {
+        "count": 10,
+        "min": 0.191077,
+        "median": 0.412665,
+        "max": 0.509145
+      },
+      "flat_ratio": {
+        "count": 10,
+        "min": 0.6125,
+        "median": 0.71585,
+        "max": 0.8095
+      },
+      "edge_density": {
+        "count": 10,
+        "min": 0.0349,
+        "median": 0.0689,
+        "max": 0.0833
+      },
+      "palette_80": {
+        "count": 10,
+        "min": 4.0,
+        "median": 14.5,
+        "max": 20.0
+      }
+    },
+    "pairwise": {
+      "cross_role": {
+        "count": 43,
+        "min": 0.357417,
+        "median": 0.511142,
+        "max": 0.742911,
+        "pairs": [
+          {
+            "first": "tang_yin_prime",
+            "second": "wang_shouren_general",
+            "similarity": 0.597808
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "wang_shouren_philosopher",
+            "similarity": 0.587444
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "yu_qian_prime",
+            "similarity": 0.454403
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhang_fu_prime",
+            "similarity": 0.547949
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.53649
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.357417
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.448842
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.428081
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.547877
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "yu_qian_prime",
+            "similarity": 0.542592
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhang_fu_prime",
+            "similarity": 0.580601
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhang_jing_prime",
+            "similarity": 0.571182
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_di_emperor",
+            "similarity": 0.497888
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.462974
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.511142
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.525525
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "yu_qian_prime",
+            "similarity": 0.596481
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhang_fu_prime",
+            "similarity": 0.607408
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhang_jing_prime",
+            "similarity": 0.591726
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_di_emperor",
+            "similarity": 0.44901
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.485506
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.378434
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.493844
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhang_fu_prime",
+            "similarity": 0.484418
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.529012
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.387989
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.408237
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.4731
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.485402
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.647937
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.626258
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.680518
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.530751
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.468299
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.562057
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.571535
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.47375
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.481656
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.742911
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.473482
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.377962
+          },
+          {
+            "first": "zhu_yuanzhang_emperor",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.433464
+          },
+          {
+            "first": "zhu_yuanzhang_monk",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.525145
+          }
+        ]
+      },
+      "same_role": {
+        "count": 2,
+        "min": 0.509171,
+        "median": 0.593465,
+        "max": 0.677758,
+        "pairs": [
+          {
+            "first": "wang_shouren_general",
+            "second": "wang_shouren_philosopher",
+            "similarity": 0.677758
+          },
+          {
+            "first": "zhu_yuanzhang_emperor",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.509171
+          }
+        ]
+      }
+    }
+  },
+  "selection": {
+    "status": "blocked_no_feasible_combination",
+    "unmet_bases": [],
+    "qualified_counts": {
+      "zhu_yuanzhang_monk": 3,
+      "zhu_yuanzhang_emperor": 2,
+      "zhu_di_emperor": 2,
+      "zhu_zhanji_prince": 3,
+      "yu_qian_prime": 3,
+      "zhang_fu_prime": 1,
+      "wang_shouren_general": 3,
+      "wang_shouren_philosopher": 2,
+      "zhang_jing_prime": 2,
+      "tang_yin_prime": 3
+    },
+    "rejected": {
+      "zhu_yuanzhang_monk": [],
+      "zhu_yuanzhang_emperor": [
+        {
+          "name": "zhu_yuanzhang_emperor__graphic",
+          "reasons": [
+            "style_not_accepted"
+          ]
+        }
+      ],
+      "zhu_di_emperor": [
+        {
+          "name": "zhu_di_emperor__graphic",
+          "reasons": [
+            "style_not_accepted"
+          ]
+        }
+      ],
+      "zhu_zhanji_prince": [],
+      "yu_qian_prime": [],
+      "zhang_fu_prime": [
+        {
+          "name": "zhang_fu_prime__identity",
+          "reasons": [
+            "style_not_accepted"
+          ]
+        },
+        {
+          "name": "zhang_fu_prime__graphic",
+          "reasons": [
+            "style_not_accepted"
+          ]
+        }
+      ],
+      "wang_shouren_general": [],
+      "wang_shouren_philosopher": [
+        {
+          "name": "wang_shouren_philosopher__graphic",
+          "reasons": [
+            "style_not_accepted"
+          ]
+        }
+      ],
+      "zhang_jing_prime": [
+        {
+          "name": "zhang_jing_prime__identity",
+          "reasons": [
+            "identity_below_pilot_floor"
+          ]
+        }
+      ],
+      "tang_yin_prime": []
+    },
+    "evaluated_combinations": 3888,
+    "best_infeasible": {
+      "names": [
+        "zhu_yuanzhang_monk__identity",
+        "zhu_yuanzhang_emperor__standard",
+        "zhu_di_emperor__identity",
+        "zhu_zhanji_prince__identity",
+        "yu_qian_prime__graphic",
+        "zhang_fu_prime__standard",
+        "wang_shouren_general__identity",
+        "wang_shouren_philosopher__identity",
+        "zhang_jing_prime__standard",
+        "tang_yin_prime__identity"
+      ],
+      "minimum_identity": 0.191077,
+      "cross_violations": 12,
+      "stage_violations": 0,
+      "cross_pairs": [
+        {
+          "first": "zhu_yuanzhang_emperor__standard",
+          "second": "zhu_di_emperor__identity",
+          "similarity": 0.742911
+        },
+        {
+          "first": "zhu_yuanzhang_emperor__standard",
+          "second": "zhang_fu_prime__standard",
+          "similarity": 0.680518
+        },
+        {
+          "first": "zhu_yuanzhang_emperor__standard",
+          "second": "zhang_jing_prime__standard",
+          "similarity": 0.571535
+        },
+        {
+          "first": "zhu_di_emperor__identity",
+          "second": "zhang_fu_prime__standard",
+          "similarity": 0.626258
+        },
+        {
+          "first": "zhu_di_emperor__identity",
+          "second": "zhang_jing_prime__standard",
+          "similarity": 0.562057
+        },
+        {
+          "first": "zhu_zhanji_prince__identity",
+          "second": "tang_yin_prime__identity",
+          "similarity": 0.58412
+        },
+        {
+          "first": "yu_qian_prime__graphic",
+          "second": "wang_shouren_philosopher__identity",
+          "similarity": 0.562685
+        },
+        {
+          "first": "zhang_fu_prime__standard",
+          "second": "wang_shouren_general__identity",
+          "similarity": 0.580601
+        },
+        {
+          "first": "zhang_fu_prime__standard",
+          "second": "wang_shouren_philosopher__identity",
+          "similarity": 0.607408
+        },
+        {
+          "first": "zhang_fu_prime__standard",
+          "second": "zhang_jing_prime__standard",
+          "similarity": 0.647937
+        },
+        {
+          "first": "wang_shouren_general__identity",
+          "second": "zhang_jing_prime__standard",
+          "similarity": 0.571182
+        },
+        {
+          "first": "wang_shouren_philosopher__identity",
+          "second": "zhang_jing_prime__standard",
+          "similarity": 0.591726
+        }
+      ],
+      "stage_pairs": []
+    }
+  },
+  "variant_summary": {
+    "identity": {
+      "count": 10,
+      "single_face": 10,
+      "style_accepted": 9,
+      "identity_measured": 10,
+      "identity_median": 0.364013,
+      "identity_max": 0.509145
+    },
+    "standard": {
+      "count": 10,
+      "single_face": 10,
+      "style_accepted": 10,
+      "identity_measured": 10,
+      "identity_median": 0.437188,
+      "identity_max": 0.481211
+    },
+    "graphic": {
+      "count": 10,
+      "single_face": 10,
+      "style_accepted": 6,
+      "identity_measured": 10,
+      "identity_median": 0.372827,
+      "identity_max": 0.508042
+    }
+  },
+  "candidates": [
+    {
+      "name": "zhu_yuanzhang_monk__identity",
+      "base_name": "zhu_yuanzhang_monk",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 朱元璋 / zhu_yuanzhang, stage 游僧. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 20s, shaved novice head, gaunt hungry face, wary eyes, coarse patched monk robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_monk.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "monk",
+      "stage_label": "游僧",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_monk__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.327532,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          33.0,
+          32.0
+        ],
+        "border_abs_rgb": 19.8836,
+        "mean_luma": 63.5898,
+        "median_luma": 33.0,
+        "mean_saturation": 0.1899,
+        "edge_density": 0.0648,
+        "laplacian_energy": 2713.3774,
+        "flat_ratio": 0.655,
+        "palette_80": 19,
+        "distinct_colors": 246
+      },
+      "style_reasons": [],
+      "sha256": "b6a359e3f7bdf85463e0673718d9fa70245583c22df7a0c526ebb72af9d8dcfb"
+    },
+    {
+      "name": "zhu_yuanzhang_monk__standard",
+      "base_name": "zhu_yuanzhang_monk",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 朱元璋 / zhu_yuanzhang, stage 游僧. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 20s, shaved novice head, gaunt hungry face, wary eyes, coarse patched monk robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_monk.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "monk",
+      "stage_label": "游僧",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_monk__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.323784,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          34.0,
+          31.0
+        ],
+        "border_abs_rgb": 19.2792,
+        "mean_luma": 62.101,
+        "median_luma": 35.0,
+        "mean_saturation": 0.2202,
+        "edge_density": 0.0543,
+        "laplacian_energy": 3213.8486,
+        "flat_ratio": 0.7617,
+        "palette_80": 15,
+        "distinct_colors": 206
+      },
+      "style_reasons": [],
+      "sha256": "92afd0091894c223b10b15941d040c620cbdd20252c8087df8cdd62ed1cfdfa1"
+    },
+    {
+      "name": "zhu_yuanzhang_monk__graphic",
+      "base_name": "zhu_yuanzhang_monk",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 朱元璋 / zhu_yuanzhang, stage 游僧. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 20s, shaved novice head, gaunt hungry face, wary eyes, coarse patched monk robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_monk.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "monk",
+      "stage_label": "游僧",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_monk__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.260765,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          31.0,
+          29.0
+        ],
+        "border_abs_rgb": 13.2747,
+        "mean_luma": 53.8245,
+        "median_luma": 32.0,
+        "mean_saturation": 0.2602,
+        "edge_density": 0.0703,
+        "laplacian_energy": 2658.9004,
+        "flat_ratio": 0.712,
+        "palette_80": 15,
+        "distinct_colors": 198
+      },
+      "style_reasons": [],
+      "sha256": "8766586033339ab562f4cb4266a0021a0c4ecd5b0161f27fae0fdfaf6c7bde37"
+    },
+    {
+      "name": "zhu_yuanzhang_emperor__identity",
+      "base_name": "zhu_yuanzhang_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 朱元璋 / zhu_yuanzhang, stage 洪武. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, sovereign confidence, imperial dragon robe and black cap.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "emperor",
+      "stage_label": "洪武",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_emperor__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.376174,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 23.4882,
+        "mean_luma": 61.6894,
+        "median_luma": 34.0,
+        "mean_saturation": 0.2793,
+        "edge_density": 0.0632,
+        "laplacian_energy": 2363.8501,
+        "flat_ratio": 0.7052,
+        "palette_80": 12,
+        "distinct_colors": 291
+      },
+      "style_reasons": [],
+      "sha256": "291ee27600afd8453f01f1a5c30ad115267700c81aa08793f017541e81ee5312"
+    },
+    {
+      "name": "zhu_yuanzhang_emperor__standard",
+      "base_name": "zhu_yuanzhang_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 朱元璋 / zhu_yuanzhang, stage 洪武. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, sovereign confidence, imperial dragon robe and black cap.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "emperor",
+      "stage_label": "洪武",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_emperor__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.343831,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          33.0,
+          31.0
+        ],
+        "border_abs_rgb": 24.1863,
+        "mean_luma": 63.3315,
+        "median_luma": 34.0,
+        "mean_saturation": 0.3245,
+        "edge_density": 0.0742,
+        "laplacian_energy": 3532.4788,
+        "flat_ratio": 0.7134,
+        "palette_80": 14,
+        "distinct_colors": 335
+      },
+      "style_reasons": [],
+      "sha256": "9a0dfc55db8656b9188486d6163f234012ae7e9d818bea6b5131e87258f7b943"
+    },
+    {
+      "name": "zhu_yuanzhang_emperor__graphic",
+      "base_name": "zhu_yuanzhang_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 朱元璋 / zhu_yuanzhang, stage 洪武. Identity: long lean face with high cheekbones, heavy jaw, sharp deep-set eyes, broad nose and a forceful mouth. Costume: worn monk robe, red rebel armor, or imperial yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, sovereign confidence, imperial dragon robe and black cap.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_yuanzhang_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "first_episode": "1",
+      "stage_id": "emperor",
+      "stage_label": "洪武",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_emperor__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.379425,
+      "style_status": "review_required",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          32.0
+        ],
+        "border_abs_rgb": 24.0845,
+        "mean_luma": 62.9277,
+        "median_luma": 36.0,
+        "mean_saturation": 0.3108,
+        "edge_density": 0.0838,
+        "laplacian_energy": 3659.322,
+        "flat_ratio": 0.6915,
+        "palette_80": 15,
+        "distinct_colors": 376
+      },
+      "style_reasons": [
+        "edge_density_above_pilot_positive_ceiling"
+      ],
+      "sha256": "24f67437f27595b40a73f959d9eae04aa76d3bba8ce19287b89a81629c5bebe0"
+    },
+    {
+      "name": "zhu_di_emperor__identity",
+      "base_name": "zhu_di_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 朱棣 / zhu_di, stage 永乐. Identity: long hard imperial face with high cheekbones, heavy brows, piercing eyes and a strong jaw. Costume: northern prince armor, black imperial robe, or yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, triumphant imperial severity, yellow dragon robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_di_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhu_di",
+      "display_name": "朱棣",
+      "first_episode": "75",
+      "stage_id": "emperor",
+      "stage_label": "永乐",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_emperor__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.509145,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          36.0,
+          33.0
+        ],
+        "border_abs_rgb": 24.6087,
+        "mean_luma": 64.2382,
+        "median_luma": 36.0,
+        "mean_saturation": 0.3108,
+        "edge_density": 0.0833,
+        "laplacian_energy": 3942.4583,
+        "flat_ratio": 0.6901,
+        "palette_80": 12,
+        "distinct_colors": 318
+      },
+      "style_reasons": [],
+      "sha256": "fe15361afd9a913c37e211a14af43bc16d5ef8d47c8c5c4756844fb12ce5a980"
+    },
+    {
+      "name": "zhu_di_emperor__standard",
+      "base_name": "zhu_di_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 朱棣 / zhu_di, stage 永乐. Identity: long hard imperial face with high cheekbones, heavy brows, piercing eyes and a strong jaw. Costume: northern prince armor, black imperial robe, or yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, triumphant imperial severity, yellow dragon robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_di_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhu_di",
+      "display_name": "朱棣",
+      "first_episode": "75",
+      "stage_id": "emperor",
+      "stage_label": "永乐",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_emperor__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.470205,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          36.0,
+          34.0
+        ],
+        "border_abs_rgb": 24.1405,
+        "mean_luma": 65.1982,
+        "median_luma": 36.0,
+        "mean_saturation": 0.2919,
+        "edge_density": 0.0831,
+        "laplacian_energy": 4311.3955,
+        "flat_ratio": 0.6803,
+        "palette_80": 19,
+        "distinct_colors": 545
+      },
+      "style_reasons": [],
+      "sha256": "d5f0304bf0ba643999bacb54690a6fdda07353c82f9d56a9dbf29cfd1e0bad31"
+    },
+    {
+      "name": "zhu_di_emperor__graphic",
+      "base_name": "zhu_di_emperor",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 朱棣 / zhu_di, stage 永乐. Identity: long hard imperial face with high cheekbones, heavy brows, piercing eyes and a strong jaw. Costume: northern prince armor, black imperial robe, or yellow dragon robe according to the stage. Stage detail: early 40s, dense black beard, triumphant imperial severity, yellow dragon robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_di_emperor.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhu_di",
+      "display_name": "朱棣",
+      "first_episode": "75",
+      "stage_id": "emperor",
+      "stage_label": "永乐",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_emperor__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.508042,
+      "style_status": "review_required",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          33.0
+        ],
+        "border_abs_rgb": 24.8249,
+        "mean_luma": 65.4434,
+        "median_luma": 36.0,
+        "mean_saturation": 0.3291,
+        "edge_density": 0.0913,
+        "laplacian_energy": 5290.4028,
+        "flat_ratio": 0.6735,
+        "palette_80": 18,
+        "distinct_colors": 506
+      },
+      "style_reasons": [
+        "edge_density_above_pilot_positive_ceiling"
+      ],
+      "sha256": "bdb9423e3aa3e0c12d1a8b8b47d5e674c1b45af51d2547ee8ee0cf8ed4dfae35"
+    },
+    {
+      "name": "zhu_zhanji_prince__identity",
+      "base_name": "zhu_zhanji_prince",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 朱瞻基 / zhu_zhanji, stage 皇太孙. Identity: handsome square imperial face with bold brows, bright alert eyes and a short black moustache. Costume: red prince armor in youth and imperial yellow dragon robe after accession. Stage detail: late teens, faint moustache, confident martial gaze, red prince robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_zhanji_prince.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhu_zhanji",
+      "display_name": "朱瞻基",
+      "first_episode": "191",
+      "stage_id": "prince",
+      "stage_label": "皇太孙",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_zhanji_prince__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.480767,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          31.0,
+          31.0
+        ],
+        "border_abs_rgb": 17.9858,
+        "mean_luma": 53.9735,
+        "median_luma": 32.0,
+        "mean_saturation": 0.245,
+        "edge_density": 0.0741,
+        "laplacian_energy": 4431.6177,
+        "flat_ratio": 0.7183,
+        "palette_80": 17,
+        "distinct_colors": 470
+      },
+      "style_reasons": [],
+      "sha256": "b0cb09d6d39d2434b563c98122d9137da556ce9c4e38923c442b3a4b6357a54d"
+    },
+    {
+      "name": "zhu_zhanji_prince__standard",
+      "base_name": "zhu_zhanji_prince",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 朱瞻基 / zhu_zhanji, stage 皇太孙. Identity: handsome square imperial face with bold brows, bright alert eyes and a short black moustache. Costume: red prince armor in youth and imperial yellow dragon robe after accession. Stage detail: late teens, faint moustache, confident martial gaze, red prince robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_zhanji_prince.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhu_zhanji",
+      "display_name": "朱瞻基",
+      "first_episode": "191",
+      "stage_id": "prince",
+      "stage_label": "皇太孙",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_zhanji_prince__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.450389,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          29.0,
+          28.0
+        ],
+        "border_abs_rgb": 18.5109,
+        "mean_luma": 50.5283,
+        "median_luma": 31.0,
+        "mean_saturation": 0.3309,
+        "edge_density": 0.0674,
+        "laplacian_energy": 4181.8179,
+        "flat_ratio": 0.744,
+        "palette_80": 9,
+        "distinct_colors": 386
+      },
+      "style_reasons": [],
+      "sha256": "3d88b396fc434e82e3752a292c70ec90e577dfa1a8d2ecf1070c25b56c108ae8"
+    },
+    {
+      "name": "zhu_zhanji_prince__graphic",
+      "base_name": "zhu_zhanji_prince",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 朱瞻基 / zhu_zhanji, stage 皇太孙. Identity: handsome square imperial face with bold brows, bright alert eyes and a short black moustache. Costume: red prince armor in youth and imperial yellow dragon robe after accession. Stage detail: late teens, faint moustache, confident martial gaze, red prince robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhu_zhanji_prince.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhu_zhanji",
+      "display_name": "朱瞻基",
+      "first_episode": "191",
+      "stage_id": "prince",
+      "stage_label": "皇太孙",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_zhanji_prince__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.428075,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 20.428,
+        "mean_luma": 59.1547,
+        "median_luma": 35.0,
+        "mean_saturation": 0.2962,
+        "edge_density": 0.0776,
+        "laplacian_energy": 5936.4102,
+        "flat_ratio": 0.7273,
+        "palette_80": 20,
+        "distinct_colors": 476
+      },
+      "style_reasons": [],
+      "sha256": "dc57611f2dc3c1d9708cc275a964f9959a68cb56e8926b379ae6a4f149fdecbc"
+    },
+    {
+      "name": "yu_qian_prime__identity",
+      "base_name": "yu_qian_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 于谦 / yu_qian, stage 兵部尚书. Identity: long severe face with high forehead, straight brows, clear eyes and a thin black beard. Costume: plain dark blue minister's robe over defensive armor during the siege. Stage detail: late 40s, thin black beard, unwavering defensive gaze, austere minister-armor stance.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\yu_qian_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "yu_qian",
+      "display_name": "于谦",
+      "first_episode": "204",
+      "stage_id": "prime",
+      "stage_label": "兵部尚书",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yu_qian_prime__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.475861,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          36.0,
+          35.0
+        ],
+        "border_abs_rgb": 6.2508,
+        "mean_luma": 47.5987,
+        "median_luma": 36.0,
+        "mean_saturation": 0.1237,
+        "edge_density": 0.0553,
+        "laplacian_energy": 3255.6072,
+        "flat_ratio": 0.7566,
+        "palette_80": 7,
+        "distinct_colors": 236
+      },
+      "style_reasons": [],
+      "sha256": "e7307e8dd943532511947980cc7d0a7ea7bc355e215ac7a83020cf9d1e693b06"
+    },
+    {
+      "name": "yu_qian_prime__standard",
+      "base_name": "yu_qian_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 于谦 / yu_qian, stage 兵部尚书. Identity: long severe face with high forehead, straight brows, clear eyes and a thin black beard. Costume: plain dark blue minister's robe over defensive armor during the siege. Stage detail: late 40s, thin black beard, unwavering defensive gaze, austere minister-armor stance.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\yu_qian_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "yu_qian",
+      "display_name": "于谦",
+      "first_episode": "204",
+      "stage_id": "prime",
+      "stage_label": "兵部尚书",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yu_qian_prime__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.453281,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          35.0,
+          34.0
+        ],
+        "border_abs_rgb": 5.7957,
+        "mean_luma": 46.7473,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1058,
+        "edge_density": 0.0613,
+        "laplacian_energy": 2683.77,
+        "flat_ratio": 0.7029,
+        "palette_80": 10,
+        "distinct_colors": 231
+      },
+      "style_reasons": [],
+      "sha256": "0232d6894da8a2090475123a935e18ee6d344d3ad9f8af2f0d71d225390e5850"
+    },
+    {
+      "name": "yu_qian_prime__graphic",
+      "base_name": "yu_qian_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 于谦 / yu_qian, stage 兵部尚书. Identity: long severe face with high forehead, straight brows, clear eyes and a thin black beard. Costume: plain dark blue minister's robe over defensive armor during the siege. Stage detail: late 40s, thin black beard, unwavering defensive gaze, austere minister-armor stance.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\yu_qian_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "yu_qian",
+      "display_name": "于谦",
+      "first_episode": "204",
+      "stage_id": "prime",
+      "stage_label": "兵部尚书",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yu_qian_prime__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.356299,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          32.0,
+          30.0
+        ],
+        "border_abs_rgb": 5.4192,
+        "mean_luma": 41.4207,
+        "median_luma": 32.0,
+        "mean_saturation": 0.1675,
+        "edge_density": 0.0416,
+        "laplacian_energy": 2684.2891,
+        "flat_ratio": 0.7553,
+        "palette_80": 6,
+        "distinct_colors": 178
+      },
+      "style_reasons": [],
+      "sha256": "a718986c77ae1859182395fafbfe74ad65f67689cca367a68fa3075f5212b10b"
+    },
+    {
+      "name": "zhang_fu_prime__identity",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 张辅 / zhang_fu, stage 英国公. Identity: long aristocratic commander face with strong brows, calm eyes and a short black beard. Costume: ornate dark-red marshal armor, black cloak and a formal helmet. Stage detail: mid 40s, short black beard, confident veteran gaze, ceremonial marshal armor.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_fu_prime__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.351852,
+      "style_status": "review_required",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          39.0,
+          34.0,
+          31.0
+        ],
+        "border_abs_rgb": 6.66,
+        "mean_luma": 47.5677,
+        "median_luma": 36.0,
+        "mean_saturation": 0.2889,
+        "edge_density": 0.0908,
+        "laplacian_energy": 4334.9468,
+        "flat_ratio": 0.6023,
+        "palette_80": 18,
+        "distinct_colors": 258
+      },
+      "style_reasons": [
+        "flat_ratio_below_pilot_positive_floor",
+        "edge_density_above_pilot_positive_ceiling"
+      ],
+      "sha256": "2d1e0c5874f08baf7ef8ccf684c4ac25840267f27656b87937ff2885a74b7da0"
+    },
+    {
+      "name": "zhang_fu_prime__standard",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 张辅 / zhang_fu, stage 英国公. Identity: long aristocratic commander face with strong brows, calm eyes and a short black beard. Costume: ornate dark-red marshal armor, black cloak and a formal helmet. Stage detail: mid 40s, short black beard, confident veteran gaze, ceremonial marshal armor.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_fu_prime__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.442388,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          30.0,
+          30.0,
+          30.0
+        ],
+        "border_abs_rgb": 10.9198,
+        "mean_luma": 44.5248,
+        "median_luma": 30.0,
+        "mean_saturation": 0.1898,
+        "edge_density": 0.073,
+        "laplacian_energy": 2901.8008,
+        "flat_ratio": 0.6125,
+        "palette_80": 15,
+        "distinct_colors": 256
+      },
+      "style_reasons": [],
+      "sha256": "be92f64f4ff6534b40cced493dfa67378e663765b36aa3b1f93c1f7c32300473"
+    },
+    {
+      "name": "zhang_fu_prime__graphic",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 张辅 / zhang_fu, stage 英国公. Identity: long aristocratic commander face with strong brows, calm eyes and a short black beard. Costume: ornate dark-red marshal armor, black cloak and a formal helmet. Stage detail: mid 40s, short black beard, confident veteran gaze, ceremonial marshal armor.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_fu_prime__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.413829,
+      "style_status": "review_required",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          34.0,
+          30.0
+        ],
+        "border_abs_rgb": 10.8144,
+        "mean_luma": 49.8178,
+        "median_luma": 35.0,
+        "mean_saturation": 0.3452,
+        "edge_density": 0.1134,
+        "laplacian_energy": 4475.9834,
+        "flat_ratio": 0.5685,
+        "palette_80": 33,
+        "distinct_colors": 308
+      },
+      "style_reasons": [
+        "flat_ratio_below_pilot_positive_floor",
+        "palette_80_above_pilot_positive_ceiling",
+        "edge_density_above_pilot_positive_ceiling"
+      ],
+      "sha256": "b0d9353d46f926f8039a3595082b61fa15577f3d30e329b6045b774d5ac0cd69"
+    },
+    {
+      "name": "wang_shouren_general__identity",
+      "base_name": "wang_shouren_general",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 王守仁 / wang_shouren, stage 平叛. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: late 40s, composed strategic stare, light armor over scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_general.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "general",
+      "stage_label": "平叛",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_general__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.382942,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          32.0,
+          32.0
+        ],
+        "border_abs_rgb": 21.0438,
+        "mean_luma": 56.8198,
+        "median_luma": 33.0,
+        "mean_saturation": 0.1177,
+        "edge_density": 0.0754,
+        "laplacian_energy": 4790.4629,
+        "flat_ratio": 0.689,
+        "palette_80": 20,
+        "distinct_colors": 223
+      },
+      "style_reasons": [],
+      "sha256": "1bb091807649ab660ebba17d3d433bd072461cee2d5e8b93e2700c9c9dfbbe34"
+    },
+    {
+      "name": "wang_shouren_general__standard",
+      "base_name": "wang_shouren_general",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 王守仁 / wang_shouren, stage 平叛. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: late 40s, composed strategic stare, light armor over scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_general.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "general",
+      "stage_label": "平叛",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_general__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.431989,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          32.0,
+          31.0,
+          31.0
+        ],
+        "border_abs_rgb": 23.1804,
+        "mean_luma": 56.5761,
+        "median_luma": 32.0,
+        "mean_saturation": 0.0858,
+        "edge_density": 0.0603,
+        "laplacian_energy": 3863.4028,
+        "flat_ratio": 0.731,
+        "palette_80": 14,
+        "distinct_colors": 282
+      },
+      "style_reasons": [],
+      "sha256": "051aafea9b2ef82989eb40d88e2fbc28918debe527b18c983c3118ffa55d751f"
+    },
+    {
+      "name": "wang_shouren_general__graphic",
+      "base_name": "wang_shouren_general",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 王守仁 / wang_shouren, stage 平叛. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: late 40s, composed strategic stare, light armor over scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_general.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "general",
+      "stage_label": "平叛",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_general__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.443548,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          31.0,
+          31.0
+        ],
+        "border_abs_rgb": 16.7773,
+        "mean_luma": 55.0379,
+        "median_luma": 32.0,
+        "mean_saturation": 0.1317,
+        "edge_density": 0.0761,
+        "laplacian_energy": 6272.2598,
+        "flat_ratio": 0.7121,
+        "palette_80": 20,
+        "distinct_colors": 260
+      },
+      "style_reasons": [],
+      "sha256": "3dada7c0e0bd455152d532a89ffd7796eae8c70c09fd42ca0c66ec81fcd9f383"
+    },
+    {
+      "name": "wang_shouren_philosopher__identity",
+      "base_name": "wang_shouren_philosopher",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 王守仁 / wang_shouren, stage 悟道. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: mid 30s, thin black beard, serene penetrating gaze, travel-worn scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_philosopher.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "philosopher",
+      "stage_label": "悟道",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_philosopher__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.229302,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          33.0,
+          32.0
+        ],
+        "border_abs_rgb": 20.8507,
+        "mean_luma": 55.8351,
+        "median_luma": 33.0,
+        "mean_saturation": 0.075,
+        "edge_density": 0.0602,
+        "laplacian_energy": 4686.3662,
+        "flat_ratio": 0.7301,
+        "palette_80": 15,
+        "distinct_colors": 225
+      },
+      "style_reasons": [],
+      "sha256": "7cc75b091f265118402ea61f2419d953adecdb0e4cdb3573265cd8cbc78c0f22"
+    },
+    {
+      "name": "wang_shouren_philosopher__standard",
+      "base_name": "wang_shouren_philosopher",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 王守仁 / wang_shouren, stage 悟道. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: mid 30s, thin black beard, serene penetrating gaze, travel-worn scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_philosopher.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "philosopher",
+      "stage_label": "悟道",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_philosopher__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.30849,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          31.0,
+          29.0
+        ],
+        "border_abs_rgb": 21.5776,
+        "mean_luma": 55.5924,
+        "median_luma": 31.0,
+        "mean_saturation": 0.1623,
+        "edge_density": 0.0625,
+        "laplacian_energy": 3901.6863,
+        "flat_ratio": 0.7465,
+        "palette_80": 17,
+        "distinct_colors": 264
+      },
+      "style_reasons": [],
+      "sha256": "729f6495fb337d38a2edd3771a8015c7c2b0daf2a029f3a3d5bcc4a338cf6881"
+    },
+    {
+      "name": "wang_shouren_philosopher__graphic",
+      "base_name": "wang_shouren_philosopher",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 王守仁 / wang_shouren, stage 悟道. Identity: long intense scholar face with high forehead, firm brows, luminous eyes and a thin black beard. Costume: black scholar cap, pale grey-blue literati robe, and light field armor during campaigns. Stage detail: mid 30s, thin black beard, serene penetrating gaze, travel-worn scholar robe.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\wang_shouren_philosopher.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "first_episode": "385",
+      "stage_id": "philosopher",
+      "stage_label": "悟道",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_philosopher__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.24664,
+      "style_status": "review_required",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          30.0,
+          31.0
+        ],
+        "border_abs_rgb": 20.7162,
+        "mean_luma": 56.4582,
+        "median_luma": 32.0,
+        "mean_saturation": 0.113,
+        "edge_density": 0.0649,
+        "laplacian_energy": 5909.1094,
+        "flat_ratio": 0.7099,
+        "palette_80": 22,
+        "distinct_colors": 320
+      },
+      "style_reasons": [
+        "palette_80_above_pilot_positive_ceiling"
+      ],
+      "sha256": "340e9f068193941a08c20e0ec882e00002771b40072bd1b5879e3e0c45226522"
+    },
+    {
+      "name": "zhang_jing_prime__identity",
+      "base_name": "zhang_jing_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 张经 / zhang_jing, stage 总督. Identity: long weathered rectangular face with heavy firm brows, deep-set decisive eyes and a grey-streaked moustache. Costume: black Ming gauze cap and dark crimson governor's robe with a leather belt. Stage detail: late 50s, grey-streaked moustache, sun-lined severe gaze, veteran governor bearing.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_jing_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhang_jing",
+      "display_name": "张经",
+      "first_episode": "606",
+      "stage_id": "prime",
+      "stage_label": "总督",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_jing_prime__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.036721,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          33.0,
+          32.0
+        ],
+        "border_abs_rgb": 6.3277,
+        "mean_luma": 43.9482,
+        "median_luma": 33.0,
+        "mean_saturation": 0.2096,
+        "edge_density": 0.0352,
+        "laplacian_energy": 1416.2639,
+        "flat_ratio": 0.7805,
+        "palette_80": 5,
+        "distinct_colors": 224
+      },
+      "style_reasons": [],
+      "sha256": "a3751482389e623f976b9c2078a1961cbec9a9a76c4d90ed7d81341af1a81e60"
+    },
+    {
+      "name": "zhang_jing_prime__standard",
+      "base_name": "zhang_jing_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 张经 / zhang_jing, stage 总督. Identity: long weathered rectangular face with heavy firm brows, deep-set decisive eyes and a grey-streaked moustache. Costume: black Ming gauze cap and dark crimson governor's robe with a leather belt. Stage detail: late 50s, grey-streaked moustache, sun-lined severe gaze, veteran governor bearing.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_jing_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhang_jing",
+      "display_name": "张经",
+      "first_episode": "606",
+      "stage_id": "prime",
+      "stage_label": "总督",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_jing_prime__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.191077,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          28.0,
+          27.0,
+          27.0
+        ],
+        "border_abs_rgb": 5.8234,
+        "mean_luma": 38.5391,
+        "median_luma": 28.0,
+        "mean_saturation": 0.2294,
+        "edge_density": 0.0349,
+        "laplacian_energy": 1803.0371,
+        "flat_ratio": 0.8095,
+        "palette_80": 4,
+        "distinct_colors": 278
+      },
+      "style_reasons": [],
+      "sha256": "ae989d1853bbc75f7e0aa1af3c9cf706ffc54633605def81c489ba70546c4a5e"
+    },
+    {
+      "name": "zhang_jing_prime__graphic",
+      "base_name": "zhang_jing_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 张经 / zhang_jing, stage 总督. Identity: long weathered rectangular face with heavy firm brows, deep-set decisive eyes and a grey-streaked moustache. Costume: black Ming gauze cap and dark crimson governor's robe with a leather belt. Stage detail: late 50s, grey-streaked moustache, sun-lined severe gaze, veteran governor bearing.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_jing_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhang_jing",
+      "display_name": "张经",
+      "first_episode": "606",
+      "stage_id": "prime",
+      "stage_label": "总督",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_jing_prime__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.277376,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          29.0,
+          27.0,
+          24.0
+        ],
+        "border_abs_rgb": 7.4118,
+        "mean_luma": 34.9037,
+        "median_luma": 28.0,
+        "mean_saturation": 0.3219,
+        "edge_density": 0.0353,
+        "laplacian_energy": 2106.0576,
+        "flat_ratio": 0.7796,
+        "palette_80": 8,
+        "distinct_colors": 361
+      },
+      "style_reasons": [],
+      "sha256": "6fcf4455b2a2e9f178a0cc3186d54b3e04dc187042f87c11328ae19b3cc1a6ae"
+    },
+    {
+      "name": "tang_yin_prime__identity",
+      "base_name": "tang_yin_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Prioritize the exact source identity and stage age. Change only the rendering medium, costume simplification, and background. Subject: 唐寅 / tang_yin, stage 才子. Identity: handsome refined face with expressive brows, bright melancholy eyes and a thin moustache. Costume: black scholar cap and pale blue literati robe with ink-stained sleeves. Stage detail: early 30s, thin moustache, proud melancholy gaze, elegant ink-stained scholar dress.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\tang_yin_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "tang_yin",
+      "display_name": "唐寅",
+      "first_episode": "339",
+      "stage_id": "prime",
+      "stage_label": "才子",
+      "variant": "identity",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\tang_yin_prime__identity.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.239243,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          32.0,
+          32.0
+        ],
+        "border_abs_rgb": 22.9618,
+        "mean_luma": 59.0951,
+        "median_luma": 32.0,
+        "mean_saturation": 0.1211,
+        "edge_density": 0.0531,
+        "laplacian_energy": 3947.0439,
+        "flat_ratio": 0.7292,
+        "palette_80": 11,
+        "distinct_colors": 258
+      },
+      "style_reasons": [],
+      "sha256": "80f41d5ce7c7ed3fd8c4338328e7e03c1c66fa5211bea0e69a0a91ac532642a1"
+    },
+    {
+      "name": "tang_yin_prime__standard",
+      "base_name": "tang_yin_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Balance identity fidelity with the final 609 cel surface. Use large clean shapes and restrained facial caricature. Subject: 唐寅 / tang_yin, stage 才子. Identity: handsome refined face with expressive brows, bright melancholy eyes and a thin moustache. Costume: black scholar cap and pale blue literati robe with ink-stained sleeves. Stage detail: early 30s, thin moustache, proud melancholy gaze, elegant ink-stained scholar dress.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\tang_yin_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "tang_yin",
+      "display_name": "唐寅",
+      "first_episode": "339",
+      "stage_id": "prime",
+      "stage_label": "才子",
+      "variant": "standard",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\tang_yin_prime__standard.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.481211,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          35.0,
+          32.0
+        ],
+        "border_abs_rgb": 24.511,
+        "mean_luma": 64.0539,
+        "median_luma": 36.0,
+        "mean_saturation": 0.1501,
+        "edge_density": 0.0534,
+        "laplacian_energy": 5176.6064,
+        "flat_ratio": 0.7948,
+        "palette_80": 7,
+        "distinct_colors": 361
+      },
+      "style_reasons": [],
+      "sha256": "ee3e5bb101c19057b2d0a33e12758f1a1e5865eead508a7b658cbb199f73d262"
+    },
+    {
+      "name": "tang_yin_prime__graphic",
+      "base_name": "tang_yin_prime",
+      "prompt": "Preserve [image1] facial geometry, age, grooming and beard pattern; never copy another person's face. Use [image2] only for the final 609 cel style; never reproduce its masked face area. Render a hand-inked 2D animation bust with flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines and subtle dry-brush grain. Flat dark charcoal background, centered frontal bust, full face unobscured, one person. Use the clearest 609 graphic treatment: 5-7 large masses, stronger tapered contours and flatter costume planes while preserving identity. Subject: 唐寅 / tang_yin, stage 才子. Identity: handsome refined face with expressive brows, bright melancholy eyes and a thin moustache. Costume: black scholar cap and pale blue literati robe with ink-stained sleeves. Stage detail: early 30s, thin moustache, proud melancholy gaze, elegant ink-stained scholar dress.",
+      "size": "1792*1024",
+      "negative_prompt": "different person, generic shared face, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\tang_yin_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "tang_yin",
+      "display_name": "唐寅",
+      "first_episode": "339",
+      "stage_id": "prime",
+      "stage_label": "才子",
+      "variant": "graphic",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\tang_yin_prime__graphic.png",
+      "status": "measured",
+      "face_count": 1,
+      "identity_similarity": 0.366228,
+      "style_status": "accepted_for_review",
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          29.0,
+          27.0,
+          25.0
+        ],
+        "border_abs_rgb": 18.2909,
+        "mean_luma": 51.1726,
+        "median_luma": 27.0,
+        "mean_saturation": 0.1404,
+        "edge_density": 0.0541,
+        "laplacian_energy": 4780.6973,
+        "flat_ratio": 0.7765,
+        "palette_80": 8,
+        "distinct_colors": 326
+      },
+      "style_reasons": [],
+      "sha256": "f82e78f517550fd11631b6c2e4420b02e2a902818b9bbc6f9d8d9ecf33eddc1e"
+    }
+  ]
+}

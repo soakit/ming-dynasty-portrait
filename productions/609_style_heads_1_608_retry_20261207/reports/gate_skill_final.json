@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "calibration": {
+    "schema_version": 1,
+    "sample_count": 10,
+    "sample_names": [
+      "tang_yin_prime",
+      "wang_shouren_general",
+      "wang_shouren_philosopher",
+      "yu_qian_prime",
+      "zhang_fu_prime",
+      "zhang_jing_prime",
+      "zhu_di_emperor",
+      "zhu_yuanzhang_emperor",
+      "zhu_yuanzhang_monk",
+      "zhu_zhanji_prince"
+    ],
+    "sample_bases": [
+      "tang_yin_prime",
+      "wang_shouren_general",
+      "wang_shouren_philosopher",
+      "yu_qian_prime",
+      "zhang_fu_prime",
+      "zhang_jing_prime",
+      "zhu_di_emperor",
+      "zhu_yuanzhang_emperor",
+      "zhu_yuanzhang_monk",
+      "zhu_zhanji_prince"
+    ],
+    "samples": [
+      {
+        "name": "tang_yin_prime",
+        "base_name": "tang_yin_prime",
+        "role_id": "tang_yin",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\tang_yin_prime.png",
+        "sha256": "ee3e5bb101c19057b2d0a33e12758f1a1e5865eead508a7b658cbb199f73d262"
+      },
+      {
+        "name": "wang_shouren_general",
+        "base_name": "wang_shouren_general",
+        "role_id": "wang_shouren",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\wang_shouren_general.png",
+        "sha256": "1bb091807649ab660ebba17d3d433bd072461cee2d5e8b93e2700c9c9dfbbe34"
+      },
+      {
+        "name": "wang_shouren_philosopher",
+        "base_name": "wang_shouren_philosopher",
+        "role_id": "wang_shouren",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\wang_shouren_philosopher.png",
+        "sha256": "7cc75b091f265118402ea61f2419d953adecdb0e4cdb3573265cd8cbc78c0f22"
+      },
+      {
+        "name": "yu_qian_prime",
+        "base_name": "yu_qian_prime",
+        "role_id": "yu_qian",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\yu_qian_prime.png",
+        "sha256": "e7307e8dd943532511947980cc7d0a7ea7bc355e215ac7a83020cf9d1e693b06"
+      },
+      {
+        "name": "zhang_fu_prime",
+        "base_name": "zhang_fu_prime",
+        "role_id": "zhang_fu",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_fu_prime.png",
+        "sha256": "be92f64f4ff6534b40cced493dfa67378e663765b36aa3b1f93c1f7c32300473"
+      },
+      {
+        "name": "zhang_jing_prime",
+        "base_name": "zhang_jing_prime",
+        "role_id": "zhang_jing",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_jing_prime.png",
+        "sha256": "ae989d1853bbc75f7e0aa1af3c9cf706ffc54633605def81c489ba70546c4a5e"
+      },
+      {
+        "name": "zhu_di_emperor",
+        "base_name": "zhu_di_emperor",
+        "role_id": "zhu_di",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhu_di_emperor.png",
+        "sha256": "fe15361afd9a913c37e211a14af43bc16d5ef8d47c8c5c4756844fb12ce5a980"
+      },
+      {
+        "name": "zhu_yuanzhang_emperor",
+        "base_name": "zhu_yuanzhang_emperor",
+        "role_id": "zhu_yuanzhang",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhu_yuanzhang_emperor.png",
+        "sha256": "9a0dfc55db8656b9188486d6163f234012ae7e9d818bea6b5131e87258f7b943"
+      },
+      {
+        "name": "zhu_yuanzhang_monk",
+        "base_name": "zhu_yuanzhang_monk",
+        "role_id": "zhu_yuanzhang",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhu_yuanzhang_monk.png",
+        "sha256": "b6a359e3f7bdf85463e0673718d9fa70245583c22df7a0c526ebb72af9d8dcfb"
+      },
+      {
+        "name": "zhu_zhanji_prince",
+        "base_name": "zhu_zhanji_prince",
+        "role_id": "zhu_zhanji",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhu_zhanji_prince.png",
+        "sha256": "b0cb09d6d39d2434b563c98122d9137da556ce9c4e38923c442b3a4b6357a54d"
+      }
+    ],
+    "thresholds": {
+      "min_identity_similarity": 0.191077,
+      "style": {
+        "min_flat_ratio": 0.6125,
+        "max_edge_density": 0.0833,
+        "max_palette_80": 20
+      },
+      "derivation": "identity floor equals the weakest approved positive sample; style limits equal the inclusive observed positive range"
+    },
+    "release_thresholds": {
+      "max_cross_role_similarity": 0.55,
+      "min_stage_similarity": 0.5,
+      "mutable_by_calibration": false
+    },
+    "metric_stats": {
+      "identity_similarity": {
+        "count": 10,
+        "min": 0.191077,
+        "median": 0.412665,
+        "max": 0.509145
+      },
+      "flat_ratio": {
+        "count": 10,
+        "min": 0.6125,
+        "median": 0.71585,
+        "max": 0.8095
+      },
+      "edge_density": {
+        "count": 10,
+        "min": 0.0349,
+        "median": 0.0689,
+        "max": 0.0833
+      },
+      "palette_80": {
+        "count": 10,
+        "min": 4.0,
+        "median": 14.5,
+        "max": 20.0
+      }
+    },
+    "pairwise": {
+      "cross_role": {
+        "count": 43,
+        "min": 0.357417,
+        "median": 0.511142,
+        "max": 0.742911,
+        "violations": 13,
+        "pairs": [
+          {
+            "first": "tang_yin_prime",
+            "second": "wang_shouren_general",
+            "similarity": 0.597808
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "wang_shouren_philosopher",
+            "similarity": 0.587444
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "yu_qian_prime",
+            "similarity": 0.454403
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhang_fu_prime",
+            "similarity": 0.547949
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.53649
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.357417
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.448842
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.428081
+          },
+          {
+            "first": "tang_yin_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.547877
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "yu_qian_prime",
+            "similarity": 0.542592
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhang_fu_prime",
+            "similarity": 0.580601
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhang_jing_prime",
+            "similarity": 0.571182
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_di_emperor",
+            "similarity": 0.497888
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.462974
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.511142
+          },
+          {
+            "first": "wang_shouren_general",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.525525
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "yu_qian_prime",
+            "similarity": 0.596481
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhang_fu_prime",
+            "similarity": 0.607408
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhang_jing_prime",
+            "similarity": 0.591726
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_di_emperor",
+            "similarity": 0.44901
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.485506
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.378434
+          },
+          {
+            "first": "wang_shouren_philosopher",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.493844
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhang_fu_prime",
+            "similarity": 0.484418
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.529012
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.387989
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.408237
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.4731
+          },
+          {
+            "first": "yu_qian_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.485402
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhang_jing_prime",
+            "similarity": 0.647937
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.626258
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.680518
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.530751
+          },
+          {
+            "first": "zhang_fu_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.468299
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_di_emperor",
+            "similarity": 0.562057
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.571535
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.47375
+          },
+          {
+            "first": "zhang_jing_prime",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.481656
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_yuanzhang_emperor",
+            "similarity": 0.742911
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.473482
+          },
+          {
+            "first": "zhu_di_emperor",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.377962
+          },
+          {
+            "first": "zhu_yuanzhang_emperor",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.433464
+          },
+          {
+            "first": "zhu_yuanzhang_monk",
+            "second": "zhu_zhanji_prince",
+            "similarity": 0.525145
+          }
+        ]
+      },
+      "same_role": {
+        "count": 2,
+        "min": 0.509171,
+        "median": 0.593465,
+        "max": 0.677758,
+        "violations": 0,
+        "pairs": [
+          {
+            "first": "wang_shouren_general",
+            "second": "wang_shouren_philosopher",
+            "similarity": 0.677758
+          },
+          {
+            "first": "zhu_yuanzhang_emperor",
+            "second": "zhu_yuanzhang_monk",
+            "similarity": 0.509171
+          }
+        ]
+      }
+    }
+  },
+  "qualified_counts": {
+    "tang_yin_prime": 3,
+    "wang_shouren_general": 3,
+    "wang_shouren_philosopher": 3,
+    "yu_qian_prime": 6,
+    "zhang_fu_prime": 4,
+    "zhang_jing_prime": 3,
+    "zhu_di_emperor": 3,
+    "zhu_yuanzhang_emperor": 3,
+    "zhu_yuanzhang_monk": 3,
+    "zhu_zhanji_prince": 3
+  },
+  "rejected": {
+    "tang_yin_prime": [],
+    "wang_shouren_general": [],
+    "wang_shouren_philosopher": [],
+    "yu_qian_prime": [],
+    "zhang_fu_prime": [
+      {
+        "name": "zhang_fu_prime__geometry",
+        "reasons": [
+          "identity_below_positive_floor",
+          "flat_ratio_below_positive_floor",
+          "palette_80_above_positive_ceiling",
+          "edge_density_above_positive_ceiling"
+        ]
+      },
+      {
+        "name": "zhang_fu_prime__balanced",
+        "reasons": [
+          "edge_density_above_positive_ceiling"
+        ]
+      },
+      {
+        "name": "zhang_fu_prime__stylized",
+        "reasons": [
+          "flat_ratio_below_positive_floor",
+          "palette_80_above_positive_ceiling"
+        ]
+      },
+      {
+        "name": "r3__zhang_fu_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_positive_floor"
+        ]
+      }
+    ],
+    "zhang_jing_prime": [
+      {
+        "name": "zhang_jing_prime__geometry",
+        "reasons": [
+          "identity_below_positive_floor"
+        ]
+      },
+      {
+        "name": "zhang_jing_prime__stylized",
+        "reasons": [
+          "identity_below_positive_floor"
+        ]
+      },
+      {
+        "name": "r4__zhang_jing_prime__balanced",
+        "reasons": [
+          "identity_below_positive_floor"
+        ]
+      }
+    ],
+    "zhu_di_emperor": [],
+    "zhu_yuanzhang_emperor": [],
+    "zhu_yuanzhang_monk": [],
+    "zhu_zhanji_prince": []
+  },
+  "status": "accepted",
+  "unmet_bases": [],
+  "selected": {
+    "names": [
+      "tang_yin_prime__balanced",
+      "wang_shouren_general__stylized",
+      "wang_shouren_philosopher__balanced",
+      "r4__zhang_jing_prime__geometry",
+      "zhu_di_emperor__balanced",
+      "zhu_yuanzhang_emperor__geometry",
+      "zhu_yuanzhang_monk__stylized",
+      "zhu_zhanji_prince__stylized",
+      "r3__zhang_fu_prime__geometry_warp",
+      "r3__yu_qian_prime__balanced"
+    ],
+    "bases": [
+      "tang_yin_prime",
+      "wang_shouren_general",
+      "wang_shouren_philosopher",
+      "yu_qian_prime",
+      "zhang_fu_prime",
+      "zhang_jing_prime",
+      "zhu_di_emperor",
+      "zhu_yuanzhang_emperor",
+      "zhu_yuanzhang_monk",
+      "zhu_zhanji_prince"
+    ],
+    "minimum_identity": 0.202567,
+    "mean_identity": 0.3667,
+    "candidates": [
+      {
+        "name": "tang_yin_prime__balanced",
+        "base_name": "tang_yin_prime",
+        "role_id": "tang_yin",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\tang_yin_prime__balanced.png",
+        "face_count": 1,
+        "identity_similarity": 0.486059,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            37.0,
+            35.0,
+            35.0
+          ],
+          "border_abs_rgb": 11.1909,
+          "mean_luma": 54.6777,
+          "median_luma": 36.0,
+          "mean_saturation": 0.1151,
+          "edge_density": 0.0413,
+          "laplacian_energy": 5011.479,
+          "flat_ratio": 0.8274,
+          "palette_80": 5,
+          "distinct_colors": 312
+        },
+        "sha256": "c12e7e706f12c14a5d106e264cb7b8672a1e3c53bfbdeb06cf40658d6ebb4f81"
+      },
+      {
+        "name": "wang_shouren_general__stylized",
+        "base_name": "wang_shouren_general",
+        "role_id": "wang_shouren",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\wang_shouren_general__stylized.png",
+        "face_count": 1,
+        "identity_similarity": 0.344453,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            39.0,
+            38.0,
+            38.0
+          ],
+          "border_abs_rgb": 10.5405,
+          "mean_luma": 54.0656,
+          "median_luma": 38.0,
+          "mean_saturation": 0.1685,
+          "edge_density": 0.0691,
+          "laplacian_energy": 3919.7014,
+          "flat_ratio": 0.6886,
+          "palette_80": 15,
+          "distinct_colors": 206
+        },
+        "sha256": "2bcc429a0c5d52cd114b31ce12fe1c9382470b6f339f2b0c4df384d00e826f21"
+      },
+      {
+        "name": "wang_shouren_philosopher__balanced",
+        "base_name": "wang_shouren_philosopher",
+        "role_id": "wang_shouren",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\wang_shouren_philosopher__balanced.png",
+        "face_count": 1,
+        "identity_similarity": 0.313904,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            40.0,
+            39.0,
+            37.0
+          ],
+          "border_abs_rgb": 11.4957,
+          "mean_luma": 57.2982,
+          "median_luma": 39.0,
+          "mean_saturation": 0.1267,
+          "edge_density": 0.0498,
+          "laplacian_energy": 2594.4211,
+          "flat_ratio": 0.7827,
+          "palette_80": 9,
+          "distinct_colors": 175
+        },
+        "sha256": "0966acccaecbec3f46572598ff5736dc5d71bd60cd31578b648c34e608276f4d"
+      },
+      {
+        "name": "r4__zhang_jing_prime__geometry",
+        "base_name": "zhang_jing_prime",
+        "role_id": "zhang_jing",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_round4_20261207\\candidates\\zhang_jing_prime__geometry.png",
+        "face_count": 1,
+        "identity_similarity": 0.261574,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            36.0,
+            35.0,
+            34.0
+          ],
+          "border_abs_rgb": 5.8376,
+          "mean_luma": 46.5246,
+          "median_luma": 35.0,
+          "mean_saturation": 0.1709,
+          "edge_density": 0.0502,
+          "laplacian_energy": 1884.524,
+          "flat_ratio": 0.7908,
+          "palette_80": 8,
+          "distinct_colors": 201
+        },
+        "sha256": "2c904c091f763e713024fff26ee1f103e2cabe66cfca6fe45ba74acc629f074b"
+      },
+      {
+        "name": "zhu_di_emperor__balanced",
+        "base_name": "zhu_di_emperor",
+        "role_id": "zhu_di",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\zhu_di_emperor__balanced.png",
+        "face_count": 1,
+        "identity_similarity": 0.47814,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            35.0,
+            33.0,
+            33.0
+          ],
+          "border_abs_rgb": 8.844,
+          "mean_luma": 46.5161,
+          "median_luma": 34.0,
+          "mean_saturation": 0.2026,
+          "edge_density": 0.052,
+          "laplacian_energy": 2235.3232,
+          "flat_ratio": 0.7459,
+          "palette_80": 9,
+          "distinct_colors": 168
+        },
+        "sha256": "2028f7c62d3b721316ba9d20231999b96c3d8a4a73e319baf45db6ca1e88253d"
+      },
+      {
+        "name": "zhu_yuanzhang_emperor__geometry",
+        "base_name": "zhu_yuanzhang_emperor",
+        "role_id": "zhu_yuanzhang",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\zhu_yuanzhang_emperor__geometry.png",
+        "face_count": 1,
+        "identity_similarity": 0.33951,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            37.0,
+            36.0,
+            32.0
+          ],
+          "border_abs_rgb": 19.7414,
+          "mean_luma": 56.5533,
+          "median_luma": 36.0,
+          "mean_saturation": 0.3067,
+          "edge_density": 0.0545,
+          "laplacian_energy": 2829.512,
+          "flat_ratio": 0.7479,
+          "palette_80": 16,
+          "distinct_colors": 273
+        },
+        "sha256": "2c4472a4eaf194654a5b7cd396d7988b28f1529abcb59e5334075491c249e82b"
+      },
+      {
+        "name": "zhu_yuanzhang_monk__stylized",
+        "base_name": "zhu_yuanzhang_monk",
+        "role_id": "zhu_yuanzhang",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\zhu_yuanzhang_monk__stylized.png",
+        "face_count": 1,
+        "identity_similarity": 0.407914,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            54.0,
+            54.0,
+            53.0
+          ],
+          "border_abs_rgb": 14.9443,
+          "mean_luma": 76.6857,
+          "median_luma": 54.0,
+          "mean_saturation": 0.2145,
+          "edge_density": 0.0685,
+          "laplacian_energy": 6974.8804,
+          "flat_ratio": 0.7575,
+          "palette_80": 12,
+          "distinct_colors": 342
+        },
+        "sha256": "141a2dc12510f330c1dd7ac090e969991b5e39ee338fccae4e3fbce73570a98f"
+      },
+      {
+        "name": "zhu_zhanji_prince__stylized",
+        "base_name": "zhu_zhanji_prince",
+        "role_id": "zhu_zhanji",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\candidates\\zhu_zhanji_prince__stylized.png",
+        "face_count": 1,
+        "identity_similarity": 0.343082,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            44.0,
+            40.0,
+            38.0
+          ],
+          "border_abs_rgb": 11.5573,
+          "mean_luma": 57.4868,
+          "median_luma": 41.0,
+          "mean_saturation": 0.2798,
+          "edge_density": 0.0755,
+          "laplacian_energy": 3568.1982,
+          "flat_ratio": 0.7363,
+          "palette_80": 10,
+          "distinct_colors": 221
+        },
+        "sha256": "ee2ba398960fe5f5edef667a1d56768dcf8c4157155161f8982cb5ff5bc0af21"
+      },
+      {
+        "name": "r3__zhang_fu_prime__geometry_warp",
+        "base_name": "zhang_fu_prime",
+        "role_id": "zhang_fu",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\postprocessed\\zhang_fu_prime__geometry_warp.png",
+        "face_count": 1,
+        "identity_similarity": 0.202567,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            39.0,
+            35.0,
+            32.0
+          ],
+          "border_abs_rgb": 7.5221,
+          "mean_luma": 48.5987,
+          "median_luma": 36.0,
+          "mean_saturation": 0.3134,
+          "edge_density": 0.0774,
+          "laplacian_energy": 2148.313,
+          "flat_ratio": 0.616,
+          "palette_80": 19,
+          "distinct_colors": 164
+        },
+        "sha256": "a5dd3b81648aa47f3a9e3d6fc9b4f6cf1e676314d12d7b9a810f2a03fc3e54be"
+      },
+      {
+        "name": "r3__yu_qian_prime__balanced",
+        "base_name": "yu_qian_prime",
+        "role_id": "yu_qian",
+        "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_round3_20261207\\candidates\\yu_qian_prime__balanced.png",
+        "face_count": 1,
+        "identity_similarity": 0.489794,
+        "style_metrics": {
+          "width": 1792,
+          "height": 1024,
+          "border_rgb": [
+            29.0,
+            30.0,
+            25.0
+          ],
+          "border_abs_rgb": 7.8014,
+          "mean_luma": 46.1436,
+          "median_luma": 29.0,
+          "mean_saturation": 0.2349,
+          "edge_density": 0.0382,
+          "laplacian_energy": 2599.0728,
+          "flat_ratio": 0.8267,
+          "palette_80": 5,
+          "distinct_colors": 326
+        },
+        "sha256": "1cf9a2fd318a088975fcc8fa8723433894466cbb818d96e3783e0bc43482e4e9"
+      }
+    ]
+  },
+  "best_infeasible": null,
+  "search_complete": true,
+  "search_nodes": 193548,
+  "evaluated_combinations": 157464,
+  "copied_assets": [
+    {
+      "base_name": "tang_yin_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\tang_yin_prime.png",
+      "sha256": "c12e7e706f12c14a5d106e264cb7b8672a1e3c53bfbdeb06cf40658d6ebb4f81"
+    },
+    {
+      "base_name": "wang_shouren_general",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\wang_shouren_general.png",
+      "sha256": "2bcc429a0c5d52cd114b31ce12fe1c9382470b6f339f2b0c4df384d00e826f21"
+    },
+    {
+      "base_name": "wang_shouren_philosopher",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\wang_shouren_philosopher.png",
+      "sha256": "0966acccaecbec3f46572598ff5736dc5d71bd60cd31578b648c34e608276f4d"
+    },
+    {
+      "base_name": "zhang_jing_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhang_jing_prime.png",
+      "sha256": "2c904c091f763e713024fff26ee1f103e2cabe66cfca6fe45ba74acc629f074b"
+    },
+    {
+      "base_name": "zhu_di_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhu_di_emperor.png",
+      "sha256": "2028f7c62d3b721316ba9d20231999b96c3d8a4a73e319baf45db6ca1e88253d"
+    },
+    {
+      "base_name": "zhu_yuanzhang_emperor",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhu_yuanzhang_emperor.png",
+      "sha256": "2c4472a4eaf194654a5b7cd396d7988b28f1529abcb59e5334075491c249e82b"
+    },
+    {
+      "base_name": "zhu_yuanzhang_monk",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhu_yuanzhang_monk.png",
+      "sha256": "141a2dc12510f330c1dd7ac090e969991b5e39ee338fccae4e3fbce73570a98f"
+    },
+    {
+      "base_name": "zhu_zhanji_prince",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhu_zhanji_prince.png",
+      "sha256": "ee2ba398960fe5f5edef667a1d56768dcf8c4157155161f8982cb5ff5bc0af21"
+    },
+    {
+      "base_name": "zhang_fu_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\zhang_fu_prime.png",
+      "sha256": "a5dd3b81648aa47f3a9e3d6fc9b4f6cf1e676314d12d7b9a810f2a03fc3e54be"
+    },
+    {
+      "base_name": "yu_qian_prime",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_retry_20261207\\selected\\yu_qian_prime.png",
+      "sha256": "1cf9a2fd318a088975fcc8fa8723433894466cbb818d96e3783e0bc43482e4e9"
+    }
+  ]
+}

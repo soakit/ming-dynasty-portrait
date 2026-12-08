@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "count": 143,
+  "source_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768",
+  "output_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024",
+  "face_original_weight": 0.5,
+  "records": [
+    {
+      "base_name": "cao_jixiang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\cao_jixiang_prime.png",
+      "source_sha256": "1ac1fe984bda1832608c9f1fcfc3ae76412bc1fdad18dc74a2f8d89ad939e5db",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\cao_jixiang_prime.png",
+      "output_sha256": "75181b2e520c0a3c935400f537d17d513acd9d8a5bb39d503be59bbbcc98b9b9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "chang_yuchun_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\chang_yuchun_prime.png",
+      "source_sha256": "542db4fb12567e251ecc4ec191caeebc46ffc69c602472cc4af22f38e97d75dc",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chang_yuchun_prime.png",
+      "output_sha256": "19addf589096eee7f38bd15a01534975d1b61be38ebfad143e3ced4bad36279a",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "chen_youliang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\chen_youliang_prime.png",
+      "source_sha256": "ad5490508121d8965815da1a1960d5f7172e927e1bec3f84e7303ee2096051b7",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chen_youliang_prime.png",
+      "output_sha256": "827070263c79da54694cc0ad0b197ae26929a5ae78439cd7ea6599d395535427",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "chen_zuyi_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\chen_zuyi_prime.png",
+      "source_sha256": "b8db927d030cbd612a2745e8c04fe3957a70d9913f808ffcf3f682ee96ed860b",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chen_zuyi_prime.png",
+      "output_sha256": "9ca11809c7fef580262bed95e89df93786b8ac78e6c7b7e2813b9151d11ba300",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "chou_luan_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\chou_luan_prime.png",
+      "source_sha256": "1c73565984515902426d391fb7e16c5db0971d58e22d9e4904cb2657e0fa4ae9",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chou_luan_prime.png",
+      "output_sha256": "65be713a155f8fdfc08a827e7bb9205ae9820d7ae7c06d339f750fab5db0d7df",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "fang_xiaoru_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\fang_xiaoru_prime.png",
+      "source_sha256": "b1af1e9d4b128f88df73718165790b4c3332799bb889dcea75aece35bb22034e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\fang_xiaoru_prime.png",
+      "output_sha256": "5dd2c67018daadfda008fc316c8671e21ce2d233d2dd090e1ab41f1b76192d73",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "feng_sheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\feng_sheng_prime.png",
+      "source_sha256": "f7406a66d7274fc26024dd23999f15805f31898ee52c6face147cb3628f279a4",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\feng_sheng_prime.png",
+      "output_sha256": "92974ce093ccfb3d927f81938323cf989db479b9d5bcc08c1c3b53d99ab98290",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "fu_youde_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\fu_youde_prime.png",
+      "source_sha256": "d97364a7439eac3c9495c633db75b7fa0dec813b50532b531b093728c11edc75",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\fu_youde_prime.png",
+      "output_sha256": "d71f323e1c9997ae6e9f3a1cc67e3a1cc82e41580be436f908c36325d8129eaf",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "gu_dayong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\gu_dayong_prime.png",
+      "source_sha256": "9c7e932244065d2e2d55ebb2e78ca316a08400de033c3b13bf4122fa38c9dafe",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\gu_dayong_prime.png",
+      "output_sha256": "68e494638b0d729249634522d1ae51a2e2e3d2681a98ff1b66a28339bc85f506",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "gui_e_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\gui_e_prime.png",
+      "source_sha256": "63f6fb2aae8dd483e7cc7274af9a8bab7201deb10748bd1dafbf9343eac2448d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\gui_e_prime.png",
+      "output_sha256": "cff92f8cfea92a57495df7824425017326d07dc07b6033b4cb34bfd9c2849b8f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "guo_xun_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\guo_xun_prime.png",
+      "source_sha256": "8b964babb1cf182c3e8732c6bc3ba9a836e5b3cb58686f17d41c56b7b23569f3",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\guo_xun_prime.png",
+      "output_sha256": "733f05f76bb9c7cc5f1123b7e2ed54cc472a85ede67330c1457f6088b44cc59f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "guo_zixing_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\guo_zixing_prime.png",
+      "source_sha256": "12ae9dfe0022309272fdbdf73a6f6dd39eab08075a350c291bcc7ea77ac8b6cb",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\guo_zixing_prime.png",
+      "output_sha256": "021932bbb230aed42233793d247119cb7ccb57449611ea6824a94089071cc369",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "han_lin_er_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\han_lin_er_prime.png",
+      "source_sha256": "7564da6987e81e643b533ea2c2ba16ee2084dac7fa7dd7ad3fe120d05f3b8b55",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\han_lin_er_prime.png",
+      "output_sha256": "6f72c703f5f9a4424cbf1d90b9b0916b5e5b77b7b78e4fce864f2ee7c6bf49bc",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "han_yong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\han_yong_prime.png",
+      "source_sha256": "f4888c07ce20e910d418c098645e5b844891b1d735e00b01769092a4c6cc1165",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\han_yong_prime.png",
+      "output_sha256": "8bbec5d304473a9b95cf2b40c63a34343d478ad15e52d2046abeae08b98ca84e",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "hu_guang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\hu_guang_prime.png",
+      "source_sha256": "414a2be5811bfc11f0ddccb4bbf7ec7fb7711c7e23c604112b46d844cfb92607",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\hu_guang_prime.png",
+      "output_sha256": "55b61cead020c6bcc423e7ebc9dce321b1d71f6e118980bffdcb228888aeb599",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "hu_weiyong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\hu_weiyong_prime.png",
+      "source_sha256": "88ed7aa6d293a10967ff6400b09f0331c9318b8ef3e9e4dbefc4a8a5ee91191d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\hu_weiyong_prime.png",
+      "output_sha256": "268326a0787a1ec861a208b681410c17f06ce503fee3dd5f84544a39f3160ea4",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "hu_zongxian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\hu_zongxian_prime.png",
+      "source_sha256": "9a55c68060cc708a05d95cd8323582801ed93f77d45a02ffc49a461212a8e648",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\hu_zongxian_prime.png",
+      "output_sha256": "7024145659e7b12b55996a73bc297622d164d13a255f8348d2e343fa331a9bfd",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "huai_en_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\huai_en_prime.png",
+      "source_sha256": "77f3b629a90a3f6c2c589efa309cdb677cf59b4c188e767ee390c4dba4c1eb9e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\huai_en_prime.png",
+      "output_sha256": "4bbddd0056d6c31cb0485424e5311f73cde0bf98fe416da4a7d196ed46e7fd95",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "huang_zicheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\huang_zicheng_prime.png",
+      "source_sha256": "96015ac0e95223b76631f1b675a4e65468b22d438d535c3d03526dc6585e7ad7",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\huang_zicheng_prime.png",
+      "output_sha256": "b9fd0d067d6f85ad202665f6ec85c947da5f74542c8c3d5ae89e566538e72126",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "huo_tao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\huo_tao_prime.png",
+      "source_sha256": "39731e3b51f78cccf41d503290a7bfd840aea29e0dee25f4ad87c1fe5fc29227",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\huo_tao_prime.png",
+      "output_sha256": "599d1dac7f7e7f0d88acd4992c5e3d6ee42870a8408a178ebd9ea61b8e54060c",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "ji_fei_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\ji_fei_prime.png",
+      "source_sha256": "7e8b12d44bcd9b1e319f15141e688579f0d6841bb53a3ee5fd885bb69aa59037",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\ji_fei_prime.png",
+      "output_sha256": "753f4d007b2111661d0c278104043726997fd5fda71f94ff47e8639a5d0ebf47",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "ji_gang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\ji_gang_prime.png",
+      "source_sha256": "3531bb6b775bff229ec3003806f6e00cf361ddd513a89cbed0ab3d8496d0105c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\ji_gang_prime.png",
+      "output_sha256": "45e3824eb4c0aa0152f043fdf535e87b370a91d183b9ccba33adfa8adcbae88d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "jiang_bin_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\jiang_bin_prime.png",
+      "source_sha256": "8d9f363fb896905b589c4debb33816dd3ae5cac3ccfabc95df5c2fd1752636b0",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\jiang_bin_prime.png",
+      "output_sha256": "7e19c11138ac59aeb341b2f7f1c12bf09ce1deba7181156c4fae01574b778793",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "jiang_taihou_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\jiang_taihou_prime.png",
+      "source_sha256": "3a867ad4ea13766bed0f5cde4ee58c31e0aabefc81b14cca70484b90e2048b4c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\jiang_taihou_prime.png",
+      "output_sha256": "9f01c4c95d14bff80fceb0671b009588df0e1311e61d758b063022052971d77a",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "jiao_fang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\jiao_fang_prime.png",
+      "source_sha256": "58389bdb83b1895d483f04ba6cc2943acad4155b3a85382f072cac0545157d2e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\jiao_fang_prime.png",
+      "output_sha256": "6273960b605eca257671c138bcefe16c068af7a07be0f83dc532b23b2a7658d9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "kang_maocai_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\kang_maocai_prime.png",
+      "source_sha256": "d180dd93227a628914b7cbde72ffce4a702168591e9e9006834b260c3ede0461",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\kang_maocai_prime.png",
+      "output_sha256": "4588b01e27987a19c61889ae720b36015ce08f4dd0578951680d1d4c435b4fd3",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "lan_yu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\lan_yu_prime.png",
+      "source_sha256": "9b6222bbf6009c1deaf67868a998df47337c93f1662f4e4133ec35d27690b51a",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\lan_yu_prime.png",
+      "output_sha256": "c66e9e417bded1f86a9bc78d6e26f1ca86ca48ac31ecca7d6fe2b0eedcb7a0c5",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_dongyang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_dongyang_prime.png",
+      "source_sha256": "0b836c6d2253b603b97c09e503addf9fa7c37cb09cffd2ddd0acd6c26be68b4c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_dongyang_prime.png",
+      "output_sha256": "44be10bec7a4edf3da664ffdb37454c4c56504bc3fb60ca7e9f90a64cbbf7efa",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_jinglong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_jinglong_prime.png",
+      "source_sha256": "c31ba54154c4d84f3bea6d903caabb17026b7c5264d78dce1f12b394e060072d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_jinglong_prime.png",
+      "output_sha256": "239b54b14a795d8b1542f36fec4ca3eb3d873b7c2304259852ea316406f71564",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_menyang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_menyang_prime.png",
+      "source_sha256": "4e758ccf139c2029406347bc051ea8cdb6a85dcea9eb725fe7dfcd10a15a252c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_menyang_prime.png",
+      "output_sha256": "95148e0b4d6f899c312a68c74a4cb1f6e03966c8b3bbbefa881d713656c0df49",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_shanzhang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_shanzhang_prime.png",
+      "source_sha256": "fbabab69ecb24dc7fd226a6a113ee98da27309cbd6545d9ad0c4ef3adce3eac7",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_shanzhang_prime.png",
+      "output_sha256": "24170a3549c5f2380c21062f92d622a40829e27da32335991bb345674665e098",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_shishi_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_shishi_prime.png",
+      "source_sha256": "7fdc2fb9c32903ad86a4948a4da8c641214ba64585de749fe8b4fa2498224310",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_shishi_prime.png",
+      "output_sha256": "0d381d1131b5a02620af08cd6a76ef811e28c453a1cf134540a0c823cd300f15",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_shizhen_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_shizhen_prime.png",
+      "source_sha256": "78a7f771195522c9a1817ada7ef8dc665092824b0b05e8641fe35e6c29cd2219",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_shizhen_prime.png",
+      "output_sha256": "a081482303a9dfe16b9e8f88f08faf3acfe870ff20a6ff7a7993515841c9a31a",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_tianchong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_tianchong_prime.png",
+      "source_sha256": "c8b813c1d10d929e82f132746d0ec9db348439a7d5616e97fe3778c438e8659e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_tianchong_prime.png",
+      "output_sha256": "18a470bbd145cb87d19996d4100a8cf129dc79d79b3ae06cf7ae36355eab5649",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "li_xian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\li_xian_prime.png",
+      "source_sha256": "c71192fd2fa34f43d6ffd3765995a42c5072a957c34b1c63f7db184306ca10bb",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\li_xian_prime.png",
+      "output_sha256": "26468f23ecf8c27c8b1abe6ffd43f84a287cb944e459e6a73ef13d42efb69474",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liang_fang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liang_fang_prime.png",
+      "source_sha256": "367b36fd1fce9824c41f15a39d2d0823c725ccf2894129967f075361ff66a464",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liang_fang_prime.png",
+      "output_sha256": "dbd879732a6fa287e51590fcf52b92a8ac98d8ceb6dee07a3d33c9dcc8d3d18b",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_daxia_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_daxia_prime.png",
+      "source_sha256": "e721cb62aafb775579fe44ec477abf505d48e30d58fe257895349b711142f51e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_daxia_prime.png",
+      "output_sha256": "5c6c64c81fd606745b60014d789cd7547424fdfe6b86fa2b15589bda6cb7b056",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_ji_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_ji_prime.png",
+      "source_sha256": "9b2ccae9696a71c1ec2ad7e31e1ae2b3d91995852300652248cc882a31e4819f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_ji_prime.png",
+      "output_sha256": "310e43ae19993605319893f5336f913baca7dfe5db52036b292bd500b183cc9b",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_jian_minister_prime.png",
+      "source_sha256": "f66dc5beb31268965e6c8cf57c201adfef37f95d79d99c55bdaa55d066b7a1d6",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_jian_minister_prime.png",
+      "output_sha256": "5d5cf7a14248bff5e42236a338fa88e489eee8981bbc65b0c48a3a9b85b9ab55",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_jin_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_jin_prime.png",
+      "source_sha256": "0fcb1e39f01dfe511c406c5f986a26e7312bc498fa0bb37c0d0e9c569598e890",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_jin_prime.png",
+      "output_sha256": "df13f146c7d507a92dd20870d6b2b95f261bb11492ca24fbc25cad66b36c5d68",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_qiu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_qiu_prime.png",
+      "source_sha256": "f04beca65fe91a31368af0413f336b5872c2725d5caa3d00cc40f3d119cf21ac",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_qiu_prime.png",
+      "output_sha256": "4f36571a3f073602c6b69ef947e188e39d6d0d8755511d903bd09e587566d593",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "liu_yangzheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\liu_yangzheng_prime.png",
+      "source_sha256": "ff0c0afa325504c89c918d384b4d9bb64460cb4256132d6fb6380266a04e7aa4",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\liu_yangzheng_prime.png",
+      "output_sha256": "950ef6288e7473cf717700494d305cea46ea565a3dc92a2780a22d75c8b2fa2d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "lu_bing_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\lu_bing_prime.png",
+      "source_sha256": "a8629293e31604f41e6b67352543a37887c10154a52cee6cc1828921cfc6c16c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\lu_bing_prime.png",
+      "output_sha256": "5deb3a9dc69de6b5f9d4c53501080e0d9ddd1a177519f95fa9192056b68191d2",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "ma_huanghou_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\ma_huanghou_prime.png",
+      "source_sha256": "fb8028426c0ab0860900ae5d8eebee807b36010897da79fb7da7a7449bdabf1c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\ma_huanghou_prime.png",
+      "output_sha256": "013f08c65b137b9d7542f818ffd6a10b00f625bfefde25150f933fed1e597187",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "ma_shun_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\ma_shun_prime.png",
+      "source_sha256": "8581ae926b317cf211bd56be7709f6ba3c90872bce781e630d8d8a5103f255dd",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\ma_shun_prime.png",
+      "output_sha256": "7951b8720f95c88b9824bb1b6df8ff5d7d2f28eb38f09d77fab9181b8d192c7c",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "qi_tai_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\qi_tai_prime.png",
+      "source_sha256": "f2778be6660578840cc33756c5ca21718b0dc550bab605540a9cfefb5f0b7386",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\qi_tai_prime.png",
+      "output_sha256": "f6840803e1d1788a09481ccb37d53eb747e267b76f9503f7dae83832082e5e32",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "qian_huanghou_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\qian_huanghou_prime.png",
+      "source_sha256": "aae161cb85810987cd16c7c1ed90205059502fe0bbfcdc71b663bec96b855251",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\qian_huanghou_prime.png",
+      "output_sha256": "a2fddb12e2bd04807d9d77653c296a0728443453ec73b09286dea1e84f5bef89",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "qian_ning_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\qian_ning_prime.png",
+      "source_sha256": "6b0c3b56c46b99fff25c279ccbe81e2b45db8250dc53e5538b43272d6a7f4da8",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\qian_ning_prime.png",
+      "output_sha256": "fdc985348634d3b4d02bdc874e781755b6e090f8e6519ba146614e1d733f712d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "qiu_fu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\qiu_fu_prime.png",
+      "source_sha256": "bd232ed27e1ce1b363d2569a3eaca91b5674f9608df51f359e31f54825424675",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\qiu_fu_prime.png",
+      "output_sha256": "18701fdcb169960b7858f5796be60637192348702fbbeacbee3f3fac90adf5d1",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "shang_lu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\shang_lu_prime.png",
+      "source_sha256": "8525b383c28e15c7d3f2a80db783f8eba57c44ff5e1973519cdeb791ee3d012b",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\shang_lu_prime.png",
+      "output_sha256": "48c49cc400878fc4d36c78f2c7a4e365b1f7cc9761a10034bcebe5a5aba5955c",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "shang_ming_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\shang_ming_prime.png",
+      "source_sha256": "66e8699e0e02efa9c0b66ff9a8a4210455ebf98cf0d6692538023e64cffe3d7f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\shang_ming_prime.png",
+      "output_sha256": "6b04b0758133e4161ff5f03f3e77d190a602d5c5d3507c6c3e475e14c8f76f99",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\shen_lian_prime.png",
+      "source_sha256": "fb17d34bc7575af691a1c99d8c811cc5f691158f17b940e2ab5afb2f98066c87",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\shen_lian_prime.png",
+      "output_sha256": "9542fd31dcf46efa6c1ca6991d27a7d72c93a64fc9e956978d7e03a177bcdee0",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "sheng_yong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\sheng_yong_prime.png",
+      "source_sha256": "88c9b2bf9bf6cd7ac7bb23a721f34c82c70f6f97014222d1058fcb0f91e47d20",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\sheng_yong_prime.png",
+      "output_sha256": "9dea44240d0c771d967b175c24ff760021266b38de6c0a9a414273973d145a9f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "shi_heng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\shi_heng_prime.png",
+      "source_sha256": "2ef4ba4fc63194eb5054487a72794232c9975288ecdf7f5b7fcc2a73affaa6ce",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\shi_heng_prime.png",
+      "output_sha256": "f56224a24985232b36d949a5409284d8711356ab916672ce4dbffa57ff145da6",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "sun_sui_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\sun_sui_prime.png",
+      "source_sha256": "2856105d65ed79714533bacac4442afdaf49181a00216be062fb0e436ee7a382",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\sun_sui_prime.png",
+      "output_sha256": "a5ce6425be4f4b7cccd0433a3e15f9f81bdbb3656401faa4c2130b6f1e6c154b",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "sun_taihou_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\sun_taihou_prime.png",
+      "source_sha256": "1d9dd2cafe0dbc48ace281af661182dd81c35a078e0bfbb34ed7c13cfc47f20f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\sun_taihou_prime.png",
+      "output_sha256": "71c193701ef0493e0bd8b1700ac9adc032fbc3f95c545b3f6af3e76f4a48fea2",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "tang_yin_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tang_yin_prime.png",
+      "source_sha256": "06a4196495fa6dc1e289c634ee6e4271bde993cbc81b5d0ae141703788bd49aa",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\tang_yin_prime.png",
+      "output_sha256": "dc7c078d3bddc3e7356ba17dc3aacd6f318a8ddbfd59e4a6872cea393d830b81",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "tie_xuan_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\tie_xuan_prime.png",
+      "source_sha256": "04f74c30f1f6a49352e03e9c427237081cc6f1d0909bad5482dec6e401cbc02f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\tie_xuan_prime.png",
+      "output_sha256": "8a4bce06d7c9409bca5bf33b5fe953731ce4a2596a526a53db36671707c94b1e",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wan_guifei_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wan_guifei_prime.png",
+      "source_sha256": "976f0a362d388584416ab7907af82c60a86cd00e84bffaf07b920e8c1d21ee4f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wan_guifei_prime.png",
+      "output_sha256": "d5271327e5024bee7ec717f28d2fc61ec5a75ad42b01660c553e0da9fd466d15",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_ao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_ao_prime.png",
+      "source_sha256": "955886cc7252858ec4abc348b058921e2de8a5d35e0a3be572eff1e23c219981",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_ao_prime.png",
+      "output_sha256": "6e97f3678482f64022ffc9bb27c386a9b54e1886158feab1d9e6b08450375767",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_baobao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_baobao_prime.png",
+      "source_sha256": "f6d8f3193c6e8963f1312eb385d61831e7eea1eff9314e10a3c3c278c2e15bb6",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_baobao_prime.png",
+      "output_sha256": "6ddd85bf23770704f24594ea8f230d1ed679cb36d39c8e178c5d4110719041df",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_hua_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_hua_prime.png",
+      "source_sha256": "dc2337b2fc8b9f54ff569ab58672759ad4ffb545788757ad7de07a34ed2bd947",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_hua_prime.png",
+      "output_sha256": "42ce5aefb8fea1e6b7bceae6cf000e18aa78688c1ab9f3ce39c0794ab858edaf",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_qiong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_qiong_prime.png",
+      "source_sha256": "0ad72e18fd5a8325cc962a0627d5057a8bb96f6699f016776fec6f82b7745596",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_qiong_prime.png",
+      "output_sha256": "1c7bc1c0de8798bd1ff01686e5e14ff93d8efc261f00109f105a31423bdbb5b6",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_shouren_general",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_general.png",
+      "source_sha256": "b716a688cbb5f32f00c623f04bdaa3f1e45d327ae1da313c3fe4af39c9cfd8bc",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_shouren_general.png",
+      "output_sha256": "d7fe3beff52f71ba51e6509a99baaa0054a85bbf2d89175fa80cbf90a1abbc06",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_shouren_philosopher",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_shouren_philosopher.png",
+      "source_sha256": "ebf72b5983adf0cab5bef35c3c6cb6c0b2bfa044ef186cf4859108ddc8b86fd7",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_shouren_philosopher.png",
+      "output_sha256": "e2af93db3ac70a317b6c354ce5cab1a698f234d1d9d74d65ae7e29259838f14a",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_yue_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_yue_prime.png",
+      "source_sha256": "174acb79bef98e9b590ba06e10f8f607b00d1fec131d810696ba38e71bb0952f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_yue_prime.png",
+      "output_sha256": "2a264331b72d16f5f3a92ffaec15d39e0ebab0db81cdf7999294c2727a9e95be",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_zhen_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_zhen_prime.png",
+      "source_sha256": "462566d07f96413bca06ac10e31a5824cb028762927f603fbb64f82e15395a96",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_zhen_prime.png",
+      "output_sha256": "782060923d8f3eeed3d0a3f68789ac886777e87600747fee989b299774749197",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\wang_zhi_eunuch_prime.png",
+      "source_sha256": "138291c1afd4382efe917861d67c443cce7b4722b0d87d0bf58d92ea4d539147",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\wang_zhi_eunuch_prime.png",
+      "output_sha256": "a7a17a43e1d82102f79e65ec2f9bfab2743832409b2d97e6f81671014a362a5f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xi_shu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xi_shu_prime.png",
+      "source_sha256": "97c7cfae6bc94a8536f25e55d9067540cf26840c8892f1f1206a44258aff83c9",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xi_shu_prime.png",
+      "output_sha256": "636a4d2026d250bdf5bfdbe798174702d3ec2db0b952e5fd7e6a34fa8c9d5420",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xia_yan_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xia_yan_prime.png",
+      "source_sha256": "48576ab035c3edb441f97f422de98287f2eef93e9d10f3572940b22df2c0d5e8",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xia_yan_prime.png",
+      "output_sha256": "419b7957304b036d61342e66518dde4c4848ef346236eea7316d588dda5eb179",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xia_yuanji_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xia_yuanji_prime.png",
+      "source_sha256": "6794b7571a6b6c400658e68249b926b79a41e80c2dda2fd6ec9a19df1481df3d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xia_yuanji_prime.png",
+      "output_sha256": "9d3eea95669940a4305a81c6a0f67d31efd8308b179b374c7b9b7d3fa36fca44",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xie_jin_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xie_jin_prime.png",
+      "source_sha256": "70c3ec9d231ab7f6868f8b44519f07089ae3012b0283e5f4c1605c10b62cd70f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xie_jin_prime.png",
+      "output_sha256": "984e783b312767b8ae72dfa2b292cee3fd1ac5de19b797c7359c8125dd4c41a7",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xie_qian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xie_qian_prime.png",
+      "source_sha256": "ffcb4f33c94f13a56bd30427fbd3703a43631e9c7298a3935b15e5c72ee37952",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xie_qian_prime.png",
+      "output_sha256": "194f42fb7e10b1c8c04b058276e369fe0eb22cf34b579927624e198f085ec3bc",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xingxian_wang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xingxian_wang_prime.png",
+      "source_sha256": "640ebef751297eec3fd6e17595195a3232cf92db042475e02145e80f75f272c7",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xingxian_wang_prime.png",
+      "output_sha256": "4f6c4a87284eb8962f6484adeb81a7e4d677e782587ba0c7e385cbfab9adc1d7",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_da_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_da_prime.png",
+      "source_sha256": "7b0c6ab9739eaba30e04bf3fdb4f12a4ca3878c50d15de103023a5e64c449815",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_da_prime.png",
+      "output_sha256": "a07f2775d015acbbe882b055260308a16fcf13df7520492c483597f088eb6dd7",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_huizu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_huizu_prime.png",
+      "source_sha256": "a60abaf2cb3220987cf4e3e7b4d1b618ce1e9a96d6b2ca0097756a29cb69b57c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_huizu_prime.png",
+      "output_sha256": "6fb11e676377267500515ba8a4bd612f15a565a15b323947be575bd0645e9de6",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_jie_elder.png",
+      "source_sha256": "ef85b7679fc949841f9f548c2d4ec5996a7d38b2eafff4e3a261ec3af91439b6",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_jie_elder.png",
+      "output_sha256": "04d2f5732f49861465b965c4e9d287e6ba0b4dc8f78214ece4935b357fba3e37",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_jie_prime.png",
+      "source_sha256": "bdfe82825485767f7a476de25fe62429968dacb46f4014d8427a453702aabb30",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_jie_prime.png",
+      "output_sha256": "1f436a45e0051ba3d310d51e80a3d1f85c96299d19977ad60180eefb1c3c0e3e",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_shouhui_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_shouhui_prime.png",
+      "source_sha256": "652f7dab55573bb60e43341fad6a2e5f9caa972a83147b7df00456d12f1c2c55",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_shouhui_prime.png",
+      "output_sha256": "6b28b77731a29285aa6a4707efa8c0be2224472fba3a2d02b6ed0f853ff789c3",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_tai_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_tai_prime.png",
+      "source_sha256": "560d8f9637db84fb3f858779c920bd09acac678a4c8c8b45afc132fc19f90edd",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_tai_prime.png",
+      "output_sha256": "9f8cb565c815b67e68b05b4b4f2906ed6b9a55cc1e376133e1fd3e7aef8b16eb",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "xu_youzhen_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\xu_youzhen_prime.png",
+      "source_sha256": "7ac686d7c8df5702e9de924742efa7d4151b697dc2f57fd139f0853aae3c3b71",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\xu_youzhen_prime.png",
+      "output_sha256": "07ddfbc14fcb6fb08dbb12f87144a479dbb91eb92488682d753781f4f9995174",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yan_shifan_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yan_shifan_prime.png",
+      "source_sha256": "f533e4158d9e62c77a6ff0b0abd9bab5bff124fc51a26be449d131c9e20ca8a4",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yan_shifan_prime.png",
+      "output_sha256": "ca1b4850cd400dafa259c8007504d54561482c4219aaeab844c9b1dda4f3fd0d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yan_song_elder.png",
+      "source_sha256": "788ba9ca24ac14e19e848cdb73c8ee5c841958a5e7f2013d5e7b352e09d7c9a2",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yan_song_elder.png",
+      "output_sha256": "ca01aa64514de98c44c926325946da8f32d690120c3de033af6f8941422ff760",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yan_song_minister",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yan_song_minister.png",
+      "source_sha256": "e3d90daaab7095a0f14b8caa7a7e0c328c703ecf099a6fd13a2096d9d035a728",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yan_song_minister.png",
+      "output_sha256": "676966932df6e9b6461b0974def6714ec3e0dabe6781c38c66adc5e8329cfe01",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_bo_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_bo_prime.png",
+      "source_sha256": "85f7cac8695360d2f74ee581217678b9a3d9ec332a944d434298fd80f65eeac6",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_bo_prime.png",
+      "output_sha256": "26997846fa441b26fb035fa7b7dce30145634de8c300a680cc548a6b57e48f6f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_hong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_hong_prime.png",
+      "source_sha256": "5e951082c52ac0b803e1294fac4fa344d2288e317253482b844dea7b97f5ff6e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_hong_prime.png",
+      "output_sha256": "fcc74bd48c98e1019ecf07af2009a60825010c6529b525fc2cdb8fd88e02589d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_jisheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_jisheng_prime.png",
+      "source_sha256": "3ed55a19bd43d8df21af27623f8eca7677314bd17c4437101f6d8a2aa7ee85e8",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_jisheng_prime.png",
+      "output_sha256": "06561a8f0f2a468f2f4ebf6f4d41d8d8a21012f5d094ce3d9d917af2e553d6b9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_pu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_pu_prime.png",
+      "source_sha256": "7f152b8dedf6af75a462f72cf421a30a6f3b108dbbe1cba48a396af9cf92db23",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_pu_prime.png",
+      "output_sha256": "0948e70307d021347ae4da340bdb65d04c7f4e140012ea58f026bcfce7f4afde",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_rong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_rong_prime.png",
+      "source_sha256": "942f683f05901eb9889763ee148342661b18b467eae024f9c5a4b0b2ecbd73f3",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_rong_prime.png",
+      "output_sha256": "2ef195f33b5adb43aef19c9636aeb8de290f5624f80e833ed5b3779e609c2a8f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_shen_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_shen_prime.png",
+      "source_sha256": "fd3e51433fddf8d5bebb411b9a7038472c6b5ebb695673405f772e8387b427d1",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_shen_prime.png",
+      "output_sha256": "1e8520ed00a6dbab4bf2b1fe171ee9cafad27be3b874ea5403e7f53d5e16e384",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_shiqi_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_shiqi_prime.png",
+      "source_sha256": "cb394b3139988335d924e7e42df291fdcd9d11dd748c3584a9798b8fbea600b1",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_shiqi_prime.png",
+      "output_sha256": "7e4f6727313e28c15fb98453292d32f308d19062bae7964d1e9e9e11d7529e5a",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_tinghe_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_tinghe_prime.png",
+      "source_sha256": "7f1bfad6dfed159bdf8bfa545756d8c3de59848c1651ac029423d2f73a97de42",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_tinghe_prime.png",
+      "output_sha256": "9ad675c4d6d50c5218d89d9a66d49c126ebf962d9afc6df40e1923033ba3c048",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_xian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_xian_prime.png",
+      "source_sha256": "42f50cec82f8d8caf976ddf0d91f34124c66e43ac1f0c64ee4b6621bbdc7987f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_xian_prime.png",
+      "output_sha256": "4c40fc8811df2b5a1f1bc5f7e3ff1f486bdb55313334abb64dc9b1523ac64fe1",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yang_yiqing_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yang_yiqing_prime.png",
+      "source_sha256": "2d1750efd0dbeb43ad0e9da9e6525edcc3009fe6fc9e08d9f76b830785f6e251",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yang_yiqing_prime.png",
+      "output_sha256": "577e2efa16fade7af351d464ca250f71ae7f72dfab9a6917f35b073f42fcae72",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yao_guangxiao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yao_guangxiao_prime.png",
+      "source_sha256": "adf16e5f9b68121f9c864d3228ca41abb78c979bb14f72dec66af0e03bf18d52",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yao_guangxiao_prime.png",
+      "output_sha256": "044dc7c2c5a7ef411152cc9dfa154ed4f3981acacb9b0187802ad3a9b8021836",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "ye_xian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\ye_xian_prime.png",
+      "source_sha256": "ea8e1b540bd926599203bc6e804ddd8ef86fa74e4fb5507c3e633721a3e644a0",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\ye_xian_prime.png",
+      "output_sha256": "d0807ab5a75d6de17844fa7512fd86680b593db6a329320e862d105b03fbd1de",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yu_qian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yu_qian_prime.png",
+      "source_sha256": "2d8c91ce4a688ad1658aee865062b44475a1215451497c63d78f7f784ce47254",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yu_qian_prime.png",
+      "output_sha256": "c32d049fd8cc858e798a6ca8c687ffc23408869649346a986fd916b905499c10",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yuan_bin_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yuan_bin_prime.png",
+      "source_sha256": "f5045d51e04e837431cdd8d90b6901c982b7434421b82428c61873ed63f5f454",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yuan_bin_prime.png",
+      "output_sha256": "a17047c4b15288895a1ac0edb499cf0b518b018d5fd2d1476242b136392a5fbd",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "yuan_shundi_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\yuan_shundi_prime.png",
+      "source_sha256": "449498d12afda9975743d6dc86afb9ab4100c7b7d51dec31b325b3e2628ae814",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\yuan_shundi_prime.png",
+      "output_sha256": "2e0723b87d532c12b1bae2206c20d770d7c24a9bfb8dc7571b2f6cdc081147ab",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zeng_xian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zeng_xian_prime.png",
+      "source_sha256": "66f3e6947aff9a216b5e0f178507fccb0cae3a3b7f2506453c8d91b2f905a3d1",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zeng_xian_prime.png",
+      "output_sha256": "06e31196e65174b52bae85e9f66024c8576ae66a61a8fbb91d46051aa0bcb09c",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_cai_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_cai_prime.png",
+      "source_sha256": "a5a4fb80dcee032887f392ea123331db5ce167a27dc1ed6682c0186263ceba43",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_cai_prime.png",
+      "output_sha256": "3ff1cc1de74a653a95c560abaeb11e28a52471828a4f92f010964f49a3930332",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_cong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_cong_prime.png",
+      "source_sha256": "28f68d659b66cfbf452fa02d30fe43a3bd919683ea5410ad1f1734e8ee98ca4f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_cong_prime.png",
+      "output_sha256": "b6c10065c27bb78f380d95b1314b361367c99a7e8c3ef36b7b61d4026b7a7094",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_dingbian_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_dingbian_prime.png",
+      "source_sha256": "be365a843c5b91bdff6f37e811fa6ccccba0ef7cadf44693a3c69115a6afa827",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_dingbian_prime.png",
+      "output_sha256": "a15c02750f8405be53fb6bc07fcd9db913f9796a20f9245584f31d29752bb8e9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_fu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "source_sha256": "26e9df91ea3c3042dddf1852181a1d3909b1988edf7db21687251d7963044b8f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_fu_prime.png",
+      "output_sha256": "8820f76a9dd91ef677cac14acfe36044be3766c05b678cdd8a4353cc7bef6468",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_huanghou_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_huanghou_prime.png",
+      "source_sha256": "4a7e0b5c9fe2f411295f3039a4e264f548ee36ce44fda26e44fd961df73bae92",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_huanghou_prime.png",
+      "output_sha256": "3516b3768664cac9922b8d980bc871e8a2a9e51821c4b3f6625b8711f16f42fa",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_jing_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_jing_prime.png",
+      "source_sha256": "3ba0173af41442d6f64f70b1ef32b2f4bc8d0b5fc4a7ff8187abf463668dc202",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_jing_prime.png",
+      "output_sha256": "184db23d371764be84341119398b9731477fd34488c30c6a038f8cf0b03486af",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_min_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_min_prime.png",
+      "source_sha256": "fd5c1a970c44a6cb8f2556d211d2b3fc3a614853fa1dc78e6841961bfbbca0f5",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_min_prime.png",
+      "output_sha256": "8089ba6e11e572e81e0099041a9149535090582e6b6ef64304ed6b03b0a6d847",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_shicheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_shicheng_prime.png",
+      "source_sha256": "8e0f21ffb51b481e6b4a219a1e62226a5b75940ff6e83bb7f2932ffd6ced0226",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_shicheng_prime.png",
+      "output_sha256": "f7d9229bb8f07679e1c94315efae5d05dcea75f299944c382e5a9788f1b444e9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_yong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_yong_prime.png",
+      "source_sha256": "14c8dfb5d00e66d02be1c6b8ccc674d60fcfccd883059e4e356dbf51b93ba841",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_yong_prime.png",
+      "output_sha256": "f8fd445bcb726fe317d2bf0eabf7eacd699418c73e5f8cded6f2110d9587edea",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_yu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_yu_prime.png",
+      "source_sha256": "f11de8cc069676776c9ae436f46dc44505ed6b701fc07ca609e6a8685ca879e3",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_yu_prime.png",
+      "output_sha256": "8a07db02e8f34533416cf5035e4d41fc7252386b1fa797f6078e477328309018",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhang_zhong_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_zhong_prime.png",
+      "source_sha256": "fb392401bfcc6ece70c22826c43521aed9e346ce781aded50e44eb93d1db027d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhang_zhong_prime.png",
+      "output_sha256": "1e48b2ab3d1c292d1c0590f44c3d06c177d3750347ffd3594cfae0060069257f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhao_wenhua_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhao_wenhua_prime.png",
+      "source_sha256": "dda547cc55ff428dbf0675a9c0cebd09670e25ea493e723bfb18d70f9d58930b",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhao_wenhua_prime.png",
+      "output_sha256": "f67f4b4c20051e2304d6c0af55d66986cf04a9d4e214119e0005e4a44e795e4d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zheng_he_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zheng_he_prime.png",
+      "source_sha256": "dd958ef25f958388200b3573a9c61a54f823da5a73dfd1b66ace73adadaae680",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zheng_he_prime.png",
+      "output_sha256": "c8c84103794b44857b9bbf744473d50753fcdd99eeb87f52b9410f3201d1d7a9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_biao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_biao_prime.png",
+      "source_sha256": "6a6736c91014c891ca1daeb188357c124e744ceb3abe251f0ce9616c6b11e748",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_biao_prime.png",
+      "output_sha256": "62e40384401c4170220a1be41c6488f22d3504c54e4d088a16e92f3917da70a5",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_chenhao_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_chenhao_prime.png",
+      "source_sha256": "65afb75166c82b5b06a79e354250496d69074e39ea9636457da51170d922ffd1",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_chenhao_prime.png",
+      "output_sha256": "ea3f21fd8d584d06cb13d5092bbf353d1a58264f784e236812857a0ec624457f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_di_elder",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_elder.png",
+      "source_sha256": "def8f103108aac343a99d09a8b734d9ea424f67c8c5d65bea000859dd6bfc78a",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_di_elder.png",
+      "output_sha256": "f5cf03b09e852f05551cf2a98ed11fc841cbfcdc9f986bfb25545433753c058d",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_di_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_emperor.png",
+      "source_sha256": "17470e04a012fe7b7e80e71239dfd2cd48553b7d5a555184b7c4a961c43b7a53",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_di_emperor.png",
+      "output_sha256": "5cd1e89e3935912114418d58d1068681d23ac8b9fa7b1356439ec14e3a291de6",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_di_prince",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_di_prince.png",
+      "source_sha256": "2cbc77e6f43b4e548fe2047bdfdcef35c500dc49e2d8b59f29651b8b54c94496",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_di_prince.png",
+      "output_sha256": "04fc1f7dc53e3d50f887f23381ca00e21dc7725dfabde7a547cda3c926e7d396",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_gaochi_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_gaochi_prime.png",
+      "source_sha256": "04c40a40541e19d6a1e1c29a40334637305b24349793df0bc6d316877979a76b",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_gaochi_prime.png",
+      "output_sha256": "9e2ba4a36243da58b062c800d7d3d614501cca04b9ea2d9b2cd6603160fb34cb",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_gaoxu_prince",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_gaoxu_prince.png",
+      "source_sha256": "0d1dd071d42b3dfa19fc019e6b7728ba4ee8436dc9635d03386442cdf63b0373",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_gaoxu_prince.png",
+      "output_sha256": "67b8237caff333795c13f4df09dc025fdc0ea50673995da6cd3f53ba776321f3",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_gaoxu_rebel",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_gaoxu_rebel.png",
+      "source_sha256": "77ce4d12d02237ac0d77ede01499262901710ab92db52bcb91f13c26990baa5f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_gaoxu_rebel.png",
+      "output_sha256": "106bd29dd7dc9c51063731162c3b3e88a01dfce7c8fbddf30e750f55e811ebf5",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_houcong_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_houcong_emperor.png",
+      "source_sha256": "b766d76349564daa664a8fb510e707caed297357ecdfe699e74f1a2629645664",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_houcong_emperor.png",
+      "output_sha256": "869fa7dbe4728e4de3501f11044a72ef834f7808e4a9add35b17717d791568b7",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_houcong_young",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_houcong_young.png",
+      "source_sha256": "419bd2f21e8ee0d1cff0c5864403ace8693415b17ae9007b84f7aae78255c51e",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_houcong_young.png",
+      "output_sha256": "dd6dd3a9803cf2b082d230ce55c398d9744490db163e1ff6795b64fb3d287765",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_houzhao_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_houzhao_emperor.png",
+      "source_sha256": "5d257e4ce9227d046126a862d52034da2e56ff5673ec4236d9c706c8d4ce33fe",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_houzhao_emperor.png",
+      "output_sha256": "7a82caeb8f2b8b3831203da7db2c6b88f0b74a51ecfadb64d05098ae082b8437",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_houzhao_general",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_houzhao_general.png",
+      "source_sha256": "09498aa369056e40d1c70cb2edd382edd5aefbb70978dde0a3bb3157f678b14d",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_houzhao_general.png",
+      "output_sha256": "14b449306a027d22fb5dca9bb0452b4aa2805c306e291935ff1c94e9a74dbeaf",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_jianshen_elder",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_jianshen_elder.png",
+      "source_sha256": "0db870b2a3bc168e0c05dcf108c332ae3f2f770b64f93a5bda9f4edd83129805",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_jianshen_elder.png",
+      "output_sha256": "df8b29b9f4700ed88dff915630dba89d8ff2cb22279fae12ba3948972a07e57e",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_jianshen_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_jianshen_emperor.png",
+      "source_sha256": "ae4ff1fcef46956f60861aab2b23abe11d4b1f72658acc84dd6c854f17d9f30c",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_jianshen_emperor.png",
+      "output_sha256": "876f23a22c85188b30d549fd5cd18b527536de71f10eb3624a8e2acb5114bba9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_liangzu_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_liangzu_prime.png",
+      "source_sha256": "32070f8c986eb1bdf239f2972609ccf0371b651b95e149447da1ab5fdb5dab67",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_liangzu_prime.png",
+      "output_sha256": "fa104a74c30f70ec57027025e822cf618610b72bc54824eed86face581222191",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_neng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_neng_prime.png",
+      "source_sha256": "ac34303d5d86bf2197779a74409278bcc502c303b1dc086587ac9f224960765f",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_neng_prime.png",
+      "output_sha256": "9c2c8d76b5b5427002318755eec5208fe22d0d69228fe3a069a9fe1d93113b2b",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_qiyu_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_qiyu_emperor.png",
+      "source_sha256": "e2f3f6c57062e6720b7170b1a923cbbff99d92b302ca8c44ba9187c6850d3b65",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_qiyu_emperor.png",
+      "output_sha256": "65feb05b1d612a04dc99874c5efa975296224d14c74d30ac739295f7ea6e4203",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_qiyu_regent",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_qiyu_regent.png",
+      "source_sha256": "9f36abae4ec1ed01552dab418f8479d6a7fd6740ba080040c1b7c8564736e807",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_qiyu_regent.png",
+      "output_sha256": "3cc5399d8503ebed6f0b382589ba8cbf96c63788e856baa3f761402d8b622ae9",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_qizhen_captive",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_qizhen_captive.png",
+      "source_sha256": "d8328289eb18513463075967a5cdb2e93d902b274a65630a82e719287ea4a409",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_qizhen_captive.png",
+      "output_sha256": "9e4631f7735a4d35f34bee7e0c9d8880e343793cd950310133c95b33d69eba0e",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_qizhen_restored",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_qizhen_restored.png",
+      "source_sha256": "0cc8aa7f11d10d961bc84751c679aa7ea81558ac6b9d142d20c7b82a9f21cb87",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_qizhen_restored.png",
+      "output_sha256": "0448814ea1a8079d9b2f9dcbf3012d02a5a44b7361ef7105898d9fe66ca24a4f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_qizhen_young_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_qizhen_young_emperor.png",
+      "source_sha256": "c0cb97f27a227f85cebfa451b8895722d0532f1e264084eaa7130a5f519cc389",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_qizhen_young_emperor.png",
+      "output_sha256": "2380eb733c25f706b1ca0deb60065626fe7c46802a59d42a72b4b6fe1b6557d8",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_wenzheng_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_wenzheng_prime.png",
+      "source_sha256": "e866086406093476c2347a8482b5262d3acb99d2cc3d3be740e6e9f256bde081",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_wenzheng_prime.png",
+      "output_sha256": "2ad535a77fe3accc0b0695fd646914626baeae41830512f6213606ecaf107561",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_youtang_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_youtang_prime.png",
+      "source_sha256": "343ffee9cc1bbab52e5ae16042ecde6797a9726168dcb76a02eb323c30d14580",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_youtang_prime.png",
+      "output_sha256": "cf8d189176c251c70c713d587b04e182cf0e7f88267254d693d262f54f3bd736",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_yuanzhang_elder",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_elder.png",
+      "source_sha256": "3252fd091e7608f8681bce60a1c5585a0ff2b869afe1d13fa9a29440a3b8f1a3",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_yuanzhang_elder.png",
+      "output_sha256": "15df773a3daa3228ef77ad4e5e340c064ff21a908467af0de4a964183624c838",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_yuanzhang_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_emperor.png",
+      "source_sha256": "7dd8106193253b3e87a60e6f952b09eb2083f4e974009f5ffad77d4f79060f40",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_yuanzhang_emperor.png",
+      "output_sha256": "96f6b868e42178910687dc9b2ee505ffa0ceae735a756ab1ad2cbdfd48ba9c18",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_yuanzhang_monk",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_monk.png",
+      "source_sha256": "09c9694341232d1377e432ea0f637b6410115c8487d8e149f475eb960f28cd7b",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_yuanzhang_monk.png",
+      "output_sha256": "26904e9305fe41fb8dcf1870f9af1812b43f43e739bbf4dba0d446de6559f1f6",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_yuanzhang_rebel",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yuanzhang_rebel.png",
+      "source_sha256": "a9e649470b59bcfbab918cb9dc607b725799eabd859acfc8b0ada9775e392aea",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_yuanzhang_rebel.png",
+      "output_sha256": "614556cac3eb5cdba077a26df84d796c918a5ac795b79e538e31caa0cf15710f",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_yunwen_prime",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_yunwen_prime.png",
+      "source_sha256": "770adf5c4823c27f05ec8a18d0888796a0d9ffb382d53ac974423a745081fafa",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_yunwen_prime.png",
+      "output_sha256": "3c10ae3859b6d0795cb885910423436c706414d8e737654887348512984e24f4",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_zhanji_emperor",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_emperor.png",
+      "source_sha256": "c285b2ff8fffd1c13fdc8ee4effe42e130dc4bf883481b94a232fc854eec63e6",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_zhanji_emperor.png",
+      "output_sha256": "e3ebeb006834e887ea41f2e6b71d4d663e7fde936b9520f7b8199bb11111f9e8",
+      "output_size": [
+        1792,
+        1024
+      ]
+    },
+    {
+      "base_name": "zhu_zhanji_prince",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhu_zhanji_prince.png",
+      "source_sha256": "444f5eca8eb4e84e8ea08fadbbeebd325daa823fe0b21765ec5a14b45fd4d1ac",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\zhu_zhanji_prince.png",
+      "output_sha256": "f37ca62df260e82027382273d7188ef2d6fe3dcec04277275cfe3f288f2285b3",
+      "output_size": [
+        1792,
+        1024
+      ]
+    }
+  ]
+}

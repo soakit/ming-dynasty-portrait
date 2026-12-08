@@ -1,0 +1,2460 @@
+{
+  "schema_version": 1,
+  "bible": "character_refs\\_character_bible_1_608.json",
+  "heads_dir": "productions\\609_style_heads_1_608_20261207\\heads_1792x1024",
+  "figures_dir": "D:\\workspace\\ming-dynasty-portrait\\assets\\character_figures_v1",
+  "stage_threshold": 0.5,
+  "same_stage_threshold": 0.5,
+  "summary": {
+    "roles": 127,
+    "complete_roles": 3,
+    "incomplete_roles": 124,
+    "multi_stage_roles": 12,
+    "passed_multi_stage_roles": 0,
+    "incomplete_multi_stage_roles": 12,
+    "review_required_multi_stage_roles": 0,
+    "metadata_issues": 5,
+    "missing_asset_entries": 138,
+    "errors": 1,
+    "similarity_records": 4,
+    "failed_comparisons": 1,
+    "ready_for_release": false
+  },
+  "metadata_issues": [
+    {
+      "role_id": "han_lin_er",
+      "stage_id": "prime",
+      "code": "unparseable_age"
+    },
+    {
+      "role_id": "zhu_zhanji",
+      "stage_id": "prince",
+      "code": "unparseable_age"
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "stage_id": "young_emperor",
+      "code": "unparseable_age"
+    },
+    {
+      "role_id": "zhu_houzhao",
+      "stage_id": "emperor",
+      "code": "unparseable_age"
+    },
+    {
+      "role_id": "zhu_houcong",
+      "stage_id": "young",
+      "code": "unparseable_age"
+    }
+  ],
+  "roles": [
+    {
+      "role_id": "zhu_yuanzhang",
+      "display_name": "朱元璋",
+      "stage_count": 4,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "monk",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "rebel",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "elder",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "ma_huanghou",
+      "display_name": "马皇后",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "guo_zixing",
+      "display_name": "郭子兴",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_da",
+      "display_name": "徐达",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "chang_yuchun",
+      "display_name": "常遇春",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_shanzhang",
+      "display_name": "李善长",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_ji",
+      "display_name": "刘基",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "hu_weiyong",
+      "display_name": "胡惟庸",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_xian",
+      "display_name": "杨宪",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_biao",
+      "display_name": "朱标",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_wenzheng",
+      "display_name": "朱文正",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_liangzu",
+      "display_name": "朱亮祖",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "lan_yu",
+      "display_name": "蓝玉",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "fu_youde",
+      "display_name": "傅友德",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "feng_sheng",
+      "display_name": "冯胜",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_shouhui",
+      "display_name": "徐寿辉",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "chen_youliang",
+      "display_name": "陈友谅",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_shicheng",
+      "display_name": "张士诚",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_baobao",
+      "display_name": "王保保",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_dingbian",
+      "display_name": "张定边",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "han_lin_er",
+      "display_name": "韩林儿",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [
+        {
+          "role_id": "han_lin_er",
+          "stage_id": "prime",
+          "code": "unparseable_age"
+        }
+      ],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "kang_maocai",
+      "display_name": "康茂才",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yuan_shundi",
+      "display_name": "元顺帝",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_yunwen",
+      "display_name": "朱允炆",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "fang_xiaoru",
+      "display_name": "方孝孺",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "huang_zicheng",
+      "display_name": "黄子澄",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "qi_tai",
+      "display_name": "齐泰",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "tie_xuan",
+      "display_name": "铁铉",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "sheng_yong",
+      "display_name": "盛庸",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_di",
+      "display_name": "朱棣",
+      "stage_count": 3,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prince",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "elder",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_gaochi",
+      "display_name": "朱高炽",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_gaoxu",
+      "display_name": "朱高煦",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prince",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "rebel",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xie_jin",
+      "display_name": "解缙",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yao_guangxiao",
+      "display_name": "姚广孝",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_yu",
+      "display_name": "张玉",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_neng",
+      "display_name": "朱能",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "qiu_fu",
+      "display_name": "丘福",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "ji_gang",
+      "display_name": "纪纲",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zheng_he",
+      "display_name": "郑和",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xia_yuanji",
+      "display_name": "夏原吉",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "chen_zuyi",
+      "display_name": "陈祖义",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_zhanji",
+      "display_name": "朱瞻基",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prince",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [
+        {
+          "role_id": "zhu_zhanji",
+          "stage_id": "prince",
+          "code": "unparseable_age"
+        }
+      ],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_shiqi",
+      "display_name": "杨士奇",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_rong",
+      "display_name": "杨荣",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_pu",
+      "display_name": "杨溥",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "hu_guang",
+      "display_name": "胡广",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_jinglong",
+      "display_name": "李景隆",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_huizu",
+      "display_name": "徐辉祖",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "sun_taihou",
+      "display_name": "孙太后",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_qizhen",
+      "display_name": "朱祁镇",
+      "stage_count": 3,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "young_emperor",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "captive",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "restored",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [
+        {
+          "role_id": "zhu_qizhen",
+          "stage_id": "young_emperor",
+          "code": "unparseable_age"
+        }
+      ],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_qiyu",
+      "display_name": "朱祁钰",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "regent",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_zhen",
+      "display_name": "王振",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yu_qian",
+      "display_name": "于谦",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_hong",
+      "display_name": "杨洪",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "shi_heng",
+      "display_name": "石亨",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_youzhen",
+      "display_name": "徐有贞",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "cao_jixiang",
+      "display_name": "曹吉祥",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_zhi_eunuch",
+      "display_name": "汪直",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "shang_ming",
+      "display_name": "尚铭",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wan_guifei",
+      "display_name": "万贵妃",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_jianshen",
+      "display_name": "朱见深",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "elder",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "ji_fei",
+      "display_name": "纪妃",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "huai_en",
+      "display_name": "怀恩",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "qian_huanghou",
+      "display_name": "钱皇后",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yuan_bin",
+      "display_name": "袁彬",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "ye_xian",
+      "display_name": "也先",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "ma_shun",
+      "display_name": "马顺",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_min",
+      "display_name": "张敏",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_xian",
+      "display_name": "李贤",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "shang_lu",
+      "display_name": "商辂",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "han_yong",
+      "display_name": "韩雍",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_yue",
+      "display_name": "王岳",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_qiu",
+      "display_name": "刘球",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liang_fang",
+      "display_name": "梁芳",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_youtang",
+      "display_name": "朱祐樘",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_huanghou",
+      "display_name": "张皇后",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_jin",
+      "display_name": "刘瑾",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_jian_minister",
+      "display_name": "刘健",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_yong",
+      "display_name": "张永",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_tinghe",
+      "display_name": "杨廷和",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_dongyang",
+      "display_name": "李东阳",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "jiao_fang",
+      "display_name": "焦芳",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_cai",
+      "display_name": "张彩",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_houzhao",
+      "display_name": "朱厚照",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "general",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [
+        {
+          "role_id": "zhu_houzhao",
+          "stage_id": "emperor",
+          "code": "unparseable_age"
+        }
+      ],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "jiang_bin",
+      "display_name": "江彬",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "qian_ning",
+      "display_name": "钱宁",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_zhong",
+      "display_name": "张忠",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "gu_dayong",
+      "display_name": "谷大用",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_qiong",
+      "display_name": "王琼",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_yiqing",
+      "display_name": "杨一清",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_shouren",
+      "display_name": "王守仁",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "philosopher",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "general",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "tang_yin",
+      "display_name": "唐寅",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_chenhao",
+      "display_name": "朱宸濠",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_shishi",
+      "display_name": "李士实",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_yangzheng",
+      "display_name": "刘养正",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "sun_sui",
+      "display_name": "孙燧",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_tai",
+      "display_name": "许泰",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "liu_daxia",
+      "display_name": "刘大夏",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xie_qian",
+      "display_name": "谢迁",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_menyang",
+      "display_name": "李梦阳",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_hua",
+      "display_name": "王华",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "wang_ao",
+      "display_name": "王翱",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xingxian_wang",
+      "display_name": "兴献王",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "jiang_taihou",
+      "display_name": "蒋太后",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhu_houcong",
+      "display_name": "朱厚熜",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "young",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "emperor",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [
+        {
+          "role_id": "zhu_houcong",
+          "stage_id": "young",
+          "code": "unparseable_age"
+        }
+      ],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_cong",
+      "display_name": "张璁",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "gui_e",
+      "display_name": "桂萼",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xia_yan",
+      "display_name": "夏言",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yan_song",
+      "display_name": "严嵩",
+      "stage_count": 2,
+      "complete_stage_count": 1,
+      "complete_stages": [
+        "elder"
+      ],
+      "missing_assets": [
+        {
+          "stage_id": "minister",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [
+        {
+          "role_id": "yan_song",
+          "comparison": "same_stage_head_figure",
+          "stage_id": "elder",
+          "similarity": 0.32267114520072937,
+          "threshold": 0.5,
+          "passed": false
+        }
+      ],
+      "failed_comparisons": 1,
+      "status": "single_complete_stage"
+    },
+    {
+      "role_id": "yan_shifan",
+      "display_name": "严世蕃",
+      "stage_count": 1,
+      "complete_stage_count": 1,
+      "complete_stages": [
+        "prime"
+      ],
+      "missing_assets": [],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [
+        {
+          "role_id": "yan_shifan",
+          "comparison": "same_stage_head_figure",
+          "stage_id": "prime",
+          "similarity": 0.2384355664253235,
+          "threshold": 0.5,
+          "passed": false
+        }
+      ],
+      "failed_comparisons": 1,
+      "status": "single_complete_stage"
+    },
+    {
+      "role_id": "lu_bing",
+      "display_name": "陆炳",
+      "stage_count": 1,
+      "complete_stage_count": 1,
+      "complete_stages": [
+        "prime"
+      ],
+      "missing_assets": [],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [
+        {
+          "role_id": "lu_bing",
+          "comparison": "same_stage_head_figure",
+          "stage_id": "prime",
+          "similarity": 0.36715295910835266,
+          "threshold": 0.5,
+          "passed": false
+        }
+      ],
+      "failed_comparisons": 1,
+      "status": "single_complete_stage"
+    },
+    {
+      "role_id": "guo_xun",
+      "display_name": "郭勋",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_shen",
+      "display_name": "杨慎",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xu_jie",
+      "display_name": "徐阶",
+      "stage_count": 2,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        },
+        {
+          "stage_id": "elder",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "huo_tao",
+      "display_name": "霍韬",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "xi_shu",
+      "display_name": "席书",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhang_jing",
+      "display_name": "张经",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_tianchong",
+      "display_name": "李天宠",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "zhao_wenhua",
+      "display_name": "赵文华",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "hu_zongxian",
+      "display_name": "胡宗宪",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "yang_jisheng",
+      "display_name": "杨继盛",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "shen_lian",
+      "display_name": "沈炼",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "chou_luan",
+      "display_name": "仇鸾",
+      "stage_count": 1,
+      "complete_stage_count": 1,
+      "complete_stages": [
+        "prime"
+      ],
+      "missing_assets": [],
+      "metadata_issues": [],
+      "errors": [
+        {
+          "stage_id": "prime",
+          "asset_type": "head",
+          "error": "YuNet found no qualifying face in productions\\609_style_heads_1_608_20261207\\heads_1792x1024\\chou_luan_prime.png"
+        }
+      ],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "single_complete_stage"
+    },
+    {
+      "role_id": "zeng_xian",
+      "display_name": "曾铣",
+      "stage_count": 1,
+      "complete_stage_count": 1,
+      "complete_stages": [
+        "prime"
+      ],
+      "missing_assets": [],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [
+        {
+          "role_id": "zeng_xian",
+          "comparison": "same_stage_head_figure",
+          "stage_id": "prime",
+          "similarity": 0.31043457984924316,
+          "threshold": 0.5,
+          "passed": false
+        }
+      ],
+      "failed_comparisons": 1,
+      "status": "single_complete_stage"
+    },
+    {
+      "role_id": "yang_bo",
+      "display_name": "杨博",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    },
+    {
+      "role_id": "li_shizhen",
+      "display_name": "李时珍",
+      "stage_count": 1,
+      "complete_stage_count": 0,
+      "complete_stages": [],
+      "missing_assets": [
+        {
+          "stage_id": "prime",
+          "missing": "figure"
+        }
+      ],
+      "metadata_issues": [],
+      "errors": [],
+      "similarity_records": [],
+      "failed_comparisons": 0,
+      "status": "incomplete"
+    }
+  ]
+}

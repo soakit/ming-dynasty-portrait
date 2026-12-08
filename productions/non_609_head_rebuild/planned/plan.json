@@ -515,6 +515,12 @@
       "reason": "百科封面为现代影视人物特写，反向图搜主要命中演员和影视画面",
       "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png",
       "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\reference_heads\\shao_daxia.png"
+    },
+    "chou_luan": {
+      "status": "rejected-reference",
+      "reason_code": "modern-media-image",
+      "reason": "原图为腾讯新闻页面中的影视人物剧照，违反禁用演员照与影视剧照的规则，且不能作为仇鸾的可靠身份参考",
+      "replacement_reference": "D:/workspace/ming-dynasty-portrait/assets/style/609_style_board_no_face.png"
     }
   },
   "models": {
@@ -526,6 +532,7 @@
     "roles": [
       "atai",
       "chen_dong",
+      "chou_luan",
       "cui_chengxiu",
       "deng_zilong",
       "du_song",

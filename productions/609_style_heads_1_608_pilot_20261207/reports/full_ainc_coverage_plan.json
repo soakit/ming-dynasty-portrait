@@ -1,0 +1,724 @@
+{
+  "schema_version": 1,
+  "status": "planned",
+  "expected_count": 143,
+  "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\manifests\\full_ainc_143.csv",
+  "candidate_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates",
+  "expected": [
+    {
+      "name": "zhu_yuanzhang_monk__ainc",
+      "base_name": "zhu_yuanzhang_monk",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_monk__ainc.png"
+    },
+    {
+      "name": "zhu_yuanzhang_rebel__ainc",
+      "base_name": "zhu_yuanzhang_rebel",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_rebel__ainc.png"
+    },
+    {
+      "name": "zhu_yuanzhang_emperor__ainc",
+      "base_name": "zhu_yuanzhang_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_emperor__ainc.png"
+    },
+    {
+      "name": "zhu_yuanzhang_elder__ainc",
+      "base_name": "zhu_yuanzhang_elder",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yuanzhang_elder__ainc.png"
+    },
+    {
+      "name": "ma_huanghou_prime__ainc",
+      "base_name": "ma_huanghou_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\ma_huanghou_prime__ainc.png"
+    },
+    {
+      "name": "guo_zixing_prime__ainc",
+      "base_name": "guo_zixing_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\guo_zixing_prime__ainc.png"
+    },
+    {
+      "name": "xu_da_prime__ainc",
+      "base_name": "xu_da_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_da_prime__ainc.png"
+    },
+    {
+      "name": "chang_yuchun_prime__ainc",
+      "base_name": "chang_yuchun_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\chang_yuchun_prime__ainc.png"
+    },
+    {
+      "name": "li_shanzhang_prime__ainc",
+      "base_name": "li_shanzhang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_shanzhang_prime__ainc.png"
+    },
+    {
+      "name": "liu_ji_prime__ainc",
+      "base_name": "liu_ji_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_ji_prime__ainc.png"
+    },
+    {
+      "name": "hu_weiyong_prime__ainc",
+      "base_name": "hu_weiyong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\hu_weiyong_prime__ainc.png"
+    },
+    {
+      "name": "yang_xian_prime__ainc",
+      "base_name": "yang_xian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_xian_prime__ainc.png"
+    },
+    {
+      "name": "zhu_biao_prime__ainc",
+      "base_name": "zhu_biao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_biao_prime__ainc.png"
+    },
+    {
+      "name": "zhu_wenzheng_prime__ainc",
+      "base_name": "zhu_wenzheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_wenzheng_prime__ainc.png"
+    },
+    {
+      "name": "zhu_liangzu_prime__ainc",
+      "base_name": "zhu_liangzu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_liangzu_prime__ainc.png"
+    },
+    {
+      "name": "lan_yu_prime__ainc",
+      "base_name": "lan_yu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\lan_yu_prime__ainc.png"
+    },
+    {
+      "name": "fu_youde_prime__ainc",
+      "base_name": "fu_youde_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\fu_youde_prime__ainc.png"
+    },
+    {
+      "name": "feng_sheng_prime__ainc",
+      "base_name": "feng_sheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\feng_sheng_prime__ainc.png"
+    },
+    {
+      "name": "xu_shouhui_prime__ainc",
+      "base_name": "xu_shouhui_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_shouhui_prime__ainc.png"
+    },
+    {
+      "name": "chen_youliang_prime__ainc",
+      "base_name": "chen_youliang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\chen_youliang_prime__ainc.png"
+    },
+    {
+      "name": "zhang_shicheng_prime__ainc",
+      "base_name": "zhang_shicheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_shicheng_prime__ainc.png"
+    },
+    {
+      "name": "wang_baobao_prime__ainc",
+      "base_name": "wang_baobao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_baobao_prime__ainc.png"
+    },
+    {
+      "name": "zhang_dingbian_prime__ainc",
+      "base_name": "zhang_dingbian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_dingbian_prime__ainc.png"
+    },
+    {
+      "name": "han_lin_er_prime__ainc",
+      "base_name": "han_lin_er_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\han_lin_er_prime__ainc.png"
+    },
+    {
+      "name": "kang_maocai_prime__ainc",
+      "base_name": "kang_maocai_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\kang_maocai_prime__ainc.png"
+    },
+    {
+      "name": "yuan_shundi_prime__ainc",
+      "base_name": "yuan_shundi_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yuan_shundi_prime__ainc.png"
+    },
+    {
+      "name": "zhu_yunwen_prime__ainc",
+      "base_name": "zhu_yunwen_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_yunwen_prime__ainc.png"
+    },
+    {
+      "name": "fang_xiaoru_prime__ainc",
+      "base_name": "fang_xiaoru_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\fang_xiaoru_prime__ainc.png"
+    },
+    {
+      "name": "huang_zicheng_prime__ainc",
+      "base_name": "huang_zicheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\huang_zicheng_prime__ainc.png"
+    },
+    {
+      "name": "qi_tai_prime__ainc",
+      "base_name": "qi_tai_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\qi_tai_prime__ainc.png"
+    },
+    {
+      "name": "tie_xuan_prime__ainc",
+      "base_name": "tie_xuan_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\tie_xuan_prime__ainc.png"
+    },
+    {
+      "name": "sheng_yong_prime__ainc",
+      "base_name": "sheng_yong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\sheng_yong_prime__ainc.png"
+    },
+    {
+      "name": "zhu_di_prince__ainc",
+      "base_name": "zhu_di_prince",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_prince__ainc.png"
+    },
+    {
+      "name": "zhu_di_emperor__ainc",
+      "base_name": "zhu_di_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_emperor__ainc.png"
+    },
+    {
+      "name": "zhu_di_elder__ainc",
+      "base_name": "zhu_di_elder",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_di_elder__ainc.png"
+    },
+    {
+      "name": "zhu_gaochi_prime__ainc",
+      "base_name": "zhu_gaochi_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_gaochi_prime__ainc.png"
+    },
+    {
+      "name": "zhu_gaoxu_prince__ainc",
+      "base_name": "zhu_gaoxu_prince",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_gaoxu_prince__ainc.png"
+    },
+    {
+      "name": "zhu_gaoxu_rebel__ainc",
+      "base_name": "zhu_gaoxu_rebel",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_gaoxu_rebel__ainc.png"
+    },
+    {
+      "name": "xie_jin_prime__ainc",
+      "base_name": "xie_jin_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xie_jin_prime__ainc.png"
+    },
+    {
+      "name": "yao_guangxiao_prime__ainc",
+      "base_name": "yao_guangxiao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yao_guangxiao_prime__ainc.png"
+    },
+    {
+      "name": "zhang_yu_prime__ainc",
+      "base_name": "zhang_yu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_yu_prime__ainc.png"
+    },
+    {
+      "name": "zhu_neng_prime__ainc",
+      "base_name": "zhu_neng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_neng_prime__ainc.png"
+    },
+    {
+      "name": "qiu_fu_prime__ainc",
+      "base_name": "qiu_fu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\qiu_fu_prime__ainc.png"
+    },
+    {
+      "name": "ji_gang_prime__ainc",
+      "base_name": "ji_gang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\ji_gang_prime__ainc.png"
+    },
+    {
+      "name": "zheng_he_prime__ainc",
+      "base_name": "zheng_he_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zheng_he_prime__ainc.png"
+    },
+    {
+      "name": "xia_yuanji_prime__ainc",
+      "base_name": "xia_yuanji_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xia_yuanji_prime__ainc.png"
+    },
+    {
+      "name": "chen_zuyi_prime__ainc",
+      "base_name": "chen_zuyi_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\chen_zuyi_prime__ainc.png"
+    },
+    {
+      "name": "zhu_zhanji_prince__ainc",
+      "base_name": "zhu_zhanji_prince",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_zhanji_prince__ainc.png"
+    },
+    {
+      "name": "zhu_zhanji_emperor__ainc",
+      "base_name": "zhu_zhanji_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_zhanji_emperor__ainc.png"
+    },
+    {
+      "name": "yang_shiqi_prime__ainc",
+      "base_name": "yang_shiqi_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_shiqi_prime__ainc.png"
+    },
+    {
+      "name": "yang_rong_prime__ainc",
+      "base_name": "yang_rong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_rong_prime__ainc.png"
+    },
+    {
+      "name": "yang_pu_prime__ainc",
+      "base_name": "yang_pu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_pu_prime__ainc.png"
+    },
+    {
+      "name": "hu_guang_prime__ainc",
+      "base_name": "hu_guang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\hu_guang_prime__ainc.png"
+    },
+    {
+      "name": "li_jinglong_prime__ainc",
+      "base_name": "li_jinglong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_jinglong_prime__ainc.png"
+    },
+    {
+      "name": "xu_huizu_prime__ainc",
+      "base_name": "xu_huizu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_huizu_prime__ainc.png"
+    },
+    {
+      "name": "zhang_fu_prime__ainc",
+      "base_name": "zhang_fu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_fu_prime__ainc.png"
+    },
+    {
+      "name": "sun_taihou_prime__ainc",
+      "base_name": "sun_taihou_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\sun_taihou_prime__ainc.png"
+    },
+    {
+      "name": "zhu_qizhen_young_emperor__ainc",
+      "base_name": "zhu_qizhen_young_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_qizhen_young_emperor__ainc.png"
+    },
+    {
+      "name": "zhu_qizhen_captive__ainc",
+      "base_name": "zhu_qizhen_captive",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_qizhen_captive__ainc.png"
+    },
+    {
+      "name": "zhu_qizhen_restored__ainc",
+      "base_name": "zhu_qizhen_restored",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_qizhen_restored__ainc.png"
+    },
+    {
+      "name": "zhu_qiyu_regent__ainc",
+      "base_name": "zhu_qiyu_regent",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_qiyu_regent__ainc.png"
+    },
+    {
+      "name": "zhu_qiyu_emperor__ainc",
+      "base_name": "zhu_qiyu_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_qiyu_emperor__ainc.png"
+    },
+    {
+      "name": "wang_zhen_prime__ainc",
+      "base_name": "wang_zhen_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_zhen_prime__ainc.png"
+    },
+    {
+      "name": "yu_qian_prime__ainc",
+      "base_name": "yu_qian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yu_qian_prime__ainc.png"
+    },
+    {
+      "name": "yang_hong_prime__ainc",
+      "base_name": "yang_hong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_hong_prime__ainc.png"
+    },
+    {
+      "name": "shi_heng_prime__ainc",
+      "base_name": "shi_heng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\shi_heng_prime__ainc.png"
+    },
+    {
+      "name": "xu_youzhen_prime__ainc",
+      "base_name": "xu_youzhen_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_youzhen_prime__ainc.png"
+    },
+    {
+      "name": "cao_jixiang_prime__ainc",
+      "base_name": "cao_jixiang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\cao_jixiang_prime__ainc.png"
+    },
+    {
+      "name": "wang_zhi_eunuch_prime__ainc",
+      "base_name": "wang_zhi_eunuch_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_zhi_eunuch_prime__ainc.png"
+    },
+    {
+      "name": "shang_ming_prime__ainc",
+      "base_name": "shang_ming_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\shang_ming_prime__ainc.png"
+    },
+    {
+      "name": "wan_guifei_prime__ainc",
+      "base_name": "wan_guifei_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wan_guifei_prime__ainc.png"
+    },
+    {
+      "name": "zhu_jianshen_emperor__ainc",
+      "base_name": "zhu_jianshen_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_jianshen_emperor__ainc.png"
+    },
+    {
+      "name": "zhu_jianshen_elder__ainc",
+      "base_name": "zhu_jianshen_elder",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_jianshen_elder__ainc.png"
+    },
+    {
+      "name": "ji_fei_prime__ainc",
+      "base_name": "ji_fei_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\ji_fei_prime__ainc.png"
+    },
+    {
+      "name": "huai_en_prime__ainc",
+      "base_name": "huai_en_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\huai_en_prime__ainc.png"
+    },
+    {
+      "name": "qian_huanghou_prime__ainc",
+      "base_name": "qian_huanghou_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\qian_huanghou_prime__ainc.png"
+    },
+    {
+      "name": "yuan_bin_prime__ainc",
+      "base_name": "yuan_bin_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yuan_bin_prime__ainc.png"
+    },
+    {
+      "name": "ye_xian_prime__ainc",
+      "base_name": "ye_xian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\ye_xian_prime__ainc.png"
+    },
+    {
+      "name": "ma_shun_prime__ainc",
+      "base_name": "ma_shun_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\ma_shun_prime__ainc.png"
+    },
+    {
+      "name": "zhang_min_prime__ainc",
+      "base_name": "zhang_min_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_min_prime__ainc.png"
+    },
+    {
+      "name": "li_xian_prime__ainc",
+      "base_name": "li_xian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_xian_prime__ainc.png"
+    },
+    {
+      "name": "shang_lu_prime__ainc",
+      "base_name": "shang_lu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\shang_lu_prime__ainc.png"
+    },
+    {
+      "name": "han_yong_prime__ainc",
+      "base_name": "han_yong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\han_yong_prime__ainc.png"
+    },
+    {
+      "name": "wang_yue_prime__ainc",
+      "base_name": "wang_yue_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_yue_prime__ainc.png"
+    },
+    {
+      "name": "liu_qiu_prime__ainc",
+      "base_name": "liu_qiu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_qiu_prime__ainc.png"
+    },
+    {
+      "name": "liang_fang_prime__ainc",
+      "base_name": "liang_fang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liang_fang_prime__ainc.png"
+    },
+    {
+      "name": "zhu_youtang_prime__ainc",
+      "base_name": "zhu_youtang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_youtang_prime__ainc.png"
+    },
+    {
+      "name": "zhang_huanghou_prime__ainc",
+      "base_name": "zhang_huanghou_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_huanghou_prime__ainc.png"
+    },
+    {
+      "name": "liu_jin_prime__ainc",
+      "base_name": "liu_jin_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_jin_prime__ainc.png"
+    },
+    {
+      "name": "liu_jian_minister_prime__ainc",
+      "base_name": "liu_jian_minister_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_jian_minister_prime__ainc.png"
+    },
+    {
+      "name": "zhang_yong_prime__ainc",
+      "base_name": "zhang_yong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_yong_prime__ainc.png"
+    },
+    {
+      "name": "yang_tinghe_prime__ainc",
+      "base_name": "yang_tinghe_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_tinghe_prime__ainc.png"
+    },
+    {
+      "name": "li_dongyang_prime__ainc",
+      "base_name": "li_dongyang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_dongyang_prime__ainc.png"
+    },
+    {
+      "name": "jiao_fang_prime__ainc",
+      "base_name": "jiao_fang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\jiao_fang_prime__ainc.png"
+    },
+    {
+      "name": "zhang_cai_prime__ainc",
+      "base_name": "zhang_cai_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_cai_prime__ainc.png"
+    },
+    {
+      "name": "zhu_houzhao_emperor__ainc",
+      "base_name": "zhu_houzhao_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_houzhao_emperor__ainc.png"
+    },
+    {
+      "name": "zhu_houzhao_general__ainc",
+      "base_name": "zhu_houzhao_general",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_houzhao_general__ainc.png"
+    },
+    {
+      "name": "jiang_bin_prime__ainc",
+      "base_name": "jiang_bin_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\jiang_bin_prime__ainc.png"
+    },
+    {
+      "name": "qian_ning_prime__ainc",
+      "base_name": "qian_ning_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\qian_ning_prime__ainc.png"
+    },
+    {
+      "name": "zhang_zhong_prime__ainc",
+      "base_name": "zhang_zhong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_zhong_prime__ainc.png"
+    },
+    {
+      "name": "gu_dayong_prime__ainc",
+      "base_name": "gu_dayong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\gu_dayong_prime__ainc.png"
+    },
+    {
+      "name": "wang_qiong_prime__ainc",
+      "base_name": "wang_qiong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_qiong_prime__ainc.png"
+    },
+    {
+      "name": "yang_yiqing_prime__ainc",
+      "base_name": "yang_yiqing_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_yiqing_prime__ainc.png"
+    },
+    {
+      "name": "wang_shouren_philosopher__ainc",
+      "base_name": "wang_shouren_philosopher",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_philosopher__ainc.png"
+    },
+    {
+      "name": "wang_shouren_general__ainc",
+      "base_name": "wang_shouren_general",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_shouren_general__ainc.png"
+    },
+    {
+      "name": "tang_yin_prime__ainc",
+      "base_name": "tang_yin_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\tang_yin_prime__ainc.png"
+    },
+    {
+      "name": "zhu_chenhao_prime__ainc",
+      "base_name": "zhu_chenhao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_chenhao_prime__ainc.png"
+    },
+    {
+      "name": "li_shishi_prime__ainc",
+      "base_name": "li_shishi_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_shishi_prime__ainc.png"
+    },
+    {
+      "name": "liu_yangzheng_prime__ainc",
+      "base_name": "liu_yangzheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_yangzheng_prime__ainc.png"
+    },
+    {
+      "name": "sun_sui_prime__ainc",
+      "base_name": "sun_sui_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\sun_sui_prime__ainc.png"
+    },
+    {
+      "name": "xu_tai_prime__ainc",
+      "base_name": "xu_tai_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_tai_prime__ainc.png"
+    },
+    {
+      "name": "liu_daxia_prime__ainc",
+      "base_name": "liu_daxia_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\liu_daxia_prime__ainc.png"
+    },
+    {
+      "name": "xie_qian_prime__ainc",
+      "base_name": "xie_qian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xie_qian_prime__ainc.png"
+    },
+    {
+      "name": "li_menyang_prime__ainc",
+      "base_name": "li_menyang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_menyang_prime__ainc.png"
+    },
+    {
+      "name": "wang_hua_prime__ainc",
+      "base_name": "wang_hua_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_hua_prime__ainc.png"
+    },
+    {
+      "name": "wang_ao_prime__ainc",
+      "base_name": "wang_ao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\wang_ao_prime__ainc.png"
+    },
+    {
+      "name": "xingxian_wang_prime__ainc",
+      "base_name": "xingxian_wang_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xingxian_wang_prime__ainc.png"
+    },
+    {
+      "name": "jiang_taihou_prime__ainc",
+      "base_name": "jiang_taihou_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\jiang_taihou_prime__ainc.png"
+    },
+    {
+      "name": "zhu_houcong_young__ainc",
+      "base_name": "zhu_houcong_young",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_houcong_young__ainc.png"
+    },
+    {
+      "name": "zhu_houcong_emperor__ainc",
+      "base_name": "zhu_houcong_emperor",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhu_houcong_emperor__ainc.png"
+    },
+    {
+      "name": "zhang_cong_prime__ainc",
+      "base_name": "zhang_cong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_cong_prime__ainc.png"
+    },
+    {
+      "name": "gui_e_prime__ainc",
+      "base_name": "gui_e_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\gui_e_prime__ainc.png"
+    },
+    {
+      "name": "xia_yan_prime__ainc",
+      "base_name": "xia_yan_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xia_yan_prime__ainc.png"
+    },
+    {
+      "name": "yan_song_minister__ainc",
+      "base_name": "yan_song_minister",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yan_song_minister__ainc.png"
+    },
+    {
+      "name": "yan_song_elder__ainc",
+      "base_name": "yan_song_elder",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yan_song_elder__ainc.png"
+    },
+    {
+      "name": "yan_shifan_prime__ainc",
+      "base_name": "yan_shifan_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yan_shifan_prime__ainc.png"
+    },
+    {
+      "name": "lu_bing_prime__ainc",
+      "base_name": "lu_bing_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\lu_bing_prime__ainc.png"
+    },
+    {
+      "name": "guo_xun_prime__ainc",
+      "base_name": "guo_xun_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\guo_xun_prime__ainc.png"
+    },
+    {
+      "name": "yang_shen_prime__ainc",
+      "base_name": "yang_shen_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_shen_prime__ainc.png"
+    },
+    {
+      "name": "xu_jie_prime__ainc",
+      "base_name": "xu_jie_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_jie_prime__ainc.png"
+    },
+    {
+      "name": "xu_jie_elder__ainc",
+      "base_name": "xu_jie_elder",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xu_jie_elder__ainc.png"
+    },
+    {
+      "name": "huo_tao_prime__ainc",
+      "base_name": "huo_tao_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\huo_tao_prime__ainc.png"
+    },
+    {
+      "name": "xi_shu_prime__ainc",
+      "base_name": "xi_shu_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xi_shu_prime__ainc.png"
+    },
+    {
+      "name": "zhang_jing_prime__ainc",
+      "base_name": "zhang_jing_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_jing_prime__ainc.png"
+    },
+    {
+      "name": "li_tianchong_prime__ainc",
+      "base_name": "li_tianchong_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_tianchong_prime__ainc.png"
+    },
+    {
+      "name": "zhao_wenhua_prime__ainc",
+      "base_name": "zhao_wenhua_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhao_wenhua_prime__ainc.png"
+    },
+    {
+      "name": "hu_zongxian_prime__ainc",
+      "base_name": "hu_zongxian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\hu_zongxian_prime__ainc.png"
+    },
+    {
+      "name": "yang_jisheng_prime__ainc",
+      "base_name": "yang_jisheng_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_jisheng_prime__ainc.png"
+    },
+    {
+      "name": "shen_lian_prime__ainc",
+      "base_name": "shen_lian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\shen_lian_prime__ainc.png"
+    },
+    {
+      "name": "chou_luan_prime__ainc",
+      "base_name": "chou_luan_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\chou_luan_prime__ainc.png"
+    },
+    {
+      "name": "zeng_xian_prime__ainc",
+      "base_name": "zeng_xian_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zeng_xian_prime__ainc.png"
+    },
+    {
+      "name": "yang_bo_prime__ainc",
+      "base_name": "yang_bo_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yang_bo_prime__ainc.png"
+    },
+    {
+      "name": "li_shizhen_prime__ainc",
+      "base_name": "li_shizhen_prime",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\li_shizhen_prime__ainc.png"
+    }
+  ]
+}

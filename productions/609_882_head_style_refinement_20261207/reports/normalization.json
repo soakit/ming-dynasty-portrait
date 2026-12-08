@@ -1,0 +1,2080 @@
+{
+  "schema_version": 1,
+  "count": 138,
+  "target_size": [
+    1792,
+    1024
+  ],
+  "records": [
+    {
+      "base_name": "anda_prime",
+      "source_path": "candidates/anda_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c0687fa7cb7ce2a1d7e04a3e4c3aa22f6b071d3b2aaec8f3502e72c1492ae6f2",
+      "output_path": "heads_1792x1024\\anda_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "086191265f9546ef01652dda13aa26c827c80bec9324b5e2ac6c4f5c6236ba08"
+    },
+    {
+      "base_name": "atai_prime",
+      "source_path": "candidates/atai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "adbf74d0e6d1f6b87f8cc275933090925d976655d326aa0507cf46743b0fed73",
+      "output_path": "heads_1792x1024\\atai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "28e484b7eb875a23b6162b5867e384d987f82b7aaf6a347b706d909ac470e589"
+    },
+    {
+      "base_name": "cao_wenzhao_prime",
+      "source_path": "candidates/cao_wenzhao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e293d0e70aed75a67f44e7379c65cf7b8e44e8aedfc01909a7c2883d7066713c",
+      "output_path": "heads_1792x1024\\cao_wenzhao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c8bf9dc36344313f099f015d960692a3ac760b634c99babfc767d681304953b2"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "source_path": "candidates/chen_dong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "18071e6b7cd8c420b9f23ed15e3202bf1c90c1bb7f46a39ad09d582fc2991463",
+      "output_path": "heads_1792x1024\\chen_dong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "686ee8a4f18df198f76da4eecea08dd345c9b58d8f0f9963ae836e5cbe3ae355"
+    },
+    {
+      "base_name": "chen_lin_prime",
+      "source_path": "candidates/chen_lin_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "39872bcf1d2a288c354ed6e12e73bd052e61becc5f03c6a34b0a9831b705442a",
+      "output_path": "heads_1792x1024\\chen_lin_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "d54eff9a0584ff79a29bc235c832056e7ef28ddcf0ba54a2501d075ecea7b2d6"
+    },
+    {
+      "base_name": "chen_qiyu_prime",
+      "source_path": "candidates/chen_qiyu_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "8dbd4943d803e79c3f1f916ae00c991f6712833182274aba640346ccc012039f",
+      "output_path": "heads_1792x1024\\chen_qiyu_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "aaf9c1b720cbe31463ab9dbb82fcdcc1ce88e277a4b277bb77e7559998f5a3bf"
+    },
+    {
+      "base_name": "cui_chengxiu_prime",
+      "source_path": "candidates/cui_chengxiu_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "adc9165d0d2660ac58fcd537469512da97ab6f394b33204ce0ee9726a36cb179",
+      "output_path": "heads_1792x1024\\cui_chengxiu_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "12e8a2069739cd8318eb55312d89449614d100c14003c58ee3c159baeeda7382"
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_path": "candidates/daishan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "5f1ffa3800a9399a186bde352455b85e84997fb13c79339d3bdcc4dda5933768",
+      "output_path": "heads_1792x1024\\daishan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "a1f7e2f6579655d552efbf90e6c53bb7aa55b653c64c07cda9eeb281c01e93a8"
+    },
+    {
+      "base_name": "deng_zilong_prime",
+      "source_path": "candidates/deng_zilong_prime.png",
+      "source_size": [
+        1660,
+        948
+      ],
+      "source_sha256": "9747dd4e821155830430af87d3b0910ad9e870b186d1a2a7f5d16980c5a00665",
+      "output_path": "heads_1792x1024\\deng_zilong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "907e0952b6de64b7dd40241c5048b79d7354560af1823e6c4750df265a0e347b"
+    },
+    {
+      "base_name": "dong_yiyuan_prime",
+      "source_path": "candidates/dong_yiyuan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "5bc6cd292520135b48faff8aa55c43894867b13052ccc112516507676918732b",
+      "output_path": "heads_1792x1024\\dong_yiyuan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ebecf1f0ae5c55aa6f50e0d383ca3a5ab127d40c7340d8aaae8e8735c7c559c2"
+    },
+    {
+      "base_name": "dorgon_prime",
+      "source_path": "candidates/dorgon_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "d0c2077c6fddc46401acdeac94ebced1500789af6467cffda82134faa670fb72",
+      "output_path": "heads_1792x1024\\dorgon_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c86bbbd59a1dcfe5e965bae845b2a5b062a3f7e640f68d069a7fe9835985f31b"
+    },
+    {
+      "base_name": "du_song_prime",
+      "source_path": "candidates/du_song_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "58b3139d4f87945880513bae6687f8e2b9292ac1052d13b3db95595ad8dbd79a",
+      "output_path": "heads_1792x1024\\du_song_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "98b4b1647b0d6647baf4d232cce997b81beea4a34b5983d8ba2fe9f15c76a368"
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_path": "candidates/feng_bao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "6fb03365d42a9306b157d59270063b1d068198166e3b03c76069211e776a24be",
+      "output_path": "heads_1792x1024\\feng_bao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "be135fa5968ed3b8c1adfc501a1ea1cee7978b046d122c7ef658abc714d5a58d"
+    },
+    {
+      "base_name": "gao_gong_elder",
+      "source_path": "candidates/gao_gong_elder.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e6b4935274e8a0adbbd13e65159b88f05ed68e3b2571b902d6416054553fab97",
+      "output_path": "heads_1792x1024\\gao_gong_elder.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "696e915fe75cfdb18470c85d156ce3c06281deb8e044dd591f33617f2f08b959"
+    },
+    {
+      "base_name": "gao_gong_prime",
+      "source_path": "candidates/gao_gong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "f3d0d1a58ded600ebc07dd2db0b8d1c192ff0359b8ad66e8c4309b8f93743d40",
+      "output_path": "heads_1792x1024\\gao_gong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1dc9cc2a40453bc97db3690459300499e0489822ef8f0f5c74ebad692e5cf7cf"
+    },
+    {
+      "base_name": "gao_gong_young",
+      "source_path": "candidates/gao_gong_young.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c29099eda5732a99e7e21067cf6b10253364d828e97a4a9baafe6af0c27c4aa6",
+      "output_path": "heads_1792x1024\\gao_gong_young.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "7822ca83e54284204c1dde33416ba9fd288c5feb7aee4afef087ef53be9bc49d"
+    },
+    {
+      "base_name": "gao_panlong_prime",
+      "source_path": "candidates/gao_panlong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "18011bdba090a09581506fd001e92516dcd344ce25cacbdc45549198c8637531",
+      "output_path": "heads_1792x1024\\gao_panlong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f2fd6b5c7152d21dd281f2fd910d83296d7ca5a71d7ab6db03fc6314c73094eb"
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_path": "candidates/gao_yingxiang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b1c1b3d7afe8e2bdad490d53e8fed8c8dfb51bb65e688a83fb753aebc3eabcec",
+      "output_path": "heads_1792x1024\\gao_yingxiang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f401d46a0b64bbcabba6769f0f4619e0445a3255f3c74a1fc2f29afc899633f3"
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_path": "candidates/giocangga_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "093c1bce2cb31d54b27b418b2a61e269cc5a87563cfdb9c484668dc41be2360b",
+      "output_path": "heads_1792x1024\\giocangga_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "d79489ef409b266ebedd419b5a6bb41933ace6ad44e15adca70ea5806aed8985"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "source_path": "candidates/gu_lin_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "9ba9965f789c8fcd64c41c748eaef2fa5f453e74829ee9476e3625cc0b6fe29a",
+      "output_path": "heads_1792x1024\\gu_lin_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "a3ee2f4f2239cf38cc71d07b3cae6f244c4d3e3f8267d076f8a09d407f7bef7e"
+    },
+    {
+      "base_name": "gu_xiancheng_prime",
+      "source_path": "candidates/gu_xiancheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "d0afaab44e357564c9b0cfd1afdaeca26318afa82f86e8a5a910fa643d97b21e",
+      "output_path": "heads_1792x1024\\gu_xiancheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "9438f3b1e3853865bfbfdad423d71f83fd7439e40499acd4f6d6529046dd6272"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_path": "candidates/hai_rui_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "d44332158b97d1151ff9dfc64af80f06d17439c2ce73848b0b003b9eebb80212",
+      "output_path": "heads_1792x1024\\hai_rui_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ca80e92a6746601c599f39ef50fc920bb88ad9c4ebe1cb7fc7eb555d15eec328"
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_path": "candidates/he_xinyi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "f0b35d4d2791c7c109ec0c859b253c2f991f9525ca4fdc9c2a4438ddd8a69335",
+      "output_path": "heads_1792x1024\\he_xinyi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "24cb2822f355aa5fecb382c3b17d034c528b7aca97e8c6222ae2c034f69ec5a6"
+    },
+    {
+      "base_name": "hong_chengchou_prime",
+      "source_path": "candidates/hong_chengchou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "99e9f92a634b9f422169f2cecb5b1022dd43c1624c09302bb522b1bbcf694356",
+      "output_path": "heads_1792x1024\\hong_chengchou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "33543b0e3bf496a60e565eb5d306966794c502eb96fbbe70743df6ca92e18507"
+    },
+    {
+      "base_name": "hong_taiji_prime",
+      "source_path": "candidates/hong_taiji_prime.png",
+      "source_size": [
+        1660,
+        948
+      ],
+      "source_sha256": "5f09ef5730031133d870d3a457202bac66836e0a72df7f14e98bb29b0e6ae249",
+      "output_path": "heads_1792x1024\\hong_taiji_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f16296baec40a8dbe5e7333e5650f37a1693db9736695ae126b16f4edf55590e"
+    },
+    {
+      "base_name": "hu_zongxian_prime",
+      "source_path": "candidates/hu_zongxian_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "5e0cf7f182bdb7d48843717c384b6aae87a92472a5adccd07d8aee19d1fb9107",
+      "output_path": "heads_1792x1024\\hu_zongxian_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "985f4f55f2d34e4f3177e76e31b98d6f35a507ab5a83d841badc58e773d1fda9"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "source_path": "candidates/huang_daozhou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b2f664a38b15dfc753aa587007138663037cf07a40d3881b06f62a4875cce736",
+      "output_path": "heads_1792x1024\\huang_daozhou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4ea91ce0b85f96891421a1e41e1b0dc70cf6de6ed6ea90c67c8f3bb057671919"
+    },
+    {
+      "base_name": "jiao_shengguang_prime",
+      "source_path": "candidates/jiao_shengguang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "622d817c52f08a8c13f285443227ebddad82a02d8f4c4f39cbe8a6e85a36303a",
+      "output_path": "heads_1792x1024\\jiao_shengguang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "eda671fd93c5e5996b3c4f0d0ebc9d6d8378b01ee2880367049f1a5328ff4a2d"
+    },
+    {
+      "base_name": "jingwen_prime",
+      "source_path": "candidates/jingwen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "fa5aa4737711b51de2958bf30fda0343ebaf2c9d278924890894ef4b4cbe2334",
+      "output_path": "heads_1792x1024\\jingwen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2bd7ba1e0e1d037e3c7cfab93f7239b7b1fa519c578a494eaa737549de38f19a"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_path": "candidates/kato_kiyomasa_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "049463963afc31e6c22d5a1c0d1594034c51fe0bc57eba54e2a8b00b2d83eea9",
+      "output_path": "heads_1792x1024\\kato_kiyomasa_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "3e52e9c5762c221d57e22d2788e199b449e6c273135c78c0510e56280741c56b"
+    },
+    {
+      "base_name": "ke_shi_prime",
+      "source_path": "candidates/ke_shi_prime.png",
+      "source_size": [
+        1660,
+        948
+      ],
+      "source_sha256": "0cf11c8bc7a8c8828d810445f6f67950594a248fcdbdccb5bb50e171cc455e05",
+      "output_path": "heads_1792x1024\\ke_shi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "dc27c1f8b88d3abf3debfa7958cc78605cd38195b944d6b4f57f101e0ccf1d11"
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_path": "candidates/kong_youde_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "726324c2af8f1e23f113c20085f6d7a4998c628e03a18f7941f0d36668201baa",
+      "output_path": "heads_1792x1024\\kong_youde_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4fb570eb3aea3dba417d7aa2d7b9d06bda80514b29dd51f80aa55f4e166c755d"
+    },
+    {
+      "base_name": "konishi_yukinaga_prime",
+      "source_path": "candidates/konishi_yukinaga_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "ddd201702a1c0c6a05b736503a8f430e18081847fa24edec97924c8c344ca129",
+      "output_path": "heads_1792x1024\\konishi_yukinaga_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "acf08bb21f557f98b76a5aa7436215792406a0dc804cc1cd93d91a825fa6c7f0"
+    },
+    {
+      "base_name": "li_chengliang_prime",
+      "source_path": "candidates/li_chengliang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0f98f815d1c829dcdabeb6d949589f619aa58993ba24558af1b73163be5ae165",
+      "output_path": "heads_1792x1024\\li_chengliang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "03a72706759e95d3fdedc01eb679002ffe37c4913adba264edd2ff29744d45fa"
+    },
+    {
+      "base_name": "li_rubai_prime",
+      "source_path": "candidates/li_rubai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "eda643dfe230fd5983f00803fbcda65de114f28c3bf74435bd1cea62da094d49",
+      "output_path": "heads_1792x1024\\li_rubai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "0158c90c1e285ad420b6a8e148b0ce8a777ac99655aa2aaafcc39b0f850aeed0"
+    },
+    {
+      "base_name": "li_rusong_prime",
+      "source_path": "candidates/li_rusong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "a3aac8fd935d9f9cbd73238540242f636e7ee238f5ee257151217ef2d944e74f",
+      "output_path": "heads_1792x1024\\li_rusong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "6c9b4ed405986d6b173973e37e942cf2c9392cb85806236cdce893f8e12cae89"
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_path": "candidates/li_sancai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "839f60940e784510692cd308696701765630dcc796e02742d6754ff7f76c284e",
+      "output_path": "heads_1792x1024\\li_sancai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "3c49fccd9621c2ca62c6cfb31a9480b71250002c58c70b8ffb31d9e09452f5dc"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "source_path": "candidates/li_taihou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "bdef24c8e9f78c701d2929a45dff66e4b1ed52f482d60121a230a88ff6ba52b8",
+      "output_path": "heads_1792x1024\\li_taihou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "15f5cd59603907093424f224444d5acf53402ac6d7e597c01302b68d3c81e9ae"
+    },
+    {
+      "base_name": "li_tianchong_prime",
+      "source_path": "candidates/li_tianchong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0211f5922e8411730f47dd27ae0d01de983fd3f9c18504db8c5d907c8339e941",
+      "output_path": "heads_1792x1024\\li_tianchong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "0f22465c0d2de101f0ed085345cc4deeabd9a0121cb3df8961aa35573dc3c19b"
+    },
+    {
+      "base_name": "li_xuanshi_prime",
+      "source_path": "candidates/li_xuanshi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "4df94188bbc60de69ce8bb3d5377ce4857271b0126c84231283c11c648fc2036",
+      "output_path": "heads_1792x1024\\li_xuanshi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "73d8ff6c820db6f27cb75770265839536dae0e5442dda4122b7672e5b2d828ad"
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_path": "candidates/li_zicheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "f3eb8ce094807092828a7b036d3f83c3d5d1c47bb3d7056a3bf9c37d141fff07",
+      "output_path": "heads_1792x1024\\li_zicheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "159ec183d4d82640e646a97a31ea45af67a6fbbd1cf7b574616fe3a0b70c4f2c"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "source_path": "candidates/lin_run_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "18335842ebd6e8621accc25d6ec4be06c3419361980687b40da500086d4d35eb",
+      "output_path": "heads_1792x1024\\lin_run_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "7c5544309d3a8a3f2e6735da775abeb5133afa513c3283557879ccf0ddaa9fef"
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_path": "candidates/liu_ting_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e92c34e101de1d6d2f0aa68dcf10399e94749c56cf91885ead12f2d334a51d2b",
+      "output_path": "heads_1792x1024\\liu_ting_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "6f025db6cf24ec0fe6e0cb83737bc7226d4bc41ff20468dae598fcf1e16f65b2"
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_path": "candidates/longqing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "aae69ffe6b86f86979e2b8a42fc95236a3821eed52500994ec98714d3254f488",
+      "output_path": "heads_1792x1024\\longqing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f612597d6efe3d15808d6bc44a6dd2039dd8e4ecb807dab2ded75b7e65cdc3d2"
+    },
+    {
+      "base_name": "lu_xiangsheng_prime",
+      "source_path": "candidates/lu_xiangsheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "42929bab384c66fe4ac5e87c0eb84e913d7f8db585497f72082bcc3ca695c239",
+      "output_path": "heads_1792x1024\\lu_xiangsheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ce622de7bd1d8c44af41af0d3c5e44d1646a4a88634e338c6ebec65389a22fbd"
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_path": "candidates/luo_longwen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "950faa3b2c1ac884619b06b3583342ef8d14aa190db5ff68674f3f950d010b3a",
+      "output_path": "heads_1792x1024\\luo_longwen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "a1fc377c1af20d69582b04cdfcc691f4860ade7043ca9e55c708b55bbae827a8"
+    },
+    {
+      "base_name": "ma_gui_prime",
+      "source_path": "candidates/ma_gui_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "6e22872ecaebe7d88f8f5a39f9d7127191293f99b21362bbdd8eacb7f4f62458",
+      "output_path": "heads_1792x1024\\ma_gui_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "e2a1448f07bad8e7d2643a349ef911bab32ffea5a0197e01927c93c27bdb28fe"
+    },
+    {
+      "base_name": "ma_lin_prime",
+      "source_path": "candidates/ma_lin_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "343f518e8f8d253a01b8ee0eff8f5c248c360a6e0b191b2cb9d579220d873aae",
+      "output_path": "heads_1792x1024\\ma_lin_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "428f218672e847f00e1f17009303e85ba14cd3021d8892f70765b6457b428703"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "source_path": "candidates/ma_ye_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "eaeebcd7e189ded6a3b6fd7eb5ea80922fbed9dfded66d529beb5b8459a8b1ef",
+      "output_path": "heads_1792x1024\\ma_ye_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1a0773d9180ae0bf5cf86bfaa5453a351aa3cd04c1d33a83ca9d0c4d21982f92"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_path": "candidates/man_gui_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "1c63cfb99138cdc0e79b7d7c25faaa1b0c4ea489072752136c171909bdf9bd27",
+      "output_path": "heads_1792x1024\\man_gui_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "54f6e0196c5b190819620d32e44f7437f72af6d3c1285cc8c13c56ba91a5e31b"
+    },
+    {
+      "base_name": "mao_haifeng_prime",
+      "source_path": "candidates/mao_haifeng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b777432950b408c0054df95f9d3724d9de16b9b97d82cfe892720021c61917c7",
+      "output_path": "heads_1792x1024\\mao_haifeng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "dbd15099da47911d3c91ec220315e83af18bdc10ef4befc6d66b6509804ff749"
+    },
+    {
+      "base_name": "mao_wenlong_prime",
+      "source_path": "candidates/mao_wenlong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0a6bd1f2152f01fa4333526296d15ef3a9f90a87ec5213876bd03615861077fe",
+      "output_path": "heads_1792x1024\\mao_wenlong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "cbcd143508b51f37832b1e0f294479499b9b94e0dc615e1bf72f26213f19e216"
+    },
+    {
+      "base_name": "nikan_wailan_prime",
+      "source_path": "candidates/nikan_wailan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c6347e13df8fb4c55bd6da70ae7184c2bf67f01f017fdf164a95b57d9e5b1ec0",
+      "output_path": "heads_1792x1024\\nikan_wailan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "29820e8db5929d0a31a5986d981a63a991d0e6a78911265e8c8f457e8d56f382"
+    },
+    {
+      "base_name": "nurhaci_prime",
+      "source_path": "candidates/nurhaci_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c1f80af95134903522b19727fc53d0978492cc67cf45a2d553a927798a130101",
+      "output_path": "heads_1792x1024\\nurhaci_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "3d70599dbf1e1b7df40fb23e545437784002194113288cbd6c2f8c7cf5294e9c"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "source_path": "candidates/qi_jiguang_elder.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "09bcd0726ab7a8a61ef05f268db2f565a390ad7a576b705d94d1a48cf664eaf1",
+      "output_path": "heads_1792x1024\\qi_jiguang_elder.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2d62351c89ede0d06a9fc5e6098a7dc984ec63f80bc7123e15c4ebaa0f52e22e"
+    },
+    {
+      "base_name": "qi_jiguang_prime",
+      "source_path": "candidates/qi_jiguang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "93d41d284bd4012258fe86c0b76590d7578cfbd1d9ba4ceea70606d7538028b2",
+      "output_path": "heads_1792x1024\\qi_jiguang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4ef9b1eacba1b2a450385e7b8e3441129e98cc8d8baf38f2aae38fbb2b0f8d7d"
+    },
+    {
+      "base_name": "qian_qianyi_prime",
+      "source_path": "candidates/qian_qianyi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "4c04b99327d3b318f2fc761c1fdc2d644b730bfd07dd8c670e634fa08dcf5f80",
+      "output_path": "heads_1792x1024\\qian_qianyi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c65bb06c5c8602adbba3f74060c3188719a235cd0eac02aaf62ec837b0a4ae3d"
+    },
+    {
+      "base_name": "ryu_seong_ryong_prime",
+      "source_path": "candidates/ryu_seong_ryong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "ffb2cca8b32bda2d4505404791a269eb53a2c8ba35505294b99a4885b45a973e",
+      "output_path": "heads_1792x1024\\ryu_seong_ryong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "e21a4d0b9d4bbcaf1460e3dca6ccd1a2b5979c614e38f679e80d6e6345ccc651"
+    },
+    {
+      "base_name": "seonjo_prime",
+      "source_path": "candidates/seonjo_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "965a1fc243877db686be35109c254aae1e87d06f710f3b880d2457a741e33863",
+      "output_path": "heads_1792x1024\\seonjo_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "8f993a47458246581a891bb3d3be0247cc4fbe85bc38a237d00b06b425ae8eb4"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "source_path": "candidates/shao_daxia_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "26a2f2fcdb033aee4d7c6be611833a0d007835823730cc38cc42754ac59ec58a",
+      "output_path": "heads_1792x1024\\shao_daxia_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4915632c8c7e993c3dc6847bad0237136ed86841262366a80d6c221eb64f2ed5"
+    },
+    {
+      "base_name": "shen_lian_prime",
+      "source_path": "candidates/shen_lian_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "2831b6580f3cfbaf2acc558e99a202e2322ae2b11e32deb44ddce6e30c0310b9",
+      "output_path": "heads_1792x1024\\shen_lian_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "81f34b295f3a00211be2ed6efb010d69f188abe6d3c3b38033e45c251bdb5310"
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "source_path": "candidates/shen_shixing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "2bf8072e90640dcb825c9a3d5b6cb146945ba3c3f0df8d17a45fd511f2813668",
+      "output_path": "heads_1792x1024\\shen_shixing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "114a42c189f0430310e9d37554b14995874bbbcf6a367af0e1575151d1f9010e"
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_path": "candidates/shen_weijing_prime.png",
+      "source_size": [
+        1660,
+        948
+      ],
+      "source_sha256": "4d2efa035a1e9ec4c42973984dfd46cc9875ddad835b4e878a45cd042edaeecb",
+      "output_path": "heads_1792x1024\\shen_weijing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "580005526c4a9bc268f44e0e1e4e4ea8bacf6b46feb48ae0b00d7a31872a296c"
+    },
+    {
+      "base_name": "shen_yiguan_prime",
+      "source_path": "candidates/shen_yiguan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "eb3782e6d91a85b34d5c807e6320885a54125fe3fe397463f1670ec3a7281a3f",
+      "output_path": "heads_1792x1024\\shen_yiguan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "6c6b7fb847e972438ea6d5d933c3cb86f015bf63d0a7d59222a899450494f0f1"
+    },
+    {
+      "base_name": "shi_xing_prime",
+      "source_path": "candidates/shi_xing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "f78ab4dfa42c7c787d4fd97f96bc2664cf827d4ee31c2044e27e4811593760a7",
+      "output_path": "heads_1792x1024\\shi_xing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "73abf8a9998ec2c2b7d99ce6feb33a65bae6640839935e61a6154843f94253f9"
+    },
+    {
+      "base_name": "shimazu_yoshihiro_prime",
+      "source_path": "candidates/shimazu_yoshihiro_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e4c8af70310bdfc01cc104c53c81aecc451444dcf345c9dfd20d9eda2b9aeadf",
+      "output_path": "heads_1792x1024\\shimazu_yoshihiro_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2ecf44151d134483f63e754ffc7664558e535033f144afcaf20a8848bb9cec31"
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "source_path": "candidates/song_yingchang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "78b54359ecc38e67a7634a7777ffaa7959ba6ad38c85f669f5271c7891b583d1",
+      "output_path": "heads_1792x1024\\song_yingchang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c2b9d8d4534939ed63bd50b8c247247bbb9e340a23028be0397ad732fd5e99f2"
+    },
+    {
+      "base_name": "sun_chengzong_prime",
+      "source_path": "candidates/sun_chengzong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "38b9451f163ab703210233cf8bdf33d30134e8de62b4c538d7a696a7c9401d6d",
+      "output_path": "heads_1792x1024\\sun_chengzong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "77e514cb59a02b5a8f40c02771bef9bd100fae3c4cb4f44d4bca4f4b1f5d0cc7"
+    },
+    {
+      "base_name": "sun_chuanting_prime",
+      "source_path": "candidates/sun_chuanting_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "510a73cf7fadf60b67bf46d9ee483de034c79e1dc379d1f073b319eab99fe0f6",
+      "output_path": "heads_1792x1024\\sun_chuanting_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2e1e9b31db230ef4dd767ed02862c913d88c4cc11e6ddd222c38fd6c3b9bab0c"
+    },
+    {
+      "base_name": "taksi_prime",
+      "source_path": "candidates/taksi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "3247ad8c992429e790a356548587e2855bd16c471c08e4d79fd29506e996fdf7",
+      "output_path": "heads_1792x1024\\taksi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "3d6aa30b7c0a7e86ba826c3c406ce732d236daf8dc6fc52c43278a9f7ab97056"
+    },
+    {
+      "base_name": "tan_lun_prime",
+      "source_path": "candidates/tan_lun_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "218b5faf186bcaafa6b46e5c53863eb3938fd41402897fb45934e9a6c6079ee8",
+      "output_path": "heads_1792x1024\\tan_lun_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "076122861e469f33e69cdc6aa9a1bb6f77dd6ce51bee04ba415f9181f1bab333"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "source_path": "candidates/tang_shunzhi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c2b1718ed9e5c4269d63d64ab569fae5364c17d5828b9d332dfd9ccec8f031d8",
+      "output_path": "heads_1792x1024\\tang_shunzhi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "d490789a37c6015cfacc08c006c992ffb93c0be710f074f9e577ec7ab2db0089"
+    },
+    {
+      "base_name": "tang_xianzu_prime",
+      "source_path": "candidates/tang_xianzu_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b3ff857e2d99eecc8aef7cb3cfcf9672ce5d54ba80a1ac4a47283ce3dfa7ad53",
+      "output_path": "heads_1792x1024\\tang_xianzu_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "537b467e8c9da7748b8e28f42e47c0dd3b45aedc255fec731a165ae686eec8f8"
+    },
+    {
+      "base_name": "toyotomi_hideyoshi_prime",
+      "source_path": "candidates/toyotomi_hideyoshi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "9ff35fd0165af18629ce1a483c0eeb627928757729519e89298a01fd22e308d0",
+      "output_path": "heads_1792x1024\\toyotomi_hideyoshi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2359c1733476c237673991978bbc1f7f92f90be6352d945e132356c62f5391d6"
+    },
+    {
+      "base_name": "wang_an_prime",
+      "source_path": "candidates/wang_an_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "576cf58ad4c77dbae49a55c005fcafc9454d0bdaf9a41da1790772cdf3c0432c",
+      "output_path": "heads_1792x1024\\wang_an_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "6a862d8b6e52cee3273c6095a884505b869f3f6c1c462b71373963185a4a9761"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "source_path": "candidates/wang_bengu_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "2cf737264bf8fdc86921f6a8a7b406255d14b1867ec3c6da4192a63ce0d090cc",
+      "output_path": "heads_1792x1024\\wang_bengu_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "5749ad2ffecd0cfb44a48d07c1e4dcf538aa948887b00e4f6cf60bad902db91e"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "source_path": "candidates/wang_chonggu_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "53ad8f3641dabe248fa99a4cf32d4ef47ddf812459645b1aa899578d24421db2",
+      "output_path": "heads_1792x1024\\wang_chonggu_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c25bacebda650250a9fdd38f8610cf7e04b1ea5554058c2fe50869e11a9dfe25"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "source_path": "candidates/wang_cuiqiao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "9b1d7434413ee2d039b24b11fae2d66619dfde556a5ed6f6bd30bf69abe1ddae",
+      "output_path": "heads_1792x1024\\wang_cuiqiao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c061efb43adca79b8da932e52ab07d436540857f78c4f518e6eba891bb4195c2"
+    },
+    {
+      "base_name": "wang_dachen_prime",
+      "source_path": "candidates/wang_dachen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "6458331549be05cfdb3f769a5103b5e23ca11f44d3131b073e1dee91c1cdb1ee",
+      "output_path": "heads_1792x1024\\wang_dachen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "23cfc984163c655707b2c28cce5e4353c62dc39e37eb5edf078ff4d30e2cecda"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "source_path": "candidates/wang_furen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e75d5d83ffe0db22de7169f7b126cdc52aa5ba6c1d6b856686aa0b7b35df7f12",
+      "output_path": "heads_1792x1024\\wang_furen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f32f49d5235275488d0c499516aaf9963a39ab84cc0afb9b889565d22e8bcf1d"
+    },
+    {
+      "base_name": "wang_gao_prime",
+      "source_path": "candidates/wang_gao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "46e514137275107b7af5d6a73dcbb868bfb4aab20ac0ab510cfefa53ecccabcb",
+      "output_path": "heads_1792x1024\\wang_gao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "9734d1f1d65cb85b191f0b28374dd53b93e6ddbf4b0fb2da4061017ad47bf00e"
+    },
+    {
+      "base_name": "wang_huazhen_prime",
+      "source_path": "candidates/wang_huazhen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "29f69439e9762041079f6c462e5c8225465dd965779e65a3b51a7d37b57ac00c",
+      "output_path": "heads_1792x1024\\wang_huazhen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "72fcd232c76d3460649a0448d30c7f4a3ffe53aba22781bc78bfef189cf6b862"
+    },
+    {
+      "base_name": "wang_jiabing_prime",
+      "source_path": "candidates/wang_jiabing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "13b84409968c00f42536f0053c536a0c89e0f39bff6402f49e9d317ff66fba66",
+      "output_path": "heads_1792x1024\\wang_jiabing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "88e3d38ec5a62f233a30f5eec21305384b9bbaea84420cfa7ad72723a78d58bc"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "source_path": "candidates/wang_shizhen_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "af10a8e79dae26dbf8c132c5049d4333a9cb43ee9a68ac87e1f56885f8ecc5b1",
+      "output_path": "heads_1792x1024\\wang_shizhen_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2da8f7632cba506897c731449e62d8c5750a286d3a5f70b0849752a74001a093"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_path": "candidates/wang_xijue_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b50eaaf9f29392062008aa7a6ef13bbd23c3d4345ef054e549cdbc1e3a1d63ca",
+      "output_path": "heads_1792x1024\\wang_xijue_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "7cdb90b1f438890bf589ba021afbd75812b75013d3ab5aa1df515feac80b3a93"
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_path": "candidates/wang_zhi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "4dc6dd943cb5007462fbd5a0d502a12c29607e1f7e16e88927f5e6aed44eefea",
+      "output_path": "heads_1792x1024\\wang_zhi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "8a845f2225b8c74b88ac2021eeaa2063fc718f7adf6b960ade68b479e9d00de0"
+    },
+    {
+      "base_name": "wang_zhicai_prime",
+      "source_path": "candidates/wang_zhicai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "8d06e9513c5a8ecba3f5678070bb4e8556863a6ebd081ffcc4a52f75ac40635b",
+      "output_path": "heads_1792x1024\\wang_zhicai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "f72417175447505e578da3a4d7e507fdadc4a7257bb877da4d30cc615eaa1964"
+    },
+    {
+      "base_name": "wanli_prime",
+      "source_path": "candidates/wanli_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "53ff029b510d4d578bafb9a79a312ae9930de97e446f52485a690b5f3795789f",
+      "output_path": "heads_1792x1024\\wanli_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "9a9d4b72f378b27fe0bdce7e9f76a1f5a1ba260d328bafbcd272bda9579743ec"
+    },
+    {
+      "base_name": "wei_zhongxian_prime",
+      "source_path": "candidates/wei_zhongxian_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "06ccaaa9ebb70547c2bf1f7f0f596f85304eb37a43f31b26f4556566e4283067",
+      "output_path": "heads_1792x1024\\wei_zhongxian_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "5db1ab3682d7372083d32c17041d0e455c1d46dcbf13d8de554808c5736734e1"
+    },
+    {
+      "base_name": "wen_tiren_prime",
+      "source_path": "candidates/wen_tiren_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "ea23622d0542a243d62d008b46e0fa2babc2dd73d7631af8b9d544f3e7f3007b",
+      "output_path": "heads_1792x1024\\wen_tiren_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "311a262ef7f9578dbe93ad0b8b2c000098eada195280c13b2bfeb9b3e6bb1829"
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_path": "candidates/wu_weizhong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "4965336eeb9bc4bfadfdd9f9c1489a0cf89de399f0030a6838938106a7c59e59",
+      "output_path": "heads_1792x1024\\wu_weizhong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "7849c96c395b81d3b6da2c6418ddf9faa92c6767fdf7316cae3a406ad5106343"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "source_path": "candidates/xia_zheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "96594a337031157cd80e9060441e0d962254e883b5833b68532f54f469f53d34",
+      "output_path": "heads_1792x1024\\xia_zheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "253f0c6cfa0e93dc16404ee2ad2e347e25c3793cb8294676ca9abd149d59528a"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "source_path": "candidates/xiong_tingbi_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "74cba94d8f16b435ff57a978f7fe55c66c9f5a8a2327d308fb001f6bc4816327",
+      "output_path": "heads_1792x1024\\xiong_tingbi_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "0443a5035d6eb25e8f28f16446c884b8fdd704881e9fde46d289f2cb91c2f4ed"
+    },
+    {
+      "base_name": "xiong_wencan_prime",
+      "source_path": "candidates/xiong_wencan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e03f80bd07b66ccf0940c921f97e825c879b562f9efa567d4383e9c25163cce0",
+      "output_path": "heads_1792x1024\\xiong_wencan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "cc279fe16ae5d55805b538bbf3b5a7bad8a7bdb5fb1cd5a7c4ae20e582bfc5e0"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "source_path": "candidates/xu_hai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e3e1733b7fe2f726b03da30498bf1d9acbb18399308490e9a3edba67f7182480",
+      "output_path": "heads_1792x1024\\xu_hai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "dd90f9124788e04ea0c134249208f48e3d53b98c2be60742a130504b4c438fc8"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "source_path": "candidates/xu_hong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "abe1cbf9a3241f6e399eb80fbcf4aea07468cded8aec3c488ef3dc6921b1202b",
+      "output_path": "heads_1792x1024\\xu_hong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1bf922036a9e62120b063237b5090c524ba2c2ba4a290f9f8cfdc9a8fe7a117c"
+    },
+    {
+      "base_name": "xu_jie_elder",
+      "source_path": "candidates/xu_jie_elder.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "2d43ae44e9a70e87184b7caff833bae74ce877594f7dfcb004a8e312c5ffc4ac",
+      "output_path": "heads_1792x1024\\xu_jie_elder.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1f41bef45366e0c772eca1bedff4851ba74f768ed3ae863b36030820d39c3b71"
+    },
+    {
+      "base_name": "xu_jie_prime",
+      "source_path": "candidates/xu_jie_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "2de7887dee448458ba57208144ad3095669efa996b1f62b25edecd0c4bffe03d",
+      "output_path": "heads_1792x1024\\xu_jie_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "84a43abe703debc13577d757daff744e65e954bde7dc5849ac6f1c57db5904dd"
+    },
+    {
+      "base_name": "xu_jie_young",
+      "source_path": "candidates/xu_jie_young.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "7946091bd5fb1c343c9649ca793f7a8e253ec38cd229ab118e9eda607c05bc61",
+      "output_path": "heads_1792x1024\\xu_jie_young.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "7a6f5497b95feb62575e632ee950869df1be554ee2698befe0f9b1e1e30d6c42"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "source_path": "candidates/xu_qianxue_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "33258a29a3e4b2a2e87184cfbfec44b247a66c7e28a2876afa667d46d15873f7",
+      "output_path": "heads_1792x1024\\xu_qianxue_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "d498eb37d5ea92f465888ac4766015cf39badf6d9c8403b3f828e266b639689f"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_path": "candidates/xu_wei_late.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "38ed87c749cd9f562aae1f78478fec9473358a8a1f7bd3f435e8444ac58fca76",
+      "output_path": "heads_1792x1024\\xu_wei_late.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "282a8e8590142bbdda10a02bb169beca53050ad1b237c1f156a9467f6565321f"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_path": "candidates/xu_wei_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "29b5733bf6be353d6b89493f42bf26123c3b74b14147440827beb7812a556924",
+      "output_path": "heads_1792x1024\\xu_wei_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "321c3d0f7005306e121c6fbc26595aba226ed6d4af2dfb708b679f2af3625b09"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "source_path": "candidates/xu_weixue_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "9d6c5d149901c4a6a523a8b40250b57a3c75e8e58754aeccc6fa869ef5ef8dc7",
+      "output_path": "heads_1792x1024\\xu_weixue_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "108ade03c1673a53f268db28b5ae4274d4281ae2238be850f05e4b943b89cc9f"
+    },
+    {
+      "base_name": "xu_xiake_prime",
+      "source_path": "candidates/xu_xiake_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "9092a36989fe210d1b5e019859d8ec3c52d9fadd6ce839435371ab814efee1cc",
+      "output_path": "heads_1792x1024\\xu_xiake_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c1750bd309c017e0d80c5f079054aeaed3ecb2ae393497942f7bd2d044e90b98"
+    },
+    {
+      "base_name": "yang_bo_prime",
+      "source_path": "candidates/yang_bo_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "323c730f641965bb50ab88df7759e371f3592980d3de8c40b75f18db09d00ba8",
+      "output_path": "heads_1792x1024\\yang_bo_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "9df5eb0a8a27a2ebbb193e82be14d34a1c1bc8a7d3943bda91972ff467f3a17c"
+    },
+    {
+      "base_name": "yang_hao_prime",
+      "source_path": "candidates/yang_hao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "3b75bf68abae67d7f4dc88b2d77cb5e0320c6be359fd5b520389d86c177aeeaa",
+      "output_path": "heads_1792x1024\\yang_hao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1033124adad92c36313d342af3e1b1b67573580ded9483f7819449a213e8a51b"
+    },
+    {
+      "base_name": "yang_jisheng_prime",
+      "source_path": "candidates/yang_jisheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "4fee4a8ad573ebf4cee371ff572aebd83c615f5397789b6685e6b7a213d06f5b",
+      "output_path": "heads_1792x1024\\yang_jisheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "252ef2bbce1fc4e8cd923c1916b387983f9ac23bb2bea34f052564b07a35989a"
+    },
+    {
+      "base_name": "yang_lian_prime",
+      "source_path": "candidates/yang_lian_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "1211aafaf3c93e2c74e09380a78e96545fc046d7a288d9631c387e44fd4fba1d",
+      "output_path": "heads_1792x1024\\yang_lian_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "16b0c8a57298c5b4f06a444998f81b4df804c69177614ad5dd2b199f510dcf56"
+    },
+    {
+      "base_name": "yang_sichang_prime",
+      "source_path": "candidates/yang_sichang_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "3a7aa9b339343daf6ee6584be386ceb75f96d6e699db192599032eb2c594993f",
+      "output_path": "heads_1792x1024\\yang_sichang_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "46c37c52ccc2a774d967b8e80324ee9cc5a8f48995f2fbb442111032f5f5ac80"
+    },
+    {
+      "base_name": "ye_xianggao_prime",
+      "source_path": "candidates/ye_xianggao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "ba0df94a64e1356c8c0d00a75bd456290da6ab95004be2b8f43b5105144a0a35",
+      "output_path": "heads_1792x1024\\ye_xianggao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "b6b135372142f6691ca6665a50c13e5004820efa5f75667feee0613e06d10324"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "source_path": "candidates/yi_sun_sin_prime.png",
+      "source_size": [
+        1792,
+        1024
+      ],
+      "source_sha256": "c7333bc42f0f043c07031e5cbfd99976b0415e5ed942e542721354de750d89c9",
+      "output_path": "heads_1792x1024\\yi_sun_sin_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c7333bc42f0f043c07031e5cbfd99976b0415e5ed942e542721354de750d89c9"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_path": "candidates/yin_shidan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b9e8b63994ed0dfaec93601c04cdfb729005f3e1c575e1f9ad9dd942723a72a7",
+      "output_path": "heads_1792x1024\\yin_shidan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "fd87265edf5256a5aaf025634072426c47afd3bd09dab18f840d19dba3b53717"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_path": "candidates/yu_dayou_elder.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0e9ab6410706132b7c34794bf6b2aea86abf340358371d9b696e0575d5f841fa",
+      "output_path": "heads_1792x1024\\yu_dayou_elder.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "a45c3312b03b3bc38ae0d099107c1999d065bdee5fc71256d52b3fd941f4c364"
+    },
+    {
+      "base_name": "yu_dayou_prime",
+      "source_path": "candidates/yu_dayou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "d7db3501c781294d2b625631ac2969eabacf66a92a9d3b511f3412518bd18809",
+      "output_path": "heads_1792x1024\\yu_dayou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "a24f3eb6a9f56da706460c75161cb51e0c5966a013c6b73b140fed024791ca3a"
+    },
+    {
+      "base_name": "yuan_chonghuan_prime",
+      "source_path": "candidates/yuan_chonghuan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "8b27aa6a6bdb1e3f1b5ce8ea540c726b29901ec4ed2e6e3a122e781b25e1a618",
+      "output_path": "heads_1792x1024\\yuan_chonghuan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "0421da62c7abe80bf4bcd5f7eaf56fc346d9423bffae0bcec2045caf20eeec8d"
+    },
+    {
+      "base_name": "zhang_cha_prime",
+      "source_path": "candidates/zhang_cha_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "b28187a78c10902bfce0cdffff817e25a12be3b4c31f33cdb2399a212868d43e",
+      "output_path": "heads_1792x1024\\zhang_cha_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ae624ba60efeeedd75a7b58bf3be2ceec1565a6ab2b9b8b01cad131eda48570a"
+    },
+    {
+      "base_name": "zhang_jing_prime",
+      "source_path": "candidates/zhang_jing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "c34b71cefb6fa3adc5da84edf3b88dcaa79d5c6e5094e6f96c1acf08449f6249",
+      "output_path": "heads_1792x1024\\zhang_jing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "45cc792904a9e4140300d78161b97326343cae7a22a0035db3ba262c962f1a68"
+    },
+    {
+      "base_name": "zhang_juzheng_elder",
+      "source_path": "candidates/zhang_juzheng_elder.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "28d7ef91bdc8e6aebe6544db0fef9754c1ff90f849160d8da274647aca421b6c",
+      "output_path": "heads_1792x1024\\zhang_juzheng_elder.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "01cca6ef95cbdecc1bd95f2131c76dac14ea6ea8bd163b4cdad1543df538fb93"
+    },
+    {
+      "base_name": "zhang_juzheng_prime",
+      "source_path": "candidates/zhang_juzheng_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "eb2126eedeab330aef993da05122d1781ebeed8ec0aff93887af62bd91c2f2eb",
+      "output_path": "heads_1792x1024\\zhang_juzheng_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "9e6b8de73560b92591830c7bc0a8c9e084c52eff0374e77462c0b56c29e1dbac"
+    },
+    {
+      "base_name": "zhang_juzheng_young",
+      "source_path": "candidates/zhang_juzheng_young.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "7fa2a079b1de549666f7e52382329148327553c35421b4da03d8d57966cd16c5",
+      "output_path": "heads_1792x1024\\zhang_juzheng_young.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "fff365317d0ecc3042888f940e99914459652ac959b2cefc893be7715bedf412"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "source_path": "candidates/zhang_siwei_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "f611ad72d46f59099090a1e34fe453b4b4cd37f55e890c680e5eb30963c5916c",
+      "output_path": "heads_1792x1024\\zhang_siwei_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "37e85b32d8e90a2ca2dd4794e6c82e7c583feb8c9c61baac1d1aceb29290f10d"
+    },
+    {
+      "base_name": "zhang_wenda_prime",
+      "source_path": "candidates/zhang_wenda_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "7cf5c6ef4f1e68a7c018ec451e8a5c598bf55df6417e51d662c6c116b794c085",
+      "output_path": "heads_1792x1024\\zhang_wenda_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "c8e60c6690d5f3d9ce473079451e9cb44719d6b120167e48d32d7c3408fbc002"
+    },
+    {
+      "base_name": "zhang_xianzhong_prime",
+      "source_path": "candidates/zhang_xianzhong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "79144b9b277c57f2f74eec82b71ecc9c80d6379075ba43c08d3201a3c0ccacb5",
+      "output_path": "heads_1792x1024\\zhang_xianzhong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1335c450d9122b7c6cbfcfd8a1e8d09d85aa0962b63fb0f76164b5b15c412913"
+    },
+    {
+      "base_name": "zhao_nanxing_prime",
+      "source_path": "candidates/zhao_nanxing_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "3dc1f2ba69204729ed6c7e5ea2b723d755f41f584836ddc88a36ae9a6551e362",
+      "output_path": "heads_1792x1024\\zhao_nanxing_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "eee592e7fcfd2adddd957cb32a6b87c16879bd3d646e12026bf06127031e7495"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "source_path": "candidates/zhao_quan_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "a418e92d84dfc25165c8de6909a68e15e5e74afe2d7156d3d869114f2ee621d8",
+      "output_path": "heads_1792x1024\\zhao_quan_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "df2912d25e8ba369bd7f14bc8697e6cfc0d970c2961a080079969e5442f687ef"
+    },
+    {
+      "base_name": "zhao_wenhua_prime",
+      "source_path": "candidates/zhao_wenhua_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "442f0f332fae86566048a2afa65ece961a8e9ae15ce78400201c2b25efc3042d",
+      "output_path": "heads_1792x1024\\zhao_wenhua_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "1e0c443b0e580402caf975f5974a68c95ba9a247a2f6b93163dd94db6cff0934"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_path": "candidates/zhao_zhenji_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "e4797c4b79034808cc2b0691ea527b0cc6fe3aecc6abb13d0d51051cc2441f48",
+      "output_path": "heads_1792x1024\\zhao_zhenji_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ab668f04e2e3a231913be7664829bb696c80ee674b9c1602de62664b3db26f77"
+    },
+    {
+      "base_name": "zheng_guifei_prime",
+      "source_path": "candidates/zheng_guifei_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "37c96e7e9150d5ca7a8e03e8f9d1b9f62b66a2dd2352f4b9ce4ef292f1a4ac39",
+      "output_path": "heads_1792x1024\\zheng_guifei_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "b4ce18971ae391d5b7c68aebf1d18a3bcf2bd2af916d35154afd6c3d379cba36"
+    },
+    {
+      "base_name": "zheng_guotai_prime",
+      "source_path": "candidates/zheng_guotai_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "d28015cf7a22c16bf62edcf6cbf4951de020932571def0df825a8859c64a937b",
+      "output_path": "heads_1792x1024\\zheng_guotai_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "30ae2ebdd730d326f4285809907d88eea8ed794a7bad21a917b9afa696155969"
+    },
+    {
+      "base_name": "zhou_yanru_prime",
+      "source_path": "candidates/zhou_yanru_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0b4a51698e8aa726ad21cd7becb06cf5102b5b959023f7c35626da5ebf29181e",
+      "output_path": "heads_1792x1024\\zhou_yanru_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "2e61aa077dacb8236d778f96d4fdadce434c8d39f8b9d9b9226e938ee680629d"
+    },
+    {
+      "base_name": "zhu_changluo_prime",
+      "source_path": "candidates/zhu_changluo_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "0f6639df7917340a84f750b3a3b10e0613cd0b87418826465930bdfc297b0c97",
+      "output_path": "heads_1792x1024\\zhu_changluo_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ccc33c85c91781a862ee1a29d75588f14acb42c0f1546c0b7a31f3c38ebdb74f"
+    },
+    {
+      "base_name": "zhu_changxun_prime",
+      "source_path": "candidates/zhu_changxun_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "facb60931483720e2ff387e85aa487f978b861132320a23fe4fd28ca78b7754c",
+      "output_path": "heads_1792x1024\\zhu_changxun_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "98838f84397a991a7278fddad19c18180877a86577de54e7ea229775959978b4"
+    },
+    {
+      "base_name": "zhu_youjian_prime",
+      "source_path": "candidates/zhu_youjian_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "58c97d6bd5b3f1053aa987d80b66d4f841b031f64be0f87aafeae09e375b0aec",
+      "output_path": "heads_1792x1024\\zhu_youjian_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4d68fd9f9049da3ebc5b70c3136d74b07eef2e2c616388cb3555056cd4ce7110"
+    },
+    {
+      "base_name": "zhu_youxiao_prime",
+      "source_path": "candidates/zhu_youxiao_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "fcbb1bf03e23bdff728feee25eb54ec857a62d1fda805b1eaeee5a85d742caef",
+      "output_path": "heads_1792x1024\\zhu_youxiao_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "6fb4abbde50e26d36d633b90a015b41813759f4ca2750e5869925bd9b97dd4ae"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "source_path": "candidates/zou_yinglong_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "3e24ab8f64f003541f321338dae90d371c3d68725590a8859826e6199e1d0fbd",
+      "output_path": "heads_1792x1024\\zou_yinglong_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "41ccac37426521688d1ed1efa3ab98f74ccdae8ecc2155f0f3514e24a24cc0e3"
+    },
+    {
+      "base_name": "zu_chengxun_prime",
+      "source_path": "candidates/zu_chengxun_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "a85d7f46096b7518e96b9269461c57aa7492f2e554807c4f7112fd17c6130f4c",
+      "output_path": "heads_1792x1024\\zu_chengxun_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "4b26105b2d6cb1947bcb9fc4010dfff70f6123e10079664facad46402946a7af"
+    },
+    {
+      "base_name": "zu_dashou_prime",
+      "source_path": "candidates/zu_dashou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "fbaeb364fd29ea9ad7807ee9b58b11166ccaa83103d98e7c7de483f7643a306a",
+      "output_path": "heads_1792x1024\\zu_dashou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "0911e508d6411fae99b304a475a32bdd192f103fdcfbbdd93b0a3e5def7ba307"
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "source_path": "candidates/zuo_guangdou_prime.png",
+      "source_size": [
+        1659,
+        948
+      ],
+      "source_sha256": "772a5847d568497c7c0eebfd18d2fb58b15fa44c63129a0163e4427e5cc5ecec",
+      "output_path": "heads_1792x1024\\zuo_guangdou_prime.png",
+      "output_size": [
+        1792,
+        1024
+      ],
+      "output_sha256": "ea2159c0de36a2219f83346b90898ae344c8975881319d36e4ded092e538a6b4"
+    }
+  ]
+}

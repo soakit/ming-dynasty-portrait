@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "round": 5,
+  "row_count": 3,
+  "subjects": [
+    {
+      "base_name": "zhang_fu_prime",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": 194,
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "identity_dna": "long aristocratic commander face with strong brows, calm eyes and a short black beard",
+      "costume": "ornate dark-red marshal armor, black cloak and a formal helmet",
+      "stage_prompt": "mid 40s, short black beard, confident veteran gaze, ceremonial marshal armor",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "approved_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "unique_structure": "short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard",
+      "stage_anchor": "mid 40s veteran marshal; powerful compact head, armored neck and ceremonial helmet silhouette",
+      "conflict_bases": [
+        "zhu_di_emperor",
+        "zhu_yuanzhang_emperor",
+        "zhang_jing_prime"
+      ],
+      "conflict_text": "Zhu Di's broad square dense-bearded face; Zhu Yuanzhang's gaunt long imperial face; Zhang Jing's weathered rectangular older face",
+      "prompt": "Create a corrected 609-style character bust, not a new person. [image1] is the canonical original identity and stage geometry. [image2] is the approved same-person 609 treatment and must anchor identity and stage continuity. [image3] supplies only hand-inked flat style; never copy its masked face. Unique structure lock: short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard. Stage continuity lock: mid 40s veteran marshal; powerful compact head, armored neck and ceremonial helmet silhouette. Identity separation lock: do not resemble Zhu Di's broad square dense-bearded face; Zhu Yuanzhang's gaunt long imperial face; Zhang Jing's weathered rectangular older face; the unique structure must remain visible at a glance. Render one centered frontal bust with full face unobscured, flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines, subtle dry-brush grain and a flat dark charcoal background."
+    }
+  ],
+  "variants": [
+    {
+      "variant": "geometry",
+      "model": "gpt-image-2.6-sunburst",
+      "instruction": "Exaggerate the unique bone structure by one controlled step and use 5-7 large graphic masses; keep the person recognizable."
+    },
+    {
+      "variant": "balanced",
+      "model": "gpt-image-2.6-flare",
+      "instruction": "Preserve exact geometry while enforcing differences through face length, jaw width, brow ridge, nose shape and beard silhouette."
+    },
+    {
+      "variant": "stylized",
+      "model": "gpt-image-2.6",
+      "instruction": "Prioritize exact identity; simplify the surface only and never genericize the face into a shared handsome template."
+    }
+  ],
+  "style_board": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+  "source_masters": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768",
+  "approved_positive_root": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected",
+  "first_round_status": "blocked_no_feasible_combination",
+  "conflict_evidence": [
+    {
+      "first": "zhu_yuanzhang_emperor__standard",
+      "second": "zhu_di_emperor__identity",
+      "similarity": 0.742911
+    },
+    {
+      "first": "zhu_yuanzhang_emperor__standard",
+      "second": "zhang_fu_prime__standard",
+      "similarity": 0.680518
+    },
+    {
+      "first": "zhu_yuanzhang_emperor__standard",
+      "second": "zhang_jing_prime__standard",
+      "similarity": 0.571535
+    },
+    {
+      "first": "zhu_di_emperor__identity",
+      "second": "zhang_fu_prime__standard",
+      "similarity": 0.626258
+    },
+    {
+      "first": "zhu_di_emperor__identity",
+      "second": "zhang_jing_prime__standard",
+      "similarity": 0.562057
+    },
+    {
+      "first": "zhu_zhanji_prince__identity",
+      "second": "tang_yin_prime__identity",
+      "similarity": 0.58412
+    },
+    {
+      "first": "yu_qian_prime__graphic",
+      "second": "wang_shouren_philosopher__identity",
+      "similarity": 0.562685
+    },
+    {
+      "first": "zhang_fu_prime__standard",
+      "second": "wang_shouren_general__identity",
+      "similarity": 0.580601
+    },
+    {
+      "first": "zhang_fu_prime__standard",
+      "second": "wang_shouren_philosopher__identity",
+      "similarity": 0.607408
+    },
+    {
+      "first": "zhang_fu_prime__standard",
+      "second": "zhang_jing_prime__standard",
+      "similarity": 0.647937
+    },
+    {
+      "first": "wang_shouren_general__identity",
+      "second": "zhang_jing_prime__standard",
+      "similarity": 0.571182
+    },
+    {
+      "first": "wang_shouren_philosopher__identity",
+      "second": "zhang_jing_prime__standard",
+      "similarity": 0.591726
+    }
+  ],
+  "rows": [
+    {
+      "name": "zhang_fu_prime__geometry",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Create a corrected 609-style character bust, not a new person. [image1] is the canonical original identity and stage geometry. [image2] is the approved same-person 609 treatment and must anchor identity and stage continuity. [image3] supplies only hand-inked flat style; never copy its masked face. Unique structure lock: short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard. Stage continuity lock: mid 40s veteran marshal; powerful compact head, armored neck and ceremonial helmet silhouette. Identity separation lock: do not resemble Zhu Di's broad square dense-bearded face; Zhu Yuanzhang's gaunt long imperial face; Zhang Jing's weathered rectangular older face; the unique structure must remain visible at a glance. Render one centered frontal bust with full face unobscured, flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines, subtle dry-brush grain and a flat dark charcoal background.",
+      "size": "1792*1024",
+      "negative_prompt": "generic shared handsome face, same template face, different person, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_pilot_20261207\\\\selected\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-sunburst",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "geometry",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "approved_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "conflict_bases": "[\"zhu_di_emperor\", \"zhu_yuanzhang_emperor\", \"zhang_jing_prime\"]",
+      "unique_structure": "short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard"
+    },
+    {
+      "name": "zhang_fu_prime__balanced",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Create a corrected 609-style character bust, not a new person. [image1] is the canonical original identity and stage geometry. [image2] is the approved same-person 609 treatment and must anchor identity and stage continuity. [image3] supplies only hand-inked flat style; never copy its masked face. Unique structure lock: short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard. Stage continuity lock: mid 40s veteran marshal; powerful compact head, armored neck and ceremonial helmet silhouette. Identity separation lock: do not resemble Zhu Di's broad square dense-bearded face; Zhu Yuanzhang's gaunt long imperial face; Zhang Jing's weathered rectangular older face; the unique structure must remain visible at a glance. Render one centered frontal bust with full face unobscured, flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines, subtle dry-brush grain and a flat dark charcoal background.",
+      "size": "1792*1024",
+      "negative_prompt": "generic shared handsome face, same template face, different person, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_pilot_20261207\\\\selected\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6-flare",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "balanced",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "approved_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "conflict_bases": "[\"zhu_di_emperor\", \"zhu_yuanzhang_emperor\", \"zhang_jing_prime\"]",
+      "unique_structure": "short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard"
+    },
+    {
+      "name": "zhang_fu_prime__stylized",
+      "base_name": "zhang_fu_prime",
+      "prompt": "Create a corrected 609-style character bust, not a new person. [image1] is the canonical original identity and stage geometry. [image2] is the approved same-person 609 treatment and must anchor identity and stage continuity. [image3] supplies only hand-inked flat style; never copy its masked face. Unique structure lock: short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard. Stage continuity lock: mid 40s veteran marshal; powerful compact head, armored neck and ceremonial helmet silhouette. Identity separation lock: do not resemble Zhu Di's broad square dense-bearded face; Zhu Yuanzhang's gaunt long imperial face; Zhang Jing's weathered rectangular older face; the unique structure must remain visible at a glance. Render one centered frontal bust with full face unobscured, flat opaque gouache, 6-9 large color masses, one hard shade per surface, bold tapered black-brown contours, sparse facial lines, subtle dry-brush grain and a flat dark charcoal background.",
+      "size": "1792*1024",
+      "negative_prompt": "generic shared handsome face, same template face, different person, copied style-board face, extra people, duplicate faces, collage, text, watermark, logo, 3D render, photorealistic, plastic skin, modern anime, chibi, gradients, airbrush, pores, individual hair strands, fabric weave, microtexture, glossy highlights, cinematic lighting, depth of field, scenery, props, cropped face",
+      "ref_image": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "ref_images_json": "[\"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_20261207\\\\masters_1344x768\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\productions\\\\609_style_heads_1_608_pilot_20261207\\\\selected\\\\zhang_fu_prime.png\", \"D:\\\\workspace\\\\ming-dynasty-portrait\\\\assets\\\\style\\\\609_final_style_board_no_face.png\"]",
+      "provider": "new-api-image",
+      "model": "gpt-image-2.6",
+      "role_id": "zhang_fu",
+      "display_name": "张辅",
+      "first_episode": "194",
+      "stage_id": "prime",
+      "stage_label": "英国公",
+      "variant": "stylized",
+      "source_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhang_fu_prime.png",
+      "approved_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\selected\\zhang_fu_prime.png",
+      "style_reference": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png",
+      "conflict_bases": "[\"zhu_di_emperor\", \"zhu_yuanzhang_emperor\", \"zhang_jing_prime\"]",
+      "unique_structure": "short broad trapezoid face with a compact wide forehead, massive flat cheekbones, small hooded eyes, broad crushed nose, thick square jaw and heavy jowls; the face is deliberately short, never long, with a clipped moustache and compact square beard"
+    }
+  ]
+}
