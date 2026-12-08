@@ -20,6 +20,7 @@ GOOD_STYLE = {
 class CandidateQualityTests(unittest.TestCase):
     def test_scores_identity_style_and_face_with_transparent_components(self) -> None:
         result = quality._quality_payload(
+            kind="head",
             face_count=1,
             detection_score=0.93,
             face_area=18_000,
@@ -37,6 +38,7 @@ class CandidateQualityTests(unittest.TestCase):
 
     def test_marks_clear_face_identity_and_style_failures_for_pruning(self) -> None:
         result = quality._quality_payload(
+            kind="head",
             face_count=2,
             detection_score=0.62,
             face_area=1_200,
@@ -65,6 +67,7 @@ class CandidateQualityTests(unittest.TestCase):
 
     def test_uses_style_and_face_basis_when_no_identity_face_exists(self) -> None:
         result = quality._quality_payload(
+            kind="head",
             face_count=1,
             detection_score=0.88,
             face_area=14_000,
@@ -76,6 +79,27 @@ class CandidateQualityTests(unittest.TestCase):
         self.assertEqual(result["score_basis"], "style_face")
         self.assertIsNone(result["components"]["identity"])
         self.assertGreater(result["score"], 70)
+
+    def test_uses_vertical_figure_profile_without_head_size_rejection(self) -> None:
+        result = quality._quality_payload(
+            kind="figure",
+            face_count=1,
+            detection_score=0.90,
+            face_area=900,
+            identity_similarity=0.55,
+            identity_reference="head-master.png",
+            style_metrics={
+                "width": 736,
+                "height": 1312,
+                "flat_ratio": 0.61,
+                "edge_density": 0.069,
+                "palette_80": 12,
+            },
+        )
+
+        self.assertEqual(result["kind"], "figure")
+        self.assertNotIn("image_size_not_1792x1024", result["hard_failures"])
+        self.assertNotIn("face_area_below_floor", result["hard_failures"])
 
     def test_finalized_and_formal_paths_are_protected(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

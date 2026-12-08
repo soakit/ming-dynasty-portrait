@@ -437,6 +437,44 @@ class HeadReviewDataTests(unittest.TestCase):
             },
         )
 
+    def test_shows_generated_head_and_figure_candidates_in_the_matching_views(
+        self,
+    ) -> None:
+        write_png(
+            self.root
+            / "review/head_review/candidates/"
+            "xu_jie_young__regen__test.png",
+            "#4f6b62",
+        )
+        write_png(
+            self.root
+            / "review/head_review/candidates/"
+            "xu_jie_young__figure__c01__test.png",
+            "#6b4e72",
+            (736, 1312),
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertIn(
+            "页面重生成",
+            {candidate["source"] for candidate in stage["assets"]["head"]["candidates"]},
+        )
+        self.assertNotIn(
+            "页面生成全身候选",
+            {candidate["source"] for candidate in stage["assets"]["head"]["candidates"]},
+        )
+        self.assertIn(
+            "页面生成全身候选",
+            {candidate["source"] for candidate in stage["assets"]["figure"]["candidates"]},
+        )
+        self.assertNotIn(
+            "页面重生成",
+            {candidate["source"] for candidate in stage["assets"]["figure"]["candidates"]},
+        )
+
     def test_presentation_state_reuses_identity_candidates(self) -> None:
         data = head_review_app.build_review_data(self.root)
         roles = {role["role_id"]: role for role in data["roles"]}

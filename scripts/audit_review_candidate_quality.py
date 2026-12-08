@@ -35,6 +35,22 @@ STYLE_THRESHOLDS = {
 MIN_FACE_AREA = 4096
 MIN_FACE_PIXELS = 64
 EXPECTED_SIZE = (1792, 1024)
+FORMAT_PROFILES = {
+    "head": {
+        "expected_size": EXPECTED_SIZE,
+        "min_face_area": MIN_FACE_AREA,
+        "style_thresholds": dict(STYLE_THRESHOLDS),
+    },
+    "figure": {
+        "expected_size": (736, 1312),
+        "min_face_area": 0,
+        "style_thresholds": {
+            "min_flat_ratio": 0.52,
+            "max_edge_density": 0.09,
+            "max_palette_80": 20,
+        },
+    },
+}
 
 SCORE_WEIGHTS = {
     "identity": 0.45,
@@ -199,41 +215,43 @@ def _collect_review_jobs(root: Path) -> list[dict[str, Any]]:
     seen: set[str] = set()
     for role in data.get("roles", []):
         for stage in role.get("stages", []):
-            asset = stage.get("assets", {}).get("head")
-            if not isinstance(asset, Mapping):
-                continue
-            for candidate in asset.get("candidates", []):
-                relative_path = _normalized_path(candidate.get("relative_path"))
-                key = f"{relative_path}:{candidate.get('sha256')}"
-                if key in seen:
+            for kind, asset in stage.get("assets", {}).items():
+                if kind not in FORMAT_PROFILES or not isinstance(asset, Mapping):
                     continue
-                seen.add(key)
-                jobs.append(
-                    {
-                        "candidate_id": candidate.get("id"),
-                        "sha256": candidate.get("sha256"),
-                        "relative_path": candidate.get("relative_path"),
-                        "role_id": role.get("role_id"),
-                        "base_name": stage.get("base_name"),
-                        "stage_id": stage.get("stage_id"),
-                        "library_id": role.get("library_id"),
-                        "stage_finalization": stage.get("finalization"),
-                        "reference_paths": [
-                            str(path)
-                            for path in _reference_candidates(
-                                root,
-                                role=role,
-                                stage=stage,
-                                existing=None,
-                            )
-                        ],
-                    }
-                )
+                for candidate in asset.get("candidates", []):
+                    relative_path = _normalized_path(candidate.get("relative_path"))
+                    key = f"{kind}:{relative_path}:{candidate.get('sha256')}"
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    jobs.append(
+                        {
+                            "candidate_id": candidate.get("id"),
+                            "sha256": candidate.get("sha256"),
+                            "relative_path": candidate.get("relative_path"),
+                            "kind": kind,
+                            "role_id": role.get("role_id"),
+                            "base_name": stage.get("base_name"),
+                            "stage_id": stage.get("stage_id"),
+                            "library_id": role.get("library_id"),
+                            "stage_finalization": asset.get("finalization"),
+                            "reference_paths": [
+                                str(path)
+                                for path in _reference_candidates(
+                                    root,
+                                    role=role,
+                                    stage=stage,
+                                    existing=None,
+                                )
+                            ],
+                        }
+                    )
     return jobs
 
 
 def _quality_payload(
     *,
+    kind: str,
     face_count: int,
     detection_score: float,
     face_area: int,
@@ -241,6 +259,11 @@ def _quality_payload(
     identity_reference: str,
     style_metrics: Mapping[str, Any],
 ) -> dict[str, Any]:
+    profile = FORMAT_PROFILES.get(kind)
+    if profile is None:
+        raise ValueError(f"unsupported candidate kind: {kind}")
+    expected_size = profile["expected_size"]
+    style_thresholds = profile["style_thresholds"]
     width = int(style_metrics.get("width") or 0)
     height = int(style_metrics.get("height") or 0)
     flat_ratio = float(style_metrics.get("flat_ratio") or 0.0)
@@ -280,17 +303,18 @@ def _quality_payload(
     hard_failures: list[str] = []
     if face_count != 1:
         hard_failures.append("face_count_not_one")
-    if face_area < MIN_FACE_AREA:
+    if face_area < int(profile["min_face_area"]):
         hard_failures.append("face_area_below_floor")
-    if (width, height) != EXPECTED_SIZE:
-        hard_failures.append("image_size_not_1792x1024")
+    if (width, height) != expected_size:
+        expected_label = "x".join(str(value) for value in expected_size)
+        hard_failures.append(f"image_size_not_{expected_label}")
     if identity_similarity is not None and identity_similarity < IDENTITY_FLOOR:
         hard_failures.append("identity_below_positive_floor")
-    if flat_ratio < STYLE_THRESHOLDS["min_flat_ratio"]:
+    if flat_ratio < style_thresholds["min_flat_ratio"]:
         hard_failures.append("flat_ratio_below_positive_floor")
-    if edge_density > STYLE_THRESHOLDS["max_edge_density"]:
+    if edge_density > style_thresholds["max_edge_density"]:
         hard_failures.append("edge_density_above_positive_ceiling")
-    if palette_80 > STYLE_THRESHOLDS["max_palette_80"]:
+    if palette_80 > style_thresholds["max_palette_80"]:
         hard_failures.append("palette_80_above_positive_ceiling")
 
     score = round(float(total), 1)
@@ -308,6 +332,7 @@ def _quality_payload(
         "score": score,
         "grade": grade,
         "score_basis": score_basis,
+        "kind": kind,
         "components": {
             "identity": None if identity_score is None else round(identity_score, 1),
             "style": round(style_score, 1),
@@ -431,6 +456,7 @@ def _measure_batch(
                         "score": 0.0,
                         "grade": "reject",
                         "score_basis": "unmeasurable",
+                        "kind": str(job["kind"]),
                         "components": {
                             "identity": None,
                             "style": 0.0,
@@ -461,12 +487,16 @@ def _measure_batch(
 
         identity_similarity: float | None = None
         identity_reference = ""
-        candidate_embedding = [
-            float(value) for value in candidate.get("embedding", [])
-        ]
+        candidate_values = candidate.get("embedding")
+        candidate_embedding = (
+            [] if candidate_values is None else [float(value) for value in candidate_values]
+        )
         for reference_text in job.get("reference_paths", []):
             reference, error_text = extract_cached(str(reference_text))
-            if reference is None or not reference.get("embedding"):
+            reference_values = (
+                reference.get("embedding") if reference is not None else None
+            )
+            if reference_values is None or len(reference_values) == 0:
                 record.setdefault("reference_errors", []).append(
                     {
                         "path": str(reference_text),
@@ -475,7 +505,7 @@ def _measure_batch(
                 )
                 continue
             reference_embedding = [
-                float(value) for value in reference.get("embedding", [])
+                float(value) for value in reference_values
             ]
             identity_similarity = round(
                 _cosine(candidate_embedding, reference_embedding),
@@ -485,6 +515,7 @@ def _measure_batch(
             break
 
         record["quality"] = _quality_payload(
+            kind=str(job["kind"]),
             face_count=int(candidate.get("face_count") or 0),
             detection_score=float(detection_mapping.get("score") or 0.0),
             face_area=face_area,
@@ -522,6 +553,7 @@ def _quality_from_existing(
     if identity_value is None and job.get("reference_paths"):
         return None
     return _quality_payload(
+        kind=str(job["kind"]),
         face_count=int(face_count),
         detection_score=float(existing.get("detection_score") or 0.0),
         face_area=int(existing.get("face_area") or 0),
@@ -558,6 +590,23 @@ def _protected_assets(root: Path) -> tuple[set[str], set[str]]:
         if value.get("sha256"):
             hashes.add(str(value["sha256"]))
     return paths, hashes
+
+
+def _previous_quality_index(path: Path) -> dict[str, Mapping[str, Any]]:
+    value = _read_json(path, {"candidates": []})
+    candidates = value.get("candidates", [])
+    if not isinstance(candidates, list):
+        return {}
+    result: dict[str, Mapping[str, Any]] = {}
+    for candidate in candidates:
+        if not isinstance(candidate, Mapping):
+            continue
+        kind = str(candidate.get("kind") or "head")
+        relative_path = _normalized_path(candidate.get("relative_path"))
+        sha256 = str(candidate.get("sha256") or "")
+        if relative_path and sha256 and isinstance(candidate.get("score"), (int, float)):
+            result[f"{kind}:{relative_path}:{sha256}"] = candidate
+    return result
 
 
 def _is_protected(
@@ -618,10 +667,22 @@ def audit_candidate_quality(
     jobs = _collect_review_jobs(root)
     if max_candidates is not None:
         jobs = jobs[:max_candidates]
+    previous_quality = _previous_quality_index(output_path)
     measurement_index = load_measurement_index(root)
     unresolved: list[dict[str, Any]] = []
     evaluated: dict[str, dict[str, Any]] = {}
+    reused_previous = 0
     for job in jobs:
+        key = (
+            f"{job.get('kind')}:"
+            f"{_normalized_path(job.get('relative_path'))}:"
+            f"{job.get('sha256')}"
+        )
+        previous = previous_quality.get(key)
+        if previous is not None:
+            evaluated[key] = {**job, "quality": dict(previous)}
+            reused_previous += 1
+            continue
         existing = measurement_index.get(str(job.get("sha256") or ""))
         if existing is None:
             existing = measurement_index.get(_normalized_path(job.get("relative_path")))
@@ -630,7 +691,6 @@ def audit_candidate_quality(
             if isinstance(existing, Mapping)
             else None
         )
-        key = f"{_normalized_path(job.get('relative_path'))}:{job.get('sha256')}"
         if quality is None:
             unresolved.append({**job, "existing": existing})
         else:
@@ -656,6 +716,7 @@ def audit_candidate_quality(
             for future in as_completed(futures):
                 for record in future.result():
                     key = (
+                        f"{record.get('kind')}:"
                         f"{_normalized_path(record.get('relative_path'))}:"
                         f"{record.get('sha256')}"
                     )
@@ -665,7 +726,11 @@ def audit_candidate_quality(
     rows: list[dict[str, Any]] = []
     rejected: list[dict[str, Any]] = []
     for job in jobs:
-        key = f"{_normalized_path(job.get('relative_path'))}:{job.get('sha256')}"
+        key = (
+            f"{job.get('kind')}:"
+            f"{_normalized_path(job.get('relative_path'))}:"
+            f"{job.get('sha256')}"
+        )
         record = evaluated[key]
         quality = record["quality"]
         protected = _is_protected(
@@ -697,6 +762,7 @@ def audit_candidate_quality(
             "base_name": job.get("base_name"),
             "stage_id": job.get("stage_id"),
             "library_id": job.get("library_id"),
+            "kind": job.get("kind"),
             "relative_path": job.get("relative_path"),
             "sha256": job.get("sha256"),
             "protected": protected,
@@ -711,6 +777,7 @@ def audit_candidate_quality(
     rows.sort(
         key=lambda row: (
             str(row.get("base_name") or ""),
+            str(row.get("kind") or ""),
             -float(row["quality"].get("score") or 0),
             str(row.get("relative_path") or ""),
         )
@@ -728,6 +795,7 @@ def audit_candidate_quality(
         "status": "applied" if apply else "dry_run",
         "candidate_count": len(rows),
         "measured_from_existing": len(rows) - len(unresolved),
+        "reused_previous_count": reused_previous,
         "measured_now": len(unresolved),
         "protected_count": sum(1 for row in rows if row["protected"]),
         "hard_rejected_count": sum(
@@ -746,7 +814,14 @@ def audit_candidate_quality(
         "grade_counts": grades,
         "reason_counts": reasons,
         "identity_floor": IDENTITY_FLOOR,
-        "style_thresholds": dict(STYLE_THRESHOLDS),
+        "format_profiles": {
+            kind: {
+                "expected_size": list(profile["expected_size"]),
+                "min_face_area": profile["min_face_area"],
+                "style_thresholds": dict(profile["style_thresholds"]),
+            }
+            for kind, profile in FORMAT_PROFILES.items()
+        },
         "score_weights": dict(SCORE_WEIGHTS),
         "style_only_weights": dict(STYLE_ONLY_WEIGHTS),
         "quarantine_root": quarantine.relative_to(root).as_posix(),
@@ -756,7 +831,14 @@ def audit_candidate_quality(
         "schema_version": 1,
         "generated_at": report["generated_at"],
         "identity_floor": IDENTITY_FLOOR,
-        "style_thresholds": dict(STYLE_THRESHOLDS),
+        "format_profiles": {
+            kind: {
+                "expected_size": list(profile["expected_size"]),
+                "min_face_area": profile["min_face_area"],
+                "style_thresholds": dict(profile["style_thresholds"]),
+            }
+            for kind, profile in FORMAT_PROFILES.items()
+        },
         "score_weights": dict(SCORE_WEIGHTS),
         "style_only_weights": dict(STYLE_ONLY_WEIGHTS),
         "candidates": [

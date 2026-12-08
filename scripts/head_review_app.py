@@ -305,12 +305,18 @@ def _asset_candidates(
                     candidates.append(record)
 
     generated_dir = root / REGENERATED_ROOT
-    if kind == "head" and generated_dir.is_dir():
-        for path in generated_dir.glob(f"{base_name}__regen__*.png"):
+    if generated_dir.is_dir():
+        generated_paths = _candidate_paths(generated_dir, base_name)
+        for path in generated_paths:
+            is_figure_candidate = "__figure__" in path.name
+            if kind == "head" and is_figure_candidate:
+                continue
+            if kind == "figure" and not is_figure_candidate:
+                continue
             record = _candidate_record(
                 root,
                 path,
-                "页面重生成",
+                "页面生成全身候选" if kind == "figure" else "页面重生成",
                 quality_index,
             )
             if record["sha256"] in seen_hashes:

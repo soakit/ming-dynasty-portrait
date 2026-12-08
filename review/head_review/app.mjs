@@ -23,7 +23,8 @@ const QUALITY_GRADE_LABELS = {
 const QUALITY_REASON_LABELS = {
   face_count_not_one: "检测到的人脸数不是 1",
   face_area_below_floor: "人脸区域过小",
-  image_size_not_1792x1024: "图像尺寸不符合标准",
+  image_size_not_1792x1024: "图像尺寸不符合头图标准",
+  image_size_not_736x1312: "图像尺寸不符合全身图标准",
   image_unmeasurable: "图片无法读取或测量",
   identity_below_positive_floor: "身份与参考图差异过大",
   flat_ratio_below_positive_floor: "平涂比例低于风格下限",
