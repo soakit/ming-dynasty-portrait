@@ -10,6 +10,8 @@ import random
 import subprocess
 import sys
 import tempfile
+import threading
+import time
 import unittest
 import urllib.error
 from pathlib import Path
@@ -109,6 +111,111 @@ class GenerateImageTests(unittest.TestCase):
             )
         load.assert_called_once_with()
 
+    def test_ainc_provider_uses_dedicated_gpt_image_contract(self) -> None:
+        response = MemoryResponse(
+            json.dumps(
+                {
+                    "data": [
+                        {
+                            "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                        }
+                    ]
+                }
+            ).encode("utf-8")
+        )
+        with mock.patch.object(
+            image_module,
+            "_api_key",
+            return_value="ainc-test-key",
+        ) as api_key, mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+            return_value=response,
+        ) as urlopen:
+            image_module._request_result(
+                "Ming portrait prompt",
+                "16*9",
+                30.0,
+                negative_prompt="no text",
+                provider="ainc-image",
+            )
+
+        api_key.assert_called_once_with("ainc-image")
+        request = urlopen.call_args.args[0]
+        payload = json.loads(request.data.decode("utf-8"))
+        self.assertEqual(
+            request.full_url,
+            "https://ainc.ccwu.cc/v1/images/generations",
+        )
+        self.assertEqual(payload["model"], "gpt-image-2.6")
+        self.assertEqual(payload["size"], "1536x1024")
+        self.assertEqual(payload["response_format"], "b64_json")
+        self.assertIn("no text", payload["prompt"])
+        self.assertNotIn("negative_prompt", payload)
+
+    def test_ainc_provider_loads_its_own_api_key(self) -> None:
+        with mock.patch.object(
+            image_module,
+            "load_ainc_image_key",
+            return_value="ainc-dpapi-key",
+        ) as load:
+            self.assertEqual(
+                image_module._api_key("ainc-image"),
+                "ainc-dpapi-key",
+            )
+        load.assert_called_once_with()
+
+    def test_ainc_provider_rejects_an_unknown_model_before_request(self) -> None:
+        with mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+        ) as urlopen:
+            with self.assertRaises(ValueError):
+                image_module._request_result(
+                    "prompt",
+                    "16*9",
+                    30.0,
+                    provider="ainc-image",
+                    model="gpt-image-does-not-exist",
+                )
+
+        urlopen.assert_not_called()
+
+    def test_ainc_single_reference_prompt_replaces_image2_dependency(self) -> None:
+        prompt = (
+            "Use [image1] as the exact historical identity reference. "
+            "Use [image2] only as the established 609 style reference. "
+            "Do not copy its facial identity. "
+            "Preserve [image1] facial geometry."
+        )
+
+        transformed = image_module._ainc_single_reference_prompt(prompt)
+
+        self.assertNotIn("[image2]", transformed)
+        self.assertNotIn("Do not copy its facial identity.", transformed)
+        self.assertIn("[image1]", transformed)
+        self.assertIn("609 ink-cel flat-gouache style", transformed)
+
+    def test_ainc_single_reference_prompt_replaces_multi_reference_contract(
+        self,
+    ) -> None:
+        prompt = (
+            "[image1] is the identity reference. "
+            "When [image2] is the same person's other stage, use it only for "
+            "same-person continuity. When [image2] is the current 609 "
+            "treatment, use it only for medium. [image3], when present, "
+            "supplies style without its masked face. Render one frontal bust."
+        )
+
+        transformed = image_module._ainc_single_reference_prompt(prompt)
+
+        self.assertNotIn("[image2]", transformed)
+        self.assertNotIn("[image3]", transformed)
+        self.assertNotIn("same-person continuity", transformed)
+        self.assertIn("Apply the established 609 ink-cel flat-gouache style", transformed)
+        self.assertIn("[image1]", transformed)
+        self.assertIn("Render one frontal bust.", transformed)
+
     def test_lyzm_reference_request_uses_images_array(self) -> None:
         response = MemoryResponse(
             json.dumps(
@@ -171,7 +278,8 @@ class GenerateImageTests(unittest.TestCase):
         urlopen.assert_not_called()
 
     def test_lyzm_generate_image_prepares_reference_as_data_urls(self) -> None:
-        references = ["[image omitted]"]
+        expected_reference = "data:" + "image/jpeg;base64,AAAA"
+        references = [expected_reference]
         with tempfile.TemporaryDirectory() as directory:
             reference = Path(directory) / "head.png"
             reference.write_bytes(png_bytes())
@@ -203,6 +311,123 @@ class GenerateImageTests(unittest.TestCase):
         )
         self.assertEqual(request.call_args.kwargs["ref_b64"], "")
 
+    def test_ainc_generate_image_routes_reference_to_edit_endpoint(self) -> None:
+        expected_reference = "data:" + "image/jpeg;base64,AAAA"
+        references = [expected_reference]
+        with tempfile.TemporaryDirectory() as directory:
+            reference = Path(directory) / "head.png"
+            reference.write_bytes(png_bytes())
+            with mock.patch.object(
+                image_module,
+                "prepare_muse_reference_data_urls",
+                return_value=(references, [{"index": 0}]),
+            ) as prepare, mock.patch.object(
+                image_module,
+                "_request_ainc_edit_result",
+                return_value={
+                    "data": [
+                        {
+                            "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                        }
+                    ]
+                },
+            ) as request:
+                result = image_module.generate_image(
+                    "Ming full-body prompt",
+                    "16*9",
+                    retries=0,
+                    ref_image=reference,
+                    provider="ainc-image",
+                    pacer=image_module.RequestPacer(min_interval=0),
+                )
+
+        prepare.assert_called_once_with((reference,))
+        request.assert_called_once()
+        self.assertEqual(
+            request.call_args.kwargs["ref_data_url"],
+            expected_reference,
+        )
+        self.assertEqual(result["_generation"]["provider"], "ainc-image")
+        self.assertEqual(result["_generation"]["model"], "gpt-image-2.6")
+
+    def test_ainc_edit_request_uses_multipart_image_contract(self) -> None:
+        response = MemoryResponse(
+            json.dumps(
+                {
+                    "data": [
+                        {
+                            "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                        }
+                    ]
+                }
+            ).encode("utf-8")
+        )
+        data_url = (
+            "data:image/jpeg;base64,"
+            + base64.b64encode(png_bytes((320, 320))).decode("ascii")
+        )
+        with mock.patch.object(
+            image_module,
+            "_api_key",
+            return_value="ainc-test-key",
+        ), mock.patch.object(
+            image_module.urllib.request,
+            "urlopen",
+            return_value=response,
+        ) as urlopen:
+            image_module._request_ainc_edit_result(
+                "Use [image1] as the identity reference.",
+                "16*9",
+                30.0,
+                negative_prompt="no text",
+                ref_data_url=data_url.replace(
+                    "[image omitted]",
+                    "data:" + "image/png;base64,",
+                ),
+            )
+
+        request = urlopen.call_args.args[0]
+        self.assertEqual(
+            request.full_url,
+            "https://ainc.ccwu.cc/v1/images/edits",
+        )
+        content_type = request.get_header("Content-type")
+        self.assertTrue(content_type.startswith("multipart/form-data; boundary="))
+        body = request.data
+        self.assertIn(b'name="model"', body)
+        self.assertIn(b"gpt-image-2.6", body)
+        self.assertIn(b'name="size"', body)
+        self.assertIn(b"1536x1024", body)
+        self.assertIn(b'name="image"; filename="reference.jpg"', body)
+        self.assertIn(png_bytes((320, 320)), body)
+        self.assertIn(b"no text", body)
+
+    def test_ainc_generate_image_rejects_multiple_reference_images(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            first = root / "first.png"
+            second = root / "second.png"
+            first.write_bytes(png_bytes())
+            second.write_bytes(png_bytes((320, 320)))
+            with mock.patch.object(
+                image_module,
+                "_request_result",
+            ) as request:
+                with self.assertRaisesRegex(
+                    ValueError,
+                    "exactly one reference image",
+                ):
+                    image_module.generate_image(
+                        "Ming portrait prompt",
+                        "16*9",
+                        retries=0,
+                        ref_images=(first, second),
+                        provider="ainc-image",
+                        pacer=image_module.RequestPacer(min_interval=0),
+                    )
+
+        request.assert_not_called()
+
     def test_request_uses_standard_single_image_url_response_fields(self) -> None:
         response = MemoryResponse(
             json.dumps(
@@ -233,10 +458,128 @@ class GenerateImageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "200-character"):
             image_module.validate_image_request("prompt", "n" * 201)
 
-    def test_new_api_muse_accepts_its_long_prompt_limits(self) -> None:
+    def test_new_api_combined_prompt_limit_includes_negative_prefix(self) -> None:
+        prefix = "\nNegative constraints (never render these): "
+        negative = "n" * 382
+        prompt = "p" * (1600 - len(prefix) - len(negative))
+
+        image_module.validate_image_request(
+            prompt,
+            negative,
+            "1792*1024",
+            provider="new-api-image",
+        )
+        with self.assertRaisesRegex(ValueError, "1600"):
+            image_module.validate_image_request(
+                prompt + "p",
+                negative,
+                "1792*1024",
+                provider="new-api-image",
+            )
+
+    def test_manifest_dry_run_uses_combined_prompt_budget(self) -> None:
+        prefix = "\nNegative constraints (never render these): "
+        negative = "n" * 382
+        prompt = "p" * (1600 - len(prefix) - len(negative) + 1)
+        with tempfile.TemporaryDirectory() as directory:
+            manifest = Path(directory) / "manifest.csv"
+            manifest.write_text(
+                "name,prompt,size,negative_prompt,provider\n"
+                f"head,{prompt},1792*1024,{negative},new-api-image\n",
+                encoding="utf-8-sig",
+            )
+
+            with self.assertRaisesRegex(ValueError, "1600"):
+                image_module.run_batch(
+                    manifest,
+                    Path(directory) / "generated",
+                    dry_run=True,
+                    min_interval=0,
+                )
+
+    def test_manifest_dry_run_uses_ainc_provider_visible_prompt_budget(
+        self,
+    ) -> None:
+        negative = "n" * 382
+        prompt = (
+            "Use [image2] only as the established 609 style reference. "
+            "Do not copy its facial identity. Render exactly one bust. "
+            + "p" * 1000
+        )
+        self.assertLessEqual(
+            len(prompt)
+            + len("\nNegative constraints (never render these): ")
+            + len(negative),
+            1600,
+        )
+        self.assertGreater(
+            len(
+                image_module.build_provider_prompt(
+                    prompt,
+                    negative,
+                    provider="ainc-image",
+                )
+            ),
+            1600,
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            manifest = Path(directory) / "manifest.csv"
+            manifest.write_text(
+                "name,prompt,size,negative_prompt,provider\n"
+                f"head,{prompt},1792*1024,{negative},ainc-image\n",
+                encoding="utf-8-sig",
+            )
+
+            with self.assertRaisesRegex(ValueError, "1600"):
+                image_module.run_batch(
+                    manifest,
+                    Path(directory) / "generated",
+                    dry_run=True,
+                    min_interval=0,
+                )
+
+    def test_manifest_dry_run_revalidates_provider_override(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            manifest = Path(directory) / "manifest.csv"
+            manifest.write_text(
+                "name,prompt,size,negative_prompt,provider\n"
+                f"head,{'p' * 1000},16*9,{'n' * 500},new-api-image\n",
+                encoding="utf-8-sig",
+            )
+
+            with self.assertRaisesRegex(ValueError, "500-character"):
+                image_module.run_batch(
+                    manifest,
+                    Path(directory) / "generated",
+                    dry_run=True,
+                    provider="teleapi",
+                    min_interval=0,
+                )
+
+    def test_manifest_dry_run_rejects_ainc_override_with_multiple_references(
+        self,
+    ) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            manifest = Path(directory) / "manifest.csv"
+            manifest.write_text(
+                "name,prompt,size,provider,ref_images_json\n"
+                'head,prompt,16*9,new-api-image,"[""one.png"",""two.png""]"\n',
+                encoding="utf-8-sig",
+            )
+
+            with self.assertRaisesRegex(ValueError, "exactly one reference image"):
+                image_module.run_batch(
+                    manifest,
+                    Path(directory) / "generated",
+                    dry_run=True,
+                    provider="ainc-image",
+                    min_interval=0,
+                )
+
+    def test_new_api_muse_accepts_a_long_prompt_within_combined_limit(self) -> None:
         image_module.validate_image_request(
             "p" * 1000,
-            "n" * 800,
+            "n" * 500,
             "16*9",
             provider="new-api-muse",
         )
@@ -1140,6 +1483,241 @@ class GenerateImageTests(unittest.TestCase):
             self.assertEqual(generate.call_count, 1)
             self.assertEqual(report[0]["status"], "failed")
             self.assertEqual(report[0]["error_code"], "quota_exhausted")
+
+    def test_batch_generates_in_parallel_when_requested(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            manifest.write_text(
+                "name,prompt,size,provider\n"
+                "first,prompt,16*9,ainc-image\n"
+                "second,prompt,16*9,ainc-image\n",
+                encoding="utf-8-sig",
+            )
+            generated = {
+                "data": [
+                    {
+                        "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                    }
+                ]
+            }
+            gate = threading.Barrier(2)
+            active = 0
+            peak_active = 0
+            lock = threading.Lock()
+
+            def fake_generate(*args: object, **kwargs: object) -> dict[str, object]:
+                nonlocal active, peak_active
+                with lock:
+                    active += 1
+                    peak_active = max(peak_active, active)
+                try:
+                    gate.wait(timeout=2)
+                    time.sleep(0.05)
+                    return generated
+                finally:
+                    with lock:
+                        active -= 1
+
+            with mock.patch.object(
+                image_module,
+                "generate_image",
+                side_effect=fake_generate,
+            ):
+                report = image_module.run_batch(
+                    manifest,
+                    root / "generated",
+                    dry_run=False,
+                    min_interval=0,
+                    max_concurrent=2,
+                    state_file=root / "state.jsonl",
+                )
+
+            self.assertEqual(peak_active, 2)
+            self.assertEqual(
+                [item["status"] for item in report],
+                ["success", "success"],
+            )
+            self.assertEqual(
+                [item["name"] for item in report],
+                ["first", "second"],
+            )
+
+    def test_batch_rejects_non_positive_concurrency(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            manifest.write_text(
+                "name,prompt,size\nhead,prompt,16*9\n",
+                encoding="utf-8-sig",
+            )
+
+            with self.assertRaisesRegex(ValueError, "max_concurrent"):
+                image_module.run_batch(
+                    manifest,
+                    root / "generated",
+                    dry_run=False,
+                    max_concurrent=0,
+                )
+
+    def test_parallel_batch_stops_scheduling_after_quota_exhaustion(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            manifest.write_text(
+                "name,prompt,size,provider\n"
+                "first,first,16*9,ainc-image\n"
+                "second,second,16*9,ainc-image\n"
+                "third,third,16*9,ainc-image\n",
+                encoding="utf-8-sig",
+            )
+            generated = {
+                "data": [
+                    {
+                        "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                    }
+                ]
+            }
+            gate = threading.Barrier(2)
+
+            def fake_generate(
+                prompt: str,
+                *args: object,
+                **kwargs: object,
+            ) -> dict[str, object]:
+                gate.wait(timeout=2)
+                if prompt == "second":
+                    raise GenerationError(
+                        "quota exhausted",
+                        retryable=False,
+                        code="quota_exhausted",
+                    )
+                return generated
+
+            with mock.patch.object(
+                image_module,
+                "generate_image",
+                side_effect=fake_generate,
+            ) as generate:
+                report = image_module.run_batch(
+                    manifest,
+                    root / "generated",
+                    dry_run=False,
+                    min_interval=0,
+                    max_concurrent=2,
+                    state_file=root / "state.jsonl",
+                )
+
+            self.assertEqual(generate.call_count, 2)
+            self.assertEqual(
+                [item["name"] for item in report],
+                ["first", "second"],
+            )
+            self.assertEqual(
+                [item["status"] for item in report],
+                ["success", "failed"],
+            )
+
+    def test_ainc_provider_concurrency_is_capped_at_three(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            rows = [
+                "name,prompt,size,provider",
+                *[
+                    f"head_{index},prompt,16*9,ainc-image"
+                    for index in range(5)
+                ],
+            ]
+            manifest.write_text("\n".join(rows) + "\n", encoding="utf-8-sig")
+            generated = {
+                "data": [
+                    {
+                        "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                    }
+                ]
+            }
+            active = 0
+            peak_active = 0
+            lock = threading.Lock()
+            three_started = threading.Event()
+
+            def fake_generate(*args: object, **kwargs: object) -> dict[str, object]:
+                nonlocal active, peak_active
+                with lock:
+                    active += 1
+                    peak_active = max(peak_active, active)
+                    if active >= 3:
+                        three_started.set()
+                try:
+                    if not three_started.wait(timeout=2):
+                        raise AssertionError("AINC concurrency did not reach three")
+                    time.sleep(0.1)
+                    return generated
+                finally:
+                    with lock:
+                        active -= 1
+
+            with mock.patch.object(
+                image_module,
+                "generate_image",
+                side_effect=fake_generate,
+            ):
+                report = image_module.run_batch(
+                    manifest,
+                    root / "generated",
+                    dry_run=False,
+                    min_interval=0,
+                    max_concurrent=5,
+                    state_file=root / "state.jsonl",
+                )
+
+            self.assertEqual(peak_active, 3)
+            self.assertTrue(all(item["status"] == "success" for item in report))
+
+    def test_mixed_providers_can_run_three_requests_each(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "heads.csv"
+            rows = ["name,prompt,size,provider"]
+            rows.extend(
+                f"ainc_{index},prompt,16*9,ainc-image"
+                for index in range(3)
+            )
+            rows.extend(
+                f"new_api_{index},prompt,16*9,new-api-image"
+                for index in range(3)
+            )
+            manifest.write_text("\n".join(rows) + "\n", encoding="utf-8-sig")
+            generated = {
+                "data": [
+                    {
+                        "b64_json": base64.b64encode(png_bytes()).decode("ascii")
+                    }
+                ]
+            }
+            gate = threading.Barrier(6)
+
+            def fake_generate(*args: object, **kwargs: object) -> dict[str, object]:
+                gate.wait(timeout=2)
+                return generated
+
+            with mock.patch.object(
+                image_module,
+                "generate_image",
+                side_effect=fake_generate,
+            ):
+                report = image_module.run_batch(
+                    manifest,
+                    root / "generated",
+                    dry_run=False,
+                    min_interval=0,
+                    max_concurrent=6,
+                    state_file=root / "state.jsonl",
+                )
+
+            self.assertEqual(len(report), 6)
+            self.assertTrue(all(item["status"] == "success" for item in report))
 
     def test_muse_batch_downloads_relative_media_url_from_base_url(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

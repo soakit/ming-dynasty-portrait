@@ -16,6 +16,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import FIRST_COMPLETED, Future, ThreadPoolExecutor, wait
 from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,6 +26,7 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 
 try:
     from scripts.teleapi_credentials import (
+        load_ainc_image_key,
         load_draw_api_key,
         load_lyzm_image_key,
         load_muse2api_key,
@@ -32,6 +34,7 @@ try:
     )
 except ImportError:  # Direct CLI execution puts scripts/ first on sys.path.
     from teleapi_credentials import (  # type: ignore[no-redef]
+        load_ainc_image_key,
         load_draw_api_key,
         load_lyzm_image_key,
         load_muse2api_key,
@@ -43,26 +46,43 @@ MODEL = "xiadeng-image-1"
 MUSE2API_BASE_URL = "http://127.0.0.1:18610"
 NEW_API_MUSE_BASE_URL = "https://api.freeshengtu.com"
 LYZM_BASE_URL = "https://llm.lyzm.xyz"
+AINC_IMAGE_BASE_URL = "https://ainc.ccwu.cc"
 MUSE2API_MODEL = "muse-image"
 LYZM_MODEL = "gpt-image-2.6"
+AINC_IMAGE_MODEL = "gpt-image-2.6"
 NEW_API_IMAGE_DEFAULT_MODEL = "gpt-image-2.6-flare"
 NEW_API_IMAGE_MODELS = {
     "gpt-image-2.6",
     "gpt-image-2.6-flare",
     "gpt-image-2.6-sunburst",
 }
+AINC_IMAGE_MODELS = {
+    AINC_IMAGE_MODEL,
+}
 DEFAULT_IMAGE_PROVIDER = "teleapi"
 MUSE_IMAGE_PROVIDERS = {"muse2api", "new-api-muse"}
 SUPPORTED_IMAGE_PROVIDERS = {
+    "ainc-image",
     "teleapi",
     "lyzm-image",
     "new-api-image",
     *MUSE_IMAGE_PROVIDERS,
 }
+PROVIDER_CONCURRENCY_LIMITS = {
+    "ainc-image": 3,
+    "new-api-image": 3,
+    "lyzm-image": 1,
+}
 MAX_PROMPT_CHARS = 500
 MAX_NEGATIVE_PROMPT_CHARS = 200
 MUSE2API_MAX_PROMPT_CHARS = 1600
 MUSE2API_MAX_NEGATIVE_PROMPT_CHARS = 800
+NEGATIVE_PROMPT_PREFIX = "\nNegative constraints (never render these): "
+COMBINED_PROMPT_PROVIDERS = {
+    "ainc-image",
+    "new-api-image",
+    *MUSE_IMAGE_PROVIDERS,
+}
 ALLOWED_SIZES = {
     "1*1",
     "9*16",
@@ -219,6 +239,86 @@ def _new_api_image_model(model: str | None) -> str:
     return selected
 
 
+def _ainc_image_model(model: str | None) -> str:
+    selected = (model or AINC_IMAGE_MODEL).strip()
+    if selected not in AINC_IMAGE_MODELS:
+        allowed = ", ".join(sorted(AINC_IMAGE_MODELS))
+        raise ValueError(
+            f"unknown ainc-image model {selected!r}; allowed: {allowed}"
+        )
+    return selected
+
+
+def _ainc_image_size(size: str) -> str:
+    if size in {"9*16", "2160*3840", "736*1312"}:
+        return "1024x1536"
+    if size in {
+        "16*9",
+        "1920*1080",
+        "2048*1080",
+        "3840*2160",
+        "1792*1024",
+        "1312*736",
+    }:
+        return "1536x1024"
+    if size in {"1*1", "2048*2048", "4096*4096"}:
+        return "1024x1024"
+    if size in {"2K", "4K"}:
+        return "auto"
+    raise ValueError(f"AINC GPT Image does not support image size {size!r}")
+
+
+def _ainc_single_reference_prompt(prompt: str) -> str:
+    replacement = (
+        "Apply the established 609 ink-cel flat-gouache style, dark neutral "
+        "background, and centered bust composition without copying another "
+        "person's facial identity. "
+    )
+    transformed, contract_replacements = re.subn(
+        r"(?is)when\s+\[image2\]\s+is\s+the\s+same\s+person's\s+other\s+stage"
+        r".*?\[image3\][^.]*\.\s*",
+        replacement,
+        prompt,
+    )
+    if contract_replacements == 0:
+        transformed, replacements = re.subn(
+            r"(?is)\buse\s+\[image2\][^.]*\.\s*"
+            r"(?:do not copy its facial identity\.\s*)?",
+            replacement,
+            transformed,
+        )
+        if replacements == 0:
+            transformed = transformed.replace(
+                "[image2]",
+                "the established 609 style reference",
+            )
+    transformed = transformed.replace(
+        "[image3]",
+        "the established 609 style reference",
+    )
+    return re.sub(r"\s+", " ", transformed).strip()
+
+
+def build_provider_prompt(
+    prompt: str,
+    negative_prompt: str = "",
+    *,
+    provider: str = DEFAULT_IMAGE_PROVIDER,
+) -> str:
+    image_prompt = (
+        _ainc_single_reference_prompt(prompt)
+        if provider == "ainc-image"
+        else prompt
+    )
+    if negative_prompt and provider != "teleapi":
+        image_prompt = (
+            image_prompt.rstrip()
+            + NEGATIVE_PROMPT_PREFIX
+            + negative_prompt
+        )
+    return image_prompt
+
+
 def _lyzm_size(size: str) -> str:
     if size in {"9*16", "2160*3840"}:
         return "1024x1536"
@@ -240,16 +340,20 @@ def validate_image_request(
     _validate_provider(provider)
     if provider == "new-api-image":
         _new_api_image_model(model)
+    if provider == "ainc-image":
+        _ainc_image_model(model)
     if not prompt.strip():
         raise ValueError("prompt must not be empty")
     max_prompt = (
         MUSE2API_MAX_PROMPT_CHARS
-        if _is_muse_provider(provider) or provider == "new-api-image"
+        if _is_muse_provider(provider)
+        or provider in {"new-api-image", "ainc-image"}
         else MAX_PROMPT_CHARS
     )
     max_negative = (
         MUSE2API_MAX_NEGATIVE_PROMPT_CHARS
-        if _is_muse_provider(provider) or provider == "new-api-image"
+        if _is_muse_provider(provider)
+        or provider in {"new-api-image", "ainc-image"}
         else MAX_NEGATIVE_PROMPT_CHARS
     )
     if len(prompt) > max_prompt:
@@ -262,6 +366,18 @@ def validate_image_request(
             f"negative prompt exceeds the {provider} {max_negative}-character limit: "
             f"{len(negative_prompt)} characters"
         )
+    if provider in COMBINED_PROMPT_PROVIDERS:
+        combined_prompt = build_provider_prompt(
+            prompt,
+            negative_prompt,
+            provider=provider,
+        )
+        if len(combined_prompt) > max_prompt:
+            raise ValueError(
+                f"{provider} prompt plus negative constraints exceeds the "
+                f"{max_prompt}-character combined limit: "
+                f"{len(combined_prompt)} characters"
+            )
     if size not in ALLOWED_SIZES:
         allowed = ", ".join(sorted(ALLOWED_SIZES))
         raise ValueError(f"Unsupported size {size!r}; allowed: {allowed}")
@@ -286,6 +402,21 @@ class GenerationTask:
         if self.ref_image is not None:
             return (self.ref_image,)
         return ()
+
+
+def validate_generation_task(task: GenerationTask) -> None:
+    validate_image_request(
+        task.prompt,
+        task.negative_prompt,
+        task.size,
+        provider=task.provider,
+        model=task.model or None,
+    )
+    reference_count = len(task.reference_paths())
+    if task.provider == "ainc-image" and reference_count > 1:
+        raise ValueError("AINC GPT Image supports exactly one reference image")
+    if task.provider == "teleapi" and reference_count > 1:
+        raise ValueError("TeleAPI supports exactly one reference image")
 
 
 def _sha256_bytes(value: bytes) -> str:
@@ -436,6 +567,8 @@ def image_task_identity(task: GenerationTask) -> dict[str, str]:
             if task.provider == "lyzm-image"
             else _new_api_image_model(task.model)
             if task.provider == "new-api-image"
+            else _ainc_image_model(task.model)
+            if task.provider == "ainc-image"
             else MODEL
         ),
         "prompt_sha256": _sha256_bytes(task.prompt.encode("utf-8")),
@@ -562,6 +695,8 @@ def _api_key(provider: str = DEFAULT_IMAGE_PROVIDER) -> str:
         return load_lyzm_image_key()
     if provider in {"new-api-muse", "new-api-image"}:
         return load_new_api_muse_key()
+    if provider == "ainc-image":
+        return load_ainc_image_key()
     if provider == "muse2api":
         return load_muse2api_key()
     return load_draw_api_key()
@@ -575,6 +710,231 @@ def _error_body(error: urllib.error.HTTPError) -> str:
     finally:
         error.close()
     return _redact_generation_diagnostic(re.sub(r"\s+", " ", body))
+
+
+def _http_error_to_generation_error(
+    error: urllib.error.HTTPError,
+    provider: str,
+) -> GenerationError:
+    body_text = _error_body(error)
+    detail = f"HTTP {error.code}"
+    if body_text:
+        detail += f": {body_text}"
+    retry_after: float | None = None
+    raw_retry_after = error.headers.get("Retry-After") if error.headers else None
+    if raw_retry_after:
+        try:
+            candidate = float(raw_retry_after)
+        except ValueError:
+            candidate = 0.0
+        if candidate > 0:
+            retry_after = candidate
+    if error.code == 413:
+        detail += (
+            " (request body rejected; reduce the inline reference payload"
+        )
+        if _is_muse_provider(provider):
+            detail += (
+                "; use the direct Muse2API listener or raise the reverse "
+                "proxy client_max_body_size above 1 MiB"
+            )
+        detail += ")"
+    quota_exhausted = (
+        provider in MUSE_IMAGE_PROVIDERS
+        or provider in {"new-api-image", "ainc-image"}
+    ) and any(
+        marker in body_text.lower()
+        for marker in (
+            "宸茶揪鐢ㄩ噺涓婇檺",
+            "鐢ㄩ噺涓婇檺",
+            "insufficient_user_quota",
+            "subscription quota insufficient",
+            "quota exhausted",
+            "usage limit",
+        )
+    )
+    delivery_failed = (
+        provider == "new-api-muse"
+        and error.code == 400
+        and (
+            "image_generation_failed" in body_text
+            or "image generation or delivery failed" in body_text.lower()
+        )
+    )
+    return GenerationError(
+        detail,
+        retryable=(
+            (error.code in RETRYABLE_HTTP_STATUS or delivery_failed)
+            and not quota_exhausted
+        ),
+        retry_after=retry_after,
+        status_code=error.code,
+        code=(
+            "quota_exhausted"
+            if quota_exhausted
+            else "image_generation_failed" if delivery_failed else None
+        ),
+    )
+
+
+def _parse_generation_response(
+    body: str,
+    *,
+    provider: str,
+    base_url: str,
+) -> dict[str, Any]:
+    try:
+        result = json.loads(body)
+    except json.JSONDecodeError as error:
+        raise GenerationError(
+            f"API returned invalid JSON: {body[:200]!r}", retryable=True
+        ) from error
+    if (
+        not isinstance(result, dict)
+        or not isinstance(result.get("data"), list)
+        or not result["data"]
+    ):
+        raise GenerationError(
+            f"API response has no data: {body[:200]!r}",
+            retryable=True,
+        )
+    first = result["data"][0]
+    if not isinstance(first, dict) or not (
+        first.get("url") or first.get("b64_json")
+    ):
+        raise GenerationError(
+            "API response contains neither url nor b64_json",
+            retryable=True,
+        )
+    if _is_muse_provider(provider) and first.get("url"):
+        first["url"] = urllib.parse.urljoin(
+            f"{base_url.rstrip('/')}/",
+            str(first["url"]),
+        )
+    return result
+
+
+def _multipart_form_data(
+    fields: dict[str, str],
+    *,
+    file_field: str,
+    filename: str,
+    file_content_type: str,
+    file_bytes: bytes,
+) -> tuple[bytes, str]:
+    boundary = f"----MingPortrait{os.getpid()}{time.time_ns()}"
+    chunks: list[bytes] = []
+    for name, value in fields.items():
+        chunks.extend(
+            [
+                f"--{boundary}\r\n".encode("ascii"),
+                (
+                    f'Content-Disposition: form-data; name="{name}"\r\n'
+                    "Content-Type: text/plain; charset=utf-8\r\n\r\n"
+                ).encode("utf-8"),
+                value.encode("utf-8"),
+                b"\r\n",
+            ]
+        )
+    chunks.extend(
+        [
+            f"--{boundary}\r\n".encode("ascii"),
+            (
+                f'Content-Disposition: form-data; name="{file_field}"; '
+                f'filename="{filename}"\r\n'
+                f"Content-Type: {file_content_type}\r\n\r\n"
+            ).encode("ascii"),
+            file_bytes,
+            b"\r\n",
+            f"--{boundary}--\r\n".encode("ascii"),
+        ]
+    )
+    return b"".join(chunks), f"multipart/form-data; boundary={boundary}"
+
+
+def _request_ainc_edit_result(
+    prompt: str,
+    size: str,
+    timeout: float,
+    negative_prompt: str = "",
+    *,
+    ref_data_url: str,
+    model: str | None = None,
+) -> dict[str, Any]:
+    ref_data_url = ref_data_url.replace(
+        "[image omitted]",
+        "data:" + "image/jpeg;base64,",
+    )
+    if not ref_data_url.startswith("data:") or "," not in ref_data_url:
+        raise ValueError("AINC edit reference must be an image data URL")
+    metadata, encoded = ref_data_url.split(",", 1)
+    if ";base64" not in metadata:
+        raise ValueError("AINC edit reference must use base64 encoding")
+    try:
+        reference = base64.b64decode(encoded, validate=True)
+    except (ValueError, TypeError) as error:
+        raise ValueError(f"AINC edit reference is invalid base64: {error}") from error
+    image_prompt = build_provider_prompt(
+        prompt,
+        negative_prompt,
+        provider="ainc-image",
+    )
+    if len(image_prompt) > MUSE2API_MAX_PROMPT_CHARS:
+        raise ValueError(
+            "AINC GPT Image prompt plus negative constraints exceeds "
+            f"{MUSE2API_MAX_PROMPT_CHARS} characters"
+        )
+    fields = {
+        "model": _ainc_image_model(model),
+        "prompt": image_prompt,
+        "size": _ainc_image_size(size),
+        "n": "1",
+        "response_format": "b64_json",
+    }
+    file_content_type = metadata.split(";", 1)[0][5:] or "image/jpeg"
+    extension = "png" if file_content_type == "image/png" else "jpg"
+    body, content_type = _multipart_form_data(
+        fields,
+        file_field="image",
+        filename=f"reference.{extension}",
+        file_content_type=file_content_type,
+        file_bytes=reference,
+    )
+    if len(body) > MUSE2API_MAX_REQUEST_BYTES:
+        raise GenerationError(
+            "AINC image edit request body exceeds the local 413 guard: "
+            f"{len(body)} > {MUSE2API_MAX_REQUEST_BYTES} bytes",
+            retryable=False,
+        )
+    request = urllib.request.Request(
+        f"{AINC_IMAGE_BASE_URL}/v1/images/edits",
+        data=body,
+        headers={
+            "Authorization": f"Bearer {_api_key('ainc-image')}",
+            "Content-Type": content_type,
+            "User-Agent": IMAGE_USER_AGENT,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            response_body = response.read().decode("utf-8")
+    except urllib.error.HTTPError as error:
+        raise _http_error_to_generation_error(error, "ainc-image") from error
+    except http.client.HTTPException as error:
+        raise GenerationError(
+            f"API response was interrupted: {error}", retryable=True
+        ) from error
+    except (urllib.error.URLError, TimeoutError, OSError) as error:
+        raise GenerationError(
+            f"network request failed: {error}",
+            retryable=True,
+        ) from error
+    return _parse_generation_response(
+        response_body,
+        provider="ainc-image",
+        base_url=AINC_IMAGE_BASE_URL,
+    )
 
 
 def _request_result(
@@ -595,18 +955,18 @@ def _request_result(
         if provider == "lyzm-image"
         else NEW_API_MUSE_BASE_URL
         if provider in {"new-api-muse", "new-api-image"}
+        else AINC_IMAGE_BASE_URL
+        if provider == "ainc-image"
         else MUSE2API_BASE_URL
     )
     if provider == "lyzm-image":
         if ref_b64:
             raise ValueError("LYZM image reference requests must use ref_data_urls")
-        lyzm_prompt = prompt
-        if negative_prompt:
-            lyzm_prompt = (
-                prompt.rstrip()
-                + "\nNegative constraints (never render these): "
-                + negative_prompt
-            )
+        lyzm_prompt = build_provider_prompt(
+            prompt,
+            negative_prompt,
+            provider=provider,
+        )
         payload = {
             "model": LYZM_MODEL,
             "prompt": lyzm_prompt,
@@ -623,13 +983,11 @@ def _request_result(
                 "New API GPT Image multi-reference requests must use ref_data_urls"
             )
         selected_model = _new_api_image_model(model)
-        image_prompt = prompt
-        if negative_prompt:
-            image_prompt = (
-                prompt.rstrip()
-                + "\nNegative constraints (never render these): "
-                + negative_prompt
-            )
+        image_prompt = build_provider_prompt(
+            prompt,
+            negative_prompt,
+            provider=provider,
+        )
         if len(image_prompt) > MUSE2API_MAX_PROMPT_CHARS:
             raise ValueError(
                 "New API GPT Image prompt plus negative constraints exceeds "
@@ -645,16 +1003,39 @@ def _request_result(
         if ref_data_urls:
             payload["images"] = list(ref_data_urls)
         endpoint = f"{base_url.rstrip('/')}/v1/images/generations"
+    elif provider == "ainc-image":
+        if ref_b64:
+            raise ValueError(
+                "AINC GPT Image multi-reference requests must use ref_data_urls"
+            )
+        image_prompt = build_provider_prompt(
+            prompt,
+            negative_prompt,
+            provider=provider,
+        )
+        if len(image_prompt) > MUSE2API_MAX_PROMPT_CHARS:
+            raise ValueError(
+                "AINC GPT Image prompt plus negative constraints exceeds "
+                f"{MUSE2API_MAX_PROMPT_CHARS} characters"
+            )
+        payload = {
+            "model": _ainc_image_model(model),
+            "prompt": image_prompt,
+            "size": _ainc_image_size(size),
+            "n": 1,
+            "response_format": "b64_json",
+        }
+        if ref_data_urls:
+            payload["images"] = list(ref_data_urls)
+        endpoint = f"{base_url.rstrip('/')}/v1/images/generations"
     elif _is_muse_provider(provider):
         if ref_b64:
             raise ValueError("Muse2API multi-reference requests must use ref_data_urls")
-        muse_prompt = prompt
-        if negative_prompt:
-            muse_prompt = (
-                prompt.rstrip()
-                + "\nNegative constraints (never render these): "
-                + negative_prompt
-            )
+        muse_prompt = build_provider_prompt(
+            prompt,
+            negative_prompt,
+            provider=provider,
+        )
         if len(muse_prompt) > MUSE2API_MAX_PROMPT_CHARS:
             raise ValueError(
                 "Muse2API prompt plus negative constraints exceeds "
@@ -693,7 +1074,10 @@ def _request_result(
         endpoint = API_URL
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     if (
-        (provider in MUSE_IMAGE_PROVIDERS or provider == "new-api-image")
+        (
+            provider in MUSE_IMAGE_PROVIDERS
+            or provider in {"new-api-image", "ainc-image"}
+        )
         and len(body) > MUSE2API_MAX_REQUEST_BYTES
     ):
         raise GenerationError(
@@ -746,7 +1130,8 @@ def _request_result(
             )
             detail += ")"
         quota_exhausted = (
-            provider in MUSE_IMAGE_PROVIDERS or provider == "new-api-image"
+            provider in MUSE_IMAGE_PROVIDERS
+            or provider in {"new-api-image", "ainc-image"}
         ) and any(
             marker in body_text.lower()
             for marker in (
@@ -840,6 +1225,8 @@ def generate_image(
         reference_paths = (ref_image,)
     if provider == "teleapi" and len(reference_paths) > 1:
         raise ValueError("TeleAPI supports exactly one reference image")
+    if provider == "ainc-image" and len(reference_paths) > 1:
+        raise ValueError("AINC GPT Image supports exactly one reference image")
     last_error: GenerationError | None = None
     reference: dict[str, Any] | list[dict[str, Any]] | None = None
     pacer = pacer or RequestPacer(min_interval=MIN_IMAGE_REQUEST_INTERVAL)
@@ -847,7 +1234,7 @@ def generate_image(
     reference_data_urls: list[str] = []
     if reference_paths and (
         _is_muse_provider(provider)
-        or provider in {"lyzm-image", "new-api-image"}
+        or provider in {"ainc-image", "lyzm-image", "new-api-image"}
     ):
         reference_data_urls, reference = prepare_muse_reference_data_urls(
             reference_paths
@@ -859,17 +1246,27 @@ def generate_image(
             pacer.before_request()
             try:
                 try:
-                    result = _request_result(
-                        prompt,
-                        size,
-                        timeout,
-                        negative_prompt,
-                        ref_b64=reference_b64,
-                        provider=provider,
-                        model=model,
-                        base_url=base_url,
-                        ref_data_urls=reference_data_urls,
-                    )
+                    if provider == "ainc-image" and reference_data_urls:
+                        result = _request_ainc_edit_result(
+                            prompt,
+                            size,
+                            timeout,
+                            negative_prompt,
+                            ref_data_url=reference_data_urls[0],
+                            model=model,
+                        )
+                    else:
+                        result = _request_result(
+                            prompt,
+                            size,
+                            timeout,
+                            negative_prompt,
+                            ref_b64=reference_b64,
+                            provider=provider,
+                            model=model,
+                            base_url=base_url,
+                            ref_data_urls=reference_data_urls,
+                        )
                 finally:
                     pacer.after_response()
                 result["_generation"] = {
@@ -883,6 +1280,8 @@ def generate_image(
                         if provider == "lyzm-image"
                         else _new_api_image_model(model)
                         if provider == "new-api-image"
+                        else _ainc_image_model(model)
+                        if provider == "ainc-image"
                         else MODEL
                     ),
                     "reference": reference,
@@ -1105,16 +1504,6 @@ def load_tasks(manifest: Path, output_dir: Path) -> list[GenerationTask]:
             model = (row.get("model") or "").strip()
             if not prompt:
                 raise ValueError(f"manifest row {index} has an empty prompt")
-            try:
-                validate_image_request(
-                    prompt,
-                    negative_prompt,
-                    size,
-                    provider=provider,
-                    model=model or None,
-                )
-            except ValueError as error:
-                raise ValueError(f"manifest row {index}: {error}") from error
             name = _safe_name((row.get("name") or "").strip(), f"image_{index:03d}")
             reference_value = (row.get("ref_image") or "").strip()
             reference = (
@@ -1149,19 +1538,22 @@ def load_tasks(manifest: Path, output_dir: Path) -> list[GenerationTask]:
                 manifest.parent / value
                 for value in ordered_reference_values
             )
-            tasks.append(
-                GenerationTask(
-                    name=name,
-                    prompt=prompt,
-                    size=size,
-                    output=output_dir / f"{name}.png",
-                    negative_prompt=negative_prompt,
-                    ref_image=reference,
-                    ref_images=ordered_references,
-                    provider=provider,
-                    model=model,
-                )
+            task = GenerationTask(
+                name=name,
+                prompt=prompt,
+                size=size,
+                output=output_dir / f"{name}.png",
+                negative_prompt=negative_prompt,
+                ref_image=reference,
+                ref_images=ordered_references,
+                provider=provider,
+                model=model,
             )
+            try:
+                validate_generation_task(task)
+            except ValueError as error:
+                raise ValueError(f"manifest row {index}: {error}") from error
+            tasks.append(task)
     return tasks
 
 
@@ -1198,6 +1590,121 @@ def _success_entry(
     }
 
 
+def _existing_task_result(
+    task: GenerationTask,
+    *,
+    index: int,
+    total: int,
+    overwrite: bool,
+    state_file: Path,
+    reusable_logs: dict[str, dict[str, Any]],
+) -> dict[str, Any] | None:
+    if overwrite:
+        return None
+    # Files created before identity state existed keep their verbatim skip behavior.
+    if task.output.is_file() and not state_file.is_file():
+        width, height = validate_image_file(task.output)
+        expected_size = EXPLICIT_PIXEL_SIZES.get(task.size)
+        if expected_size is None or (width, height) == expected_size:
+            skipped = _skipped_log(task.name, task, width, height)
+            _write_log(state_file, skipped)
+            print(
+                f"[{index}/{total}] skip existing {task.output}",
+                flush=True,
+            )
+            return skipped
+        print(
+            f"[{index}/{total}] replace noncanonical existing "
+            f"{task.output} ({width}x{height})",
+            file=sys.stderr,
+            flush=True,
+        )
+    reusable_logged = reusable_logs.get(task.name)
+    if _can_reuse_image(task, reusable_logged):
+        width, height = validate_image_file(task.output)
+        skipped = _skipped_log(task.name, task, width, height)
+        _write_log(state_file, skipped)
+        print(f"[{index}/{total}] skip existing {task.output}", flush=True)
+        return skipped
+    if reusable_logged and task.output.is_file():
+        print(
+            f"[{index}/{total}] replace existing {task.output}",
+            file=sys.stderr,
+            flush=True,
+        )
+    elif task.output.is_file():
+        print(
+            f"[{index}/{total}] replace invalid existing file {task.output}",
+            file=sys.stderr,
+            flush=True,
+        )
+    return None
+
+
+def _generate_task_result(
+    task: GenerationTask,
+    *,
+    index: int,
+    total: int,
+    timeout: float,
+    retries: int,
+    backoff_base: float,
+    backoff_max: float,
+    base_url: str | None,
+    pacer: RequestPacer,
+    previously_logged: bool,
+    provider_limiter: threading.Semaphore | None,
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    if provider_limiter is not None:
+        provider_limiter.acquire()
+    try:
+        result = generate_image(
+            task.prompt,
+            task.size,
+            timeout=timeout,
+            retries=retries,
+            backoff_base=backoff_base,
+            backoff_max=backoff_max,
+            negative_prompt=task.negative_prompt,
+            ref_image=task.ref_image,
+            ref_images=task.ref_images,
+            provider=task.provider,
+            model=task.model or None,
+            base_url=base_url,
+            pacer=pacer,
+        )
+    finally:
+        if provider_limiter is not None:
+            provider_limiter.release()
+    save_generation(result, task.output, requested_size=task.size)
+    width, height = validate_image_file(task.output)
+    attempts = int(result.get("_generation", {}).get("attempts", 1))
+    entry = _success_entry(
+        task,
+        width,
+        height,
+        attempts,
+        result.get("_generation", {}).get("reference"),
+        result.get("_generation", {}).get("normalization"),
+        result.get("_generation", {}).get("backup"),
+    )
+    if previously_logged:
+        entry["status"] = "replaced"
+    report = {
+        "status": entry["status"],
+        "name": task.name,
+        "output": str(task.output),
+        "width": width,
+        "height": height,
+        "attempts": attempts,
+    }
+    print(
+        f"[{index}/{total}] generated {task.output} ({width}x{height})",
+        flush=True,
+    )
+    return entry, report
+
+
 def run_batch(
     manifest: Path,
     output_dir: Path,
@@ -1210,12 +1717,15 @@ def run_batch(
     backoff_base: float = 30.0,
     backoff_max: float = 120.0,
     min_interval: float = MIN_IMAGE_REQUEST_INTERVAL,
+    max_concurrent: int = 1,
     max_consecutive_failures: int = 3,
     state_file: Path | None = None,
     provider: str | None = None,
     model: str | None = None,
     base_url: str | None = None,
 ) -> list[dict[str, Any]]:
+    if max_concurrent < 1:
+        raise ValueError("max_concurrent must be at least 1")
     tasks = load_tasks(manifest, output_dir)
     if provider is not None:
         _validate_provider(provider)
@@ -1223,15 +1733,10 @@ def run_batch(
     if model is not None:
         if not tasks:
             raise ValueError("model override requires at least one manifest row")
-        for task in tasks:
-            validate_image_request(
-                task.prompt,
-                task.negative_prompt,
-                task.size,
-                provider=task.provider,
-                model=model,
-            )
         tasks = [replace(task, model=model) for task in tasks]
+    if provider is not None or model is not None:
+        for task in tasks:
+            validate_generation_task(task)
     if dry_run:
         return [
             {
@@ -1269,164 +1774,122 @@ def run_batch(
         return report
 
     state_file = state_file or output_dir / "_generation_state.jsonl"
-    results: list[dict[str, Any]] = []
     latest_logs = _latest_generation_log(state_file)
     reusable_logs = _latest_reusable_generation_log(state_file)
     consecutive_failures = 0
     pacer = RequestPacer(min_interval=min_interval)
+    provider_limiters = {
+        provider: threading.Semaphore(limit)
+        for provider, limit in PROVIDER_CONCURRENCY_LIMITS.items()
+    }
+    results_by_index: dict[int, dict[str, Any]] = {}
+    pending: list[tuple[int, GenerationTask]] = []
     for index, task in enumerate(tasks, 1):
-        if not overwrite:
-            # Files created before identity state existed keep their verbatim skip behavior.
-            if task.output.is_file() and not state_file.is_file():
-                width, height = validate_image_file(task.output)
-                expected_size = EXPLICIT_PIXEL_SIZES.get(task.size)
-                if expected_size is None or (width, height) == expected_size:
-                    skipped = _skipped_log(task.name, task, width, height)
-                    results.append(
-                        {
-                            **skipped,
-                        }
-                    )
-                    _write_log(state_file, skipped)
+        skipped = _existing_task_result(
+            task,
+            index=index,
+            total=len(tasks),
+            overwrite=overwrite,
+            state_file=state_file,
+            reusable_logs=reusable_logs,
+        )
+        if skipped is not None:
+            results_by_index[index] = skipped
+        else:
+            pending.append((index, task))
+    if not pending:
+        return [results_by_index[index] for index in sorted(results_by_index)]
+
+    task_iter = iter(pending)
+    in_flight: dict[Future[tuple[dict[str, Any], dict[str, Any]]], tuple[int, GenerationTask]] = {}
+    stop_scheduling = False
+
+    def submit_next(executor: ThreadPoolExecutor) -> None:
+        try:
+            index, task = next(task_iter)
+        except StopIteration:
+            return
+        future = executor.submit(
+            _generate_task_result,
+            task,
+            index=index,
+            total=len(tasks),
+            timeout=timeout,
+            retries=retries,
+            backoff_base=backoff_base,
+            backoff_max=backoff_max,
+            base_url=base_url,
+            pacer=pacer,
+            previously_logged=latest_logs.get(task.name) is not None,
+            provider_limiter=provider_limiters.get(task.provider),
+        )
+        in_flight[future] = (index, task)
+
+    with ThreadPoolExecutor(max_workers=max_concurrent) as executor:
+        for _ in range(max_concurrent):
+            submit_next(executor)
+        while in_flight:
+            done, _ = wait(in_flight, return_when=FIRST_COMPLETED)
+            for future in done:
+                index, task = in_flight.pop(future)
+                try:
+                    entry, report = future.result()
+                    _write_log(state_file, entry)
+                    results_by_index[index] = report
+                    consecutive_failures = 0
+                except (GenerationError, RuntimeError, ValueError) as error:
+                    consecutive_failures += 1
+                    retryable = getattr(error, "retryable", False)
+                    identity = image_task_identity(task)
+                    entry = {
+                        "timestamp": datetime.now(timezone.utc).isoformat(),
+                        "status": "failed",
+                        "name": task.name,
+                        "output": str(task.output),
+                        "size": task.size,
+                        "retryable": retryable,
+                        "error": _redact_generation_diagnostic(str(error)),
+                        **identity,
+                    }
+                    if getattr(error, "code", None):
+                        entry["error_code"] = str(error.code)
+                    _write_log(state_file, entry)
+                    results_by_index[index] = entry
                     print(
-                        f"[{index}/{len(tasks)}] skip existing {task.output}",
+                        f"[{index}/{len(tasks)}] failed {task.name}: "
+                        f"{_redact_generation_diagnostic(str(error))}",
+                        file=sys.stderr,
                         flush=True,
                     )
-                    continue
-                print(
-                    f"[{index}/{len(tasks)}] replace noncanonical existing "
-                    f"{task.output} ({width}x{height})",
-                    file=sys.stderr,
-                    flush=True,
-                )
-            logged = latest_logs.get(task.name)
-            reusable_logged = reusable_logs.get(task.name)
-            if _can_reuse_image(task, reusable_logged):
-                width, height = validate_image_file(task.output)
-                skipped = _skipped_log(task.name, task, width, height)
-                results.append(
-                    {
-                        **skipped,
-                    }
-                )
-                _write_log(state_file, skipped)
-                print(f"[{index}/{len(tasks)}] skip existing {task.output}", flush=True)
-                continue
-            if reusable_logged and task.output.is_file():
-                print(
-                    f"[{index}/{len(tasks)}] replace existing {task.output}",
-                    file=sys.stderr,
-                    flush=True,
-                )
-            elif task.output.is_file():
-                print(
-                    f"[{index}/{len(tasks)}] replace invalid existing file {task.output}",
-                    file=sys.stderr,
-                    flush=True,
-                )
-
-        finished_at = pacer.last_finished
-        if finished_at is not None:
-            elapsed = time.monotonic() - finished_at
-            if elapsed < min_interval:
-                time.sleep(min_interval - elapsed)
-        try:
-            result = generate_image(
-                task.prompt,
-                task.size,
-                timeout=timeout,
-                retries=retries,
-                backoff_base=backoff_base,
-                backoff_max=backoff_max,
-                negative_prompt=task.negative_prompt,
-                ref_image=task.ref_image,
-                ref_images=task.ref_images,
-                provider=task.provider,
-                model=task.model or None,
-                base_url=base_url,
-                pacer=pacer,
-            )
-            save_generation(result, task.output, requested_size=task.size)
-            width, height = validate_image_file(task.output)
-            attempts = int(result.get("_generation", {}).get("attempts", 1))
-            entry = _success_entry(
-                task,
-                width,
-                height,
-                attempts,
-                result.get("_generation", {}).get("reference"),
-                result.get("_generation", {}).get("normalization"),
-                result.get("_generation", {}).get("backup"),
-            )
-            if latest_logs.get(task.name):
-                entry["status"] = "replaced"
-            results.append(
-                {
-                    "status": entry["status"],
-                    "name": task.name,
-                    "output": str(task.output),
-                    "width": width,
-                    "height": height,
-                    "attempts": attempts,
-                }
-            )
-            _write_log(state_file, entry)
-            consecutive_failures = 0
-            print(
-                f"[{index}/{len(tasks)}] generated {task.output} ({width}x{height})",
-                flush=True,
-            )
-        except (GenerationError, RuntimeError, ValueError) as error:
-            consecutive_failures += 1
-            retryable = getattr(error, "retryable", False)
-            identity = image_task_identity(task)
-            entry = {
-                "timestamp": datetime.now(timezone.utc).isoformat(),
-                "status": "failed",
-                "name": task.name,
-                "output": str(task.output),
-                "size": task.size,
-                "retryable": retryable,
-                "error": _redact_generation_diagnostic(str(error)),
-                **identity,
-            }
-            if getattr(error, "code", None):
-                entry["error_code"] = str(error.code)
-            _write_log(state_file, entry)
-            results.append(entry)
-            print(
-                f"[{index}/{len(tasks)}] failed {task.name}: "
-                f"{_redact_generation_diagnostic(str(error))}",
-                file=sys.stderr,
-                flush=True,
-            )
-            if getattr(error, "code", None) == "quota_exhausted":
-                print(
-                    "[stop] Muse quota exhausted; no further manifest rows "
-                    "will be submitted",
-                    file=sys.stderr,
-                    flush=True,
-                )
-                break
-            if getattr(error, "status_code", None) == 413:
-                print(
-                    "[stop] HTTP 413 rejected the body; no further manifest rows "
-                    "will be replayed",
-                    file=sys.stderr,
-                    flush=True,
-                )
-                break
-            if retryable and consecutive_failures >= max_consecutive_failures:
-                print(
-                    f"[stop] {consecutive_failures} retryable failures in a row; "
-                    "rerun the same manifest after the service recovers",
-                    file=sys.stderr,
-                    flush=True,
-                )
-                break
-        finally:
-            last_request_finished = time.monotonic()
-    return results
+                    if getattr(error, "code", None) == "quota_exhausted":
+                        print(
+                            "[stop] image quota exhausted; no further manifest "
+                            "rows will be submitted",
+                            file=sys.stderr,
+                            flush=True,
+                        )
+                        stop_scheduling = True
+                    if getattr(error, "status_code", None) == 413:
+                        print(
+                            "[stop] HTTP 413 rejected the body; no further "
+                            "manifest rows will be replayed",
+                            file=sys.stderr,
+                            flush=True,
+                        )
+                        stop_scheduling = True
+                    if retryable and consecutive_failures >= max_consecutive_failures:
+                        print(
+                            f"[stop] {consecutive_failures} retryable failures "
+                            "in a row; rerun the same manifest after the "
+                            "service recovers",
+                            file=sys.stderr,
+                            flush=True,
+                        )
+                        stop_scheduling = True
+            if not stop_scheduling:
+                for _ in done:
+                    submit_next(executor)
+    return [results_by_index[index] for index in sorted(results_by_index)]
 
 
 def _add_generation_options(parser: argparse.ArgumentParser) -> None:
@@ -1435,6 +1898,7 @@ def _add_generation_options(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--backoff-base", type=float, default=30.0)
     parser.add_argument("--backoff-max", type=float, default=120.0)
     parser.add_argument("--min-interval", type=float, default=MIN_IMAGE_REQUEST_INTERVAL)
+    parser.add_argument("--max-concurrent", type=int, default=1)
     parser.add_argument("--max-consecutive-failures", type=int, default=3)
     parser.add_argument("--overwrite", action="store_true")
 
@@ -1495,6 +1959,7 @@ def main() -> int:
                 backoff_base=args.backoff_base,
                 backoff_max=args.backoff_max,
                 min_interval=args.min_interval,
+                max_concurrent=args.max_concurrent,
                 max_consecutive_failures=args.max_consecutive_failures,
                 state_file=args.state_file,
                 provider=args.provider,
