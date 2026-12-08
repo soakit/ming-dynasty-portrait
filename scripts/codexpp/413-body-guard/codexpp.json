@@ -1,0 +1,18 @@
+{
+  "id": "413-body-guard",
+  "name": "413 图片脱内联保护",
+  "version": "1.0.0",
+  "description": "在请求发往供应商前，将 Responses 请求中的 base64 图片落盘并按 SHA-256 去重，用本地路径和元数据替换内联图片内容。",
+  "engines": {
+    "codexpp": 1
+  },
+  "gateway": {
+    "request": [
+      {
+        "script": "gateway/request.mjs",
+        "timeout": 10
+      }
+    ]
+  },
+  "permissions": {}
+}
