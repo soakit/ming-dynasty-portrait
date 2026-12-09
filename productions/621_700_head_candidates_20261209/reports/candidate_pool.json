@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "base_count": 46,
+  "covered_base_count": 46,
+  "candidate_count": 131,
+  "candidates_by_base": {
+    "anda_prime": 2,
+    "chen_dong_prime": 6,
+    "feng_bao_prime": 2,
+    "gu_lin_prime": 3,
+    "hai_rui_prime": 3,
+    "he_xinyi_prime": 2,
+    "kato_kiyomasa_prime": 2,
+    "konishi_yukinaga_prime": 3,
+    "li_taihou_prime": 3,
+    "lin_run_prime": 3,
+    "longqing_prime": 3,
+    "luo_longwen_prime": 5,
+    "ma_ye_prime": 3,
+    "mao_haifeng_prime": 3,
+    "qi_jiguang_elder": 2,
+    "qi_jiguang_prime": 2,
+    "shao_daxia_prime": 3,
+    "shen_shixing_prime": 2,
+    "shimazu_yoshihiro_prime": 3,
+    "tan_lun_prime": 2,
+    "tang_shunzhi_prime": 3,
+    "toyotomi_hideyoshi_prime": 3,
+    "wang_bengu_prime": 3,
+    "wang_chonggu_prime": 3,
+    "wang_cuiqiao_prime": 3,
+    "wang_dachen_prime": 3,
+    "wang_furen_prime": 3,
+    "wang_shizhen_prime": 3,
+    "wang_xijue_prime": 3,
+    "wang_zhi_prime": 3,
+    "wanli_prime": 3,
+    "xia_zheng_prime": 3,
+    "xu_hai_prime": 2,
+    "xu_hong_prime": 3,
+    "xu_qianxue_prime": 3,
+    "xu_wei_late": 3,
+    "xu_wei_prime": 3,
+    "xu_weixue_prime": 3,
+    "yi_sun_sin_prime": 3,
+    "yin_shidan_prime": 3,
+    "yu_dayou_elder": 2,
+    "yu_dayou_prime": 2,
+    "zhang_siwei_prime": 3,
+    "zhao_quan_prime": 3,
+    "zhao_zhenji_prime": 2,
+    "zou_yinglong_prime": 3
+  },
+  "identity_optional_bases": [
+    "chen_dong_prime",
+    "he_xinyi_prime",
+    "li_taihou_prime",
+    "lin_run_prime",
+    "ma_ye_prime",
+    "mao_haifeng_prime",
+    "shao_daxia_prime",
+    "wang_bengu_prime",
+    "wang_chonggu_prime",
+    "wang_cuiqiao_prime",
+    "wang_dachen_prime",
+    "wang_furen_prime",
+    "wang_xijue_prime",
+    "wang_zhi_prime",
+    "xia_zheng_prime",
+    "xu_hai_prime",
+    "xu_hong_prime",
+    "xu_wei_late",
+    "xu_wei_prime",
+    "xu_weixue_prime",
+    "yin_shidan_prime",
+    "zhao_quan_prime",
+    "zou_yinglong_prime"
+  ],
+  "pool_roots": [
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_candidates_20261206\\candidates",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_refinement_20261207\\heads_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\candidates",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates"
+  ],
+  "rejected": [
+    {
+      "base_name": "feng_bao_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\feng_bao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\gu_lin_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\hai_rui_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "konishi_yukinaga_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\konishi_yukinaga_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\li_taihou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\lin_run_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "longqing_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\longqing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\luo_longwen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\qi_jiguang_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "qi_jiguang_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\qi_jiguang_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\shao_daxia_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\shen_shixing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "tan_lun_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\tan_lun_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\tang_shunzhi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_bengu_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_cuiqiao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_dachen_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_dachen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_shizhen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_xijue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wanli_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\wanli_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\xia_zheng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_hong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_qianxue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_wei_late.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_wei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\yi_sun_sin_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\yu_dayou_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yu_dayou_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\yu_dayou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\zhang_siwei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\zhao_quan_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\zhao_zhenji_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_candidates_20261206\\candidates\\zou_yinglong_prime.png",
+      "reason": "not_1792x1024_png"
+    }
+  ]
+}

@@ -17,7 +17,7 @@ productions/**/selected_candidates/
 productions/**/proposed_heads_*/
 productions/**/reference_heads/
 productions/**/*.png
-productions/**/reports/generation*state.jsonl
+productions/**/reports/*state.jsonl
 productions/**/reports/413-session-audit.json
 productions/**/generation/*.jsonl
 review/head_review/.cache/
