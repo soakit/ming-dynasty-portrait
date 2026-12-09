@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "candidates_ready_for_human_review",
+  "episode_range": [
+    610,
+    620
+  ],
+  "selection_rule": "finalized head present and finalized full-body figure absent",
+  "generation": {
+    "provider": "new-api-muse",
+    "model": "muse-image",
+    "variants_per_stage": 3,
+    "canvas": [
+      736,
+      1312
+    ]
+  },
+  "counts": {
+    "target_count": 18,
+    "candidate_count": 54,
+    "unique_hashes": 54,
+    "machine_accepted": 42,
+    "review_required": 12,
+    "near_duplicate_pairs": 0,
+    "duplicate_hashes": 0
+  },
+  "coverage": {
+    "609_882:chou_luan:decline:head": 3,
+    "609_882:gao_gong:elder:head": 3,
+    "609_882:gao_gong:prime:head": 3,
+    "609_882:gao_gong:young:head": 3,
+    "609_882:hu_zongxian:prime:head": 3,
+    "609_882:li_tianchong:prime:head": 3,
+    "609_882:shen_lian:exile:head": 3,
+    "609_882:shen_lian:prime:head": 3,
+    "609_882:xu_jie:elder:head": 3,
+    "609_882:xu_jie:prime:head": 3,
+    "609_882:xu_jie:young:head": 3,
+    "609_882:yang_bo:prime:head": 3,
+    "609_882:yang_jisheng:prime:head": 3,
+    "609_882:zhang_jing:prime:head": 3,
+    "609_882:zhang_juzheng:elder:head": 3,
+    "609_882:zhang_juzheng:prime:head": 3,
+    "609_882:zhang_juzheng:young:head": 3,
+    "609_882:zhao_wenhua:prime:head": 3
+  },
+  "gates": {
+    "canvas": [
+      736,
+      1312
+    ],
+    "minimum_face_area": 4096,
+    "minimum_face_height_ratio": 0.075,
+    "minimum_identity_similarity": 0.5,
+    "minimum_identity_margin": 0.05,
+    "role_top1": true
+  },
+  "contact_sheets": [
+    "productions\\610_620_missing_figures_20261208\\contacts_final\\contact_01.jpg",
+    "productions\\610_620_missing_figures_20261208\\contacts_final\\contact_02.jpg",
+    "productions\\610_620_missing_figures_20261208\\contacts_final\\contact_03.jpg"
+  ],
+  "candidate_manifest": "productions/610_620_missing_figures_20261208/candidate_manifest.csv",
+  "qa_report": "productions/610_620_missing_figures_20261208/reports/qa_final.json",
+  "selection_report": "productions/610_620_missing_figures_20261208/reports/muse_selection.json",
+  "notes": [
+    "All 18 targets have exactly three active candidates in review/head_review/candidates.",
+    "42 candidates pass automated identity and face gates.",
+    "12 candidates remain flagged for human review; the per-candidate issues are preserved in candidate_manifest.csv and qa_final.json.",
+    "Older flare candidates and unsuccessful variant attempts are retained outside the active review directory under candidate_alternates."
+  ]
+}

@@ -1060,5 +1060,22 @@
       "variant_id": "c03",
       "output": "review/head_review/candidates/hu_zongxian_prime__figure__c03__20261208T143928Z.png"
     }
-  ]
+  ],
+  "final_delivery": {
+    "provider": "new-api-muse",
+    "model": "muse-image",
+    "candidate_dir": "review/head_review/candidates",
+    "candidate_manifest": "productions/610_620_missing_figures_20261208/candidate_manifest.csv",
+    "qa_report": "productions/610_620_missing_figures_20261208/reports/qa_final.json",
+    "selection_report": "productions/610_620_missing_figures_20261208/reports/muse_selection.json",
+    "delivery_summary": "productions/610_620_missing_figures_20261208/reports/delivery_summary.json",
+    "contact_sheets": [
+      "productions/610_620_missing_figures_20261208/contacts_final/contact_01.jpg",
+      "productions/610_620_missing_figures_20261208/contacts_final/contact_02.jpg",
+      "productions/610_620_missing_figures_20261208/contacts_final/contact_03.jpg"
+    ],
+    "active_candidate_count": 54,
+    "machine_accepted": 42,
+    "review_required": 12
+  }
 }

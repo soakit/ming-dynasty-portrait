@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "status": "candidates_generated_machine_verified",
+  "target_count": 18,
+  "candidate_count": 54,
+  "unique_candidate_hashes": 54,
+  "accepted_count": 10,
+  "failure_count": 44,
+  "duplicate_hashes": [],
+  "near_duplicate_pairs": [],
+  "gates": {
+    "canvas": [
+      736,
+      1312
+    ],
+    "minimum_face_area": 4096,
+    "minimum_face_height_ratio": 0.075,
+    "minimum_identity_similarity": 0.5,
+    "minimum_identity_margin": 0.05,
+    "exact_stage_top1": true
+  },
+  "contact_sheets": [
+    "productions\\610_620_missing_figures_20261208\\contacts\\contact_01.jpg",
+    "productions\\610_620_missing_figures_20261208\\contacts\\contact_02.jpg",
+    "productions\\610_620_missing_figures_20261208\\contacts\\contact_03.jpg"
+  ],
+  "candidates": [
+    {
+      "name": "chou_luan_decline__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:chou_luan:decline:head",
+      "role_id": "chou_luan",
+      "stage_id": "decline",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\chou_luan_decline__figure__c01__20261208T143928Z.png",
+      "sha256": "f056effde6c3b17c34dbf007b1c7f3f44bf4e5f2b9ba6d7565528e659c793aac",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 20301,
+      "face_height_ratio": 0.1223,
+      "detector_score": 0.887525,
+      "target_similarity": 0.262058,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.531371,
+      "second_role": "zhang_jing",
+      "second_role_similarity": 0.440998,
+      "margin": 0.090373,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_similarity:0.2621<0.5"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "chou_luan_decline__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:chou_luan:decline:head",
+      "role_id": "chou_luan",
+      "stage_id": "decline",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\chou_luan_decline__figure__c02__20261208T143928Z.png",
+      "sha256": "7e89e56a319330bf953846d41983f4e3e86d588ef46b88ccdacc5e7438488e21",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 23377,
+      "face_height_ratio": 0.1354,
+      "detector_score": 0.851758,
+      "target_similarity": 0.299689,
+      "best_role": "lu_bing",
+      "best_role_similarity": 0.479583,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.462595,
+      "margin": 0.016988,
+      "issues": [
+        "wrong_top1_role:lu_bing",
+        "identity_similarity:0.2997<0.5",
+        "identity_margin:0.0170<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "chou_luan_decline__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:chou_luan:decline:head",
+      "role_id": "chou_luan",
+      "stage_id": "decline",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\chou_luan_decline__figure__c03__20261208T143928Z.png",
+      "sha256": "edd4c1e90ecb8bdac844e3a9b0870faf4795b111ee255ff5f8680dc26a903b98",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 21178,
+      "face_height_ratio": 0.1278,
+      "detector_score": 0.906694,
+      "target_similarity": 0.229327,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.511666,
+      "second_role": "hu_zongxian",
+      "second_role_similarity": 0.476623,
+      "margin": 0.035044,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_similarity:0.2293<0.5",
+        "identity_margin:0.0350<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_young__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:young:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "young",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_young__figure__c01__20261208T143928Z.png",
+      "sha256": "d4d690c44ec5c7149cdcc4dc9f791c5e66dd81fa84a5d2f1eef558f44beba40c",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 10996,
+      "face_height_ratio": 0.0925,
+      "detector_score": 0.891999,
+      "target_similarity": 0.462631,
+      "best_role": "zhang_juzheng",
+      "best_role_similarity": 0.462631,
+      "second_role": "jiajing",
+      "second_role_similarity": 0.446685,
+      "margin": 0.015946,
+      "issues": [
+        "identity_similarity:0.4626<0.5",
+        "identity_margin:0.0159<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_young__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:young:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "young",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_young__figure__c02__20261208T143928Z.png",
+      "sha256": "e2042d6f72eac3f0d5bed86190497a30cfb2c3a59f40a82e57d85dfc9359f903",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 11723,
+      "face_height_ratio": 0.0952,
+      "detector_score": 0.891676,
+      "target_similarity": 0.506546,
+      "best_role": "chou_luan",
+      "best_role_similarity": 0.540624,
+      "second_role": "zhang_cong",
+      "second_role_similarity": 0.507466,
+      "margin": 0.033158,
+      "issues": [
+        "wrong_top1_role:chou_luan",
+        "identity_margin:0.0332<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_young__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:young:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "young",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_young__figure__c03__20261208T143928Z.png",
+      "sha256": "1e958f83795f56fb2fea373824d096c0ae995619806bb35f66006403f214c183",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 10631,
+      "face_height_ratio": 0.091,
+      "detector_score": 0.898894,
+      "target_similarity": 0.593355,
+      "best_role": "zhang_juzheng",
+      "best_role_similarity": 0.593355,
+      "second_role": "chou_luan",
+      "second_role_similarity": 0.527866,
+      "margin": 0.065489,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "zhang_juzheng_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:prime:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "f41782845eda5527e3b3ab1bf549a24bdf57826656907fae7a6f351a202c1f03",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 11061,
+      "face_height_ratio": 0.0935,
+      "detector_score": 0.87812,
+      "target_similarity": 0.503057,
+      "best_role": "chou_luan",
+      "best_role_similarity": 0.609176,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.59317,
+      "margin": 0.016007,
+      "issues": [
+        "wrong_top1_role:chou_luan",
+        "identity_margin:0.0160<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:prime:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "d41918dfb534edfb165690de141cba69c7518e1f7f4fc8099496820dd30a9a3e",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 10722,
+      "face_height_ratio": 0.0946,
+      "detector_score": 0.85876,
+      "target_similarity": 0.520419,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.61004,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.604106,
+      "margin": 0.005934,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0059<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:prime:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "2f7ea6cbf96b45a3813f7dd367bc02beb7213747053b261dda99ac0687a25f93",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12996,
+      "face_height_ratio": 0.101,
+      "detector_score": 0.868941,
+      "target_similarity": 0.569023,
+      "best_role": "yang_bo",
+      "best_role_similarity": 0.622687,
+      "second_role": "chou_luan",
+      "second_role_similarity": 0.608965,
+      "margin": 0.013722,
+      "issues": [
+        "wrong_top1_role:yang_bo",
+        "identity_margin:0.0137<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_elder__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:elder:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "elder",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_elder__figure__c01__20261208T143928Z.png",
+      "sha256": "44cf9fe005bb5b1ddb8224f167a55474a7707b1ac55b18136eb9f85117647829",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14535,
+      "face_height_ratio": 0.1076,
+      "detector_score": 0.86568,
+      "target_similarity": 0.591723,
+      "best_role": "zhang_juzheng",
+      "best_role_similarity": 0.591723,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.590946,
+      "margin": 0.000777,
+      "issues": [
+        "identity_margin:0.0008<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_elder__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:elder:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "elder",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_elder__figure__c02__20261208T143928Z.png",
+      "sha256": "8ddf1a5bf004c07aa28c9bc82ab85269a4fd08a69a5d333c3114e7ad76dbbe34",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 13826,
+      "face_height_ratio": 0.1117,
+      "detector_score": 0.852564,
+      "target_similarity": 0.535775,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.540783,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.535775,
+      "margin": 0.005008,
+      "issues": [
+        "wrong_top1_role:xu_jie",
+        "identity_margin:0.0050<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_juzheng_elder__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:zhang_juzheng:elder:head",
+      "role_id": "zhang_juzheng",
+      "stage_id": "elder",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\zhang_juzheng_elder__figure__c03__20261208T143928Z.png",
+      "sha256": "0cdda8a53c7c4c4f8c8e912597c7a6f0ae8b33d19eed964c62029e7b229a5265",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 0,
+      "face_area": 0,
+      "face_height_ratio": 0.0,
+      "detector_score": 0.0,
+      "target_similarity": 0.0,
+      "best_role": "",
+      "best_role_similarity": 0.0,
+      "second_role": "",
+      "second_role_similarity": 0.0,
+      "margin": 0.0,
+      "issues": [
+        "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\candidates\\zhang_juzheng_elder__figure__c03__20261208T143928Z.png",
+        "wrong_top1_role:",
+        "identity_similarity:0.0000<0.5",
+        "identity_margin:0.0000<0.05",
+        "face_height_ratio:0.0000<0.075"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_young__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:young:head",
+      "role_id": "xu_jie",
+      "stage_id": "young",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\xu_jie_young__figure__c01__20261208T143928Z.png",
+      "sha256": "c7f499ca74bd87ab810d6222fc8475723b5a6e6a28279a402bf6539bd6c130a4",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12016,
+      "face_height_ratio": 0.0979,
+      "detector_score": 0.88315,
+      "target_similarity": 0.552135,
+      "best_role": "chou_luan",
+      "best_role_similarity": 0.631895,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.599402,
+      "margin": 0.032494,
+      "issues": [
+        "wrong_top1_role:chou_luan",
+        "identity_margin:0.0325<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_young__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:young:head",
+      "role_id": "xu_jie",
+      "stage_id": "young",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\xu_jie_young__figure__c02__20261208T143928Z.png",
+      "sha256": "00128012e32706fec541d35fc2a606b3394f4818e3d33d74e87ceff24c7b153f",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12106,
+      "face_height_ratio": 0.1039,
+      "detector_score": 0.871304,
+      "target_similarity": 0.549158,
+      "best_role": "chou_luan",
+      "best_role_similarity": 0.634804,
+      "second_role": "hu_zongxian",
+      "second_role_similarity": 0.582239,
+      "margin": 0.052565,
+      "issues": [
+        "wrong_top1_role:chou_luan"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_young__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:young:head",
+      "role_id": "xu_jie",
+      "stage_id": "young",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\xu_jie_young__figure__c03__20261208T143928Z.png",
+      "sha256": "3af2397841351cf2189dfe2462f806781b0202e0571944e207a36513fd593eeb",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 11361,
+      "face_height_ratio": 0.1007,
+      "detector_score": 0.899478,
+      "target_similarity": 0.63277,
+      "best_role": "chou_luan",
+      "best_role_similarity": 0.634239,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.63277,
+      "margin": 0.00147,
+      "issues": [
+        "wrong_top1_role:chou_luan",
+        "identity_margin:0.0015<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:prime:head",
+      "role_id": "xu_jie",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\xu_jie_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "609e0d5c49c3800105e6ae2a81cbedd0e9a6466f4b9d6aefd2ba931a27a85445",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 13328,
+      "face_height_ratio": 0.1053,
+      "detector_score": 0.853119,
+      "target_similarity": 0.547864,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.618581,
+      "second_role": "yan_song",
+      "second_role_similarity": 0.55679,
+      "margin": 0.061791,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "xu_jie_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:prime:head",
+      "role_id": "xu_jie",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\xu_jie_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "15ee89cd2352411c6fd3980a34c06f984534dfd07aca1ba77bc5f50129a79a2b",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 17012,
+      "face_height_ratio": 0.1176,
+      "detector_score": 0.885852,
+      "target_similarity": 0.482007,
+      "best_role": "zhang_juzheng",
+      "best_role_similarity": 0.564812,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.543698,
+      "margin": 0.021113,
+      "issues": [
+        "wrong_top1_role:zhang_juzheng",
+        "identity_similarity:0.4820<0.5",
+        "identity_margin:0.0211<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:prime:head",
+      "role_id": "xu_jie",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\xu_jie_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "fa50245e4e6923bc4d0f37a11cc1038bdaf2e8d360e59aeb4b1ea230fe1ad8fb",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 17279,
+      "face_height_ratio": 0.1197,
+      "detector_score": 0.864353,
+      "target_similarity": 0.509391,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.617492,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.563925,
+      "margin": 0.053567,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "xu_jie_elder__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:elder:head",
+      "role_id": "xu_jie",
+      "stage_id": "elder",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\xu_jie_elder__figure__c01__20261208T143928Z.png",
+      "sha256": "0aac782b3bc3b658ca46aba113d980486d8d73c2ca1582a30222473284ac5f13",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 18090,
+      "face_height_ratio": 0.1256,
+      "detector_score": 0.859618,
+      "target_similarity": 0.484258,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.484258,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.432902,
+      "margin": 0.051356,
+      "issues": [
+        "identity_similarity:0.4843<0.5"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_elder__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:elder:head",
+      "role_id": "xu_jie",
+      "stage_id": "elder",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\xu_jie_elder__figure__c02__20261208T143928Z.png",
+      "sha256": "3a114dd31c31f139bd13e9033d2b219fe84b06671a49b83959a946f29ec13e05",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14380,
+      "face_height_ratio": 0.1099,
+      "detector_score": 0.867801,
+      "target_similarity": 0.505488,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.505488,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.478904,
+      "margin": 0.026584,
+      "issues": [
+        "identity_margin:0.0266<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "xu_jie_elder__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:xu_jie:elder:head",
+      "role_id": "xu_jie",
+      "stage_id": "elder",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\xu_jie_elder__figure__c03__20261208T143928Z.png",
+      "sha256": "e7ddad2878cf86beb391fb7291a2b4031be89e007f93d81c6ed2fa99a977b70d",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15084,
+      "face_height_ratio": 0.1109,
+      "detector_score": 0.899434,
+      "target_similarity": 0.609848,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.609848,
+      "second_role": "yan_song",
+      "second_role_similarity": 0.527358,
+      "margin": 0.08249,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "yang_bo_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:yang_bo:prime:head",
+      "role_id": "yang_bo",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\yang_bo_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "2db558c132e1b3eea88d85b7dbec64b3c5e6f51536a9a0d30aa250dcb6adcef4",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15591,
+      "face_height_ratio": 0.1137,
+      "detector_score": 0.903281,
+      "target_similarity": 0.656422,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.711405,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.70999,
+      "margin": 0.001415,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0014<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "yang_bo_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:yang_bo:prime:head",
+      "role_id": "yang_bo",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\yang_bo_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "20c1944095dea63c90a6ab70c382d7ce833bf26ca914b5b26b12e843fd426667",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 17391,
+      "face_height_ratio": 0.1174,
+      "detector_score": 0.890429,
+      "target_similarity": 0.540639,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.626609,
+      "second_role": "zhang_jing",
+      "second_role_similarity": 0.598139,
+      "margin": 0.02847,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0285<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "yang_bo_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:yang_bo:prime:head",
+      "role_id": "yang_bo",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\yang_bo_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "dfe50bc882e416aee41b28ed21c5bee5307c2e6dfa761f7eb2af9aca0eb68055",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14965,
+      "face_height_ratio": 0.1078,
+      "detector_score": 0.912787,
+      "target_similarity": 0.594387,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.673805,
+      "second_role": "zhang_jing",
+      "second_role_similarity": 0.597649,
+      "margin": 0.076156,
+      "issues": [
+        "wrong_top1_role:yang_jisheng"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_young__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:young:head",
+      "role_id": "gao_gong",
+      "stage_id": "young",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\gao_gong_young__figure__c01__20261208T143928Z.png",
+      "sha256": "1ceb8df37a67b17a4d6cacf9407635a57c68619724312f5ae5de4312ee1cd65b",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 13125,
+      "face_height_ratio": 0.101,
+      "detector_score": 0.895514,
+      "target_similarity": 0.605217,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.667511,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.658422,
+      "margin": 0.009089,
+      "issues": [
+        "identity_margin:0.0091<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_young__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:young:head",
+      "role_id": "gao_gong",
+      "stage_id": "young",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\gao_gong_young__figure__c02__20261208T143928Z.png",
+      "sha256": "705f2a81a7251a4e85ac74225ea6fe328b3a60c93ea7075615dd4a5f8b4ab307",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15779,
+      "face_height_ratio": 0.1105,
+      "detector_score": 0.884296,
+      "target_similarity": 0.572553,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.720064,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.695596,
+      "margin": 0.024468,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0245<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_young__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:young:head",
+      "role_id": "gao_gong",
+      "stage_id": "young",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\gao_gong_young__figure__c03__20261208T143928Z.png",
+      "sha256": "7210c77a08a4cfd4c1fb07aa5274a984b92b8a9ddb1bac88bae43c5236d416e9",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14726,
+      "face_height_ratio": 0.1073,
+      "detector_score": 0.91008,
+      "target_similarity": 0.508461,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.715186,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.657525,
+      "margin": 0.057661,
+      "issues": [
+        "wrong_top1_role:yang_jisheng"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:prime:head",
+      "role_id": "gao_gong",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\gao_gong_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "e7ae6f998cc0e5a91940b3252adc90e4b1a8a9a95bd154fb6d8bb3cc7c2350c9",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 0,
+      "face_area": 0,
+      "face_height_ratio": 0.0,
+      "detector_score": 0.0,
+      "target_similarity": 0.0,
+      "best_role": "",
+      "best_role_similarity": 0.0,
+      "second_role": "",
+      "second_role_similarity": 0.0,
+      "margin": 0.0,
+      "issues": [
+        "YuNet found no qualifying face in D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\candidates\\gao_gong_prime__figure__c01__20261208T143928Z.png",
+        "wrong_top1_role:",
+        "identity_similarity:0.0000<0.5",
+        "identity_margin:0.0000<0.05",
+        "face_height_ratio:0.0000<0.075"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:prime:head",
+      "role_id": "gao_gong",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\gao_gong_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "0a1d6b7aa4f0d2fb8710d2279f7a7f5e8010d4a2b1cb617bc7d2d987ee887b1b",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 18434,
+      "face_height_ratio": 0.1207,
+      "detector_score": 0.866155,
+      "target_similarity": 0.533139,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.567197,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.484092,
+      "margin": 0.083106,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "gao_gong_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:prime:head",
+      "role_id": "gao_gong",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\gao_gong_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "ad1304f88b14c0a5b2a60fbc14bcddd79a1ed3e3d4184ec038b73626317f3f69",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 18641,
+      "face_height_ratio": 0.1219,
+      "detector_score": 0.857537,
+      "target_similarity": 0.602643,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.602643,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.591558,
+      "margin": 0.011085,
+      "issues": [
+        "identity_margin:0.0111<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_elder__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:elder:head",
+      "role_id": "gao_gong",
+      "stage_id": "elder",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\gao_gong_elder__figure__c01__20261208T143928Z.png",
+      "sha256": "352a0d65a375bdd9ec761a175039b337cb41c74380d9bb5234d5c0992a51fbf3",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 17979,
+      "face_height_ratio": 0.1185,
+      "detector_score": 0.871972,
+      "target_similarity": 0.564099,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.564099,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.551328,
+      "margin": 0.012771,
+      "issues": [
+        "identity_margin:0.0128<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_elder__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:elder:head",
+      "role_id": "gao_gong",
+      "stage_id": "elder",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\gao_gong_elder__figure__c02__20261208T143928Z.png",
+      "sha256": "02c95065eb51ed2894dbc3f1f57025975dbd682c0751dc3a8909eea1b8728478",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 17045,
+      "face_height_ratio": 0.1143,
+      "detector_score": 0.857077,
+      "target_similarity": 0.534322,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.606442,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.585012,
+      "margin": 0.02143,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0214<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "gao_gong_elder__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:gao_gong:elder:head",
+      "role_id": "gao_gong",
+      "stage_id": "elder",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\gao_gong_elder__figure__c03__20261208T143928Z.png",
+      "sha256": "a516e7e21a21ef195426750ac003920ff49c72971620b17eb6d06b67a9ac7386",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 18072,
+      "face_height_ratio": 0.1221,
+      "detector_score": 0.896487,
+      "target_similarity": 0.575674,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.621078,
+      "second_role": "zhang_jing",
+      "second_role_similarity": 0.599331,
+      "margin": 0.021747,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0217<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:shen_lian:prime:head",
+      "role_id": "shen_lian",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\shen_lian_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "08716ab928a86e6f2d32e95c99462a7643f20a7d6c2ccdf35f35ec2bfc7754ce",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14111,
+      "face_height_ratio": 0.1048,
+      "detector_score": 0.881161,
+      "target_similarity": 0.671618,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.683901,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.68217,
+      "margin": 0.001731,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0017<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:shen_lian:prime:head",
+      "role_id": "shen_lian",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\shen_lian_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "4b527b874b5dacee794682821bf21d6577d131d7b26b68cab4b9cc28294e2ccb",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14725,
+      "face_height_ratio": 0.1055,
+      "detector_score": 0.869163,
+      "target_similarity": 0.643654,
+      "best_role": "yang_bo",
+      "best_role_similarity": 0.66759,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.660341,
+      "margin": 0.007249,
+      "issues": [
+        "wrong_top1_role:yang_bo",
+        "identity_margin:0.0072<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:shen_lian:prime:head",
+      "role_id": "shen_lian",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\shen_lian_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "2ddd0600ba0d785cf16e3602da44a25581ab23267fa8c56580623b05cc252fbb",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 11314,
+      "face_height_ratio": 0.0915,
+      "detector_score": 0.901945,
+      "target_similarity": 0.625695,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.670808,
+      "second_role": "chou_luan",
+      "second_role_similarity": 0.648847,
+      "margin": 0.021961,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0220<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_exile__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:shen_lian:exile:head",
+      "role_id": "shen_lian",
+      "stage_id": "exile",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\shen_lian_exile__figure__c03__20261208T143928Z.png",
+      "sha256": "b83ec6a627b31356788fa3cb7519d120cb4e14651ce0e4ab6a4d3457ca1c2148",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 10624,
+      "face_height_ratio": 0.0918,
+      "detector_score": 0.903613,
+      "target_similarity": 0.583347,
+      "best_role": "zhang_jing",
+      "best_role_similarity": 0.675351,
+      "second_role": "yang_jisheng",
+      "second_role_similarity": 0.674122,
+      "margin": 0.001229,
+      "issues": [
+        "wrong_top1_role:zhang_jing",
+        "identity_margin:0.0012<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_exile__figure__r01__20261208T163428Z",
+      "asset_key": "609_882:shen_lian:exile:head",
+      "role_id": "shen_lian",
+      "stage_id": "exile",
+      "variant_id": "r01",
+      "path": "review\\head_review\\candidates\\shen_lian_exile__figure__r01__20261208T163428Z.png",
+      "sha256": "379c8c8b2d4210b27c737a9dbd30d9a2214f78d28f6bd11cbd4499cf3e89666b",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12816,
+      "face_height_ratio": 0.1009,
+      "detector_score": 0.882887,
+      "target_similarity": 0.517464,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.593732,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.586798,
+      "margin": 0.006933,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0069<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "shen_lian_exile__figure__s01__20261208T163654Z",
+      "asset_key": "609_882:shen_lian:exile:head",
+      "role_id": "shen_lian",
+      "stage_id": "exile",
+      "variant_id": "s01",
+      "path": "review\\head_review\\candidates\\shen_lian_exile__figure__s01__20261208T163654Z.png",
+      "sha256": "25dd6a61ef1580a2b39a5114116a999801fdad16d4303a0ca797de01f64c3eef",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 11286,
+      "face_height_ratio": 0.0922,
+      "detector_score": 0.885464,
+      "target_similarity": 0.548746,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.679418,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.661071,
+      "margin": 0.018347,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0183<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "yang_jisheng_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:yang_jisheng:prime:head",
+      "role_id": "yang_jisheng",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\yang_jisheng_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "6424b56c65e0deb2bc15d36fdd4b78e44f1878696930d00ecb7971045e9c95db",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 16180,
+      "face_height_ratio": 0.1108,
+      "detector_score": 0.902014,
+      "target_similarity": 0.723485,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.723485,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.667718,
+      "margin": 0.055766,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "yang_jisheng_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:yang_jisheng:prime:head",
+      "role_id": "yang_jisheng",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\yang_jisheng_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "1562fd825381a5a6744456d934d4cd40d391779cdaee9e4eadcd8ec85897b8c2",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 20559,
+      "face_height_ratio": 0.1261,
+      "detector_score": 0.894874,
+      "target_similarity": 0.671838,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.671838,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.617584,
+      "margin": 0.054254,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "yang_jisheng_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:yang_jisheng:prime:head",
+      "role_id": "yang_jisheng",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\yang_jisheng_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "42957283a377e2e03265fdc97d1368fc3c339d0a4bd11ec67750ef83c1c901f4",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15861,
+      "face_height_ratio": 0.1105,
+      "detector_score": 0.909531,
+      "target_similarity": 0.701601,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.701601,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.627326,
+      "margin": 0.074275,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "zhang_jing_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:zhang_jing:prime:head",
+      "role_id": "zhang_jing",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\zhang_jing_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "65a73543f03009ac08419012af0d262da793e8b250f4ee68ab60294d1b19b37f",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15447,
+      "face_height_ratio": 0.1116,
+      "detector_score": 0.905877,
+      "target_similarity": 0.567133,
+      "best_role": "gao_gong",
+      "best_role_similarity": 0.66626,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.640215,
+      "margin": 0.026046,
+      "issues": [
+        "wrong_top1_role:gao_gong",
+        "identity_margin:0.0260<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_jing_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:zhang_jing:prime:head",
+      "role_id": "zhang_jing",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\zhang_jing_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "1c5d3d0e09c9e8e948fa1f46cb2f16eb3cb5a63191144c43367b40926c077479",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 18223,
+      "face_height_ratio": 0.1188,
+      "detector_score": 0.87724,
+      "target_similarity": 0.653338,
+      "best_role": "zhang_jing",
+      "best_role_similarity": 0.653338,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.631602,
+      "margin": 0.021736,
+      "issues": [
+        "identity_margin:0.0217<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhang_jing_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:zhang_jing:prime:head",
+      "role_id": "zhang_jing",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\zhang_jing_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "8bd73ec0bd55ade9541e5880a7c5a747efc2366b885cf42f534173c8325c3fe3",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 16330,
+      "face_height_ratio": 0.1202,
+      "detector_score": 0.905392,
+      "target_similarity": 0.618012,
+      "best_role": "yang_jisheng",
+      "best_role_similarity": 0.682347,
+      "second_role": "yang_bo",
+      "second_role_similarity": 0.655937,
+      "margin": 0.02641,
+      "issues": [
+        "wrong_top1_role:yang_jisheng",
+        "identity_margin:0.0264<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "li_tianchong_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:li_tianchong:prime:head",
+      "role_id": "li_tianchong",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\li_tianchong_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "ba84230aa0a0bf21482939f7412962146e034f1f145d54c1650ec5ccf95eed9e",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15391,
+      "face_height_ratio": 0.1103,
+      "detector_score": 0.887425,
+      "target_similarity": 0.595683,
+      "best_role": "xu_jie",
+      "best_role_similarity": 0.686105,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.648502,
+      "margin": 0.037603,
+      "issues": [
+        "wrong_top1_role:xu_jie",
+        "identity_margin:0.0376<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "li_tianchong_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:li_tianchong:prime:head",
+      "role_id": "li_tianchong",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\li_tianchong_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "cbc72e02117004e138e964c105cf3b939ce0b3846d59682477f87690a25e93de",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 16508,
+      "face_height_ratio": 0.114,
+      "detector_score": 0.891748,
+      "target_similarity": 0.543183,
+      "best_role": "hu_zongxian",
+      "best_role_similarity": 0.636371,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.565405,
+      "margin": 0.070966,
+      "issues": [
+        "wrong_top1_role:hu_zongxian"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "li_tianchong_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:li_tianchong:prime:head",
+      "role_id": "li_tianchong",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\li_tianchong_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "4372354d8ef6c9d50cbe2154ba3cbefcf08985ff84afe29dc1563a13130d9c37",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 14792,
+      "face_height_ratio": 0.1078,
+      "detector_score": 0.910423,
+      "target_similarity": 0.570024,
+      "best_role": "hu_zongxian",
+      "best_role_similarity": 0.673993,
+      "second_role": "zhang_juzheng",
+      "second_role_similarity": 0.662563,
+      "margin": 0.01143,
+      "issues": [
+        "wrong_top1_role:hu_zongxian",
+        "identity_margin:0.0114<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhao_wenhua_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:zhao_wenhua:prime:head",
+      "role_id": "zhao_wenhua",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\zhao_wenhua_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "2823a1a346a5630bd854db93b754f402430d5b31feec5afcb4e380d715e66a34",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 13962,
+      "face_height_ratio": 0.1029,
+      "detector_score": 0.862775,
+      "target_similarity": 0.50104,
+      "best_role": "zhao_wenhua",
+      "best_role_similarity": 0.50104,
+      "second_role": "hu_zongxian",
+      "second_role_similarity": 0.424884,
+      "margin": 0.076156,
+      "issues": [],
+      "accepted": true
+    },
+    {
+      "name": "zhao_wenhua_prime__figure__z02__20261208T163908Z",
+      "asset_key": "609_882:zhao_wenhua:prime:head",
+      "role_id": "zhao_wenhua",
+      "stage_id": "prime",
+      "variant_id": "z02",
+      "path": "review\\head_review\\candidates\\zhao_wenhua_prime__figure__z02__20261208T163908Z.png",
+      "sha256": "ec6c4d56382210febaeaa84db732eed6942d02279482315f4063fb445ce3db41",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12984,
+      "face_height_ratio": 0.0985,
+      "detector_score": 0.882878,
+      "target_similarity": 0.504472,
+      "best_role": "zhao_wenhua",
+      "best_role_similarity": 0.504472,
+      "second_role": "xu_jie",
+      "second_role_similarity": 0.469856,
+      "margin": 0.034616,
+      "issues": [
+        "identity_margin:0.0346<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "zhao_wenhua_prime__figure__z05__20261208T163908Z",
+      "asset_key": "609_882:zhao_wenhua:prime:head",
+      "role_id": "zhao_wenhua",
+      "stage_id": "prime",
+      "variant_id": "z05",
+      "path": "review\\head_review\\candidates\\zhao_wenhua_prime__figure__z05__20261208T163908Z.png",
+      "sha256": "21763ad740c7429785ed395fa5948d84b5c75d1de8e43f5416ff066331fc2865",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12572,
+      "face_height_ratio": 0.0971,
+      "detector_score": 0.883516,
+      "target_similarity": 0.521278,
+      "best_role": "zhao_wenhua",
+      "best_role_similarity": 0.521278,
+      "second_role": "hu_zongxian",
+      "second_role_similarity": 0.488721,
+      "margin": 0.032557,
+      "issues": [
+        "identity_margin:0.0326<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "hu_zongxian_prime__figure__c01__20261208T143928Z",
+      "asset_key": "609_882:hu_zongxian:prime:head",
+      "role_id": "hu_zongxian",
+      "stage_id": "prime",
+      "variant_id": "c01",
+      "path": "review\\head_review\\candidates\\hu_zongxian_prime__figure__c01__20261208T143928Z.png",
+      "sha256": "e8c49350ac7a9ab3b9c0c137b39984316bd992fd38c774d49976da70219cdc2d",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 12295,
+      "face_height_ratio": 0.0972,
+      "detector_score": 0.858441,
+      "target_similarity": 0.630222,
+      "best_role": "hu_zongxian",
+      "best_role_similarity": 0.630222,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.601871,
+      "margin": 0.028351,
+      "issues": [
+        "identity_margin:0.0284<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "hu_zongxian_prime__figure__c02__20261208T143928Z",
+      "asset_key": "609_882:hu_zongxian:prime:head",
+      "role_id": "hu_zongxian",
+      "stage_id": "prime",
+      "variant_id": "c02",
+      "path": "review\\head_review\\candidates\\hu_zongxian_prime__figure__c02__20261208T143928Z.png",
+      "sha256": "b7f43461ad3324571dc97224aeca1d1aca616f7a2890703ef4648fc417ce8ed9",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15428,
+      "face_height_ratio": 0.1133,
+      "detector_score": 0.87875,
+      "target_similarity": 0.611515,
+      "best_role": "zhang_juzheng",
+      "best_role_similarity": 0.63565,
+      "second_role": "hu_zongxian",
+      "second_role_similarity": 0.611515,
+      "margin": 0.024135,
+      "issues": [
+        "wrong_top1_role:zhang_juzheng",
+        "identity_margin:0.0241<0.05"
+      ],
+      "accepted": false
+    },
+    {
+      "name": "hu_zongxian_prime__figure__c03__20261208T143928Z",
+      "asset_key": "609_882:hu_zongxian:prime:head",
+      "role_id": "hu_zongxian",
+      "stage_id": "prime",
+      "variant_id": "c03",
+      "path": "review\\head_review\\candidates\\hu_zongxian_prime__figure__c03__20261208T143928Z.png",
+      "sha256": "ef70a3317f1ad047f48e212a70fc614bf7cdca7267ce2c2d0d43e351c44bf1d9",
+      "size": [
+        736,
+        1312
+      ],
+      "face_count": 1,
+      "face_area": 15207,
+      "face_height_ratio": 0.1115,
+      "detector_score": 0.897452,
+      "target_similarity": 0.652452,
+      "best_role": "hu_zongxian",
+      "best_role_similarity": 0.652452,
+      "second_role": "gao_gong",
+      "second_role_similarity": 0.598469,
+      "margin": 0.053983,
+      "issues": [],
+      "accepted": true
+    }
+  ]
+}

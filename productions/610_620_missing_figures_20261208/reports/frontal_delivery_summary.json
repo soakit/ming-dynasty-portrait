@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "batch": "20261209T091530Z",
+  "episode_range": [
+    610,
+    620
+  ],
+  "generation": {
+    "provider": "new-api-muse",
+    "model": "muse-image",
+    "variants_per_stage": 3,
+    "canvas": [
+      736,
+      1312
+    ]
+  },
+  "counts": {
+    "target_stages": 18,
+    "new_frontal_candidates": 54,
+    "accepted": 54,
+    "rejected": 0,
+    "preserved_finalized_figures": 18,
+    "quarantined_old_nonfinalized_candidates": 36,
+    "active_figure_files": 72
+  },
+  "gates": {
+    "minimum_face_height_ratio": 0.075,
+    "maximum_frontal_yaw_ratio": 0.15,
+    "maximum_frontal_roll_degrees": 8.0,
+    "minimum_identity_similarity": 0.5,
+    "minimum_role_identity_margin": 0.05
+  },
+  "quality": {
+    "candidate_quality_version": 3,
+    "yan_song_unmeasured_high_scores": 0,
+    "yan_song_style_cap_violations": 0
+  },
+  "install": {
+    "active_dir": "review/head_review/candidates",
+    "quarantine_dir": "review/head_review/rejected_candidates/productions/610_620_missing_figures_20261208/superseded_nonfrontal"
+  },
+  "reports": {
+    "frontal_qa": "productions/610_620_missing_figures_20261208/reports/frontal_qa.json",
+    "manifest": "productions/610_620_missing_figures_20261208/manifests/figure_candidates_frontal.csv",
+    "candidate_quality": "review/head_review/candidate_quality.json",
+    "candidate_quality_report": "review/head_review/candidate_quality_report.json"
+  },
+  "contact_sheets": [
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_01.jpg",
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_02.jpg",
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_03.jpg",
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_04.jpg",
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_05.jpg",
+    "productions/610_620_missing_figures_20261208/frontal_contacts/contact_06.jpg"
+  ]
+}
