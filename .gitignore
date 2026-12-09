@@ -17,9 +17,10 @@ productions/**/selected_candidates/
 productions/**/proposed_heads_*/
 productions/**/reference_heads/
 productions/**/*.png
-productions/**/reports/generation_state.jsonl
+productions/**/reports/generation*state.jsonl
 review/head_review/.cache/
 review/head_review/candidates/
+review/head_review/rejected_candidates/
 review/head_review/finalized_heads/
 review/head_review/finalized_figures/
 review/head_review/jobs/
