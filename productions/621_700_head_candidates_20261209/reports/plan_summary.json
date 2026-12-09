@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "planned",
+  "episode_range": [
+    621,
+    700
+  ],
+  "base_count": 46,
+  "role_count": 43,
+  "generation_rows": 138,
+  "identity_optional_bases": [
+    "chen_dong_prime",
+    "he_xinyi_prime",
+    "li_taihou_prime",
+    "lin_run_prime",
+    "ma_ye_prime",
+    "mao_haifeng_prime",
+    "shao_daxia_prime",
+    "wang_bengu_prime",
+    "wang_chonggu_prime",
+    "wang_cuiqiao_prime",
+    "wang_dachen_prime",
+    "wang_furen_prime",
+    "wang_xijue_prime",
+    "wang_zhi_prime",
+    "xia_zheng_prime",
+    "xu_hai_prime",
+    "xu_hong_prime",
+    "xu_wei_late",
+    "xu_wei_prime",
+    "xu_weixue_prime",
+    "yin_shidan_prime",
+    "zhao_quan_prime",
+    "zou_yinglong_prime"
+  ],
+  "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\manifests\\round1.csv",
+  "plan": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\plan.json"
+}
