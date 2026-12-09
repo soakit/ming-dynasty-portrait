@@ -61,7 +61,6 @@ HEAD_CANDIDATE_SOURCES_609_882 = (
         "身份重建候选",
         Path("productions/609_identity_global_rebuild_20261208/candidates"),
     ),
-    ("页面重生成", REGENERATED_ROOT),
 )
 FIGURE_CANDIDATE_SOURCES_609_882 = (
     ("当前正式版", Path("assets/character_figures_v1")),
@@ -213,6 +212,7 @@ def _candidate_record(
     root: Path,
     path: Path,
     source: str,
+    kind: str,
     quality_index: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> dict[str, Any]:
     relative_path = _relative(root, path)
@@ -224,6 +224,8 @@ def _candidate_record(
         quality = quality_index.get(sha256) or quality_index.get(
             relative_path.casefold()
         )
+    if not isinstance(quality, Mapping):
+        quality = _provisional_candidate_quality(path, kind)
     return {
         "id": candidate_id,
         "source": source,
@@ -237,9 +239,105 @@ def _candidate_record(
             path.stat().st_mtime,
             tz=timezone.utc,
         ).isoformat(),
-        "quality": dict(quality) if isinstance(quality, Mapping) else None,
+        "quality": dict(quality),
         "thumb_url": f"/media/{candidate_id}?variant=thumb",
         "full_url": f"/media/{candidate_id}?variant=full",
+    }
+
+
+def _provisional_candidate_quality(
+    path: Path,
+    kind: str,
+) -> dict[str, Any]:
+    try:
+        from scripts.audit_609_style_head_refinement import compute_style_metrics
+    except ImportError:
+        from audit_609_style_head_refinement import compute_style_metrics  # type: ignore[no-redef]
+
+    try:
+        metrics = compute_style_metrics(path)
+    except Exception as error:
+        return {
+            "score": 0.0,
+            "grade": "reject",
+            "score_basis": "unmeasurable",
+            "kind": kind,
+            "provisional": True,
+            "components": {"identity": None, "style": 0.0, "face": None},
+            "measurements": {"error": str(error), "face_measured": False},
+            "hard_failures": ["image_unmeasurable"],
+            "warnings": [],
+            "disqualifying_failures": ["image_unmeasurable"],
+        }
+
+    expected_size = (1792, 1024) if kind == "head" else (736, 1312)
+    thresholds = (
+        {
+            "min_flat_ratio": 0.6125,
+            "max_edge_density": 0.0833,
+            "max_palette_80": 20,
+        }
+        if kind == "head"
+        else {
+            "min_flat_ratio": 0.52,
+            "max_edge_density": 0.09,
+            "max_palette_80": 20,
+        }
+    )
+    flat_ratio = float(metrics.get("flat_ratio") or 0.0)
+    edge_density = float(metrics.get("edge_density") or 1.0)
+    palette_80 = int(metrics.get("palette_80") or 10**9)
+    flat_score = min(1.0, max(0.0, (flat_ratio - 0.45) / 0.35))
+    edge_score = min(1.0, max(0.0, (0.12 - edge_density) / 0.10))
+    palette_score = min(1.0, max(0.0, (24 - palette_80) / 20))
+    style_score = round(
+        100
+        * (
+            flat_score * 0.40
+            + edge_score * 0.35
+            + palette_score * 0.25
+        ),
+        1,
+    )
+    style_failures = []
+    if flat_ratio < thresholds["min_flat_ratio"]:
+        style_failures.append("flat_ratio_below_positive_floor")
+    if edge_density > thresholds["max_edge_density"]:
+        style_failures.append("edge_density_above_positive_ceiling")
+    if palette_80 > thresholds["max_palette_80"]:
+        style_failures.append("palette_80_above_positive_ceiling")
+    severe = (
+        flat_ratio < thresholds["min_flat_ratio"] * 0.85
+        or edge_density > thresholds["max_edge_density"] * 1.45
+        or palette_80 > thresholds["max_palette_80"] * 1.6
+    )
+    disqualifying = (
+        style_failures if severe or len(style_failures) >= 2 else []
+    )
+    warnings = []
+    if (int(metrics.get("width") or 0), int(metrics.get("height") or 0)) != expected_size:
+        warnings.append(
+            "image_size_not_"
+            + "x".join(str(value) for value in expected_size)
+        )
+    return {
+        "score": None,
+        "grade": "reject" if disqualifying else "unscored",
+        "score_basis": "style_only",
+        "kind": kind,
+        "provisional": True,
+        "components": {"identity": None, "style": style_score, "face": None},
+        "measurements": {
+            **metrics,
+            "face_measured": False,
+        },
+        "hard_failures": style_failures,
+        "warnings": [
+            "identity_unmeasured",
+            "face_unmeasured",
+            *warnings,
+        ],
+        "disqualifying_failures": disqualifying,
     }
 
 
@@ -270,6 +368,7 @@ def _asset_candidates(
                 root,
                 path,
                 source,
+                kind,
                 quality_index,
             )
             if record["sha256"] in seen_hashes:
@@ -297,6 +396,7 @@ def _asset_candidates(
                         root,
                         path,
                         source,
+                        kind,
                         quality_index,
                     )
                     if record["sha256"] in seen_hashes:
@@ -317,6 +417,7 @@ def _asset_candidates(
                 root,
                 path,
                 "页面生成全身候选" if kind == "figure" else "页面重生成",
+                kind,
                 quality_index,
             )
             if record["sha256"] in seen_hashes:

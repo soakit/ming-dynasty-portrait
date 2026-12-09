@@ -5,6 +5,7 @@ import {
   filterReviewRoles,
   normalizeReviewFilters,
   projectReviewDataForKind,
+  qualityScoreValue,
   stageHasCandidate,
 } from "../review/head_review/core.mjs";
 
@@ -42,6 +43,13 @@ const data = {
     },
   ],
 };
+
+test("does not render an unscored candidate as zero", () => {
+  assert.equal(qualityScoreValue({ score: null }), null);
+  assert.equal(qualityScoreValue({ score: undefined }), null);
+  assert.equal(qualityScoreValue({ score: "not-a-number" }), null);
+  assert.equal(qualityScoreValue({ score: 81.2 }), 81.2);
+});
 
 test("filters roles by episode intersection", () => {
   const roles = filterReviewRoles(data, {
@@ -160,7 +168,7 @@ test("excludes future roles merely mentioned before their first episode", () => 
   assert.deepEqual(roles, []);
 });
 
-test("collapses duplicate role libraries to the canonical later-batch card", () => {
+test("merges duplicate role libraries into one card without dropping candidates", () => {
   const duplicated = {
     roles: [
       {
@@ -215,12 +223,17 @@ test("collapses duplicate role libraries to the canonical later-batch card", () 
 
   assert.equal(all.length, 1);
   assert.equal(all[0].library_id, "609_882");
-  assert.equal(all[0].stages[0].candidates[0].id, "canonical-candidate");
+  assert.deepEqual(
+    all[0].stages.flatMap((stage) =>
+      stage.candidates.map((candidate) => candidate.id),
+    ),
+    ["canonical-candidate", "legacy-candidate"],
+  );
   assert.equal(early.length, 1);
   assert.equal(early[0].library_id, "1_608");
 });
 
-test("does not show a legacy duplicate when the canonical card is finalized", () => {
+test("keeps cross-library stages visible when the canonical stage is finalized", () => {
   const duplicated = {
     roles: [
       {
@@ -271,7 +284,8 @@ test("does not show a legacy duplicate when the canonical card is finalized", ()
     status: "finalized",
   });
 
-  assert.deepEqual(pending, []);
+  assert.equal(pending.length, 1);
+  assert.equal(pending[0].stages[0].candidates[0].id, "legacy-candidate");
   assert.equal(finalized.length, 1);
   assert.equal(finalized[0].library_id, "609_882");
 });

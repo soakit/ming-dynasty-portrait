@@ -343,7 +343,7 @@ class HeadReviewDataTests(unittest.TestCase):
         scored = [
             candidate
             for candidate in stage["candidates"]
-            if candidate.get("quality")
+            if candidate.get("quality") and not candidate["quality"].get("provisional")
         ]
 
         self.assertEqual(len(scored), 2)
@@ -352,6 +352,22 @@ class HeadReviewDataTests(unittest.TestCase):
             scored[1]["quality"]["score"],
         )
         self.assertEqual(scored[0]["quality"]["score"], 81.0)
+        self.assertTrue(
+            all(candidate.get("quality") for candidate in stage["candidates"])
+        )
+
+    def test_provisional_quality_never_presents_style_only_as_a_score(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "candidate.png"
+            write_png(path, size=(1792, 1024))
+
+            quality = head_review_app._provisional_candidate_quality(path, "head")
+
+        self.assertTrue(quality["provisional"])
+        self.assertIsNone(quality["score"])
+        self.assertIn(quality["grade"], {"unscored", "reject"})
+        self.assertEqual(quality["score_basis"], "style_only")
+        self.assertIn("identity_unmeasured", quality["warnings"])
 
     def test_collects_all_1_608_candidate_batches_including_suffixed_files(
         self,

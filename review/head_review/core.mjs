@@ -1,3 +1,12 @@
+export function qualityScoreValue(quality) {
+  const value = quality?.score;
+  if (value == null || value === "") {
+    return null;
+  }
+  const number = Number(value);
+  return Number.isFinite(number) ? number : null;
+}
+
 export function stageHasCandidate(stage, candidateId) {
   return Boolean(
     candidateId &&
@@ -139,9 +148,25 @@ export function filterReviewRoles(data, filters = {}) {
         rolesById.set(role.role_id, matched);
         continue;
       }
-      if (libraryPriority(matched) >= libraryPriority(current)) {
-        rolesById.set(role.role_id, matched);
-      }
+      const ordered =
+        libraryPriority(matched) >= libraryPriority(current)
+          ? [matched, current]
+          : [current, matched];
+      const seenAssetKeys = new Set();
+      const mergedStages = ordered
+        .flatMap((role) => role.stages)
+        .filter((stage) => {
+          const key = stage.asset_key || `${stage.stage_id}:${stage.kind}`;
+          if (seenAssetKeys.has(key)) {
+            return false;
+          }
+          seenAssetKeys.add(key);
+          return true;
+        });
+      rolesById.set(role.role_id, {
+        ...ordered[0],
+        stages: mergedStages,
+      });
     }
   }
   return roleOrder

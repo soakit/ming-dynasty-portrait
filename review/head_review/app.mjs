@@ -2,6 +2,7 @@ import {
   filterReviewRoles,
   normalizeReviewFilters,
   projectReviewDataForKind,
+  qualityScoreValue,
   stageHasCandidate,
 } from "./core.mjs";
 
@@ -31,6 +32,13 @@ const QUALITY_REASON_LABELS = {
   edge_density_above_positive_ceiling: "线条/纹理密度高于风格上限",
   palette_80_above_positive_ceiling: "主色数量高于风格上限",
 };
+Object.assign(QUALITY_REASON_LABELS, {
+  identity_unmeasured: "身份尚未测量",
+  identity_unmeasurable: "身份无法测量",
+  face_unmeasured: "面部尚未测量",
+  face_unmeasurable: "面部无法测量",
+  style_outside_positive_envelope: "风格偏离该角色定稿样本",
+});
 const INITIAL_SAVED_FILTERS = loadSavedFilters();
 
 const state = {
@@ -619,19 +627,24 @@ function renderCandidate(role, stage, candidate, selectedId) {
   const selected = candidate.id === selectedId;
   const finalized = stage.finalization?.candidate_id === candidate.id;
   const quality = candidate.quality;
-  const qualityScore = Number(quality?.score);
-  const hasScore = Number.isFinite(qualityScore);
+  const qualityScore = qualityScoreValue(quality);
+  const hasScore = qualityScore != null;
   const qualityGrade =
-    quality?.protected && (quality?.hard_failures ?? []).length
+    quality?.protected && (quality?.disqualifying_failures ?? []).length
       ? "protected"
       : quality?.grade || (hasScore ? "review" : "unscored");
   const qualityLabel = QUALITY_GRADE_LABELS[qualityGrade] || "未评分";
+  const faceComponent =
+    quality?.score_basis === "style_only" ||
+    quality?.components?.face == null
+      ? "面部未测量"
+      : `面部 ${formatScore(quality.components.face)}`;
   const componentText = [
     quality?.components?.identity == null
-      ? "身份：无可靠参考"
+      ? "身份未测量"
       : `身份 ${formatScore(quality.components.identity)}`,
     `风格 ${formatScore(quality?.components?.style)}`,
-    `面部 ${formatScore(quality?.components?.face)}`,
+    faceComponent,
   ].join(" · ");
   return `
     <article class="candidate-card ${selected ? "selected" : ""} ${finalized ? "is-finalized" : ""}" data-candidate-card="${escapeHtml(candidate.id)}">
@@ -690,6 +703,9 @@ function formatBytes(value) {
 }
 
 function formatScore(value) {
+  if (value == null || value === "") {
+    return "—";
+  }
   const number = Number(value);
   return Number.isFinite(number) ? Math.round(number) : "—";
 }
@@ -707,24 +723,37 @@ function qualityMeta(candidate) {
   const basis =
     quality.score_basis === "identity_style_face"
       ? "身份 45% + 风格 40% + 面部 15%"
-      : "无可靠参考脸：风格 60% + 面部 40%";
+      : quality.score_basis === "style_face"
+        ? "无可靠参考脸：风格 60% + 面部 40%"
+        : "仅有风格测量：风格 100%";
   const identityLine =
-    identity == null
+    quality.score_basis === "style_only"
+      ? "身份与面部尚无预计算测量"
+      : identity == null
       ? "无可靠参考脸，身份项不参与总分"
       : `身份 ${formatScore(identity)} / 100`;
+  const faceLine =
+    quality.score_basis === "style_only" || quality.components?.face == null
+      ? "面部未测量"
+      : `面部 ${formatScore(quality.components.face)}`;
   const failures = (quality.hard_failures ?? [])
     .map((reason) => QUALITY_REASON_LABELS[reason] || reason)
     .join("；");
+  const warnings = (quality.warnings ?? [])
+    .map((reason) => QUALITY_REASON_LABELS[reason] || reason)
+    .join("；");
   const protection = quality.protected
-    ? quality.hard_failures?.length
+    ? quality.disqualifying_failures?.length
       ? "受保护：定稿或正式资产，不参与自动淘汰"
       : "受保护：定稿或正式资产"
     : "";
   return `
-    <dt>质量评分</dt><dd><span class="quality-pill quality-${escapeHtml(quality.protected && quality.hard_failures?.length ? "protected" : quality.grade)}">${escapeHtml(score)} / 100 · ${escapeHtml(quality.protected && quality.hard_failures?.length ? "定稿保留" : grade)}</span></dd>
-    <dt>评分构成</dt><dd>${escapeHtml(identityLine)} · 风格 ${formatScore(quality.components?.style)} · 面部 ${formatScore(quality.components?.face)}</dd>
+    <dt>质量评分</dt><dd><span class="quality-pill quality-${escapeHtml(quality.protected && quality.disqualifying_failures?.length ? "protected" : quality.grade)}">${escapeHtml(score)} / 100 · ${escapeHtml(quality.protected && quality.disqualifying_failures?.length ? "定稿保留" : grade)}</span></dd>
+    <dt>评分构成</dt><dd>${escapeHtml(identityLine)} · 风格 ${formatScore(quality.components?.style)} · ${escapeHtml(faceLine)}</dd>
     <dt>计分权重</dt><dd>${escapeHtml(basis)}</dd>
     <dt>硬门槛</dt><dd>${failures ? escapeHtml(failures) : "通过"}</dd>
+    ${warnings ? `<dt>格式提示</dt><dd>${escapeHtml(warnings)}</dd>` : ""}
+    ${quality.provisional ? "<dt>评分状态</dt><dd>页面实时临时评分，下一次质量审计会固化</dd>" : ""}
     ${protection ? `<dt>保护状态</dt><dd>${escapeHtml(protection)}</dd>` : ""}
   `;
 }
