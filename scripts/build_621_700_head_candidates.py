@@ -59,7 +59,7 @@ PROVIDER = "new-api-image"
 VARIANTS = (
     {
         "variant": "geometry",
-        "model": "gpt-image-2.6-sunburst",
+        "model": "gpt-image-2.6-flare",
         "instruction": (
             "Variant A, geometry-first: exaggerate the unique bone structure "
             "by one controlled caricature step. Make face length, jaw width, "
