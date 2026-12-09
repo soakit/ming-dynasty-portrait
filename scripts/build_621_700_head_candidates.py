@@ -55,11 +55,11 @@ EXPECTED_BASE_COUNT = 46
 EXPECTED_ROLE_COUNT = 43
 EXPECTED_VARIANT_COUNT = 138
 CANVAS = (1792, 1024)
-PROVIDER = "new-api-image"
+PROVIDER = "new-api-muse"
 VARIANTS = (
     {
         "variant": "geometry",
-        "model": "gpt-image-2.6-flare",
+        "model": "muse-image",
         "instruction": (
             "Variant A, geometry-first: exaggerate the unique bone structure "
             "by one controlled caricature step. Make face length, jaw width, "
@@ -69,7 +69,7 @@ VARIANTS = (
     },
     {
         "variant": "balanced",
-        "model": "gpt-image-2.6-flare",
+        "model": "muse-image",
         "instruction": (
             "Variant B, balanced: preserve the structured identity card and "
             "render a bold frontal bust with clean flat-gouache masses. Avoid "
@@ -79,7 +79,7 @@ VARIANTS = (
     },
     {
         "variant": "stylized",
-        "model": "gpt-image-2.6",
+        "model": "muse-image",
         "instruction": (
             "Variant C, stylized: maximize recognizable silhouette and 609 "
             "ink-cel flatness without changing the person. Use the fewest facial "

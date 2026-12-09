@@ -33,7 +33,7 @@ class RangePlanTests(unittest.TestCase):
                 ["balanced", "geometry", "stylized"],
             )
             self.assertTrue(all(row["size"] == "1792*1024" for row in rows))
-            self.assertTrue(all(row["provider"] == "new-api-image" for row in rows))
+            self.assertTrue(all(row["provider"] == "new-api-muse" for row in rows))
             self.assertTrue(all(row["prompt"] for row in rows))
             self.assertTrue(all(row["negative_prompt"] for row in rows))
 
@@ -58,7 +58,7 @@ class RangePlanTests(unittest.TestCase):
             combined = subject.build_provider_prompt(
                 row["prompt"],
                 row["negative_prompt"],
-                provider="new-api-image",
+                provider="new-api-muse",
             )
             self.assertLessEqual(len(combined), 1600)
 
