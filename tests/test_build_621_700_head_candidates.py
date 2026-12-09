@@ -32,7 +32,7 @@ class RangePlanTests(unittest.TestCase):
                 sorted(str(row["variant"]) for row in rows),
                 ["balanced", "geometry", "stylized"],
             )
-            self.assertTrue(all(row["size"] == "1792*1024" for row in rows))
+            self.assertTrue(all(row["size"] == subject.REQUEST_SIZE for row in rows))
             self.assertTrue(all(row["provider"] == "new-api-muse" for row in rows))
             self.assertTrue(all(row["prompt"] for row in rows))
             self.assertTrue(all(row["negative_prompt"] for row in rows))

@@ -55,6 +55,7 @@ EXPECTED_BASE_COUNT = 46
 EXPECTED_ROLE_COUNT = 43
 EXPECTED_VARIANT_COUNT = 138
 CANVAS = (1792, 1024)
+REQUEST_SIZE = "16*9"
 PROVIDER = "new-api-muse"
 VARIANTS = (
     {
@@ -472,7 +473,7 @@ def build_range_plan(
             validate_image_request(
                 prompt,
                 negative,
-                "1792*1024",
+                REQUEST_SIZE,
                 provider=PROVIDER,
                 model=str(variant["model"]),
             )
@@ -481,7 +482,7 @@ def build_range_plan(
                     "name": f"{base_name}__{variant['variant']}",
                     "base_name": base_name,
                     "prompt": prompt,
-                    "size": "1792*1024",
+                    "size": REQUEST_SIZE,
                     "negative_prompt": negative,
                     "ref_image": str(references[0]),
                     "ref_images_json": json.dumps(
