@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成明代人物定稿全身图"
+  short_description: "从定稿头图生成同人全身候选，校验身份锚点、构图、画风与发布边界"
+  default_prompt: "Use $generate-ming-character-figures to generate and audit full-body figures from finalized Ming character heads."
