@@ -84,7 +84,10 @@ class HeadReviewFixture:
                         "costume": "dark blue official robe",
                         "archetype": "pragmatic strategist",
                         "reference_status": "no-reliable-portrait",
-                        "reference_file": "",
+                        "reference_file": (
+                            "character_refs/web_source/"
+                            "hu_zongxian_rejected_reference.jpg"
+                        ),
                         "stages": {
                             "prime": {
                                 "label": "壮年",
@@ -122,6 +125,60 @@ class HeadReviewFixture:
             },
         )
         write_png(root / "character_refs/xu_jie_reference.jpg")
+        preferred_reference = (
+            root / "character_refs/preferred_refs/xu_jie_reference.jpg"
+        )
+        rejected_reference = (
+            root
+            / "character_refs/web_source/"
+            "hu_zongxian_rejected_reference.jpg"
+        )
+        write_png(preferred_reference, "#5f4a7a")
+        write_png(rejected_reference, "#2f6f6a")
+        write_json(
+            root / "character_refs/_reference_audit.json",
+            {
+                "schema_version": 1,
+                "references": [
+                    {
+                        "role_ids": ["xu_jie"],
+                        "person": "Xu Jie",
+                        "local_file": (
+                            "character_refs/preferred_refs/"
+                            "xu_jie_reference.jpg"
+                        ),
+                        "sha256": hashlib.sha256(
+                            preferred_reference.read_bytes()
+                        ).hexdigest(),
+                        "status": "verified",
+                        "person_or_statue": True,
+                        "identity_confirmed": True,
+                        "source_confirmed": True,
+                        "verified_source_page": (
+                            "https://example.test/xu-jie"
+                        ),
+                        "reviewed_at": "2026-12-10",
+                    },
+                    {
+                        "role_ids": ["hu_zongxian"],
+                        "local_file": (
+                            "character_refs/web_source/"
+                            "hu_zongxian_rejected_reference.jpg"
+                        ),
+                        "sha256": hashlib.sha256(
+                            rejected_reference.read_bytes()
+                        ).hexdigest(),
+                        "status": "rejected",
+                        "person_or_statue": False,
+                        "identity_confirmed": False,
+                        "source_confirmed": False,
+                        "rejection_code": "non-portrait-reference",
+                        "rejection_reason": "测试：原图是地图，不是人物图。",
+                        "reviewed_at": "2026-12-10",
+                    },
+                ],
+            },
+        )
         write_json(
             root / "ai_manifests/第611集_manifest.csv.json",
             {},
@@ -286,6 +343,11 @@ class HeadReviewDataTests(unittest.TestCase):
         self.assertEqual(roles["zhu_yuanzhang"]["library_id"], "1_608")
         self.assertEqual(roles["zhu_yuanzhang"]["first_episode"], 1)
         self.assertEqual(roles["xu_jie"]["reference"]["kind"], "image")
+        self.assertEqual(
+            roles["xu_jie"]["reference"]["relative_path"],
+            "character_refs/preferred_refs/xu_jie_reference.jpg",
+        )
+        self.assertEqual(roles["xu_jie"]["reference"]["status"], "verified")
         self.assertEqual(roles["hu_zongxian"]["reference"]["kind"], "missing")
         stages = {
             stage["asset_key"]: stage
@@ -302,6 +364,222 @@ class HeadReviewDataTests(unittest.TestCase):
         self.assertEqual(
             len({candidate["sha256"] for candidate in xu_stage["candidates"]}),
             3,
+        )
+
+    def test_rejected_non_portrait_reference_is_not_exposed(self) -> None:
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        reference = roles["hu_zongxian"]["reference"]
+
+        self.assertEqual(reference["kind"], "missing")
+        self.assertEqual(reference["status"], "rejected")
+        self.assertEqual(reference["rejection_code"], "non-portrait-reference")
+        self.assertIn("不是人物图", reference["reason"])
+        self.assertNotIn("id", reference)
+        self.assertNotIn("thumb_url", reference)
+
+    def test_reference_missing_from_audit_fails_closed(self) -> None:
+        audit_path = self.root / "character_refs/_reference_audit.json"
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        audit["references"] = [
+            record
+            for record in audit["references"]
+            if record["role_ids"] != ["xu_jie"]
+        ]
+        write_json(audit_path, audit)
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        reference = roles["xu_jie"]["reference"]
+
+        self.assertEqual(reference["kind"], "missing")
+        self.assertIn("未列入", reference["reason"])
+        self.assertEqual(
+            roles["xu_jie"]["description"]["reference_status"],
+            "not-audited",
+        )
+        self.assertEqual(
+            reference["role_status"],
+            "verified-name-matched-reference",
+        )
+
+    def test_reference_hash_mismatch_fails_closed(self) -> None:
+        write_png(
+            self.root / "character_refs/preferred_refs/xu_jie_reference.jpg",
+            "#aa3366",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        reference = roles["xu_jie"]["reference"]
+
+        self.assertEqual(reference["kind"], "missing")
+        self.assertEqual(reference["status"], "audit-hash-mismatch")
+        self.assertIn("SHA-256", reference["reason"])
+
+    def test_verified_reference_still_requires_person_confirmation(self) -> None:
+        audit_path = self.root / "character_refs/_reference_audit.json"
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        xu_record = next(
+            record
+            for record in audit["references"]
+            if record["role_ids"] == ["xu_jie"]
+        )
+        xu_record["person_or_statue"] = False
+        write_json(audit_path, audit)
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        reference = roles["xu_jie"]["reference"]
+
+        self.assertEqual(reference["kind"], "missing")
+        self.assertEqual(reference["status"], "rejected-non-person")
+        self.assertIn("目标人物画像", reference["reason"])
+
+    def test_loads_621_700_head_candidates(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_700_head_candidates_20261209/candidates/"
+            "xu_jie_young__geometry.png",
+            "#8a5b36",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertIn(
+            "621-700 本轮",
+            {candidate["source"] for candidate in stage["candidates"]},
+        )
+
+    def test_strict_621_700_delivery_replaces_fallback_candidate_pool(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_700_head_candidates_20261209/candidates/"
+            "xu_jie_young__geometry.png",
+            "#8a5b36",
+        )
+        for index in range(1, 4):
+            write_png(
+                self.root
+                / (
+                    "productions/621_700_head_candidates_20261209/"
+                    f"selected_621_700_strict/xu_jie_young__q{index:02d}.png"
+                ),
+                f"#{80 + index:02x}5b36",
+            )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertEqual(stage["candidate_count"], 4)
+        self.assertEqual(
+            [candidate["source"] for candidate in stage["candidates"]].count(
+                "621-700 严格合格"
+            ),
+            3,
+        )
+        self.assertIn(
+            "已定稿归档",
+            {candidate["source"] for candidate in stage["candidates"]},
+        )
+
+        audit_data = head_review_app.build_review_data(
+            self.root,
+            strict_delivery=False,
+        )
+        audit_roles = {role["role_id"]: role for role in audit_data["roles"]}
+        audit_stage = audit_roles["xu_jie"]["stages"][0]
+        self.assertIn(
+            "621-700 本轮",
+            {candidate["source"] for candidate in audit_stage["candidates"]},
+        )
+
+    def test_strict_621_882_delivery_takes_precedence_over_621_700_delivery(self) -> None:
+        for relative_root, label in (
+            (
+                "productions/621_700_head_candidates_20261209/"
+                "selected_621_700_strict",
+                "621-700 严格合格",
+            ),
+            (
+                "productions/621_882_head_candidates_20261209/selected_621_882_strict",
+                "621-882 严格合格",
+            ),
+        ):
+            for index in range(1, 4):
+                write_png(
+                    self.root / relative_root / f"xu_jie_young__q{index:02d}.png",
+                    f"#{80 + index:02x}5b36",
+                )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertEqual(stage["candidate_count"], 4)
+        self.assertEqual(
+            [candidate["source"] for candidate in stage["candidates"]].count(
+                "621-882 严格合格"
+            ),
+            3,
+        )
+        self.assertIn(
+            "已定稿归档",
+            {candidate["source"] for candidate in stage["candidates"]},
+        )
+
+    def test_loads_621_882_head_candidates(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_882_head_candidates_20261209/candidates/"
+            "xu_jie_young__c01.png",
+            "#754c2f",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertIn(
+            "621-882 本轮",
+            {candidate["source"] for candidate in stage["candidates"]},
+        )
+
+    def test_loads_621_882_style_postpass_candidates(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_882_head_candidates_20261209/style_postpass/"
+            "xu_jie_young__c02.png",
+            "#674a2e",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+
+        self.assertIn(
+            "621-882 风格修正",
+            {candidate["source"] for candidate in stage["candidates"]},
+        )
+
+    def test_loads_621_882_candidates_in_1_608_library(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_882_head_candidates_20261209/candidates/"
+            "zhu_yuanzhang_prime__c03.png",
+            "#664b30",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["zhu_yuanzhang"]["stages"][0]
+
+        self.assertIn(
+            "621-882 本轮",
+            {candidate["source"] for candidate in stage["candidates"]},
         )
 
     def test_attaches_quality_scores_and_sorts_candidates(self) -> None:
@@ -355,6 +633,73 @@ class HeadReviewDataTests(unittest.TestCase):
         self.assertTrue(
             all(candidate.get("quality") for candidate in stage["candidates"])
         )
+
+    def test_duplicate_hash_quality_uses_the_highest_score(self) -> None:
+        path = (
+            self.root
+            / "productions/609_882_head_style_postpass_20261207/"
+            "heads_style_balanced_final_1792x1024/xu_jie_young.png"
+        )
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        write_json(
+            self.root / "review/head_review/candidate_quality.json",
+            {
+                "schema_version": 1,
+                "candidates": [
+                    {
+                        "sha256": digest,
+                        "relative_path": (
+                            "productions/609_882_head_style_postpass_20261207/"
+                            "heads_style_balanced_final_1792x1024/"
+                            "xu_jie_young.png"
+                        ),
+                        "score": 61.0,
+                        "grade": "good",
+                        "score_basis": "identity_style_face",
+                        "components": {},
+                        "measurements": {},
+                        "hard_failures": [],
+                    },
+                    {
+                        "sha256": digest,
+                        "relative_path": (
+                            "productions/621_700_head_candidates_20261209/"
+                            "candidates/copied_xu_jie_young.png"
+                        ),
+                        "score": 93.0,
+                        "grade": "excellent",
+                        "score_basis": "identity_style_face",
+                        "components": {},
+                        "measurements": {},
+                        "hard_failures": [],
+                    },
+                ],
+            },
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+        candidate = next(
+            (
+                item
+                for item in stage["candidates"]
+                if item["filename"] == "xu_jie_young.png"
+                and item["source"].startswith("609 ")
+            ),
+            None,
+        )
+        self.assertIsNotNone(candidate)
+        self.assertEqual(candidate["quality"]["score"], 93.0)
+        return
+        candidate = next(
+            item
+            for item in stage["candidates"]
+            if item["filename"] == "xu_jie_young.png"
+            and item["source"] == "609 瀹氱椋庢牸"
+        )
+
+        self.assertEqual(candidate["quality"]["score"], 93.0)
 
     def test_provisional_quality_never_presents_style_only_as_a_score(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -527,6 +872,166 @@ class HeadReviewDataTests(unittest.TestCase):
             "assets/character_heads/xu_jie_young.png",
         )
 
+    def test_release_approval_matches_strict_copy_by_sha256(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_700_head_candidates_20261209/"
+            "selected_621_700_strict/xu_jie_young__q01.png",
+            "#465a72",
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        stage = next(
+            stage
+            for role in data["roles"]
+            for stage in role["stages"]
+            if stage["asset_key"] == "609_882:xu_jie:young:head"
+        )
+        strict_candidate = next(
+            candidate
+            for candidate in stage["candidates"]
+            if candidate["filename"] == "xu_jie_young__q01.png"
+        )
+
+        self.assertEqual(stage["finalization"]["approval_kind"], "release_approval")
+        self.assertEqual(
+            stage["finalization"]["candidate_id"],
+            strict_candidate["id"],
+        )
+
+    def test_workspace_finalization_inherits_across_library_duplicates(self) -> None:
+        bible_path = self.root / "character_refs/_character_bible_1_608.json"
+        bible = json.loads(bible_path.read_text(encoding="utf-8"))
+        main_bible = json.loads(
+            (self.root / "character_refs/_character_bible.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        bible["roles"]["xu_jie"] = main_bible["roles"]["xu_jie"]
+        write_json(bible_path, bible)
+        write_png(
+            self.root
+            / "productions/621_700_head_candidates_20261209/"
+            "selected_621_700_strict/xu_jie_young__q01.png",
+            "#465a72",
+        )
+        approved = self.root / "assets/character_heads/xu_jie_young.png"
+        write_json(
+            self.root / "review/head_review/state/finalizations.json",
+            {
+                "schema_version": 1,
+                "assets": {
+                    "609_882:xu_jie:young:head": {
+                        "library_id": "609_882",
+                        "role_id": "xu_jie",
+                        "display_name": "Xu Jie",
+                        "stage_id": "young",
+                        "stage_label": "Young",
+                        "kind": "head",
+                        "candidate_id": "old-candidate",
+                        "candidate_source": "old source",
+                        "source_path": (
+                            "assets/character_heads/xu_jie_young.png"
+                        ),
+                        "sha256": hashlib.sha256(
+                            approved.read_bytes()
+                        ).hexdigest(),
+                        "finalized_path": (
+                            "review/head_review/finalized_heads/"
+                            "xu_jie_young.png"
+                        ),
+                        "finalized_at": "2026-12-09T00:00:00+00:00",
+                    }
+                },
+            },
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        stages = {
+            stage["asset_key"]: stage
+            for role in data["roles"]
+            for stage in role["stages"]
+        }
+
+        for asset_key in (
+            "609_882:xu_jie:young:head",
+            "1_608:xu_jie:young:head",
+        ):
+            stage = stages[asset_key]
+            strict_candidate = next(
+                candidate
+                for candidate in stage["candidates"]
+                if candidate["filename"] == "xu_jie_young__q01.png"
+            )
+            self.assertEqual(
+                stage["finalization"]["approval_kind"],
+                "workspace_finalization",
+            )
+            self.assertEqual(
+                stage["finalization"]["candidate_id"],
+                strict_candidate["id"],
+            )
+
+    def test_finalized_asset_outside_strict_three_is_kept_as_archive(self) -> None:
+        write_png(
+            self.root
+            / "productions/621_700_head_candidates_20261209/"
+            "selected_621_700_strict/xu_jie_young__q01.png",
+            "#123456",
+        )
+        finalized_path = (
+            self.root
+            / "review/head_review/finalized_heads/xu_jie_young.png"
+        )
+        write_png(finalized_path, "#abcdef")
+        finalized_sha256 = hashlib.sha256(finalized_path.read_bytes()).hexdigest()
+        write_json(
+            self.root / "review/head_review/state/finalizations.json",
+            {
+                "schema_version": 1,
+                "assets": {
+                    "609_882:xu_jie:young:head": {
+                        "library_id": "609_882",
+                        "role_id": "xu_jie",
+                        "display_name": "Xu Jie",
+                        "stage_id": "young",
+                        "stage_label": "Young",
+                        "kind": "head",
+                        "candidate_id": "old-candidate",
+                        "candidate_source": "old source",
+                        "source_path": (
+                            "assets/character_heads/xu_jie_young.png"
+                        ),
+                        "sha256": finalized_sha256,
+                        "finalized_path": (
+                            "review/head_review/finalized_heads/"
+                            "xu_jie_young.png"
+                        ),
+                        "finalized_at": "2026-12-09T00:00:00+00:00",
+                    }
+                },
+            },
+        )
+
+        data = head_review_app.build_review_data(self.root)
+        stage = next(
+            stage
+            for role in data["roles"]
+            for stage in role["stages"]
+            if stage["asset_key"] == "609_882:xu_jie:young:head"
+        )
+        archive = next(
+            candidate
+            for candidate in stage["candidates"]
+            if candidate["source"] == "已定稿归档"
+        )
+
+        self.assertEqual(archive["sha256"], finalized_sha256)
+        self.assertEqual(
+            stage["finalization"]["candidate_id"],
+            archive["id"],
+        )
+
     def test_exposes_only_head_and_figure_asset_kinds(self) -> None:
         data = head_review_app.build_review_data(self.root)
         roles = {role["role_id"]: role for role in data["roles"]}
@@ -622,6 +1127,88 @@ class HeadReviewDataTests(unittest.TestCase):
                 ],
                 data=data,
             )
+
+    def test_delete_candidate_moves_file_to_recoverable_quarantine(self) -> None:
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+        candidate = next(
+            item for item in stage["candidates"] if item["source"] == "初轮候选"
+        )
+        source_path = self.root / candidate["relative_path"]
+        self.assertTrue(candidate["deletable"])
+        self.assertTrue(source_path.is_file())
+
+        result = head_review_app.delete_review_candidate(
+            self.root,
+            asset_key=stage["asset_key"],
+            candidate_id=candidate["id"],
+            data=data,
+        )
+
+        self.assertFalse(source_path.exists())
+        trash_path = self.root / result["trash_path"]
+        self.assertTrue(trash_path.is_file())
+        self.assertEqual(
+            hashlib.sha256(trash_path.read_bytes()).hexdigest(),
+            candidate["sha256"],
+        )
+        record = json.loads(
+            (self.root / result["deletion_record_path"]).read_text(
+                encoding="utf-8"
+            )
+        )
+        self.assertEqual(record["asset_key"], stage["asset_key"])
+        self.assertEqual(record["candidate_id"], candidate["id"])
+        self.assertEqual(record["original_path"], candidate["relative_path"])
+        self.assertTrue(record["recoverable"])
+
+        refreshed = head_review_app.build_review_data(self.root)
+        refreshed_roles = {role["role_id"]: role for role in refreshed["roles"]}
+        refreshed_candidate_ids = {
+            item["id"]
+            for item in refreshed_roles["xu_jie"]["stages"][0]["candidates"]
+        }
+        self.assertNotIn(candidate["id"], refreshed_candidate_ids)
+
+    def test_delete_candidate_rejects_finalized_and_formal_assets(self) -> None:
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        stage = roles["xu_jie"]["stages"][0]
+        candidate = next(
+            item for item in stage["candidates"] if item["source"] == "当前正式版"
+        )
+
+        self.assertFalse(candidate["deletable"])
+        with self.assertRaisesRegex(
+            head_review_app.ProtectedCandidateError,
+            "正式",
+        ):
+            head_review_app.delete_review_candidate(
+                self.root,
+                asset_key=stage["asset_key"],
+                candidate_id=candidate["id"],
+                data=data,
+            )
+        self.assertTrue((self.root / candidate["relative_path"]).is_file())
+
+    def test_delete_candidate_rejects_candidate_from_another_stage(self) -> None:
+        data = head_review_app.build_review_data(self.root)
+        roles = {role["role_id"]: role for role in data["roles"]}
+        first = roles["xu_jie"]["stages"][0]
+        second = roles["hu_zongxian"]["stages"][0]
+        foreign_candidate = second["candidates"][0]
+
+        with self.assertRaisesRegex(ValueError, "candidate does not belong"):
+            head_review_app.delete_review_candidate(
+                self.root,
+                asset_key=first["asset_key"],
+                candidate_id=foreign_candidate["id"],
+                data=data,
+            )
+        self.assertTrue(
+            (self.root / foreign_candidate["relative_path"]).is_file()
+        )
 
     def test_builds_real_regeneration_tasks_from_plan(self) -> None:
         data = head_review_app.build_review_data(self.root)
@@ -777,6 +1364,65 @@ class HeadReviewHttpTests(unittest.TestCase):
 
         self.assertEqual(status, 400)
         self.assertIn("error", result)
+
+    def test_http_deletes_candidate_and_refreshes_review_data(self) -> None:
+        _, data = self.request_json("/api/data")
+        role, stage, candidate = next(
+            (role, stage, item)
+            for role in data["roles"]
+            for stage in role["stages"]
+            for item in stage["candidates"]
+            if item["source"] == "初轮候选"
+        )
+        source_path = self.root / candidate["relative_path"]
+
+        status, result = self.request_json(
+            "/api/delete-candidate",
+            method="POST",
+            body={
+                "asset_key": stage["asset_key"],
+                "candidate_id": candidate["id"],
+            },
+        )
+
+        self.assertEqual(status, 200)
+        self.assertEqual(result["candidate_id"], candidate["id"])
+        self.assertFalse(source_path.exists())
+        self.assertTrue((self.root / result["trash_path"]).is_file())
+        _, refreshed = self.request_json("/api/data")
+        refreshed_candidate_ids = {
+            item["id"]
+            for value in refreshed["roles"]
+            for refreshed_stage in value["stages"]
+            for item in refreshed_stage["candidates"]
+        }
+        self.assertNotIn(
+            candidate["id"],
+            refreshed_candidate_ids,
+        )
+
+    def test_http_returns_conflict_for_protected_candidate(self) -> None:
+        _, data = self.request_json("/api/data")
+        _, stage, candidate = next(
+            (role, stage, item)
+            for role in data["roles"]
+            for stage in role["stages"]
+            for item in stage["candidates"]
+            if item["source"] == "当前正式版"
+        )
+
+        status, result = self.request_json(
+            "/api/delete-candidate",
+            method="POST",
+            body={
+                "asset_key": stage["asset_key"],
+                "candidate_id": candidate["id"],
+            },
+        )
+
+        self.assertEqual(status, 409)
+        self.assertIn("error", result)
+        self.assertTrue((self.root / candidate["relative_path"]).is_file())
 
     def test_media_endpoint_serves_thumbnail_with_cache_headers(self) -> None:
         _, data = self.request_json("/api/data")

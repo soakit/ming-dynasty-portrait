@@ -17,6 +17,7 @@ def record(
     *,
     identity: float = 0.4,
     face_count: int = 1,
+    face_area: int = 50000,
     flat_ratio: float = 0.7,
     edge_density: float = 0.06,
     palette_80: int = 8,
@@ -28,6 +29,7 @@ def record(
         "path": f"{name}.png",
         "sha256": name,
         "face_count": face_count,
+        "face_area": face_area,
         "identity_similarity": identity,
         "embedding": embedding,
         "style_metrics": {
@@ -41,6 +43,9 @@ def record(
 
 
 class SelectIdentityRebuildCandidatesTests(unittest.TestCase):
+    def test_default_detector_score_matches_fixed_identity_floor(self) -> None:
+        self.assertEqual(module.DEFAULT_DETECTOR_SCORE, 0.85)
+
     def test_merge_candidate_manifests_writes_one_sorted_pool(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -186,6 +191,35 @@ class SelectIdentityRebuildCandidatesTests(unittest.TestCase):
         self.assertEqual(report["cross_violations"], 0)
         self.assertEqual(report["group_issues"], [])
 
+    def test_geometric_warp_candidate_is_never_selected(self) -> None:
+        measurements = [
+            record("a_prime__c1", "a_prime", "a", [1.0, 0.0]),
+            record(
+                "a_prime__warp_broad_1234567890",
+                "a_prime",
+                "a",
+                [1.0, 0.0],
+                identity=0.9,
+            ),
+        ]
+
+        report = module.select_measured_candidates(
+            measurements,
+            identity_floor=0.19,
+            style_thresholds=module.DEFAULT_STYLE_THRESHOLDS,
+            cross_threshold=0.55,
+            stage_threshold=0.50,
+            beam_width=32,
+            min_face_area=1,
+        )
+
+        self.assertEqual(report["status"], "accepted")
+        self.assertEqual(report["selected"]["a_prime"]["name"], "a_prime__c1")
+        self.assertEqual(
+            report["rejected"]["a_prime"][0]["reasons"],
+            ["geometric_warp_not_allowed"],
+        )
+
     def test_milp_selects_a_feasible_combination(self) -> None:
         measurements = [
             record("a_prime__c1", "a_prime", "a", [1.0, 0.0]),
@@ -281,6 +315,30 @@ class SelectIdentityRebuildCandidatesTests(unittest.TestCase):
         self.assertEqual(report["unmet_bases"], ["a_prime"])
         self.assertIn(
             "image_size_not_1792x1024",
+            report["rejected"]["a_prime"][0]["reasons"],
+        )
+
+    def test_rejects_candidate_with_small_face_area(self) -> None:
+        measurements = [
+            record("a_prime__c1", "a_prime", "a", [1.0, 0.0], face_area=100),
+            record("b_prime__c1", "b_prime", "b", [0.0, 1.0]),
+        ]
+
+        report = module.select_measured_candidates(
+            measurements,
+            expected_bases=("a_prime", "b_prime"),
+            identity_floor=0.19,
+            style_thresholds=module.DEFAULT_STYLE_THRESHOLDS,
+            cross_threshold=0.55,
+            stage_threshold=0.50,
+            beam_width=32,
+            min_face_area=4096,
+        )
+
+        self.assertEqual(report["status"], "blocked_no_qualified_candidate")
+        self.assertEqual(report["unmet_bases"], ["a_prime"])
+        self.assertIn(
+            "face_area_below_floor",
             report["rejected"]["a_prime"][0]["reasons"],
         )
 
@@ -451,10 +509,10 @@ class SelectIdentityRebuildCandidatesTests(unittest.TestCase):
                 json.dumps(
                     [
                         {
-                            "name": "a_prime__candidate",
+                            "name": "old_candidate_name",
                             "base_name": "a_prime",
                             "role_id": "a",
-                            "path": str(candidate),
+                            "path": str(root / "old" / "candidate.png"),
                             "sha256": current_hash,
                             "face_count": 1,
                             "embedding": [0.8, 0.6],

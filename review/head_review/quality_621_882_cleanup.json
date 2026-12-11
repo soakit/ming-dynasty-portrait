@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "candidate_count": 1,
+  "skipped": [],
+  "candidates": [
+    {
+      "candidate_id": "candidate-637b6a2e7abf1e2880ab",
+      "base_name": "nurhaci_prime",
+      "role_id": "nurhaci",
+      "stage_id": "prime",
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_identity_split_s1_327d060ac9.png",
+      "sha256": "6896a0d8a2bf4aecd84af415a8381e904b5a12d8025f2968bc0199634758a64b",
+      "score": 69.6,
+      "grade": "good",
+      "protected": false,
+      "width": 1792,
+      "height": 1024,
+      "face_count": 1,
+      "hard_failures": [],
+      "disqualifying_failures": [],
+      "strict_failures": [],
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_identity_split_s1_327d060ac9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/quality_below_70_621_882/productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_identity_split_s1_327d060ac9.png",
+      "action": "quarantined"
+    }
+  ],
+  "quarantine_root": "D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\rejected_candidates\\quality_below_70_621_882"
+}

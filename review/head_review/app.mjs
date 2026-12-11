@@ -1,4 +1,5 @@
 import {
+  candidateDeletionState,
   filterReviewRoles,
   normalizeReviewFilters,
   projectReviewDataForKind,
@@ -97,6 +98,7 @@ const elements = {
   modalMeta: document.querySelector("#modal-meta"),
   modalDescription: document.querySelector("#modal-description"),
   modalSelect: document.querySelector("#modal-select"),
+  modalDelete: document.querySelector("#modal-delete"),
   modalOpenFolder: document.querySelector("#modal-open-folder"),
   modalOpenFull: document.querySelector("#modal-open-full"),
   jobTray: document.querySelector("#job-tray"),
@@ -626,6 +628,7 @@ function renderStage(role, stage) {
 function renderCandidate(role, stage, candidate, selectedId) {
   const selected = candidate.id === selectedId;
   const finalized = stage.finalization?.candidate_id === candidate.id;
+  const deletion = candidateDeletionState(candidate);
   const quality = candidate.quality;
   const qualityScore = qualityScoreValue(quality);
   const hasScore = qualityScore != null;
@@ -685,7 +688,18 @@ function renderCandidate(role, stage, candidate, selectedId) {
       <div class="candidate-info">
         <div class="candidate-info-top">
           <strong>${escapeHtml(candidate.source)}</strong>
-          ${finalized ? '<span class="badge finalized">已定稿</span>' : ""}
+          <span class="candidate-info-actions">
+            ${finalized ? '<span class="badge finalized">已定稿</span>' : ""}
+            <button
+              class="candidate-delete"
+              type="button"
+              data-delete-candidate="${escapeHtml(candidate.id)}"
+              data-asset-key="${escapeHtml(stage.asset_key)}"
+              aria-label="删除${escapeHtml(role.display_name)}${escapeHtml(stage.stage_label)}的${escapeHtml(candidate.source)}"
+              title="${escapeHtml(deletion.reason || "删除此候选并移入可恢复隔离区")}"
+              ${deletion.deletable ? "" : "disabled"}
+            >删除</button>
+          </span>
         </div>
         <small>${candidate.width} × ${candidate.height} · ${formatBytes(candidate.bytes)}</small>
         <p class="candidate-components">${escapeHtml(componentText)}</p>
@@ -927,6 +941,63 @@ async function openMediaFolder(mediaId) {
   }
 }
 
+async function deleteCandidate(
+  assetKey,
+  candidateId,
+  { button = null } = {},
+) {
+  const context = stageContext(assetKey);
+  const candidate = context?.stage.candidates.find(
+    (item) => item.id === candidateId,
+  );
+  if (!context || !candidate) {
+    announce("候选已不存在，正在刷新页面数据。", "error");
+    await loadData({ quiet: true });
+    return;
+  }
+  const deletion = candidateDeletionState(candidate);
+  if (!deletion.deletable) {
+    announce(deletion.reason, "error");
+    return;
+  }
+  const label =
+    `${context.role.display_name} · ${context.stage.stage_label} · ${candidate.source}`;
+  const confirmed = window.confirm(
+    `确认删除候选「${label}」？\n\n` +
+      "文件会移入 review/head_review/rejected_candidates/user_deleted/，" +
+      "并保留删除记录，需要时可以恢复。",
+  );
+  if (!confirmed) {
+    return;
+  }
+  setButtonsBusy([button], true, "删除中…");
+  try {
+    const result = await api("/api/delete-candidate", {
+      method: "POST",
+      body: JSON.stringify({
+        asset_key: assetKey,
+        candidate_id: candidateId,
+      }),
+    });
+    if (state.drafts.get(assetKey) === candidateId) {
+      state.drafts.delete(assetKey);
+      saveDrafts();
+    }
+    if (state.modal?.candidateId === candidateId) {
+      closeModal();
+    }
+    await loadData({ quiet: true });
+    announce(
+      `候选已删除并移入可恢复隔离区：${result.trash_path}`,
+      "success",
+    );
+  } catch (error) {
+    announce(`删除候选失败：${error.message}`, "error");
+  } finally {
+    setButtonsBusy([button], false);
+  }
+}
+
 function renderJob(job) {
   elements.jobTray.hidden = state.jobDismissed;
   elements.jobTray.classList.toggle("running", job.status === "running");
@@ -978,7 +1049,7 @@ async function pollJob(jobId) {
   }
 }
 
-function setButtonsBusy(buttons, busy) {
+function setButtonsBusy(buttons, busy, busyText = "提交中…") {
   for (const button of buttons) {
     if (!button) {
       continue;
@@ -986,7 +1057,7 @@ function setButtonsBusy(buttons, busy) {
     button.disabled = busy;
     if (busy) {
       button.dataset.originalText = button.textContent;
-      button.textContent = "提交中…";
+      button.textContent = busyText;
     } else if (button.dataset.originalText) {
       button.textContent = button.dataset.originalText;
       delete button.dataset.originalText;
@@ -1032,6 +1103,10 @@ function openModal(assetKey, candidateId) {
     role.description.identity_dna ||
     "暂无造型说明。";
   elements.modalOpenFull.href = candidate.full_url;
+  const deletion = candidateDeletionState(candidate);
+  elements.modalDelete.disabled = !deletion.deletable;
+  elements.modalDelete.title =
+    deletion.reason || "删除此候选并移入可恢复隔离区";
   elements.modal.hidden = false;
   document.body.style.overflow = "hidden";
   document.querySelector(".modal-close").focus();
@@ -1098,6 +1173,15 @@ function handleDocumentClick(event) {
     openMediaFolder(folder.dataset.openFolder).catch((error) =>
       announce(error.message, "error"),
     );
+    return;
+  }
+  const deleteButton = event.target.closest("[data-delete-candidate]");
+  if (deleteButton) {
+    deleteCandidate(
+      deleteButton.dataset.assetKey,
+      deleteButton.dataset.deleteCandidate,
+      { button: deleteButton },
+    ).catch((error) => announce(error.message, "error"));
     return;
   }
   const finalize = event.target.closest("[data-finalize-stage]");
@@ -1279,6 +1363,15 @@ elements.modalSelect.addEventListener("click", () => {
   }
   setDraft(state.modal.assetKey, state.modal.candidateId);
   closeModal();
+});
+
+elements.modalDelete.addEventListener("click", () => {
+  if (!state.modal) {
+    return;
+  }
+  deleteCandidate(state.modal.assetKey, state.modal.candidateId, {
+    button: elements.modalDelete,
+  }).catch((error) => announce(error.message, "error"));
 });
 
 elements.modalOpenFolder.addEventListener("click", () => {

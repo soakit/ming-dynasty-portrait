@@ -22,6 +22,24 @@ GOOD_STYLE = {
 
 
 class CandidateQualityTests(unittest.TestCase):
+    def test_geometric_warp_is_a_hard_rejection(self) -> None:
+        result = quality._apply_geometric_warp_gate(
+            {
+                "score": 97.0,
+                "grade": "excellent",
+                "hard_failures": [],
+                "disqualifying_failures": [],
+            },
+            "productions/candidates/role_prime__warp_tall_123.png",
+        )
+
+        self.assertEqual(result["score"], 0.0)
+        self.assertEqual(result["grade"], "reject")
+        self.assertIn(
+            "geometric_warp_not_allowed",
+            result["disqualifying_failures"],
+        )
+
     def test_candidate_identity_accepts_the_review_floor_detector_score(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "candidate.png"
@@ -99,6 +117,47 @@ class CandidateQualityTests(unittest.TestCase):
             references[:3],
             [finalized.resolve(), source.resolve(), master.resolve()],
         )
+
+    def test_unverified_role_reference_is_not_used_as_identity_truth(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            reference = root / "character_refs/unverified.jpg"
+            reference.parent.mkdir(parents=True)
+            reference.write_bytes(b"image")
+
+            references = quality._reference_candidates(
+                root,
+                role={
+                    "reference": {
+                        "kind": "image",
+                        "relative_path": "character_refs/unverified.jpg",
+                        "status": "unverified-source-metadata",
+                    }
+                },
+                stage={"base_name": "role_prime"},
+                existing=None,
+            )
+
+        self.assertNotIn(reference.resolve(), references)
+
+    def test_style_reference_never_falls_back_to_historical_identity_source(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            style_board = root / "assets/style/609_final_style_board_no_face.png"
+            historical = root / "character_refs/history.png"
+            style_board.parent.mkdir(parents=True)
+            historical.parent.mkdir(parents=True)
+            style_board.write_bytes(b"style")
+            historical.write_bytes(b"history")
+
+            result = quality._style_reference_path(
+                root,
+                base_name="role_prime",
+                finalized_path="",
+            )
+
+        self.assertEqual(result, str(style_board.resolve()))
+        self.assertNotEqual(result, str(historical.resolve()))
 
     def test_style_alignment_detects_an_out_of_distribution_palette_and_flatness(
         self,
@@ -261,6 +320,50 @@ class CandidateQualityTests(unittest.TestCase):
         self.assertIn("face_unmeasurable", result["hard_failures"])
         self.assertIn("face_unmeasurable", result["disqualifying_failures"])
 
+    def test_unmeasurable_reference_uses_style_face_basis(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            candidate = root / "candidate.png"
+            reference = root / "reference.png"
+            candidate.write_bytes(b"candidate")
+            reference.write_bytes(b"reference")
+            jobs = [
+                {
+                    "kind": "head",
+                    "relative_path": "candidate.png",
+                    "sha256": "candidate",
+                    "reference_paths": [str(reference)],
+                }
+            ]
+
+            def extractor(path: Path) -> dict[str, object]:
+                if path.name == "reference.png":
+                    raise ValueError("reference has no measurable face")
+                return {
+                    "face_count": 1,
+                    "embedding": [1.0, 0.0],
+                    "detection": {
+                        "score": 0.95,
+                        "bbox": [100, 100, 400, 500],
+                    },
+                }
+
+            rows = quality._measure_batch(
+                jobs,
+                str(root),
+                str(root / "models"),
+                parallelism=1,
+                extractor=extractor,
+                style_reader=lambda _: dict(GOOD_STYLE),
+            )
+
+        self.assertEqual(rows[0]["quality"]["score_basis"], "style_face")
+        self.assertGreaterEqual(rows[0]["quality"]["score"], 70)
+        self.assertNotIn(
+            "identity_unmeasurable",
+            rows[0]["quality"]["disqualifying_failures"],
+        )
+
     def test_nonstandard_size_is_a_warning_not_an_automatic_deletion(self) -> None:
         result = quality._quality_payload(
             kind="head",
@@ -326,6 +429,30 @@ class CandidateQualityTests(unittest.TestCase):
         self.assertIn("figure:review/candidate.png:abc", index)
         self.assertEqual(index["figure:review/candidate.png:abc"]["score"], 73.5)
         self.assertNotIn("head:review/candidate.png:abc", index)
+
+    def test_does_not_reuse_scores_from_the_previous_quality_version(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "candidate_quality.json"
+            path.write_text(
+                json.dumps(
+                    {
+                        "candidates": [
+                            {
+                                "quality_version": quality.QUALITY_VERSION - 1,
+                                "kind": "head",
+                                "relative_path": "review/candidate.png",
+                                "sha256": "abc",
+                                "score": 73.5,
+                            }
+                        ]
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            index = quality._previous_quality_index(path)
+
+        self.assertEqual(index, {})
 
     def test_legacy_style_only_scores_are_not_reused(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

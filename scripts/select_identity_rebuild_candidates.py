@@ -23,12 +23,16 @@ except ImportError:
 
 
 DEFAULT_IDENTITY_FLOOR = 0.191077
+DEFAULT_DETECTOR_SCORE = float(
+    identity_qa.IDENTITY_THRESHOLD_FLOOR["detector_score"]
+)
 DEFAULT_MODEL_DIR = Path(__file__).resolve().parents[1] / "tmp" / "identity_models"
 DEFAULT_STYLE_THRESHOLDS = {
     "min_flat_ratio": 0.6125,
     "max_edge_density": 0.0833,
     "max_palette_80": 20,
 }
+GEOMETRIC_WARP_TOKEN = "__warp_"
 
 
 def _write_json(path: Path, value: Any) -> None:
@@ -256,8 +260,13 @@ def merge_candidate_manifests(
 
 def _default_identity_extractor(
     model_dir: Path,
+    *,
+    detector_score: float = DEFAULT_DETECTOR_SCORE,
 ) -> Callable[[Path], Mapping[str, Any]]:
-    thresholds = identity_qa.IdentityThresholds(min_face_pixels=64)
+    thresholds = identity_qa.IdentityThresholds(
+        min_face_pixels=64,
+        detector_score=detector_score,
+    )
     detector = identity_qa._onnx_session(model_dir / str(identity_qa.YUNET["name"]))
     recognizer = identity_qa._onnx_session(model_dir / str(identity_qa.SFACE["name"]))
 
@@ -294,6 +303,8 @@ def seed_measurement_state(
     rows = read_measurement_manifest(manifest)
     identity_extractor = identity_extractor or _default_identity_extractor(model_dir)
     latest: dict[str, Mapping[str, Any]] = {}
+    latest_by_sha256: dict[str, Mapping[str, Any]] = {}
+    latest_by_path: dict[str, Mapping[str, Any]] = {}
     ordered_reports = sorted(
         report_paths,
         key=lambda path: (
@@ -308,6 +319,12 @@ def seed_measurement_state(
         for item in value:
             if isinstance(item, Mapping) and item.get("name"):
                 latest[str(item["name"])] = item
+                sha256 = str(item.get("sha256") or "")
+                if sha256:
+                    latest_by_sha256[sha256] = item
+                path = str(item.get("path") or "")
+                if path:
+                    latest_by_path[path] = item
 
     anchor_cache: dict[str, list[float]] = {}
     seeded: list[dict[str, Any]] = []
@@ -316,7 +333,14 @@ def seed_measurement_state(
         name = row["name"]
         candidate_path = Path(row["path"]).resolve()
         anchor_path = Path(row["identity_reference"]).resolve()
-        previous = latest.get(name)
+        candidate_sha256 = (
+            _sha256(candidate_path) if candidate_path.is_file() else ""
+        )
+        previous = (
+            latest.get(name)
+            or latest_by_sha256.get(candidate_sha256)
+            or latest_by_path.get(str(candidate_path))
+        )
         reason = ""
         if previous is None:
             reason = "no prior measurement"
@@ -332,7 +356,7 @@ def seed_measurement_state(
             reason = "prior embedding is missing"
         elif not isinstance(previous.get("style_metrics"), Mapping):
             reason = "prior style metrics are missing"
-        elif str(previous.get("sha256") or "") != _sha256(candidate_path):
+        elif str(previous.get("sha256") or "") != candidate_sha256:
             reason = "candidate hash changed"
         if reason:
             skipped.append({"name": name, "reason": reason})
@@ -415,11 +439,15 @@ def measure_manifest(
     model_dir: Path = DEFAULT_MODEL_DIR,
     identity_extractor: Callable[[Path], Mapping[str, Any]] | None = None,
     style_reader: Callable[[Path], Mapping[str, Any]] | None = None,
+    detector_score: float = DEFAULT_DETECTOR_SCORE,
     seed_reports: Sequence[Path] = (),
     progress: Callable[[str], None] | None = None,
 ) -> list[dict[str, Any]]:
     rows = read_measurement_manifest(manifest)
-    identity_extractor = identity_extractor or _default_identity_extractor(model_dir)
+    identity_extractor = identity_extractor or _default_identity_extractor(
+        model_dir,
+        detector_score=detector_score,
+    )
     style_reader = style_reader or _default_style_reader()
     if seed_reports:
         seed_report = seed_measurement_state(
@@ -516,10 +544,17 @@ def _qualification_reasons(
     identity_floor: float,
     style_thresholds: Mapping[str, float],
     identity_optional: bool = False,
+    min_face_area: int = 4096,
 ) -> list[str]:
     reasons: list[str] = []
+    if GEOMETRIC_WARP_TOKEN in (
+        f"{record.get('path') or ''}:{record.get('name') or ''}"
+    ):
+        reasons.append("geometric_warp_not_allowed")
     if int(record.get("face_count") or 0) != 1:
         reasons.append("face_count_not_one")
+    if int(record.get("face_area") or 0) < int(min_face_area):
+        reasons.append("face_area_below_floor")
     identity = record.get("identity_similarity")
     if not identity_optional:
         if identity is None:
@@ -584,6 +619,7 @@ def select_measured_candidates(
             identity_floor=identity_floor,
             style_thresholds=style_thresholds,
             identity_optional=base_name in identity_optional,
+            min_face_area=min_face_area,
         )
         if reasons:
             rejected[base_name].append(
@@ -724,6 +760,7 @@ def select_measured_candidates_milp(
             identity_floor=identity_floor,
             style_thresholds=style_thresholds,
             identity_optional=base_name in identity_optional,
+            min_face_area=min_face_area,
         )
         if reasons:
             rejected[base_name].append(
@@ -984,6 +1021,11 @@ def _parser() -> argparse.ArgumentParser:
         dest="seed_reports",
     )
     parser.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL_DIR)
+    parser.add_argument(
+        "--detector-score",
+        type=float,
+        default=DEFAULT_DETECTOR_SCORE,
+    )
     parser.add_argument("--identity-floor", type=float, default=DEFAULT_IDENTITY_FLOOR)
     parser.add_argument(
         "--identity-optional-base",
@@ -1020,6 +1062,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         state_file=state_file,
         model_dir=args.model_dir,
         seed_reports=tuple(args.seed_reports or ()),
+        detector_score=args.detector_score,
         progress=lambda message: print(message, flush=True),
     )
     expected_bases = sorted(

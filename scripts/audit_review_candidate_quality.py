@@ -29,6 +29,10 @@ DEFAULT_QUARANTINE = Path("review/head_review/rejected_candidates")
 DEFAULT_MODEL_DIR = ROOT / "tmp" / "identity_models"
 
 IDENTITY_FLOOR = 0.191077
+TRUSTED_IDENTITY_REFERENCE_STATUSES = {
+    "confirmed portrait",
+    "verified-name-matched-reference",
+}
 STYLE_THRESHOLDS = {
     "min_flat_ratio": 0.6125,
     "max_edge_density": 0.0833,
@@ -63,7 +67,8 @@ STYLE_ONLY_WEIGHTS = {
     "style": 0.60,
     "face": 0.40,
 }
-QUALITY_VERSION = 3
+QUALITY_VERSION = 5
+GEOMETRIC_WARP_TOKEN = "__warp_"
 STYLE_ALIGNMENT_SCALES = {
     "flat_ratio": 0.18,
     "edge_density": 0.035,
@@ -204,7 +209,12 @@ def _reference_candidates(
         ]
     )
     reference = role.get("reference")
-    if isinstance(reference, Mapping) and reference.get("kind") == "image":
+    if (
+        isinstance(reference, Mapping)
+        and reference.get("kind") == "image"
+        and str(reference.get("status") or "")
+        in TRUSTED_IDENTITY_REFERENCE_STATUSES
+    ):
         values.append(str(reference.get("relative_path") or ""))
     result: list[Path] = []
     seen: set[str] = set()
@@ -229,7 +239,7 @@ def _collect_review_jobs(root: Path) -> list[dict[str, Any]]:
     except ImportError:
         from audit_609_style_head_refinement import compute_style_metrics  # type: ignore[no-redef]
 
-    data = head_review_app.build_review_data(root)
+    data = head_review_app.build_review_data(root, strict_delivery=False)
     jobs: list[dict[str, Any]] = []
     seen: set[str] = set()
     style_reference_cache: dict[str, dict[str, Any] | None] = {}
@@ -265,21 +275,21 @@ def _collect_review_jobs(root: Path) -> list[dict[str, Any]]:
                             if isinstance(finalization, Mapping)
                             else ""
                         )
-                        reference_text = (
-                            finalized_path
-                            if finalized_path
-                            and (root / finalized_path).is_file()
-                            else reference_paths[0]
+                        reference_text = _style_reference_path(
+                            root,
+                            base_name=str(stage.get("base_name") or ""),
+                            finalized_path=finalized_path,
                         )
-                        reference_key = _normalized_path(reference_text)
-                        if reference_key not in style_reference_cache:
-                            try:
-                                style_reference_cache[reference_key] = (
-                                    compute_style_metrics(Path(reference_text))
-                                )
-                            except Exception:
-                                style_reference_cache[reference_key] = None
-                        style_reference_metrics = style_reference_cache[reference_key]
+                        if reference_text:
+                            reference_key = _normalized_path(reference_text)
+                            if reference_key not in style_reference_cache:
+                                try:
+                                    style_reference_cache[reference_key] = (
+                                        compute_style_metrics(Path(reference_text))
+                                    )
+                                except Exception:
+                                    style_reference_cache[reference_key] = None
+                            style_reference_metrics = style_reference_cache[reference_key]
                     jobs.append(
                         {
                             "candidate_id": candidate.get("id"),
@@ -296,6 +306,35 @@ def _collect_review_jobs(root: Path) -> list[dict[str, Any]]:
                         }
                     )
     return jobs
+
+
+def _style_reference_path(
+    root: Path,
+    *,
+    base_name: str,
+    finalized_path: str = "",
+) -> str:
+    candidates = [
+        finalized_path,
+        (
+            f"productions/609_882_head_style_postpass_20261207/"
+            f"heads_style_balanced_final_1792x1024/{base_name}.png"
+        ),
+        (
+            f"productions/609_style_heads_1_608_20261207/"
+            f"heads_final_1792x1024/{base_name}.png"
+        ),
+        "assets/style/609_final_style_board_no_face.png",
+    ]
+    for value in candidates:
+        if not value:
+            continue
+        path = Path(value)
+        if not path.is_absolute():
+            path = root / path
+        if path.is_file():
+            return str(path.resolve())
+    return ""
 
 
 def _style_alignment(
@@ -488,6 +527,30 @@ def _quality_payload(
         "disqualifying_failures": disqualifying_failures,
         "quality_version": QUALITY_VERSION,
     }
+
+
+def _apply_geometric_warp_gate(
+    quality: Mapping[str, Any],
+    relative_path: str,
+) -> dict[str, Any]:
+    result = dict(quality)
+    if GEOMETRIC_WARP_TOKEN not in _normalized_path(relative_path):
+        return result
+    hard_failures = list(result.get("hard_failures") or [])
+    disqualifying_failures = list(result.get("disqualifying_failures") or [])
+    if "geometric_warp_not_allowed" not in hard_failures:
+        hard_failures.append("geometric_warp_not_allowed")
+    if "geometric_warp_not_allowed" not in disqualifying_failures:
+        disqualifying_failures.append("geometric_warp_not_allowed")
+    result.update(
+        {
+            "score": 0.0,
+            "grade": "reject",
+            "hard_failures": hard_failures,
+            "disqualifying_failures": disqualifying_failures,
+        }
+    )
+    return result
 
 
 def _load_face_tools(model_dir: Path):
@@ -719,7 +782,7 @@ def _measure_batch(
             identity_reference=identity_reference,
             style_metrics=style_metrics,
             face_measured=True,
-            identity_required=bool(job.get("reference_paths")),
+            identity_required=bool(reference_metrics),
             style_reference_metrics=style_reference_metrics,
         )
         return record
@@ -1035,7 +1098,10 @@ def audit_candidate_quality(
             f"{job.get('sha256')}"
         )
         record = evaluated[key]
-        quality = record["quality"]
+        quality = _apply_geometric_warp_gate(
+            record["quality"],
+            str(job.get("relative_path") or ""),
+        )
         protected = _is_protected(
             job,
             protected_paths=protected_paths,
@@ -1139,9 +1205,12 @@ def audit_candidate_quality(
             continue
         if candidate.get("quality_version") != QUALITY_VERSION:
             continue
+        relative_path = _normalized_path(candidate.get("relative_path"))
+        if not relative_path or not (root / relative_path).is_file():
+            continue
         key = (
             f"{candidate.get('kind') or 'head'}:"
-            f"{_normalized_path(candidate.get('relative_path'))}:"
+            f"{relative_path}:"
             f"{candidate.get('sha256')}"
         )
         merged_candidates[key] = dict(candidate)

@@ -31,10 +31,16 @@ EPISODE_END = 882
 STATE_ROOT = Path("review/head_review/state")
 FINALIZED_ROOT = Path("review/head_review/finalized_heads")
 REGENERATED_ROOT = Path("review/head_review/candidates")
+STRICT_DELIVERY_ROOTS = (
+    Path("productions/621_882_head_candidates_20261209/selected_621_882_strict"),
+    Path("productions/621_700_head_candidates_20261209/selected_621_700_strict"),
+)
 JOBS_ROOT = Path("review/head_review/jobs")
 JOBS_STATE_ROOT = Path("review/head_review/state/jobs")
 THUMBNAIL_ROOT = Path("review/head_review/.cache/thumbs")
 CANDIDATE_QUALITY_MANIFEST = Path("review/head_review/candidate_quality.json")
+CANDIDATE_DELETION_ROOT = Path("review/head_review/rejected_candidates/user_deleted")
+REFERENCE_AUDIT = Path("character_refs/_reference_audit.json")
 
 HEAD_CANDIDATE_SOURCES_609_882 = (
     ("当前正式版", Path("assets/character_heads")),
@@ -58,8 +64,28 @@ HEAD_CANDIDATE_SOURCES_609_882 = (
         Path("productions/609_882_head_style_refinement_20261207/candidates"),
     ),
     (
+        "621-700 本轮",
+        Path("productions/621_700_head_candidates_20261209/candidates"),
+    ),
+    (
         "身份重建候选",
         Path("productions/609_identity_global_rebuild_20261208/candidates"),
+    ),
+    (
+        "621-882 本轮",
+        Path("productions/621_882_head_candidates_20261209/candidates"),
+    ),
+    (
+        "621-882 风格修正",
+        Path("productions/621_882_head_candidates_20261209/style_postpass"),
+    ),
+    (
+        "621-882 风格修正2",
+        Path("productions/621_882_head_candidates_20261209/style_postpass2"),
+    ),
+    (
+        "621-882 风格修正3",
+        Path("productions/621_882_head_candidates_20261209/style_postpass3"),
     ),
 )
 FIGURE_CANDIDATE_SOURCES_609_882 = (
@@ -111,6 +137,22 @@ HEAD_CANDIDATE_SOURCES_1_608 = (
         "第六轮返工",
         Path("productions/609_style_heads_1_608_round6_20261207/candidates"),
     ),
+    (
+        "621-882 本轮",
+        Path("productions/621_882_head_candidates_20261209/candidates"),
+    ),
+    (
+        "621-882 风格修正",
+        Path("productions/621_882_head_candidates_20261209/style_postpass"),
+    ),
+    (
+        "621-882 风格修正2",
+        Path("productions/621_882_head_candidates_20261209/style_postpass2"),
+    ),
+    (
+        "621-882 风格修正3",
+        Path("productions/621_882_head_candidates_20261209/style_postpass3"),
+    ),
 )
 LIBRARY_CONFIGS = {
     "1_608": {
@@ -158,6 +200,10 @@ PRESENTATION_REUSE = {
 
 
 class ReviewDataError(RuntimeError):
+    pass
+
+
+class ProtectedCandidateError(ValueError):
     pass
 
 
@@ -358,7 +404,27 @@ def _asset_candidates(
     base_name: str,
     kind: str,
     quality_index: Mapping[str, Mapping[str, Any]] | None = None,
+    *,
+    strict_delivery: bool = True,
 ) -> list[dict[str, Any]]:
+    if kind == "head" and strict_delivery:
+        for relative_root, label in (
+            (STRICT_DELIVERY_ROOTS[0], "621-882 严格合格"),
+            (STRICT_DELIVERY_ROOTS[1], "621-700 严格合格"),
+        ):
+            delivery_paths = _candidate_paths(root / relative_root, base_name)
+            if delivery_paths:
+                return [
+                    _candidate_record(
+                        root,
+                        path,
+                        label,
+                        kind,
+                        quality_index,
+                    )
+                    for path in delivery_paths
+                ]
+
     library = LIBRARY_CONFIGS[library_id]
     seen_hashes: set[str] = set()
     candidates: list[dict[str, Any]] = []
@@ -431,31 +497,144 @@ def _stage_candidates(root: Path, base_name: str) -> list[dict[str, Any]]:
     return _asset_candidates(root, LIBRARY_ID, base_name, "head")
 
 
-def _reference_record(root: Path, role: Mapping[str, Any]) -> dict[str, Any]:
-    value = str(role.get("reference_file") or "").strip()
-    path = root / value if value else None
-    if path is not None and path.is_file():
-        relative_path = _relative(root, path)
-        sha256 = _sha256(path)
-        reference_id = _media_id("reference", f"{relative_path}:{sha256}")
-        width, height = _image_size(path)
-        return {
-            "kind": "image",
-            "id": reference_id,
-            "relative_path": relative_path,
-            "sha256": sha256,
-            "width": width,
-            "height": height,
-            "thumb_url": f"/media/{reference_id}?variant=thumb",
-            "full_url": f"/media/{reference_id}?variant=full",
-            "status": role.get("reference_status") or "",
-            "source_url": role.get("reference_url") or "",
-        }
-    return {
+def _load_reference_audit_index(
+    root: Path,
+) -> dict[str, Mapping[str, Any]]:
+    audit = _read_json(root / REFERENCE_AUDIT, {"references": []})
+    records = audit.get("references", [])
+    if not isinstance(records, list):
+        return {}
+    index: dict[str, Mapping[str, Any]] = {}
+    for record in records:
+        if not isinstance(record, dict):
+            continue
+        role_ids = record.get("role_ids")
+        if not isinstance(role_ids, list):
+            continue
+        rank = (
+            str(record.get("reviewed_at") or ""),
+            str(record.get("status") or "") == "verified",
+        )
+        for role_id_value in role_ids:
+            role_id = str(role_id_value or "").strip()
+            if not role_id:
+                continue
+            current = index.get(role_id)
+            current_rank = (
+                (
+                    str(current.get("reviewed_at") or ""),
+                    str(current.get("status") or "") == "verified",
+                )
+                if current is not None
+                else ("", False)
+            )
+            if current is None or rank >= current_rank:
+                index[role_id] = record
+    return index
+
+
+def _missing_reference(
+    status: str,
+    reason: str,
+    audit_record: Mapping[str, Any] | None,
+) -> dict[str, Any]:
+    result: dict[str, Any] = {
         "kind": "missing",
-        "status": role.get("reference_status") or "",
-        "reason": role.get("reference_audit_reason")
-        or "该角色没有通过核验的历史参考图",
+        "status": status,
+        "reason": reason,
+    }
+    if audit_record is not None:
+        result.update(
+            {
+                "rejection_code": audit_record.get("rejection_code") or "",
+                "reviewed_at": audit_record.get("reviewed_at") or "",
+            }
+        )
+    return result
+
+
+def _reference_record(
+    root: Path,
+    role: Mapping[str, Any],
+    audit_record: Mapping[str, Any] | None,
+) -> dict[str, Any]:
+    role_status = str(role.get("reference_status") or "").strip()
+    if audit_record is None:
+        result = _missing_reference(
+            "not-audited",
+            "该参考图未列入单人物与身份一致性核验清单，已按无可靠参考图处理。",
+            None,
+        )
+        result["role_status"] = role_status
+        return result
+
+    audit_status = str(audit_record.get("status") or "").strip()
+    if audit_status != "verified":
+        reason = str(
+            audit_record.get("rejection_reason")
+            or audit_record.get("reason")
+            or "参考图未通过单人物与身份一致性核验，已按无可靠参考图处理。"
+        ).strip()
+        return _missing_reference(
+            audit_status or role_status or "rejected",
+            reason,
+            audit_record,
+        )
+    if audit_record.get("person_or_statue") is not True:
+        return _missing_reference(
+            "rejected-non-person",
+            "参考图审计未确认画面是目标人物画像或人物雕像，已按无可靠参考图处理。",
+            audit_record,
+        )
+
+    expected_sha256 = str(audit_record.get("sha256") or "").strip().lower()
+    value = str(audit_record.get("local_file") or "").strip()
+    if not value or not expected_sha256:
+        return _missing_reference(
+            "audit-incomplete",
+            "参考图审计记录缺少本地文件或 SHA-256，未向网页暴露图片。",
+            audit_record,
+        )
+    path = root / value
+    try:
+        relative_path = _relative(root, path)
+    except ValueError:
+        return _missing_reference(
+            "audit-path-invalid",
+            "参考图审计路径超出项目目录，已拒绝展示。",
+            audit_record,
+        )
+    if not path.is_file():
+        return _missing_reference(
+            "audit-file-missing",
+            "审计通过的首选参考图文件不存在，已按无可靠参考图处理。",
+            audit_record,
+        )
+    sha256 = _sha256(path)
+    if sha256 != expected_sha256:
+        return _missing_reference(
+            "audit-hash-mismatch",
+            "参考图文件与审计 SHA-256 不一致，已拒绝展示。",
+            audit_record,
+        )
+
+    reference_id = _media_id("reference", f"{relative_path}:{sha256}")
+    width, height = _image_size(path)
+    return {
+        "kind": "image",
+        "id": reference_id,
+        "relative_path": relative_path,
+        "sha256": sha256,
+        "width": width,
+        "height": height,
+        "thumb_url": f"/media/{reference_id}?variant=thumb",
+        "full_url": f"/media/{reference_id}?variant=full",
+        "status": audit_status,
+        "role_status": role_status,
+        "source_url": audit_record.get("verified_source_page")
+        or role.get("reference_url")
+        or "",
+        "reviewed_at": audit_record.get("reviewed_at") or "",
     }
 
 
@@ -543,6 +722,59 @@ def _load_release_approvals(
     return result
 
 
+def _normalized_candidate_path(value: object) -> str:
+    return str(value or "").replace("\\", "/").lstrip("./")
+
+
+def _candidate_protection_sets(
+    finalized_assets: Mapping[str, Any],
+    release_approvals: Mapping[tuple[str, str, str, str], Mapping[str, Any]],
+) -> tuple[set[str], set[str]]:
+    paths: set[str] = set()
+    hashes: set[str] = set()
+    for value in finalized_assets.values():
+        if not isinstance(value, Mapping):
+            continue
+        for key in ("source_path", "finalized_path"):
+            path = _normalized_candidate_path(value.get(key))
+            if path:
+                paths.add(path)
+        sha256 = str(value.get("sha256") or "")
+        if sha256:
+            hashes.add(sha256)
+    for value in release_approvals.values():
+        path = _normalized_candidate_path(value.get("path"))
+        if path:
+            paths.add(path)
+        sha256 = str(value.get("sha256") or "")
+        if sha256:
+            hashes.add(sha256)
+    return paths, hashes
+
+
+def _candidate_protection_reason(
+    candidate: Mapping[str, Any],
+    protected_paths: set[str],
+    protected_hashes: set[str],
+) -> str:
+    relative_path = _normalized_candidate_path(candidate.get("relative_path"))
+    sha256 = str(candidate.get("sha256") or "")
+    if relative_path in protected_paths or sha256 in protected_hashes:
+        return "该候选已定稿或属于正式发布资产，不能删除"
+    padded = f"/{relative_path}"
+    protected_markers = (
+        "/assets/",
+        "/finalized_heads/",
+        "/finalized_figures/",
+        "/selected/",
+        "/heads_final_",
+        "/heads_style_balanced_final_",
+    )
+    if any(marker in padded for marker in protected_markers):
+        return "该图片属于正式资产或最终交付目录，不能删除"
+    return ""
+
+
 def _build_asset_record(
     root: Path,
     *,
@@ -554,6 +786,7 @@ def _build_asset_record(
     finalized_assets: Mapping[str, Any],
     release_approvals: Mapping[tuple[str, str, str, str], Mapping[str, Any]],
     quality_index: Mapping[str, Mapping[str, Any]] | None = None,
+    strict_delivery: bool = True,
 ) -> dict[str, Any]:
     asset_key = f"{library_id}:{role_id}:{stage_id}:{kind}"
     candidates = _asset_candidates(
@@ -562,25 +795,108 @@ def _build_asset_record(
         base_name,
         kind,
         quality_index,
+        strict_delivery=strict_delivery,
     )
+    candidates_by_id = {
+        str(candidate["id"]): candidate
+        for candidate in candidates
+    }
+    candidates_by_sha256 = {
+        str(candidate["sha256"]): candidate
+        for candidate in candidates
+    }
+
+    def matching_candidate(value: Mapping[str, Any]) -> dict[str, Any] | None:
+        candidate = candidates_by_id.get(str(value.get("candidate_id") or ""))
+        if candidate is not None:
+            return candidate
+        return candidates_by_sha256.get(str(value.get("sha256") or ""))
+
+    def append_finalized_archive(
+        *,
+        sha256: str,
+        path_text: str,
+    ) -> dict[str, Any] | None:
+        existing = candidates_by_sha256.get(sha256)
+        if existing is not None:
+            return existing
+        if not path_text:
+            return None
+        path = Path(path_text)
+        if not path.is_absolute():
+            path = root / path
+        path = path.resolve()
+        try:
+            path.relative_to(root)
+        except ValueError:
+            return None
+        if not path.is_file():
+            return None
+        record = _candidate_record(
+            root,
+            path,
+            "已定稿归档",
+            kind,
+            quality_index,
+        )
+        if record["sha256"] in candidates_by_sha256:
+            return candidates_by_sha256[record["sha256"]]
+        candidates.append(record)
+        candidates_by_id[str(record["id"])] = record
+        candidates_by_sha256[str(record["sha256"])] = record
+        return record
+
     finalization = finalized_assets.get(asset_key)
     if isinstance(finalization, dict):
         finalization = {
             **finalization,
             "approval_kind": "workspace_finalization",
         }
+    else:
+        finalization = next(
+            (
+                {
+                    **value,
+                    "approval_kind": "workspace_finalization",
+                }
+                for value in finalized_assets.values()
+                if isinstance(value, Mapping)
+                and str(value.get("kind") or "") == kind
+                and str(value.get("role_id") or "") == role_id
+                and str(value.get("stage_id") or "") == stage_id
+            ),
+            None,
+        )
     approval = release_approvals.get((library_id, kind, role_id, stage_id))
+    if approval is None:
+        approval = next(
+            (
+                value
+                for (_, approval_kind, approval_role, approval_stage), value
+                in release_approvals.items()
+                if approval_kind == kind
+                and approval_role == role_id
+                and approval_stage == stage_id
+            ),
+            None,
+        )
     if not finalization and approval is not None:
         approved_path = str(approval.get("path") or "").replace("\\", "/")
-        candidate = next(
+        candidate = candidates_by_sha256.get(
+            str(approval.get("sha256") or "")
+        ) or next(
             (
                 item
                 for item in candidates
                 if item["relative_path"] == approved_path
-                and item["sha256"] == approval.get("sha256")
             ),
             None,
         )
+        if candidate is None:
+            candidate = append_finalized_archive(
+                sha256=str(approval.get("sha256") or ""),
+                path_text=approved_path,
+            )
         if candidate is not None:
             finalization = {
                 "approval_kind": "release_approval",
@@ -594,6 +910,32 @@ def _build_asset_record(
                 "reason": approval.get("reason") or "",
                 "approval_report": approval.get("approval_report") or "",
             }
+    if isinstance(finalization, dict):
+        candidate = matching_candidate(finalization)
+        if candidate is None:
+            candidate = append_finalized_archive(
+                sha256=str(finalization.get("sha256") or ""),
+                path_text=str(
+                    finalization.get("finalized_path")
+                    or finalization.get("source_path")
+                    or ""
+                ),
+            )
+        if candidate is not None:
+            finalization["candidate_id"] = candidate["id"]
+            finalization["sha256"] = candidate["sha256"]
+    protected_paths, protected_hashes = _candidate_protection_sets(
+        finalized_assets,
+        release_approvals,
+    )
+    for candidate in candidates:
+        reason = _candidate_protection_reason(
+            candidate,
+            protected_paths,
+            protected_hashes,
+        )
+        candidate["deletable"] = not bool(reason)
+        candidate["delete_blocked_reason"] = reason
     candidates.sort(
         key=lambda item: (
             item["id"] != (finalization or {}).get("candidate_id"),
@@ -637,7 +979,26 @@ def _load_candidate_quality(
             "/",
         ).casefold()
         if sha256:
-            index[sha256] = candidate
+            existing = index.get(sha256)
+            existing_quality = (
+                existing.get("quality")
+                if isinstance(existing, Mapping)
+                and isinstance(existing.get("quality"), Mapping)
+                else existing
+            )
+            existing_score = (
+                float(existing_quality.get("score") or -1)
+                if isinstance(existing_quality, Mapping)
+                else -1.0
+            )
+            candidate_quality = (
+                candidate.get("quality")
+                if isinstance(candidate.get("quality"), Mapping)
+                else candidate
+            )
+            candidate_score = float(candidate_quality.get("score") or -1)
+            if existing is None or candidate_score >= existing_score:
+                index[sha256] = candidate
         if relative_path:
             index[relative_path] = candidate
     return index
@@ -648,12 +1009,14 @@ def build_review_data(
     *,
     start_episode: int = EPISODE_START,
     end_episode: int = EPISODE_END,
+    strict_delivery: bool = True,
 ) -> dict[str, Any]:
     root = root.resolve()
     episode_texts = _episode_texts(root)
     finalization_state = _load_finalization_state(root)
     release_approvals = _load_release_approvals(root)
     quality_index = _load_candidate_quality(root)
+    reference_audit_index = _load_reference_audit_index(root)
     finalized_assets = finalization_state.get("assets", {})
     if not isinstance(finalized_assets, dict):
         finalized_assets = {}
@@ -704,6 +1067,7 @@ def build_review_data(
                         finalized_assets=finalized_assets,
                         release_approvals=release_approvals,
                         quality_index=quality_index,
+                        strict_delivery=strict_delivery,
                     )
                     for kind in ASSET_KIND_CONFIGS
                 }
@@ -776,13 +1140,18 @@ def build_review_data(
             identity_card = role_value.get("identity_card")
             if not isinstance(identity_card, dict):
                 identity_card = {}
+            reference = _reference_record(
+                root,
+                role_value,
+                reference_audit_index.get(role_id),
+            )
             description = {
                 "identity_dna": role_value.get("identity_dna") or "",
                 "costume": role_value.get("costume") or "",
                 "archetype": role_value.get("archetype") or "",
                 "review_zh": identity_card.get("review_zh") or "",
                 "portrait_description": role_value.get("portrait_description") or "",
-                "reference_status": role_value.get("reference_status") or "",
+                "reference_status": reference.get("status") or "",
             }
             roles.append(
                 {
@@ -792,7 +1161,7 @@ def build_review_data(
                     "display_name": role_value.get("display_name") or role_id,
                     "first_episode": first_episode,
                     "appearances": appearances,
-                    "reference": _reference_record(root, role_value),
+                    "reference": reference,
                     "description": description,
                     "stages": stages,
                 }
@@ -965,6 +1334,100 @@ def finalize_selections(
     state["updated_at"] = datetime.now(timezone.utc).isoformat()
     _write_json_atomic(root / STATE_ROOT / "finalizations.json", state)
     return state
+
+
+def delete_review_candidate(
+    root: Path = ROOT,
+    *,
+    asset_key: str,
+    candidate_id: str,
+    data: Mapping[str, Any] | None = None,
+) -> dict[str, Any]:
+    root = root.resolve()
+    review_data = data or build_review_data(root)
+    _, _, asset = _find_asset(review_data, asset_key)
+    candidate = next(
+        (
+            value
+            for value in asset.get("candidates", [])
+            if value.get("id") == candidate_id
+        ),
+        None,
+    )
+    if candidate is None:
+        raise ValueError(
+            f"candidate does not belong to asset {asset_key}: {candidate_id}"
+        )
+
+    relative_path = _normalized_candidate_path(candidate.get("relative_path"))
+    source_path = (root / relative_path).resolve()
+    try:
+        source_path.relative_to(root)
+    except ValueError as error:
+        raise ValueError("candidate path is outside the project") from error
+    if not source_path.is_file():
+        raise ValueError(f"candidate file is missing: {source_path}")
+    actual_sha256 = _sha256(source_path)
+    if actual_sha256 != candidate["sha256"]:
+        raise ValueError(
+            f"candidate changed since review data was built: {source_path}"
+        )
+
+    finalization_state = _load_finalization_state(root)
+    finalized_assets = finalization_state.get("assets", {})
+    if not isinstance(finalized_assets, Mapping):
+        finalized_assets = {}
+    release_approvals = _load_release_approvals(root)
+    protected_paths, protected_hashes = _candidate_protection_sets(
+        finalized_assets,
+        release_approvals,
+    )
+    protection_reason = _candidate_protection_reason(
+        candidate,
+        protected_paths,
+        protected_hashes,
+    )
+    if protection_reason:
+        raise ProtectedCandidateError(protection_reason)
+
+    deleted_at = datetime.now(timezone.utc)
+    event_id = uuid.uuid4().hex
+    event_name = (
+        f"{deleted_at.strftime('%Y%m%dT%H%M%S%fZ')}__{event_id[:12]}"
+    )
+    event_root = root / CANDIDATE_DELETION_ROOT / event_name
+    destination = (event_root / "files" / relative_path).resolve()
+    destination.relative_to(event_root.resolve())
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(source_path), str(destination))
+
+    thumbnail_pattern = f"{candidate_id}-*.jpg"
+    thumbnail_dir = root / THUMBNAIL_ROOT
+    if thumbnail_dir.is_dir():
+        for thumbnail in thumbnail_dir.glob(thumbnail_pattern):
+            if thumbnail.is_file():
+                thumbnail.unlink()
+
+    record = {
+        "schema_version": 1,
+        "event_id": event_id,
+        "deleted_at": deleted_at.isoformat(),
+        "asset_key": asset_key,
+        "library_id": asset.get("library_id"),
+        "kind": asset.get("kind"),
+        "candidate_id": candidate_id,
+        "candidate_source": candidate.get("source") or "",
+        "original_path": relative_path,
+        "sha256": candidate["sha256"],
+        "trash_path": destination.relative_to(root).as_posix(),
+        "recoverable": True,
+    }
+    record_path = event_root / "deletion.json"
+    _write_json_atomic(record_path, record)
+    return {
+        **record,
+        "deletion_record_path": record_path.relative_to(root).as_posix(),
+    }
 
 
 def build_regeneration_rows(
@@ -1173,6 +1636,22 @@ class ReviewApplication:
         )
         self.refresh()
         return result
+
+    def delete_candidate(
+        self,
+        asset_key: str,
+        candidate_id: str,
+    ) -> dict[str, Any]:
+        with self._lock:
+            self.refresh()
+            result = delete_review_candidate(
+                self.root,
+                asset_key=asset_key,
+                candidate_id=candidate_id,
+                data=self.data,
+            )
+            self.refresh()
+            return result
 
     def _persist_job(self, job: Mapping[str, Any]) -> None:
         _write_json_atomic(
@@ -1489,6 +1968,18 @@ class HeadReviewRequestHandler(BaseHTTPRequestHandler):
                     self.server.app.finalize(items),
                 )
                 return
+            if parsed.path == "/api/delete-candidate":
+                asset_key = payload.get("asset_key")
+                candidate_id = payload.get("candidate_id")
+                if not isinstance(asset_key, str) or not asset_key:
+                    raise ValueError("asset_key is required")
+                if not isinstance(candidate_id, str) or not candidate_id:
+                    raise ValueError("candidate_id is required")
+                self._send_json(
+                    HTTPStatus.OK,
+                    self.server.app.delete_candidate(asset_key, candidate_id),
+                )
+                return
             if parsed.path == "/api/regenerate":
                 asset_keys = payload.get("asset_keys")
                 if not isinstance(asset_keys, list):
@@ -1508,6 +1999,8 @@ class HeadReviewRequestHandler(BaseHTTPRequestHandler):
                 )
                 return
             self._send_error_json(HTTPStatus.NOT_FOUND, "not found")
+        except ProtectedCandidateError as error:
+            self._send_error_json(HTTPStatus.CONFLICT, str(error))
         except ValueError as error:
             status = (
                 HTTPStatus.NOT_FOUND

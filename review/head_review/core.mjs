@@ -14,6 +14,18 @@ export function stageHasCandidate(stage, candidateId) {
   );
 }
 
+export function candidateDeletionState(candidate) {
+  if (candidate?.deletable === false) {
+    return {
+      deletable: false,
+      reason:
+        candidate.delete_blocked_reason ||
+        "该候选受定稿或正式发布规则保护，不能删除。",
+    };
+  }
+  return { deletable: true, reason: "" };
+}
+
 export function projectReviewDataForKind(data, kind) {
   const roles = [];
   for (const role of data?.roles ?? []) {

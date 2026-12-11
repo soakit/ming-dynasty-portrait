@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import {
+  candidateDeletionState,
   filterReviewRoles,
   normalizeReviewFilters,
   projectReviewDataForKind,
@@ -102,6 +103,23 @@ test("recognizes a candidate already chosen for a stage", () => {
 
   assert.equal(stageHasCandidate(stage, "candidate-xu"), true);
   assert.equal(stageHasCandidate(stage, "candidate-missing"), false);
+});
+
+test("respects server-side candidate deletion protection", () => {
+  assert.deepEqual(candidateDeletionState({ deletable: true }), {
+    deletable: true,
+    reason: "",
+  });
+  assert.deepEqual(
+    candidateDeletionState({
+      deletable: false,
+      delete_blocked_reason: "已定稿候选受保护",
+    }),
+    {
+      deletable: false,
+      reason: "已定稿候选受保护",
+    },
+  );
 });
 
 test("filters by first episode when a role predates manifest coverage", () => {
