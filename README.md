@@ -62,6 +62,33 @@ py -3 scripts\release_manifest.py validate-selection `
 其中 138 个真实身份阶段拥有头像候选，3 个表现状态复用 prime 身份；
 本轮不生成全身图、不安装候选、不写发布审批。
 
+621-700 集按当前角色库、分场与出现集数去重后共有 56 个唯一头图阶段、52 个角色。
+最新严格交付位于
+[`productions/621_700_head_candidates_20261209/`](productions/621_700_head_candidates_20261209/README.md)。
+严格合格池包含 598 张候选，每阶段选出 3 张，共 168 张；最低分 `70.0`，
+中位分 `87.5`。168 个 SHA-256 全部唯一，联合身份门禁 `accepted`，
+跨角色违规 `0`，最大跨角色相似度 `0.540322`，最低同角色阶段相似度
+`0.512567`。审片页的头图标签当前显示 61 张库卡片（含 5 张跨库重复卡片），
+“待定稿 1”属于全身图标签，不是头图统计。完整规则与复现命令见
+[`docs/CHARACTER_PORTRAITS_621_700.md`](docs/CHARACTER_PORTRAITS_621_700.md)。
+
+621-882 全量严格候选池已覆盖 132 个唯一人物阶段、128 个角色，共 1,283 张
+严格合格候选，当前活动池未保护低质数量为 `0`。全量联合 v7 门禁已
+`accepted`：132/132 阶段，跨角色违规 `0`，最大跨角色相似度 `0.548362`，
+最低同角色阶段相似度 `0.512567`。最终交付为
+`productions/621_882_head_candidates_20261209/selected_621_882_strict/`
+中的 396 张候选，最低分 `70.0`，396 个 SHA-256 全部唯一。
+每阶段的联合代表图固定后，其余两张按实测风格距离从严格合格池中选择，避免把不同
+渲染管线且画风差异明显的候选混在同一组；已定稿候选通过候选 ID、内容哈希和同角色
+阶段记录继续显示为“已定稿”，不会因三选目录更新重新变成待定稿。
+海盗汪直另用“历史参考图”和“高相似但风格错误图”分别重建三张；最终三张全部来自
+历史参考重绘组，风格距离 `0–0.114`。风格错误锚点组因历史参考身份不足
+`0.191077` 已移入可恢复隔离区。
+完整结果见
+[`productions/621_882_head_candidates_20261209/README.md`](productions/621_882_head_candidates_20261209/README.md)
+和
+[`docs/CHARACTER_PORTRAITS_621_882.md`](docs/CHARACTER_PORTRAITS_621_882.md)。
+
 2026-12-07 新增的确定性 609 平涂后处理结果见
 [`productions/609_882_head_style_postpass_20261207/`](productions/609_882_head_style_postpass_20261207/README.md)。
 最终候选目录为 `heads_style_balanced_final_1792x1024/`，138 张均为
@@ -99,14 +126,14 @@ py -3 scripts\audit_project_state.py
 当前结果：
 
 - 两套角色圣经共 249 个角色记录、292 个年龄/状态阶段，合并后为 248 个去重人物。
-- 参考审计包含 166 条记录：128 条已验证图像记录、38 个无参考图人物。
-- 52 张首选馆藏图和 211 张原始网络参考图；图片来源元数据使用仓库相对路径，
-  211/211 张图的路径与 SHA-256 全部有效。
-- 60 张身份卡覆盖全部 38 个无参考图人物；六维视觉依据之间的最高相似度为
+- 参考审计包含 248 条记录：131 条已验证图像记录、117 个无参考图人物。
+- 52 张首选馆藏图和 132 张原始网络参考图；图片来源元数据使用仓库相对路径，
+  132/132 张图的路径与 SHA-256 全部有效。
+- 126 张身份卡覆盖全部 117 个无参考图人物；六维视觉依据之间的最高相似度为
   `0.1594`，低于 `0.30` 硬阈值。
 - 正式人物资产目录当前为 13 张头像、12 张全身图，12/149 个阶段完整。
 - 发布契约共 584 项，已批准 16 项，缺失 568 项。
-- 34 个 Markdown 文档中的本地链接全部有效。
+- 78 个 Markdown 文档中的本地链接全部有效。
 
 机器快照见
 [`character_refs/_project_state.json`](character_refs/_project_state.json)。
@@ -143,7 +170,7 @@ Excel 包含：
 3. `来源统计`
 4. `说明`
 
-当前 248 人中，128 条已验证图像记录覆盖 129 个角色 ID（嘉靖帝与朱厚熜合并为一行），38 人因原图不是人物、来源指向错误人物或属于影视演员照而明确标记“无参考图”。核验清单和逐条证据保存在 `character_refs/_reference_audit.json`。
+当前 248 人中，131 条已验证图像记录覆盖 132 个角色 ID（嘉靖帝与朱厚熜合并为一行），117 人因原图不是人物、来源指向错误人物、影视演员照或无法通过单人物身份审计而明确标记“无参考图”。核验清单和逐条证据保存在 `character_refs/_reference_audit.json`。
 
 所有预览图都来自本项目内图片文件。点击“打开参考图”“打开头像”或“打开全身图”单元格，可直接打开对应原始文件。
 
@@ -288,11 +315,35 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 执行报告：`character_refs/_no_reference_portrait_curation_report.json`
 - 工具：`scripts/curate_no_reference_portraits.py`
 
-首轮错误人物图还有蒋太后、张忠等 4 个旧拒绝角色。现已把其中仍缺卡的蒋太后、张忠也纳入策展和双语身份卡流程；2026-12-08 又将剧照误配的仇鸾纳入同一流程，当前 38 个无参考图人物全部有完整身份卡。
+首轮错误人物图还有蒋太后、张忠等 4 个旧拒绝角色。现已把其中仍缺卡的蒋太后、张忠也纳入策展和双语身份卡流程；2026-12-08 又将剧照误配的仇鸾纳入同一流程。2026-12-10 再隔离 82 张总表未接受、但角色圣经仍残留的参考文件，包括郭子兴；随后按用户提供的直接图片来源恢复郭子兴、李善长、陈友谅和徐寿辉。当前 117 个无参考图人物全部有身份卡。
 
 ```powershell
 py -3 scripts\curate_no_reference_portraits.py
 py -3 scripts\curate_no_reference_portraits.py --execute
+```
+
+### baike.com 正脸参考候选
+
+2026-12-10 新增 `scripts/collect_baike_com_reference_candidates.py`。它从
+`621-882` 仍走描述模式的角色出发，解析 baike.com 快懂百科页面、处理同名人物
+歧义、排除影视与群像题注，并用 YuNet 强制单脸、脸区面积和正脸几何门禁。
+历史群像只有在题注确认人物身份、主脸显著大于其他脸且主脸为正脸时才允许裁切，
+原图与裁切框一并保留。
+
+候选只写 `character_refs/_review_candidates/2026-12-10_baike_com/`，不会改动
+参考审计、角色圣经、发布清单或生成清单。本次在站点触发验证码前保留并复核了
+26 个角色素材，得到 12 个自动门禁候选；完整状态、联系表与限制见
+`docs/BAIKE_COM_REFERENCE_CANDIDATES_20261210.md`。
+
+```powershell
+py -3 scripts\collect_baike_com_reference_candidates.py `
+  --output-dir character_refs\_review_candidates\2026-12-10_baike_com `
+  --workers 4 `
+  --max-images 12
+
+py -3 scripts\collect_baike_com_reference_candidates.py `
+  --recover-existing `
+  --output-dir character_refs\_review_candidates\2026-12-10_baike_com
 ```
 
 ### 413 处理
@@ -326,6 +377,7 @@ py -3 scripts\build_character_reference_table.py
 - 候选卡按“已定稿优先，其余按分数从高到低”展示；
 - 头图与全身图分别使用 `1792×1024` 和 `736×1312` 的格式与风格门槛；
 - `review/head_review/candidates/` 中生成的全身候选会进入页面“全身图”视图。
+- 候选卡与详情弹窗支持删除；文件会移入 `review/head_review/rejected_candidates/user_deleted/` 并保留 SHA-256 删除记录，已定稿和正式发布资产禁止删除。
 
 后台刚生成、尚未进入质量清单的新图只显示“未评分”，不会再显示成 `0` 或纯风格高分；下一次审计会将其固化。
 
@@ -344,14 +396,56 @@ py -3 scripts\audit_review_candidate_quality.py --workers 4 --apply
 明显不合格的候选会从审片源目录移入
 `review/head_review/rejected_candidates/`，页面不再展示；审计记录保留原路径、SHA-256、评分、分项指标和淘汰原因。已定稿候选、正式发布资产和 `selected/` 资产永远受保护，即使自动指标偏低也不会移动。
 
+## 头图生成 Skill
+
+项目内新增了 `generate-ming-character-heads` Skill，位于
+`.codex/skills/generate-ming-character-heads/`。它把角色阶段解析、身份参考优先级、
+609 定稿画风、三路候选、1600 字符请求预算、可恢复生图、文件完整性检查和联合门禁
+串成一条 fail-closed 流程，并明确禁止直接覆盖正式头图或发布审批。
+
+```powershell
+py -3 .codex\skills\generate-ming-character-heads\scripts\head_skill.py doctor
+
+py -3 .codex\skills\generate-ming-character-heads\scripts\head_skill.py `
+  plan --base-name jiajing_prime `
+  --output-dir productions\609_head_rebuild_YYYYMMDD
+```
+
+生成后使用同一 Skill 的 `verify` 命令校验 PNG 尺寸、三候选完整性和 SHA-256
+唯一性，并生成联合选择所需的 `candidate_pool.csv`。详细工作流、参考图规则和硬门禁
+见该 Skill 的 `SKILL.md` 与 `references/`。
+
+## 全身图生成 Skill
+
+项目内新增了 `generate-ming-character-figures` Skill，位于
+`.codex/skills/generate-ming-character-figures/`。它只接受正式发布或人工定稿且
+SHA-256 匹配的头图，先生成并验证同人上半身身份锚点，再生成 `736×1312` 全身候选。
+锚点要求身份相似度不低于 `0.60`、上一位领先不低于 `0.05`；全身图要求相似度不低于
+`0.50`，并强制单脸、完整头到脚、双脚可见、构图与 609 平涂风格门禁。
+
+```powershell
+py -3 .codex\skills\generate-ming-character-figures\scripts\figure_skill.py doctor
+
+py -3 .codex\skills\generate-ming-character-figures\scripts\figure_skill.py `
+  plan --base-name jiajing_prime `
+  --output-dir productions\609_figure_rebuild_YYYYMMDD
+```
+
+完整链路还包含 `anchor-gate`、`figure-plan`、`verify` 和 `final-gate`，禁止贴脸、
+跨人物锚点、降低阈值、覆盖正式资产或把候选自动提交发布。详细命令见该 Skill 的
+`SKILL.md` 与 `references/`。
+
 ## 测试
 
 ```powershell
 py -3 -m unittest tests.test_collect_character_references
+py -3 -m unittest tests.test_collect_baike_com_reference_candidates
 py -3 -m unittest tests.test_reference_audit
 py -3 -m unittest tests.test_build_character_reference_table
 py -3 -m unittest tests.test_cleanup_non609_reference_style
 py -3 -m unittest tests.test_curate_no_reference_portraits
+py -3 -m unittest tests.test_head_generation_skill
+py -3 -m unittest tests.test_figure_generation_skill
 py -3 scripts\audit_project_state.py
 py -3 -m unittest discover -s tests
 ```
