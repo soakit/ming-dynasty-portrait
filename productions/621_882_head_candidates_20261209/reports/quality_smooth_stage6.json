@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "base_count": 1,
+  "candidate_count": 4,
+  "source_limit": 2,
+  "profile_count": 4,
+  "target_size": [
+    1792,
+    1024
+  ],
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "nurhaci_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__boost_s1_nz50c3.png",
+      "source_sha256": "1469439d5adf77f0bb8e83038d89b74df14d9f86f3e7f4a0ce61aa347f670a5f",
+      "profile": {
+        "name": "gentle16",
+        "scale": 1.0,
+        "colors": 16,
+        "blur": 0.2
+      },
+      "target_size": [
+        1792,
+        1024
+      ],
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__smooth_s1_gentle16.png",
+      "sha256": "327d060ac930f862e675b6d6f9bc8eb72439e1893fd2e21fec9d495de8c126e2"
+    },
+    {
+      "base_name": "nurhaci_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__boost_s1_nz50c3.png",
+      "source_sha256": "1469439d5adf77f0bb8e83038d89b74df14d9f86f3e7f4a0ce61aa347f670a5f",
+      "profile": {
+        "name": "gentle12",
+        "scale": 1.0,
+        "colors": 12,
+        "blur": 0.3
+      },
+      "target_size": [
+        1792,
+        1024
+      ],
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__smooth_s1_gentle12.png",
+      "sha256": "e0d3cedff463b43ecb350b7d2cbeb3b2377fe67ef8f06bfb9cf2146ed82d3211"
+    },
+    {
+      "base_name": "nurhaci_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__boost_s1_nz50c3.png",
+      "source_sha256": "1469439d5adf77f0bb8e83038d89b74df14d9f86f3e7f4a0ce61aa347f670a5f",
+      "profile": {
+        "name": "gentle8",
+        "scale": 1.0,
+        "colors": 8,
+        "blur": 0.4
+      },
+      "target_size": [
+        1792,
+        1024
+      ],
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__smooth_s1_gentle8.png",
+      "sha256": "9871c0c0b639df75d8bdd0c792ec4b273a1f46cf18bfae5f102a34abd8b0c7c2"
+    },
+    {
+      "base_name": "nurhaci_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__boost_s1_nz50c3.png",
+      "source_sha256": "1469439d5adf77f0bb8e83038d89b74df14d9f86f3e7f4a0ce61aa347f670a5f",
+      "profile": {
+        "name": "gentleds85",
+        "scale": 0.85,
+        "colors": 12,
+        "blur": 0.2
+      },
+      "target_size": [
+        1792,
+        1024
+      ],
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__smooth_s1_gentleds85.png",
+      "sha256": "5f4b1a1e36517482435d5104a5eb640dfab007303f78fff4b43f1c6c5d7e490e"
+    }
+  ]
+}

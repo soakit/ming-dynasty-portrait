@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "status": "diagnosed",
+  "candidate_count": 843,
+  "base_count": 132,
+  "incompatibility_count": 9711,
+  "rejected_geometric_warp_count": 384,
+  "minimum_violation_count": 17,
+  "solver_status": 1,
+  "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "selected": {
+    "anda_prime": {
+      "name": "anda_prime__qualified_08a83f6794b7",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\anda_prime__c01.png",
+      "identity_similarity": null
+    },
+    "atai_prime": {
+      "name": "atai_prime__qualified_4075470af96f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\atai_prime__c01.png",
+      "identity_similarity": null
+    },
+    "cao_wenzhao_prime": {
+      "name": "cao_wenzhao_prime__qualified_2d3de6a1c4b0",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\cao_wenzhao_prime.png",
+      "identity_similarity": null
+    },
+    "chen_dong_prime": {
+      "name": "chen_dong_prime__qualified_0c923d3c1529",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\chen_dong_prime__c02.png",
+      "identity_similarity": null
+    },
+    "chen_lin_prime": {
+      "name": "chen_lin_prime__qualified_4e975fe53fb2",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\chen_lin_prime__c03.png",
+      "identity_similarity": 0.465104
+    },
+    "chen_qiyu_prime": {
+      "name": "chen_qiyu_prime__qualified_de2d265206f6",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\chen_qiyu_prime__c03.png",
+      "identity_similarity": null
+    },
+    "cui_chengxiu_prime": {
+      "name": "cui_chengxiu_prime__qualified_355cf66528d9",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\cui_chengxiu_prime__c03.png",
+      "identity_similarity": null
+    },
+    "daishan_prime": {
+      "name": "daishan_prime__qualified_a917519f4bb8",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\daishan_prime__boost_s1_edge52.png",
+      "identity_similarity": 0.564771
+    },
+    "deng_zilong_prime": {
+      "name": "deng_zilong_prime__qualified_cad701fc789b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\deng_zilong_prime__c01.png",
+      "identity_similarity": null
+    },
+    "dong_yiyuan_prime": {
+      "name": "dong_yiyuan_prime__qualified_9b77f8f0fce6",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\dong_yiyuan_prime__boost_s1_edge44.png",
+      "identity_similarity": null
+    },
+    "dorgon_prime": {
+      "name": "dorgon_prime__qualified_38fbe9d9075a",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\dorgon_prime__c01.png",
+      "identity_similarity": null
+    },
+    "du_song_prime": {
+      "name": "du_song_prime__qualified_ff45af9d00ea",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\du_song_prime.png",
+      "identity_similarity": null
+    },
+    "feng_bao_prime": {
+      "name": "feng_bao_prime__qualified_84e28f32a7db",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\feng_bao_prime__c01.png",
+      "identity_similarity": null
+    },
+    "gao_panlong_prime": {
+      "name": "gao_panlong_prime__qualified_90f7f0c157d7",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\gao_panlong_prime__c01.png",
+      "identity_similarity": 0.705596
+    },
+    "gao_yingxiang_prime": {
+      "name": "gao_yingxiang_prime__qualified_32767fc094ee",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\gao_yingxiang_prime__boost_s2_p84.png",
+      "identity_similarity": null
+    },
+    "giocangga_prime": {
+      "name": "giocangga_prime__qualified_939f11f0e3c8",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\giocangga_prime__c01.png",
+      "identity_similarity": null
+    },
+    "gu_lin_prime": {
+      "name": "gu_lin_prime__qualified_84b5b0d359b1",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\gu_lin_prime.png",
+      "identity_similarity": 0.589583
+    },
+    "gu_xiancheng_prime": {
+      "name": "gu_xiancheng_prime__qualified_fa98281e25b3",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\gu_xiancheng_prime__c01.png",
+      "identity_similarity": 0.742042
+    },
+    "hai_rui_prime": {
+      "name": "hai_rui_prime__qualified_09181101bb54",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\hai_rui_prime__boost_s1_p85soft.png",
+      "identity_similarity": null
+    },
+    "he_xinyi_prime": {
+      "name": "he_xinyi_prime__qualified_26be229f205d",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\he_xinyi_prime__boost_s2_p74.png",
+      "identity_similarity": null
+    },
+    "hong_chengchou_prime": {
+      "name": "hong_chengchou_prime__qualified_7a8ef4879a3c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\hong_chengchou_prime__c01.png",
+      "identity_similarity": 0.685325
+    },
+    "hong_taiji_prime": {
+      "name": "hong_taiji_prime__qualified_fa6fc6c03249",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\hong_taiji_prime.png",
+      "identity_similarity": 0.475925
+    },
+    "hu_zongxian_prime": {
+      "name": "hu_zongxian_prime__qualified_1269aaabe6c1",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\heads_final_1792x1024\\hu_zongxian_prime.png",
+      "identity_similarity": null
+    },
+    "huang_daozhou_prime": {
+      "name": "huang_daozhou_prime__qualified_a48f8e85a39f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\huang_daozhou_prime__c01.png",
+      "identity_similarity": null
+    },
+    "jiajing_prime": {
+      "name": "jiajing_prime__qualified_21f7e677bf3c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\jiajing_prime__c01.png",
+      "identity_similarity": 0.588905
+    },
+    "jiao_shengguang_prime": {
+      "name": "jiao_shengguang_prime__qualified_5536d5e8cb1f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\jiao_shengguang_prime__c01.png",
+      "identity_similarity": null
+    },
+    "jingwen_prime": {
+      "name": "jingwen_prime__qualified_7f4f0fe7b832",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\jingwen_prime__c01.png",
+      "identity_similarity": null
+    },
+    "kato_kiyomasa_prime": {
+      "name": "kato_kiyomasa_prime__qualified_fec65486efa1",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\kato_kiyomasa_prime__c01.png",
+      "identity_similarity": 0.741755
+    },
+    "ke_shi_prime": {
+      "name": "ke_shi_prime__qualified_e96fd097ed8e",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\ke_shi_prime__c01.png",
+      "identity_similarity": null
+    },
+    "kong_youde_prime": {
+      "name": "kong_youde_prime__qualified_d6cc073c137d",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\kong_youde_prime__boost_s2_p64.png",
+      "identity_similarity": null
+    },
+    "konishi_yukinaga_prime": {
+      "name": "konishi_yukinaga_prime__qualified_4db4cc0ed7fa",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\konishi_yukinaga_prime.png",
+      "identity_similarity": null
+    },
+    "li_chengliang_prime": {
+      "name": "li_chengliang_prime__qualified_51aeb2c40c8b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\li_chengliang_prime__c01.png",
+      "identity_similarity": 0.460347
+    },
+    "li_rubai_prime": {
+      "name": "li_rubai_prime__qualified_e197fd9e074c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\li_rubai_prime__c01.png",
+      "identity_similarity": 0.571146
+    },
+    "li_rusong_prime": {
+      "name": "li_rusong_prime__qualified_049f308270e1",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\li_rusong_prime__c01.png",
+      "identity_similarity": 0.689747
+    },
+    "li_sancai_prime": {
+      "name": "li_sancai_prime__qualified_eab09ba88068",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\li_sancai_prime__c01.png",
+      "identity_similarity": null
+    },
+    "li_taihou_prime": {
+      "name": "li_taihou_prime__qualified_3ab36afc8afd",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\li_taihou_prime__c01.png",
+      "identity_similarity": null
+    },
+    "li_tianchong_prime": {
+      "name": "li_tianchong_prime__qualified_4528a14b3937",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\candidates\\li_tianchong_prime__balanced.png",
+      "identity_similarity": 0.276158
+    },
+    "li_xuanshi_prime": {
+      "name": "li_xuanshi_prime__qualified_783847900475",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\li_xuanshi_prime__c01.png",
+      "identity_similarity": null
+    },
+    "li_zicheng_prime": {
+      "name": "li_zicheng_prime__qualified_27ae4ef597ea",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\li_zicheng_prime__boost_s2_p98low.png",
+      "identity_similarity": 0.540083
+    },
+    "lin_run_prime": {
+      "name": "lin_run_prime__qualified_5c0bd65225d2",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\lin_run_prime__stylized.png",
+      "identity_similarity": null
+    },
+    "liu_ting_prime": {
+      "name": "liu_ting_prime__qualified_12828050e170",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\liu_ting_prime__boost_s2_p64.png",
+      "identity_similarity": 0.54245
+    },
+    "longqing_prime": {
+      "name": "longqing_prime__qualified_9a6ac5afdd48",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\longqing_prime__c01.png",
+      "identity_similarity": 0.84387
+    },
+    "lu_xiangsheng_prime": {
+      "name": "lu_xiangsheng_prime__qualified_e8f77eac7328",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\lu_xiangsheng_prime__c01.png",
+      "identity_similarity": 0.77252
+    },
+    "luo_longwen_prime": {
+      "name": "luo_longwen_prime__qualified_dd40cf12febb",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\luo_longwen_prime__boost_s1_p64.png",
+      "identity_similarity": 0.398719
+    },
+    "ma_gui_prime": {
+      "name": "ma_gui_prime__qualified_92464408d1be",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\ma_gui_prime.png",
+      "identity_similarity": null
+    },
+    "ma_lin_prime": {
+      "name": "ma_lin_prime__qualified_84f714d90a4b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\ma_lin_prime__c01.png",
+      "identity_similarity": null
+    },
+    "ma_ye_prime": {
+      "name": "ma_ye_prime__qualified_94d645ec2b61",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\ma_ye_prime__geometry.png",
+      "identity_similarity": null
+    },
+    "man_gui_prime": {
+      "name": "man_gui_prime__qualified_adbf3b5b1cc6",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\man_gui_prime__boost_s1_p94flat.png",
+      "identity_similarity": null
+    },
+    "mao_haifeng_prime": {
+      "name": "mao_haifeng_prime__qualified_88d854dac94b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\mao_haifeng_prime__stylized.png",
+      "identity_similarity": null
+    },
+    "mao_wenlong_prime": {
+      "name": "mao_wenlong_prime__qualified_e7fe5df7f48b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\mao_wenlong_prime__c01.png",
+      "identity_similarity": null
+    },
+    "nikan_wailan_prime": {
+      "name": "nikan_wailan_prime__qualified_fec64abb68e7",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\nikan_wailan_prime.png",
+      "identity_similarity": null
+    },
+    "nurhaci_prime": {
+      "name": "nurhaci_prime__qualified_e9f717479594",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\nurhaci_prime.png",
+      "identity_similarity": 0.600801
+    },
+    "qi_jiguang_elder": {
+      "name": "qi_jiguang_elder__qualified_651cc306dc2f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\qi_jiguang_elder__c01.png",
+      "identity_similarity": 0.726353
+    },
+    "qi_jiguang_prime": {
+      "name": "qi_jiguang_prime__qualified_c1d3b8d3a151",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\qi_jiguang_prime__c01.png",
+      "identity_similarity": 0.63958
+    },
+    "qian_qianyi_prime": {
+      "name": "qian_qianyi_prime__qualified_9c78cebb19c7",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\qian_qianyi_prime__boost_s2_edge76.png",
+      "identity_similarity": 0.615366
+    },
+    "ryu_seong_ryong_prime": {
+      "name": "ryu_seong_ryong_prime__qualified_755fb6a1a5d8",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\ryu_seong_ryong_prime__c01.png",
+      "identity_similarity": 0.502855
+    },
+    "seonjo_prime": {
+      "name": "seonjo_prime__qualified_900a0ceb50f5",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\seonjo_prime__c01.png",
+      "identity_similarity": null
+    },
+    "shao_daxia_prime": {
+      "name": "shao_daxia_prime__qualified_602ef2bbe44d",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\shao_daxia_prime.png",
+      "identity_similarity": null
+    },
+    "shen_shixing_prime": {
+      "name": "shen_shixing_prime__qualified_56603398edf8",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_shixing_prime__boost_s1_p84.png",
+      "identity_similarity": null
+    },
+    "shen_weijing_prime": {
+      "name": "shen_weijing_prime__qualified_ec620b375db3",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\shen_weijing_prime.png",
+      "identity_similarity": null
+    },
+    "shen_yiguan_prime": {
+      "name": "shen_yiguan_prime__qualified_b4dcc4420151",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\shen_yiguan_prime__c01.png",
+      "identity_similarity": null
+    },
+    "shi_xing_prime": {
+      "name": "shi_xing_prime__qualified_bdce6161c6fd",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\shi_xing_prime.png",
+      "identity_similarity": null
+    },
+    "shimazu_yoshihiro_prime": {
+      "name": "shimazu_yoshihiro_prime__qualified_0a179c1f8987",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\shimazu_yoshihiro_prime__c01.png",
+      "identity_similarity": 0.611537
+    },
+    "song_yingchang_prime": {
+      "name": "song_yingchang_prime__qualified_5cba50b51837",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\song_yingchang_prime__c01.png",
+      "identity_similarity": 0.649071
+    },
+    "sun_chengzong_prime": {
+      "name": "sun_chengzong_prime__qualified_05142b50dd5a",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\sun_chengzong_prime.png",
+      "identity_similarity": 0.662785
+    },
+    "sun_chuanting_prime": {
+      "name": "sun_chuanting_prime__qualified_71c548e551e5",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\sun_chuanting_prime__c01.png",
+      "identity_similarity": 0.50684
+    },
+    "taksi_prime": {
+      "name": "taksi_prime__qualified_367684cd8646",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\taksi_prime__c01.png",
+      "identity_similarity": null
+    },
+    "tan_lun_prime": {
+      "name": "tan_lun_prime__qualified_ed00afae6a97",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\tan_lun_prime__boost_s1_edge92.png",
+      "identity_similarity": 0.522588
+    },
+    "tang_shunzhi_prime": {
+      "name": "tang_shunzhi_prime__qualified_a513e3f8cdcc",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\tang_shunzhi_prime__c01.png",
+      "identity_similarity": 0.710232
+    },
+    "tang_xianzu_prime": {
+      "name": "tang_xianzu_prime__qualified_0c2f500a7169",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\tang_xianzu_prime__c01.png",
+      "identity_similarity": 0.632494
+    },
+    "toyotomi_hideyoshi_prime": {
+      "name": "toyotomi_hideyoshi_prime__qualified_a522a02cba21",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\toyotomi_hideyoshi_prime.png",
+      "identity_similarity": null
+    },
+    "wang_an_prime": {
+      "name": "wang_an_prime__qualified_817a356ced50",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wang_an_prime.png",
+      "identity_similarity": null
+    },
+    "wang_bengu_prime": {
+      "name": "wang_bengu_prime__qualified_920ed9bdf992",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\wang_bengu_prime__c01.png",
+      "identity_similarity": null
+    },
+    "wang_chonggu_prime": {
+      "name": "wang_chonggu_prime__qualified_0d9f02ad2720",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_chonggu_prime__c01.png",
+      "identity_similarity": null
+    },
+    "wang_cuiqiao_prime": {
+      "name": "wang_cuiqiao_prime__qualified_b72d5d778e7e",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_cuiqiao_prime__geometry.png",
+      "identity_similarity": null
+    },
+    "wang_dachen_prime": {
+      "name": "wang_dachen_prime__qualified_852cba4e8457",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_dachen_prime.png",
+      "identity_similarity": null
+    },
+    "wang_furen_prime": {
+      "name": "wang_furen_prime__qualified_731bc344436d",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_furen_prime__balanced.png",
+      "identity_similarity": null
+    },
+    "wang_gao_prime": {
+      "name": "wang_gao_prime__qualified_808fad6b1077",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\wang_gao_prime__c01.png",
+      "identity_similarity": null
+    },
+    "wang_huazhen_prime": {
+      "name": "wang_huazhen_prime__qualified_176a944b5da8",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_huazhen_prime__c01.png",
+      "identity_similarity": null
+    },
+    "wang_jiabing_prime": {
+      "name": "wang_jiabing_prime__qualified_fe6ab5418100",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_jiabing_prime.png",
+      "identity_similarity": 0.473798
+    },
+    "wang_shizhen_prime": {
+      "name": "wang_shizhen_prime__qualified_b09b8500e96c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\wang_shizhen_prime__c01.png",
+      "identity_similarity": 0.754705
+    },
+    "wang_xijue_prime": {
+      "name": "wang_xijue_prime__qualified_a289e95f8ad0",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_xijue_prime__boost_s2_p74.png",
+      "identity_similarity": null
+    },
+    "wang_zhi_eunuch_prime": {
+      "name": "wang_zhi_eunuch_prime__qualified_1c5120b67d5e",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_zhi_eunuch_prime__boost_s2_p74.png",
+      "identity_similarity": null
+    },
+    "wang_zhi_prime": {
+      "name": "wang_zhi_prime__qualified_5d82c3ca1f7c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_zhi_prime__refstyle_c03.png",
+      "identity_similarity": 0.427551
+    },
+    "wang_zhicai_prime": {
+      "name": "wang_zhicai_prime__qualified_367fabbe4f82",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_zhicai_prime__c01.png",
+      "identity_similarity": 0.473207
+    },
+    "wanli_prime": {
+      "name": "wanli_prime__qualified_b434b1b299e9",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\wanli_prime__c01.png",
+      "identity_similarity": 0.353533
+    },
+    "wei_zhongxian_prime": {
+      "name": "wei_zhongxian_prime__qualified_076a541e9d45",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wei_zhongxian_prime__boost_s1_edge36.png",
+      "identity_similarity": 0.553017
+    },
+    "wen_tiren_prime": {
+      "name": "wen_tiren_prime__qualified_d6e6a39c2060",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wen_tiren_prime__boost_s1_edge76.png",
+      "identity_similarity": 0.48435
+    },
+    "wu_weizhong_prime": {
+      "name": "wu_weizhong_prime__qualified_e3b94b46a614",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__boost_s2_p64.png",
+      "identity_similarity": 0.562098
+    },
+    "xia_zheng_prime": {
+      "name": "xia_zheng_prime__qualified_57ee62634489",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xia_zheng_prime.png",
+      "identity_similarity": null
+    },
+    "xie_jin_prime": {
+      "name": "xie_jin_prime__qualified_9be5fce5399b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\xie_jin_prime__ainc.png",
+      "identity_similarity": 0.330335
+    },
+    "xiong_tingbi_prime": {
+      "name": "xiong_tingbi_prime__qualified_18f5d40e8efc",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\xiong_tingbi_prime__c01.png",
+      "identity_similarity": null
+    },
+    "xiong_wencan_prime": {
+      "name": "xiong_wencan_prime__qualified_f57ce45f17f5",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\xiong_wencan_prime__c01.png",
+      "identity_similarity": null
+    },
+    "xu_hai_prime": {
+      "name": "xu_hai_prime__qualified_a9e979878404",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\xu_hai_prime__sep_brow_nose.png",
+      "identity_similarity": null
+    },
+    "xu_hong_prime": {
+      "name": "xu_hong_prime__qualified_1c786a900d2c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xu_hong_prime.png",
+      "identity_similarity": null
+    },
+    "xu_qianxue_prime": {
+      "name": "xu_qianxue_prime__qualified_f4b31d618a85",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\xu_qianxue_prime__c01.png",
+      "identity_similarity": 0.369659
+    },
+    "xu_wei_late": {
+      "name": "xu_wei_late__qualified_5c7f91afa219",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_wei_late.png",
+      "identity_similarity": null
+    },
+    "xu_wei_prime": {
+      "name": "xu_wei_prime__qualified_f0bc794b43c9",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\xu_wei_prime__boost_s2_p92.png",
+      "identity_similarity": null
+    },
+    "xu_weixue_prime": {
+      "name": "xu_weixue_prime__qualified_70561d931827",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\xu_weixue_prime__c01.png",
+      "identity_similarity": null
+    },
+    "xu_xiake_prime": {
+      "name": "xu_xiake_prime__qualified_ca5652b6f392",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\xu_xiake_prime__c01.png",
+      "identity_similarity": 0.693187
+    },
+    "yan_song_elder": {
+      "name": "yan_song_elder__qualified_007683c73020",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__identity_blend_s1_235df3bb15.png",
+      "identity_similarity": 0.221206
+    },
+    "yan_song_minister": {
+      "name": "yan_song_minister__qualified_976bf2375398",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\yan_song_minister__ainc.png",
+      "identity_similarity": 0.158975
+    },
+    "yang_hao_prime": {
+      "name": "yang_hao_prime__qualified_1a291d800335",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\yang_hao_prime__c01.png",
+      "identity_similarity": null
+    },
+    "yang_lian_prime": {
+      "name": "yang_lian_prime__qualified_6df06bd03ffa",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\yang_lian_prime.png",
+      "identity_similarity": 0.483572
+    },
+    "yang_shen_prime": {
+      "name": "yang_shen_prime__qualified_9de6ccbb358a",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\yang_shen_prime__c01.png",
+      "identity_similarity": 0.665147
+    },
+    "yang_sichang_prime": {
+      "name": "yang_sichang_prime__qualified_0b0f64d68d90",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\yang_sichang_prime__c01.png",
+      "identity_similarity": 0.534097
+    },
+    "ye_xianggao_prime": {
+      "name": "ye_xianggao_prime__qualified_b95c70d689cb",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\ye_xianggao_prime__c01.png",
+      "identity_similarity": 0.419367
+    },
+    "yi_sun_sin_prime": {
+      "name": "yi_sun_sin_prime__qualified_61b4c5afe38b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\yi_sun_sin_prime__c01.png",
+      "identity_similarity": 0.725449
+    },
+    "yin_shidan_prime": {
+      "name": "yin_shidan_prime__qualified_a8ce513d5059",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yin_shidan_prime__c01.png",
+      "identity_similarity": null
+    },
+    "yu_dayou_elder": {
+      "name": "yu_dayou_elder__qualified_922cf7c62abd",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yu_dayou_elder__boost_s1_fullsoft12.png",
+      "identity_similarity": 0.671292
+    },
+    "yu_dayou_prime": {
+      "name": "yu_dayou_prime__qualified_2aaaa01d4a52",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yu_dayou_prime__boost_s1_m55a.png",
+      "identity_similarity": 0.640274
+    },
+    "yuan_chonghuan_prime": {
+      "name": "yuan_chonghuan_prime__qualified_f6448c4f164f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yuan_chonghuan_prime__c01.png",
+      "identity_similarity": 0.54758
+    },
+    "zhang_cha_prime": {
+      "name": "zhang_cha_prime__qualified_9801b5c6618e",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\zhang_cha_prime__c01.png",
+      "identity_similarity": null
+    },
+    "zhang_jing_prime": {
+      "name": "zhang_jing_prime__qualified_000ebe39d13f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_pilot_20261207\\candidates\\zhang_jing_prime__ainc.png",
+      "identity_similarity": null
+    },
+    "zhang_siwei_prime": {
+      "name": "zhang_siwei_prime__qualified_056ebdfeda0d",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\zhang_siwei_prime__c01.png",
+      "identity_similarity": 0.67517
+    },
+    "zhang_wenda_prime": {
+      "name": "zhang_wenda_prime__qualified_b1004d7ff168",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\zhang_wenda_prime__c01.png",
+      "identity_similarity": 0.673637
+    },
+    "zhang_xianzhong_prime": {
+      "name": "zhang_xianzhong_prime__qualified_2274c567944f",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zhang_xianzhong_prime__smooth_s1_u42.png",
+      "identity_similarity": null
+    },
+    "zhao_nanxing_prime": {
+      "name": "zhao_nanxing_prime__qualified_5eae89445973",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\zhao_nanxing_prime__c01.png",
+      "identity_similarity": 0.717167
+    },
+    "zhao_quan_prime": {
+      "name": "zhao_quan_prime__qualified_6cbe3a15461c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\zhao_quan_prime__sep_broad.png",
+      "identity_similarity": null
+    },
+    "zhao_wenhua_prime": {
+      "name": "zhao_wenhua_prime__qualified_fe03da8b7111",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_identity_global_rebuild_20261208\\candidates\\zhao_wenhua_prime__stylized.png",
+      "identity_similarity": null
+    },
+    "zhao_zhenji_prime": {
+      "name": "zhao_zhenji_prime__qualified_52913e89ecdf",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zhao_zhenji_prime__restore_s1_r20.png",
+      "identity_similarity": null
+    },
+    "zheng_guifei_prime": {
+      "name": "zheng_guifei_prime__qualified_d743aa6c2646",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zheng_guifei_prime.png",
+      "identity_similarity": null
+    },
+    "zheng_guotai_prime": {
+      "name": "zheng_guotai_prime__qualified_b2f1f0d788fd",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zheng_guotai_prime.png",
+      "identity_similarity": null
+    },
+    "zhou_yanru_prime": {
+      "name": "zhou_yanru_prime__qualified_b830e51dd636",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass3\\zhou_yanru_prime__c01.png",
+      "identity_similarity": null
+    },
+    "zhu_changluo_prime": {
+      "name": "zhu_changluo_prime__qualified_b0df1e48b972",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\zhu_changluo_prime__c01.png",
+      "identity_similarity": 0.594032
+    },
+    "zhu_changxun_prime": {
+      "name": "zhu_changxun_prime__qualified_1fc2a2cff1fb",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zhu_changxun_prime__c01.png",
+      "identity_similarity": 0.63742
+    },
+    "zhu_youjian_prime": {
+      "name": "zhu_youjian_prime__qualified_18e10e486b7b",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zhu_youjian_prime__c01.png",
+      "identity_similarity": 0.603287
+    },
+    "zhu_youxiao_prime": {
+      "name": "zhu_youxiao_prime__qualified_d848e64980be",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zhu_youxiao_prime__c01.png",
+      "identity_similarity": 0.63449
+    },
+    "zou_yinglong_prime": {
+      "name": "zou_yinglong_prime__qualified_5c08780b510c",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass\\zou_yinglong_prime__c01.png",
+      "identity_similarity": null
+    },
+    "zu_chengxun_prime": {
+      "name": "zu_chengxun_prime__qualified_5d6c5c1edc75",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zu_chengxun_prime.png",
+      "identity_similarity": null
+    },
+    "zu_dashou_prime": {
+      "name": "zu_dashou_prime__qualified_d5c3856d2d54",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\zu_dashou_prime__boost_s1_zr10.png",
+      "identity_similarity": 0.476124
+    },
+    "zuo_guangdou_prime": {
+      "name": "zuo_guangdou_prime__qualified_34c92f2ccabe",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\style_postpass2\\zuo_guangdou_prime__c01.png",
+      "identity_similarity": 0.696954
+    }
+  },
+  "violations": [
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "cao_wenzhao_prime__qualified_2d3de6a1c4b0",
+      "second": "nikan_wailan_prime__qualified_fec64abb68e7",
+      "similarity": 0.55465
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "cao_wenzhao_prime__qualified_2d3de6a1c4b0",
+      "second": "shao_daxia_prime__qualified_602ef2bbe44d",
+      "similarity": 0.630296
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "cao_wenzhao_prime__qualified_2d3de6a1c4b0",
+      "second": "zou_yinglong_prime__qualified_5c08780b510c",
+      "similarity": 0.587917
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "du_song_prime__qualified_ff45af9d00ea",
+      "second": "wang_gao_prime__qualified_808fad6b1077",
+      "similarity": 0.641946
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "gao_yingxiang_prime__qualified_32767fc094ee",
+      "second": "li_sancai_prime__qualified_eab09ba88068",
+      "similarity": 0.649896
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "gu_xiancheng_prime__qualified_fa98281e25b3",
+      "second": "zhu_youjian_prime__qualified_18e10e486b7b",
+      "similarity": 0.583467
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "he_xinyi_prime__qualified_26be229f205d",
+      "second": "wang_chonggu_prime__qualified_0d9f02ad2720",
+      "similarity": 0.606403
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "he_xinyi_prime__qualified_26be229f205d",
+      "second": "wang_xijue_prime__qualified_a289e95f8ad0",
+      "similarity": 0.593758
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "he_xinyi_prime__qualified_26be229f205d",
+      "second": "xia_zheng_prime__qualified_57ee62634489",
+      "similarity": 0.675213
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "lin_run_prime__qualified_5c0bd65225d2",
+      "second": "mao_haifeng_prime__qualified_88d854dac94b",
+      "similarity": 0.752247
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "lin_run_prime__qualified_5c0bd65225d2",
+      "second": "zou_yinglong_prime__qualified_5c08780b510c",
+      "similarity": 0.555408
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "nikan_wailan_prime__qualified_fec64abb68e7",
+      "second": "shao_daxia_prime__qualified_602ef2bbe44d",
+      "similarity": 0.700451
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "nurhaci_prime__qualified_e9f717479594",
+      "second": "wu_weizhong_prime__qualified_e3b94b46a614",
+      "similarity": 0.642885
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "shen_yiguan_prime__qualified_b4dcc4420151",
+      "second": "wang_jiabing_prime__qualified_fe6ab5418100",
+      "similarity": 0.573824
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "wang_jiabing_prime__qualified_fe6ab5418100",
+      "second": "zhu_changluo_prime__qualified_b0df1e48b972",
+      "similarity": 0.701437
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "wang_shizhen_prime__qualified_b09b8500e96c",
+      "second": "zhang_wenda_prime__qualified_b1004d7ff168",
+      "similarity": 0.748998
+    },
+    {
+      "reason": "stage_continuity",
+      "first": "xu_wei_late__qualified_5c7f91afa219",
+      "second": "xu_wei_prime__qualified_f0bc794b43c9",
+      "similarity": 0.410136
+    }
+  ]
+}

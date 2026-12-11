@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "base_count": 1,
+  "candidate_count": 6,
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_narrow",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_narrow_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_narrow_s1_a8a22a8838.png",
+      "sha256": "7030cf4fb7e564d92b687812dc8948a7378feced8a3de9bd6e9b0eaf8cc80ab5",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 0.78,
+      "scale_y": 1.14
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_broad",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_broad_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_broad_s1_a8a22a8838.png",
+      "sha256": "4fd7bd2a049b050e1ecbd492d98794fa0a2e2b7a361d7810a57fcbe12f50e82c",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 1.22,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_tall",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_tall_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_tall_s1_a8a22a8838.png",
+      "sha256": "6b4adfd8130365dcf9ee9c622c609605d87f6031bc099dbd5240f3df102176de",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 0.86,
+      "scale_y": 1.24
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_compact",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_compact_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_compact_s1_a8a22a8838.png",
+      "sha256": "56e44c36d38f7b18b778a20dcecd919a5c646841253c44d1054d2edfcc3fb648",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 1.14,
+      "scale_y": 0.82
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_identity_split",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_identity_split_s1_a8a22a8838.png",
+      "sha256": "fbfec5e145093bbfb94ca7540cda4b659f1577ca0ca56f879cb713bb2f665bd7",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 1.12,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "variant": "warp_identity_split2",
+      "blend_original_weight": 0.4,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split2_s1_a8a22a8838.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wu_weizhong_prime__warp_identity_split2_s1_a8a22a8838.png",
+      "sha256": "5253e9f06c010d0d4ca7ccd57f88b9621b09ce59bd324b7543681300cf082719",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        893.587,
+        520.178
+      ],
+      "scale_x": 1.1,
+      "scale_y": 0.9
+    }
+  ]
+}

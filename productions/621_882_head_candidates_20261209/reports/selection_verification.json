@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "target_count": 132,
+  "expected_selected_count": 396,
+  "selected_count": 396,
+  "unique_sha256_count": 396,
+  "minimum_score": 70.0,
+  "required_size": [
+    1792,
+    1024
+  ],
+  "required_face_count": 1,
+  "issue_count": 0,
+  "issues": []
+}

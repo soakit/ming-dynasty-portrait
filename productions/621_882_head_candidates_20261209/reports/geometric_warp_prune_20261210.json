@@ -1,0 +1,1938 @@
+{
+  "schema_version": 1,
+  "status": "applied",
+  "generated_at": "2026-12-10T14:34:57.087863+00:00",
+  "quarantine_root": "D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\rejected_candidates\\user_deleted\\geometric_warp_20261210",
+  "candidate_roots": [
+    "productions\\621_700_head_candidates_20261209\\candidates",
+    "productions\\621_882_head_candidates_20261209\\candidates"
+  ],
+  "pruned_count": 385,
+  "pruned": [
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_5b377278.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_5b377278.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_88d854da.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_88d854da.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_f06362d5.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_broad_f06362d5.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_5b377278.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_5b377278.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_88d854da.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_88d854da.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_f06362d5.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_compact_f06362d5.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_narrow_88d854da.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_narrow_88d854da.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_narrow_f06362d5.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_narrow_f06362d5.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_5b377278.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_5b377278.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_88d854da.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_88d854da.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_f06362d5.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/mao_haifeng_prime__warp_tall_f06362d5.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/shao_daxia_prime__warp_narrow_ffefdb16.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/shao_daxia_prime__warp_narrow_ffefdb16.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_1c25d51b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_1c25d51b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_7be25ca3.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_7be25ca3.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_88125b80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_broad_88125b80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_1c25d51b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_1c25d51b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_7be25ca3.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_7be25ca3.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_88125b80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_compact_88125b80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_1c25d51b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_1c25d51b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_7be25ca3.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_7be25ca3.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_88125b80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_narrow_88125b80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_1c25d51b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_1c25d51b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_7be25ca3.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_7be25ca3.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_88125b80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xia_zheng_prime__warp_tall_88125b80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_0f92b617.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_0f92b617.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_cb932c3a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_cb932c3a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_dfd9c328.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_broad_dfd9c328.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_0f92b617.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_0f92b617.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_cb932c3a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_cb932c3a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_dfd9c328.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_compact_dfd9c328.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_0f92b617.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_0f92b617.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_cb932c3a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_cb932c3a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_dfd9c328.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_narrow_dfd9c328.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_0f92b617.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_0f92b617.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_cb932c3a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_cb932c3a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_dfd9c328.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_hai_prime__warp_tall_dfd9c328.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_4d2a3897.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_4d2a3897.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_821ec52f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_821ec52f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_bd29eb62.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_broad_bd29eb62.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_4d2a3897.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_4d2a3897.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_821ec52f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_821ec52f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_bd29eb62.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_compact_bd29eb62.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_4d2a3897.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_4d2a3897.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_821ec52f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_821ec52f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_bd29eb62.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_narrow_bd29eb62.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_4d2a3897.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_4d2a3897.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_821ec52f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_821ec52f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_bd29eb62.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/xu_weixue_prime__warp_tall_bd29eb62.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_656f0d58.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_656f0d58.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_65b37582.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_65b37582.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_b9834eef.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_broad_b9834eef.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_656f0d58.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_656f0d58.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_65b37582.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_65b37582.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_b9834eef.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_compact_b9834eef.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_656f0d58.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_656f0d58.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_65b37582.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_65b37582.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_b9834eef.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_narrow_b9834eef.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_656f0d58.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_656f0d58.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_65b37582.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_65b37582.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_b9834eef.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_700_head_candidates_20261209/candidates/zhao_quan_prime__warp_tall_b9834eef.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/anda_prime__warp_identity_deep_broad_s1_7a375cf238.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/anda_prime__warp_identity_deep_broad_s1_7a375cf238.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/anda_prime__warp_identity_deep_tall_s1_7a375cf238.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/anda_prime__warp_identity_deep_tall_s1_7a375cf238.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_broad_s1_d00aa13488.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_broad_s1_d00aa13488.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_narrow_s1_d00aa13488.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_narrow_s1_d00aa13488.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_tall_s1_d00aa13488.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/atai_prime__warp_identity_deep_tall_s1_d00aa13488.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_broad_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_broad_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_compact_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_compact_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_broad_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_broad_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_narrow_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_narrow_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_tall_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_deep_tall_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_split2_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_split2_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_split_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_identity_split_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_narrow_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_narrow_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_tall_s1_19cc40d89f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cao_wenzhao_prime__warp_tall_s1_19cc40d89f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_broad_s1_020db51ec7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_broad_s1_020db51ec7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_narrow_s1_020db51ec7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_narrow_s1_020db51ec7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_tall_s1_020db51ec7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_dong_prime__warp_identity_deep_tall_s1_020db51ec7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_broad_s1_2add51cfd9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_broad_s1_2add51cfd9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_narrow_s1_2add51cfd9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_narrow_s1_2add51cfd9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_tall_s1_2add51cfd9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/chen_qiyu_prime__warp_identity_deep_tall_s1_2add51cfd9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_broad_s1_ba603fb77e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_broad_s1_ba603fb77e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_narrow_s1_ba603fb77e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_narrow_s1_ba603fb77e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_tall_s1_ba603fb77e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/cui_chengxiu_prime__warp_identity_deep_tall_s1_ba603fb77e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_broad_s1_11a77ce21a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_broad_s1_11a77ce21a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_narrow_s1_11a77ce21a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_narrow_s1_11a77ce21a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_tall_s1_11a77ce21a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/deng_zilong_prime__warp_identity_deep_tall_s1_11a77ce21a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/dong_yiyuan_prime__warp_identity_deep_broad_s1_eda8394911.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/dong_yiyuan_prime__warp_identity_deep_broad_s1_eda8394911.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/dong_yiyuan_prime__warp_identity_deep_narrow_s1_eda8394911.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/dong_yiyuan_prime__warp_identity_deep_narrow_s1_eda8394911.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s1_1c13fd2dd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s1_1c13fd2dd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s2_0510ad5b78.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_broad_s2_0510ad5b78.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s1_1c13fd2dd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s1_1c13fd2dd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s2_0510ad5b78.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_compact_s2_0510ad5b78.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_broad_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_broad_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_narrow_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_narrow_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_tall_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_deep_tall_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split2_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split2_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s1_1c13fd2dd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s1_1c13fd2dd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s1_8221b75e26.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s1_8221b75e26.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s2_0510ad5b78.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_identity_split_s2_0510ad5b78.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_narrow_s1_1c13fd2dd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_narrow_s1_1c13fd2dd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_narrow_s2_0510ad5b78.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_narrow_s2_0510ad5b78.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_tall_s2_0510ad5b78.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/du_song_prime__warp_tall_s2_0510ad5b78.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_panlong_prime__warp_identity_deep_broad_s1_5a2c8b1aff.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_panlong_prime__warp_identity_deep_broad_s1_5a2c8b1aff.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_broad_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_broad_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_compact_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_compact_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_broad_s1_8ee10fea80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_broad_s1_8ee10fea80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_broad_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_broad_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_narrow_s1_8ee10fea80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_narrow_s1_8ee10fea80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_narrow_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_narrow_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_tall_s1_8ee10fea80.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_deep_tall_s1_8ee10fea80.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_split2_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_split2_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_split_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_identity_split_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_narrow_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_narrow_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_tall_s1_caeff1a6c0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__warp_tall_s1_caeff1a6c0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gu_lin_prime__warp_identity_deep_narrow_s1_84b5b0d359.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/gu_lin_prime__warp_identity_deep_narrow_s1_84b5b0d359.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__warp_identity_deep_broad_s1_28bace553c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__warp_identity_deep_broad_s1_28bace553c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_broad_s1_9b25fec6f7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_broad_s1_9b25fec6f7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_narrow_s1_9b25fec6f7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_narrow_s1_9b25fec6f7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_tall_s1_9b25fec6f7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__warp_identity_deep_tall_s1_9b25fec6f7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_broad_s1_1269aaabe6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_broad_s1_1269aaabe6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_narrow_s1_1269aaabe6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_narrow_s1_1269aaabe6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_tall_s1_1269aaabe6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/hu_zongxian_prime__warp_identity_deep_tall_s1_1269aaabe6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_broad_s1_413ebd6ba4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_broad_s1_413ebd6ba4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_narrow_s1_413ebd6ba4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_narrow_s1_413ebd6ba4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_tall_s1_413ebd6ba4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/huang_daozhou_prime__warp_identity_deep_tall_s1_413ebd6ba4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jiajing_prime__warp_identity_deep_broad_s1_01e4290cbe.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jiajing_prime__warp_identity_deep_broad_s1_01e4290cbe.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_broad_s1_5536d5e8cb.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_broad_s1_5536d5e8cb.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_narrow_s1_5536d5e8cb.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_narrow_s1_5536d5e8cb.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_tall_s1_5536d5e8cb.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jiao_shengguang_prime__warp_identity_deep_tall_s1_5536d5e8cb.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_broad_s1_ba05049108.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_broad_s1_ba05049108.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_narrow_s1_ba05049108.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_narrow_s1_ba05049108.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_tall_s1_ba05049108.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/jingwen_prime__warp_identity_deep_tall_s1_ba05049108.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_broad_s1_b459ce9cdd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_broad_s1_b459ce9cdd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_narrow_s1_b459ce9cdd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_narrow_s1_b459ce9cdd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_tall_s1_b459ce9cdd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ke_shi_prime__warp_identity_deep_tall_s1_b459ce9cdd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_broad_s1_4db4cc0ed7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_broad_s1_4db4cc0ed7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_narrow_s1_4db4cc0ed7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_narrow_s1_4db4cc0ed7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_tall_s1_4db4cc0ed7.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/konishi_yukinaga_prime__warp_identity_deep_tall_s1_4db4cc0ed7.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_rusong_prime__warp_identity_deep_narrow_s1_e369e92b3c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_rusong_prime__warp_identity_deep_narrow_s1_e369e92b3c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_rusong_prime__warp_identity_deep_tall_s1_e369e92b3c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_rusong_prime__warp_identity_deep_tall_s1_e369e92b3c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_broad_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_broad_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_compact_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_compact_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_broad_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_broad_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_narrow_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_narrow_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_tall_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_deep_tall_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_split2_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_split2_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_split_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_identity_split_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_narrow_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_narrow_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_tall_s1_9fb3f238ac.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__warp_tall_s1_9fb3f238ac.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_broad_s1_b23cae9009.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_broad_s1_b23cae9009.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_narrow_s1_b23cae9009.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_narrow_s1_b23cae9009.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_tall_s1_b23cae9009.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_taihou_prime__warp_identity_deep_tall_s1_b23cae9009.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_broad_s1_18a470bbd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_broad_s1_18a470bbd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_narrow_s1_18a470bbd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_narrow_s1_18a470bbd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_tall_s1_18a470bbd1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_tianchong_prime__warp_identity_deep_tall_s1_18a470bbd1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_broad_s1_8c66bece7f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_broad_s1_8c66bece7f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_narrow_s1_8c66bece7f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_narrow_s1_8c66bece7f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_tall_s1_8c66bece7f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/li_xuanshi_prime__warp_identity_deep_tall_s1_8c66bece7f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_broad_s1_c1a9972204.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_broad_s1_c1a9972204.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_narrow_s1_c1a9972204.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_narrow_s1_c1a9972204.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_tall_s1_c1a9972204.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/lin_run_prime__warp_identity_deep_tall_s1_c1a9972204.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_broad_s1_f5c9b6f337.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_broad_s1_f5c9b6f337.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_narrow_s1_f5c9b6f337.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_narrow_s1_f5c9b6f337.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_tall_s1_f5c9b6f337.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_gui_prime__warp_identity_deep_tall_s1_f5c9b6f337.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_lin_prime__warp_identity_deep_broad_s1_ac2402d259.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_lin_prime__warp_identity_deep_broad_s1_ac2402d259.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_lin_prime__warp_identity_deep_narrow_s1_ac2402d259.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_lin_prime__warp_identity_deep_narrow_s1_ac2402d259.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_broad_s1_aa836b2819.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_broad_s1_aa836b2819.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_narrow_s1_aa836b2819.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_narrow_s1_aa836b2819.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_tall_s1_aa836b2819.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ma_ye_prime__warp_identity_deep_tall_s1_aa836b2819.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_broad_s1_fb362edfc6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_broad_s1_fb362edfc6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_narrow_s1_fb362edfc6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_narrow_s1_fb362edfc6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_tall_s1_fb362edfc6.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_haifeng_prime__warp_identity_deep_tall_s1_fb362edfc6.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_broad_s1_94349df51a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_broad_s1_94349df51a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_narrow_s1_94349df51a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_narrow_s1_94349df51a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_tall_s1_94349df51a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/mao_wenlong_prime__warp_identity_deep_tall_s1_94349df51a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_broad_s1_7e167922e0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_broad_s1_7e167922e0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_narrow_s1_7e167922e0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_narrow_s1_7e167922e0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_tall_s1_7e167922e0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/nikan_wailan_prime__warp_identity_deep_tall_s1_7e167922e0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_compact_s1_327d060ac9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_compact_s1_327d060ac9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_narrow_s1_e9f7174795.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/nurhaci_prime__warp_narrow_s1_e9f7174795.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/qi_jiguang_elder__warp_identity_deep_broad_s1_c9b687302c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/qi_jiguang_elder__warp_identity_deep_broad_s1_c9b687302c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/qi_jiguang_elder__warp_identity_deep_narrow_s1_c9b687302c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/qi_jiguang_elder__warp_identity_deep_narrow_s1_c9b687302c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/qi_jiguang_prime__warp_identity_deep_broad_s1_5ced86bd41.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/qi_jiguang_prime__warp_identity_deep_broad_s1_5ced86bd41.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/qi_jiguang_prime__warp_identity_deep_narrow_s1_5ced86bd41.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/qi_jiguang_prime__warp_identity_deep_narrow_s1_5ced86bd41.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_broad_s1_8eec0ac4bd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_broad_s1_8eec0ac4bd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_narrow_s1_8eec0ac4bd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_narrow_s1_8eec0ac4bd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_tall_s1_8eec0ac4bd.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/seonjo_prime__warp_identity_deep_tall_s1_8eec0ac4bd.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shao_daxia_prime__warp_identity_deep_broad_s1_c25f153d19.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shao_daxia_prime__warp_identity_deep_broad_s1_c25f153d19.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__warp_identity_deep_broad_s1_56603398ed.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__warp_identity_deep_broad_s1_56603398ed.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__warp_identity_deep_narrow_s1_56603398ed.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__warp_identity_deep_narrow_s1_56603398ed.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_broad_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_broad_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_compact_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_compact_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_broad_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_broad_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_narrow_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_narrow_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_tall_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_tall_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split2_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split2_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_narrow_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_narrow_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_tall_s1_ec620b375d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_tall_s1_ec620b375d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_broad_s1_fd3ed62e18.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_broad_s1_fd3ed62e18.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_narrow_s1_fd3ed62e18.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_narrow_s1_fd3ed62e18.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_tall_s1_fd3ed62e18.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/shi_xing_prime__warp_identity_deep_tall_s1_fd3ed62e18.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_broad_s1_94f52c6471.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_broad_s1_94f52c6471.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_narrow_s1_94f52c6471.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_narrow_s1_94f52c6471.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_tall_s1_94f52c6471.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/sun_chengzong_prime__warp_identity_deep_tall_s1_94f52c6471.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_broad_s1_673009c0a9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_broad_s1_673009c0a9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_narrow_s1_673009c0a9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_narrow_s1_673009c0a9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_tall_s1_673009c0a9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/taksi_prime__warp_identity_deep_tall_s1_673009c0a9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/tan_lun_prime__warp_identity_deep_broad_s1_9d18baf22f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/tan_lun_prime__warp_identity_deep_broad_s1_9d18baf22f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/tan_lun_prime__warp_identity_deep_narrow_s1_9d18baf22f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/tan_lun_prime__warp_identity_deep_narrow_s1_9d18baf22f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/tang_xianzu_prime__warp_identity_deep_narrow_s1_0c2f500a71.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/tang_xianzu_prime__warp_identity_deep_narrow_s1_0c2f500a71.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_broad_s1_4f040ed3f4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_broad_s1_4f040ed3f4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_narrow_s1_4f040ed3f4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_narrow_s1_4f040ed3f4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_tall_s1_4f040ed3f4.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_an_prime__warp_identity_deep_tall_s1_4f040ed3f4.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_broad_s1_920ed9bdf9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_broad_s1_920ed9bdf9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_narrow_s1_920ed9bdf9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_narrow_s1_920ed9bdf9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_tall_s1_920ed9bdf9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_bengu_prime__warp_identity_deep_tall_s1_920ed9bdf9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_broad_s1_248d6cc4c2.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_broad_s1_248d6cc4c2.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_narrow_s1_248d6cc4c2.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_narrow_s1_248d6cc4c2.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_tall_s1_248d6cc4c2.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_chonggu_prime__warp_identity_deep_tall_s1_248d6cc4c2.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_broad_s1_7b0132b665.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_broad_s1_7b0132b665.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_narrow_s1_7b0132b665.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_narrow_s1_7b0132b665.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_tall_s1_7b0132b665.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_cuiqiao_prime__warp_identity_deep_tall_s1_7b0132b665.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_broad_s1_e5fca5f936.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_broad_s1_e5fca5f936.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_narrow_s1_e5fca5f936.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_narrow_s1_e5fca5f936.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_tall_s1_e5fca5f936.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_dachen_prime__warp_identity_deep_tall_s1_e5fca5f936.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_broad_s1_750fa1fd76.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_broad_s1_750fa1fd76.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_narrow_s1_750fa1fd76.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_narrow_s1_750fa1fd76.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_tall_s1_750fa1fd76.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_furen_prime__warp_identity_deep_tall_s1_750fa1fd76.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_broad_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_broad_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_broad_s2_808fad6b10.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_broad_s2_808fad6b10.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_compact_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_compact_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_compact_s2_808fad6b10.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_compact_s2_808fad6b10.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_deep_broad_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_deep_broad_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_deep_tall_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_deep_tall_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split2_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split2_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split_s2_808fad6b10.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_identity_split_s2_808fad6b10.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_narrow_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_narrow_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_narrow_s2_808fad6b10.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_narrow_s2_808fad6b10.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_tall_s1_de06db2535.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_tall_s1_de06db2535.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_tall_s2_808fad6b10.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_gao_prime__warp_tall_s2_808fad6b10.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_broad_s1_608430a100.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_broad_s1_608430a100.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_narrow_s1_608430a100.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_narrow_s1_608430a100.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_tall_s1_608430a100.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_huazhen_prime__warp_identity_deep_tall_s1_608430a100.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_identity_split2_s1_a84c0e2256.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_identity_split2_s1_a84c0e2256.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_narrow_s1_a84c0e2256.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_narrow_s1_a84c0e2256.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_tall_s1_a84c0e2256.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_jiabing_prime__warp_tall_s1_a84c0e2256.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_broad_s1_e0ea0d75e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_broad_s1_e0ea0d75e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_broad_s2_b09b8500e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_broad_s2_b09b8500e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_compact_s1_e0ea0d75e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_compact_s1_e0ea0d75e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_compact_s2_b09b8500e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_compact_s2_b09b8500e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_deep_broad_s1_9ecd39ac9e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_deep_broad_s1_9ecd39ac9e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_deep_tall_s1_9ecd39ac9e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_deep_tall_s1_9ecd39ac9e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_split_s1_e0ea0d75e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_split_s1_e0ea0d75e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_split_s2_b09b8500e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_identity_split_s2_b09b8500e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_narrow_s1_e0ea0d75e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_narrow_s1_e0ea0d75e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_narrow_s2_b09b8500e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_narrow_s2_b09b8500e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_tall_s1_e0ea0d75e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_tall_s1_e0ea0d75e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_tall_s2_b09b8500e9.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_shizhen_prime__warp_tall_s2_b09b8500e9.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_broad_s1_704c9163fa.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_broad_s1_704c9163fa.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_narrow_s1_704c9163fa.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_narrow_s1_704c9163fa.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_tall_s1_704c9163fa.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__warp_identity_deep_tall_s1_704c9163fa.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_broad_s1_39fde8768a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_broad_s1_39fde8768a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_narrow_s1_39fde8768a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_narrow_s1_39fde8768a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_tall_s1_39fde8768a.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__warp_identity_deep_tall_s1_39fde8768a.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_broad_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_broad_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_compact_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_compact_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_broad_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_broad_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_narrow_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_narrow_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_tall_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_deep_tall_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_split2_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_split2_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_split_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_identity_split_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_narrow_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_narrow_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_tall_s1_af5414381d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__warp_tall_s1_af5414381d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_broad_s1_cf02100f32.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_broad_s1_cf02100f32.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_narrow_s1_cf02100f32.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_narrow_s1_cf02100f32.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_tall_s1_cf02100f32.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhicai_prime__warp_identity_deep_tall_s1_cf02100f32.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_broad_s1_cbf2110b22.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_broad_s1_cbf2110b22.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_narrow_s1_cbf2110b22.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_narrow_s1_cbf2110b22.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_tall_s1_cbf2110b22.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wen_tiren_prime__warp_identity_deep_tall_s1_cbf2110b22.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split2_s1_a8a22a8838.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split2_s1_a8a22a8838.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split_s1_a8a22a8838.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__warp_identity_split_s1_a8a22a8838.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_broad_s1_1bcbb54937.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_broad_s1_1bcbb54937.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_narrow_s1_1bcbb54937.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_narrow_s1_1bcbb54937.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_tall_s1_1bcbb54937.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xia_zheng_prime__warp_identity_deep_tall_s1_1bcbb54937.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_broad_s1_122bdbdc0c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_broad_s1_122bdbdc0c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_narrow_s1_122bdbdc0c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_narrow_s1_122bdbdc0c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_tall_s1_122bdbdc0c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_tingbi_prime__warp_identity_deep_tall_s1_122bdbdc0c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_broad_s1_e43a859317.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_broad_s1_e43a859317.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_narrow_s1_e43a859317.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_narrow_s1_e43a859317.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_tall_s1_e43a859317.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xiong_wencan_prime__warp_identity_deep_tall_s1_e43a859317.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_broad_s1_e9fd3f399f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_broad_s1_e9fd3f399f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_narrow_s1_e9fd3f399f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_narrow_s1_e9fd3f399f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_tall_s1_e9fd3f399f.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_hai_prime__warp_identity_deep_tall_s1_e9fd3f399f.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_hong_prime__warp_identity_deep_tall_s1_e47b67dac0.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_hong_prime__warp_identity_deep_tall_s1_e47b67dac0.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_qianxue_prime__warp_identity_deep_broad_s1_b768a6ed25.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_qianxue_prime__warp_identity_deep_broad_s1_b768a6ed25.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_qianxue_prime__warp_identity_deep_narrow_s1_b768a6ed25.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_qianxue_prime__warp_identity_deep_narrow_s1_b768a6ed25.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_broad_s1_b5761acd34.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_broad_s1_b5761acd34.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_narrow_s1_b5761acd34.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_narrow_s1_b5761acd34.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_tall_s1_b5761acd34.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_late__warp_identity_deep_tall_s1_b5761acd34.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_broad_s1_f0bc794b43.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_broad_s1_f0bc794b43.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_narrow_s1_f0bc794b43.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_narrow_s1_f0bc794b43.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_tall_s1_f0bc794b43.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__warp_identity_deep_tall_s1_f0bc794b43.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_broad_s1_fd3e56763c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_broad_s1_fd3e56763c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_narrow_s1_fd3e56763c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_narrow_s1_fd3e56763c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_tall_s1_fd3e56763c.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/xu_weixue_prime__warp_identity_deep_tall_s1_fd3e56763c.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_tall_s1_235df3bb15.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_tall_s1_235df3bb15.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_broad_s1_676966932d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_broad_s1_676966932d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_narrow_s1_676966932d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_narrow_s1_676966932d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_tall_s1_676966932d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yan_song_minister__warp_identity_deep_tall_s1_676966932d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_broad_s1_1a291d8003.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_broad_s1_1a291d8003.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_narrow_s1_1a291d8003.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_narrow_s1_1a291d8003.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_tall_s1_1a291d8003.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_hao_prime__warp_identity_deep_tall_s1_1a291d8003.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_broad_s1_e12c64f140.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_broad_s1_e12c64f140.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_narrow_s1_e12c64f140.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_narrow_s1_e12c64f140.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_tall_s1_e12c64f140.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yang_sichang_prime__warp_identity_deep_tall_s1_e12c64f140.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ye_xianggao_prime__warp_identity_deep_broad_s1_b95c70d689.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ye_xianggao_prime__warp_identity_deep_broad_s1_b95c70d689.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/ye_xianggao_prime__warp_identity_deep_tall_s1_b95c70d689.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/ye_xianggao_prime__warp_identity_deep_tall_s1_b95c70d689.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yi_sun_sin_prime__warp_identity_deep_broad_s1_61018f7983.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yi_sun_sin_prime__warp_identity_deep_broad_s1_61018f7983.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yi_sun_sin_prime__warp_identity_deep_tall_s1_61018f7983.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yi_sun_sin_prime__warp_identity_deep_tall_s1_61018f7983.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_broad_s1_a1f8141f46.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_broad_s1_a1f8141f46.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_narrow_s1_a1f8141f46.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_narrow_s1_a1f8141f46.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_tall_s1_a1f8141f46.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__warp_identity_deep_tall_s1_a1f8141f46.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_prime__warp_identity_deep_narrow_s1_6aad712111.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yu_dayou_prime__warp_identity_deep_narrow_s1_6aad712111.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yuan_chonghuan_prime__warp_identity_deep_broad_s1_6b28eb94ca.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yuan_chonghuan_prime__warp_identity_deep_broad_s1_6b28eb94ca.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yuan_chonghuan_prime__warp_identity_deep_narrow_s1_6b28eb94ca.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/yuan_chonghuan_prime__warp_identity_deep_narrow_s1_6b28eb94ca.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_broad_s1_c42812e54e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_broad_s1_c42812e54e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_narrow_s1_c42812e54e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_narrow_s1_c42812e54e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_tall_s1_c42812e54e.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_cha_prime__warp_identity_deep_tall_s1_c42812e54e.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_siwei_prime__warp_identity_deep_broad_s1_d81834dc2b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_siwei_prime__warp_identity_deep_broad_s1_d81834dc2b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_broad_s1_425c586487.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_broad_s1_425c586487.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_broad_s2_b1004d7ff1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_broad_s2_b1004d7ff1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_compact_s1_425c586487.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_compact_s1_425c586487.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_compact_s2_b1004d7ff1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_compact_s2_b1004d7ff1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_broad_s1_5bfaa20d6d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_broad_s1_5bfaa20d6d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_narrow_s1_5bfaa20d6d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_narrow_s1_5bfaa20d6d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_tall_s1_5bfaa20d6d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_deep_tall_s1_5bfaa20d6d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_split_s1_425c586487.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_split_s1_425c586487.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_split_s2_b1004d7ff1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_identity_split_s2_b1004d7ff1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_narrow_s1_425c586487.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_narrow_s1_425c586487.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_narrow_s2_b1004d7ff1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_narrow_s2_b1004d7ff1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_tall_s1_425c586487.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_tall_s1_425c586487.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_tall_s2_b1004d7ff1.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhang_wenda_prime__warp_tall_s2_b1004d7ff1.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_nanxing_prime__warp_identity_deep_broad_s1_f913374d09.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_nanxing_prime__warp_identity_deep_broad_s1_f913374d09.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_nanxing_prime__warp_identity_deep_tall_s1_f913374d09.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_nanxing_prime__warp_identity_deep_tall_s1_f913374d09.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_broad_s1_b9834eef39.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_broad_s1_b9834eef39.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_narrow_s1_b9834eef39.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_narrow_s1_b9834eef39.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_tall_s1_b9834eef39.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_quan_prime__warp_identity_deep_tall_s1_b9834eef39.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_broad_s1_f67f4b4c20.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_broad_s1_f67f4b4c20.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_narrow_s1_f67f4b4c20.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_narrow_s1_f67f4b4c20.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_tall_s1_f67f4b4c20.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhao_wenhua_prime__warp_identity_deep_tall_s1_f67f4b4c20.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zheng_guifei_prime__warp_identity_deep_broad_s1_7a291ef542.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zheng_guifei_prime__warp_identity_deep_broad_s1_7a291ef542.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zheng_guifei_prime__warp_identity_deep_narrow_s1_7a291ef542.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zheng_guifei_prime__warp_identity_deep_narrow_s1_7a291ef542.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_broad_s1_b2f1f0d788.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_broad_s1_b2f1f0d788.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_narrow_s1_b2f1f0d788.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_narrow_s1_b2f1f0d788.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_tall_s1_b2f1f0d788.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zheng_guotai_prime__warp_identity_deep_tall_s1_b2f1f0d788.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_broad_s1_5c32dfd326.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_broad_s1_5c32dfd326.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_narrow_s1_5c32dfd326.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_narrow_s1_5c32dfd326.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_tall_s1_5c32dfd326.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhou_yanru_prime__warp_identity_deep_tall_s1_5c32dfd326.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_broad_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_broad_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_compact_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_compact_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_deep_tall_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_deep_tall_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_split2_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_split2_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_split_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_identity_split_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_narrow_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_narrow_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_tall_s1_90eda839ec.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_changluo_prime__warp_tall_s1_90eda839ec.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_youjian_prime__warp_narrow_s1_53fac9431d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_youjian_prime__warp_narrow_s1_53fac9431d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_youjian_prime__warp_tall_s1_53fac9431d.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_youjian_prime__warp_tall_s1_53fac9431d.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_youxiao_prime__warp_identity_deep_broad_s1_c81b4104c8.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_youxiao_prime__warp_identity_deep_broad_s1_c81b4104c8.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhu_youxiao_prime__warp_identity_deep_tall_s1_c81b4104c8.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zhu_youxiao_prime__warp_identity_deep_tall_s1_c81b4104c8.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_broad_s1_5c08780b51.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_broad_s1_5c08780b51.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_narrow_s1_5c08780b51.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_narrow_s1_5c08780b51.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_tall_s1_5c08780b51.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zou_yinglong_prime__warp_identity_deep_tall_s1_5c08780b51.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_broad_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_broad_s1_5427b03f4b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_compact_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_compact_s1_5427b03f4b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_broad_s1_0c8f6af0db.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_broad_s1_0c8f6af0db.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_narrow_s1_0c8f6af0db.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_narrow_s1_0c8f6af0db.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_tall_s1_0c8f6af0db.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_deep_tall_s1_0c8f6af0db.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_split2_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_split2_s1_5427b03f4b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_split_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_identity_split_s1_5427b03f4b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_narrow_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_narrow_s1_5427b03f4b.png",
+      "action": "quarantined"
+    },
+    {
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_tall_s1_5427b03f4b.png",
+      "quarantine_path": "review/head_review/rejected_candidates/user_deleted/geometric_warp_20261210/productions/621_882_head_candidates_20261209/candidates/zu_chengxun_prime__warp_tall_s1_5427b03f4b.png",
+      "action": "quarantined"
+    }
+  ]
+}

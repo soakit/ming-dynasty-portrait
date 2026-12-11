@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "planned",
+  "base_name": "wang_zhi_prime",
+  "candidate_count": 6,
+  "source_counts": {
+    "refstyle": 3,
+    "anchorstyle": 3
+  },
+  "manifest": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\manifests\\wang_zhi_style_rebuild_20261210.csv",
+  "sources": {
+    "historical_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\wang_zhi_reference.jpg",
+    "style_wrong_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_zhi_prime__boost_s2_p92.png",
+    "style_board": "D:\\workspace\\ming-dynasty-portrait\\assets\\style\\609_final_style_board_no_face.png"
+  }
+}

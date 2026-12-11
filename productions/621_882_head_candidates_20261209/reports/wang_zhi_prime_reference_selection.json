@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 1,
+  "selected_count": 1,
+  "accepted": true,
+  "selected": {
+    "wang_zhi_prime": {
+      "role_id": "wang_zhi",
+      "base_name": "wang_zhi_prime",
+      "name": "wang_zhi_prime__qualified_16cb88021a42",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\wang_zhi_prime__c01.png",
+      "sha256": "16cb88021a42643df37643d13cd708d30cf7dd8fa817e696b3293bd94f54fc34",
+      "face_count": 1,
+      "face_area": 172238,
+      "detection_score": 0.9196852050720813,
+      "quality": 1.0696852050720813,
+      "issues": [],
+      "identity_similarity": 0.200149,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          32.0,
+          31.0,
+          29.0
+        ],
+        "border_abs_rgb": 3.5267,
+        "mean_luma": 40.0119,
+        "median_luma": 31.0,
+        "mean_saturation": 0.1843,
+        "edge_density": 0.034,
+        "laplacian_energy": 1634.3206,
+        "flat_ratio": 0.7102,
+        "palette_80": 7,
+        "distinct_colors": 170
+      }
+    }
+  },
+  "selected_pairs": [],
+  "cross_max": 0.0,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0696852050720813,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "wang_zhi_prime": 17
+  },
+  "rejected": {
+    "wang_zhi_prime": [
+      {
+        "name": "wang_zhi_prime__qualified_c60d554d59f9",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_2a22784030aa",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_df636d654089",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_e6f8260ff62d",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_828c56b41b18",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_ee1cb3f39611",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_95658366a54d",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_1e067fa85f4a",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_a0d91684371b",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_c7df45b3fcba",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "wang_zhi_prime__qualified_08c1e044a95f",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [],
+  "measurement_count": 28,
+  "expected_bases": [
+    "wang_zhi_prime"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 17
+}

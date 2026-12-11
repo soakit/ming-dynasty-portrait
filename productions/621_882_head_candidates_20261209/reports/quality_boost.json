@@ -1,0 +1,4431 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "base_count": 24,
+  "candidate_count": 188,
+  "source_limit": 2,
+  "profile_count": 4,
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "daishan_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__c01.png",
+      "source_sha256": "339774590d179af8806e0b39d55a423fa678e385c35ff56be85cfecec14d73ef",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.70027,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s1_p92.png",
+      "sha256": "c11d791e480ccd1ba6b2cf8fa575d4df2e9e95d1814eed647e03cb98731bf6cb",
+      "face_box": [
+        652,
+        217,
+        1100,
+        720
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__c01.png",
+      "source_sha256": "339774590d179af8806e0b39d55a423fa678e385c35ff56be85cfecec14d73ef",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.70027,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s1_p84.png",
+      "sha256": "a3511a4b17a7223dddba6623c77d6fc0125f6738b66bbfabd4be6d1303dd1f1b",
+      "face_box": [
+        652,
+        217,
+        1100,
+        720
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__c01.png",
+      "source_sha256": "339774590d179af8806e0b39d55a423fa678e385c35ff56be85cfecec14d73ef",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.70027,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s1_p74.png",
+      "sha256": "1050aa4067ea9fae64db2d2531967f2c1c6f83bbf2be95db1b201511d4c38eb3",
+      "face_box": [
+        652,
+        217,
+        1100,
+        720
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__c01.png",
+      "source_sha256": "339774590d179af8806e0b39d55a423fa678e385c35ff56be85cfecec14d73ef",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.70027,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s1_p64.png",
+      "sha256": "4e4c0fb5af315fb39a583860ac9ad0d7a86f372e9eea3233dc6c8e0cb021d50a",
+      "face_box": [
+        652,
+        217,
+        1100,
+        720
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/daishan_prime__c01.png",
+      "source_sha256": "002ad221f40dbfc1c4de4a07a8c0275bae2e0b7c94144b6dadc958c4e34f6af5",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.640931,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s2_p92.png",
+      "sha256": "bff4b9c05ab1fb9a00fd1eb8709d01afe3bc4b70056c4d376f512580cc861355",
+      "face_box": [
+        655,
+        191,
+        1108,
+        709
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/daishan_prime__c01.png",
+      "source_sha256": "002ad221f40dbfc1c4de4a07a8c0275bae2e0b7c94144b6dadc958c4e34f6af5",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.640931,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s2_p84.png",
+      "sha256": "465728b6606a43fc9f4e8266ce1020c9e170675c666c55a7238c93044fedd999",
+      "face_box": [
+        655,
+        191,
+        1108,
+        709
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/daishan_prime__c01.png",
+      "source_sha256": "002ad221f40dbfc1c4de4a07a8c0275bae2e0b7c94144b6dadc958c4e34f6af5",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.640931,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s2_p74.png",
+      "sha256": "22686bcd431cfa66df7bb20794ccd35aa2db36e7a28a63111f21a6b86854fa4b",
+      "face_box": [
+        655,
+        191,
+        1108,
+        709
+      ]
+    },
+    {
+      "base_name": "daishan_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/daishan_prime__c01.png",
+      "source_sha256": "002ad221f40dbfc1c4de4a07a8c0275bae2e0b7c94144b6dadc958c4e34f6af5",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.640931,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/daishan_prime__boost_s2_p64.png",
+      "sha256": "b69ee0a448b2a8f1ec28fbcce8df102ace0039ddab4dadb5929d743430f558df",
+      "face_box": [
+        655,
+        191,
+        1108,
+        709
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__c01.png",
+      "source_sha256": "ddab7e4883e78443d85cca140b8b7457d33cbd0dc0dc5dc022353cf102438e9f",
+      "source_score": 67.3,
+      "source_identity_similarity": 0.508592,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s1_p92.png",
+      "sha256": "bd29ea8ec52c50e1024d82030abbfd8462876e01b1faef1a28a1c9119bcf0b10",
+      "face_box": [
+        660,
+        321,
+        1030,
+        819
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__c01.png",
+      "source_sha256": "ddab7e4883e78443d85cca140b8b7457d33cbd0dc0dc5dc022353cf102438e9f",
+      "source_score": 67.3,
+      "source_identity_similarity": 0.508592,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s1_p84.png",
+      "sha256": "5a01155c4d57d65212b9ba3df991e1bfee85a162201003f743438adf44849e58",
+      "face_box": [
+        660,
+        321,
+        1030,
+        819
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__c01.png",
+      "source_sha256": "ddab7e4883e78443d85cca140b8b7457d33cbd0dc0dc5dc022353cf102438e9f",
+      "source_score": 67.3,
+      "source_identity_similarity": 0.508592,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s1_p74.png",
+      "sha256": "7d4afc25f2f0d6eab1f5031607bc672ade4ab2735ad754b024a2ccf166ffa00b",
+      "face_box": [
+        660,
+        321,
+        1030,
+        819
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__c01.png",
+      "source_sha256": "ddab7e4883e78443d85cca140b8b7457d33cbd0dc0dc5dc022353cf102438e9f",
+      "source_score": 67.3,
+      "source_identity_similarity": 0.508592,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s1_p64.png",
+      "sha256": "c783912dab87d66bfba9be18bf9d52b8a7c3a166a210835ed5665cbd1d5d4ca3",
+      "face_box": [
+        660,
+        321,
+        1030,
+        819
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/feng_bao_prime.png",
+      "source_sha256": "0641b8bd492138d2423696069f12d8c2e4852838e4f9d44781d130449aa96d1c",
+      "source_score": 69.4,
+      "source_identity_similarity": 0.440719,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s2_p92.png",
+      "sha256": "8b4a71393b0828ee6d24b67f08bf6bced86f1822fe1e0f4bd6d10e927883e78d",
+      "face_box": [
+        686,
+        287,
+        1054,
+        738
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/feng_bao_prime.png",
+      "source_sha256": "0641b8bd492138d2423696069f12d8c2e4852838e4f9d44781d130449aa96d1c",
+      "source_score": 69.4,
+      "source_identity_similarity": 0.440719,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s2_p84.png",
+      "sha256": "d8d254f5f9766c509a65782831d9a966cc3101ddd03277da76eb7dc4ddc91836",
+      "face_box": [
+        686,
+        287,
+        1054,
+        738
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/feng_bao_prime.png",
+      "source_sha256": "0641b8bd492138d2423696069f12d8c2e4852838e4f9d44781d130449aa96d1c",
+      "source_score": 69.4,
+      "source_identity_similarity": 0.440719,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s2_p74.png",
+      "sha256": "aab9dd7bc4a5ce30cc694fa1f1b1683cf369f61ec1db007fafd9ccc63dee280f",
+      "face_box": [
+        686,
+        287,
+        1054,
+        738
+      ]
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/feng_bao_prime.png",
+      "source_sha256": "0641b8bd492138d2423696069f12d8c2e4852838e4f9d44781d130449aa96d1c",
+      "source_score": 69.4,
+      "source_identity_similarity": 0.440719,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/feng_bao_prime__boost_s2_p64.png",
+      "sha256": "985776af8e1d980d8500d093c35d35739003fdeb5a26bf43b9794f0fb18b10cd",
+      "face_box": [
+        686,
+        287,
+        1054,
+        738
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/gao_yingxiang_prime.png",
+      "source_sha256": "3008efacc578af74cdd3bb8309cb9cb5de5bdda157d88ec8c65668f4f550ae6b",
+      "source_score": 65.6,
+      "source_identity_similarity": 0.414449,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s1_p92.png",
+      "sha256": "e2397738221246533b4c40450a65a8ad7fce9aa3ab988d8b76ea8b7e830030ce",
+      "face_box": [
+        756,
+        82,
+        1050,
+        456
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/gao_yingxiang_prime.png",
+      "source_sha256": "3008efacc578af74cdd3bb8309cb9cb5de5bdda157d88ec8c65668f4f550ae6b",
+      "source_score": 65.6,
+      "source_identity_similarity": 0.414449,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s1_p84.png",
+      "sha256": "84bb87a0bfd75cf8894c8be9612d7a00a2dc0eebd3458b1a9db7c86a40219c83",
+      "face_box": [
+        756,
+        82,
+        1050,
+        456
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/gao_yingxiang_prime.png",
+      "source_sha256": "3008efacc578af74cdd3bb8309cb9cb5de5bdda157d88ec8c65668f4f550ae6b",
+      "source_score": 65.6,
+      "source_identity_similarity": 0.414449,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s1_p74.png",
+      "sha256": "219469084cb58cda29406e5f6b6c05da3fb71918a9d4dd5d51686c2eb8710fcb",
+      "face_box": [
+        756,
+        82,
+        1050,
+        456
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/gao_yingxiang_prime.png",
+      "source_sha256": "3008efacc578af74cdd3bb8309cb9cb5de5bdda157d88ec8c65668f4f550ae6b",
+      "source_score": 65.6,
+      "source_identity_similarity": 0.414449,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s1_p64.png",
+      "sha256": "42ea525632e04723fda1874b65ecebab670a34834e874fd26c9c35aa2b8cff84",
+      "face_box": [
+        756,
+        82,
+        1050,
+        456
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__c01.png",
+      "source_sha256": "11d7dbcdc033b39f9eb1169f4c310d131e1ceb4d2f6a1f598fd73243a13a2538",
+      "source_score": 52.7,
+      "source_identity_similarity": 0.400859,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s2_p92.png",
+      "sha256": "0c8750a1fc1329a2ec5babf951fdf2e5979a445d3adfeb5d65de9569de92a6db",
+      "face_box": [
+        713,
+        90,
+        1074,
+        519
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__c01.png",
+      "source_sha256": "11d7dbcdc033b39f9eb1169f4c310d131e1ceb4d2f6a1f598fd73243a13a2538",
+      "source_score": 52.7,
+      "source_identity_similarity": 0.400859,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s2_p84.png",
+      "sha256": "32767fc094ee4c1ecd541d8117b84f224cc78a43266279a9a7d11997d58166ff",
+      "face_box": [
+        713,
+        90,
+        1074,
+        519
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__c01.png",
+      "source_sha256": "11d7dbcdc033b39f9eb1169f4c310d131e1ceb4d2f6a1f598fd73243a13a2538",
+      "source_score": 52.7,
+      "source_identity_similarity": 0.400859,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s2_p74.png",
+      "sha256": "05701a3c9b366ff8c6ea65239af008fdb9d908adeb6a7a570e879d26c0a7bf0a",
+      "face_box": [
+        713,
+        90,
+        1074,
+        519
+      ]
+    },
+    {
+      "base_name": "gao_yingxiang_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__c01.png",
+      "source_sha256": "11d7dbcdc033b39f9eb1169f4c310d131e1ceb4d2f6a1f598fd73243a13a2538",
+      "source_score": 52.7,
+      "source_identity_similarity": 0.400859,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/gao_yingxiang_prime__boost_s2_p64.png",
+      "sha256": "caeff1a6c0a593e34439b34da35f63ba17617049b4aeaa7a35047c18ef7b1a72",
+      "face_box": [
+        713,
+        90,
+        1074,
+        519
+      ]
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__c01.png",
+      "source_sha256": "3c44775d31b7e55832396f4148ce944be99b5d73697265d98f3c749866a930a6",
+      "source_score": 51.3,
+      "source_identity_similarity": 0.24989,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s1_p92.png",
+      "sha256": "42b625b17e9b843b7632b53ff6855123fc982a3f9e60f4823215cb52347cd798",
+      "face_box": null
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__c01.png",
+      "source_sha256": "3c44775d31b7e55832396f4148ce944be99b5d73697265d98f3c749866a930a6",
+      "source_score": 51.3,
+      "source_identity_similarity": 0.24989,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s1_p84.png",
+      "sha256": "ea4ac24a7fbd893c1efa603f2ce008e2aaa7af5fbb255cbacc084943f73eb354",
+      "face_box": null
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__c01.png",
+      "source_sha256": "3c44775d31b7e55832396f4148ce944be99b5d73697265d98f3c749866a930a6",
+      "source_score": 51.3,
+      "source_identity_similarity": 0.24989,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s1_p74.png",
+      "sha256": "d4417779f3655452a83253d7ebfd05ab6b5eafd53fcb3f0a6672f5084576f797",
+      "face_box": null
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__c01.png",
+      "source_sha256": "3c44775d31b7e55832396f4148ce944be99b5d73697265d98f3c749866a930a6",
+      "source_score": 51.3,
+      "source_identity_similarity": 0.24989,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s1_p64.png",
+      "sha256": "721b17923cd06ff1e7ad97f0b1994627314eca287529bafe5e62e21bb8a3f470",
+      "face_box": null
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/giocangga_prime.png",
+      "source_sha256": "0b540ec4a40461f9e0b6c2584d5402f20794dea6e13cbcca5daf2649cfb80214",
+      "source_score": 57.0,
+      "source_identity_similarity": 0.233905,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s2_p92.png",
+      "sha256": "f7c71bc21a351b2c1d6b4626a778e3adb7ff9b147515b7422cef49744d57cdd8",
+      "face_box": [
+        721,
+        156,
+        1051,
+        612
+      ]
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/giocangga_prime.png",
+      "source_sha256": "0b540ec4a40461f9e0b6c2584d5402f20794dea6e13cbcca5daf2649cfb80214",
+      "source_score": 57.0,
+      "source_identity_similarity": 0.233905,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s2_p84.png",
+      "sha256": "2e1a9f46c6bf00774d7aeec237760c872f5bb5b090154190098ca934ce3a8424",
+      "face_box": [
+        721,
+        156,
+        1051,
+        612
+      ]
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/giocangga_prime.png",
+      "source_sha256": "0b540ec4a40461f9e0b6c2584d5402f20794dea6e13cbcca5daf2649cfb80214",
+      "source_score": 57.0,
+      "source_identity_similarity": 0.233905,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s2_p74.png",
+      "sha256": "7bf323dae8dfd7950232e04008c74051eb68f19f7e9f5e131cbcaf595fd40912",
+      "face_box": [
+        721,
+        156,
+        1051,
+        612
+      ]
+    },
+    {
+      "base_name": "giocangga_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/giocangga_prime.png",
+      "source_sha256": "0b540ec4a40461f9e0b6c2584d5402f20794dea6e13cbcca5daf2649cfb80214",
+      "source_score": 57.0,
+      "source_identity_similarity": 0.233905,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/giocangga_prime__boost_s2_p64.png",
+      "sha256": "084c9327f3ab9edb375bff72c409b9aa301000f52c45020e3318d796c2697fa0",
+      "face_box": [
+        721,
+        156,
+        1051,
+        612
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/hai_rui_prime__c01.png",
+      "source_sha256": "a13837897ceafb16f32e62629b56ae4be7510ecd116ad06a69ac85b6c254dbc6",
+      "source_score": 65.0,
+      "source_identity_similarity": 0.286948,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s1_p92.png",
+      "sha256": "fff9641ce5e940136957dc52e2baeb03dd33dfc33f7917a78fa1045839c4c778",
+      "face_box": [
+        698,
+        209,
+        1121,
+        722
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/hai_rui_prime__c01.png",
+      "source_sha256": "a13837897ceafb16f32e62629b56ae4be7510ecd116ad06a69ac85b6c254dbc6",
+      "source_score": 65.0,
+      "source_identity_similarity": 0.286948,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s1_p84.png",
+      "sha256": "6324c6434633c13fec5f0960c2922df8aaeca869ea36c97498ba4d4180d7f862",
+      "face_box": [
+        698,
+        209,
+        1121,
+        722
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/hai_rui_prime__c01.png",
+      "source_sha256": "a13837897ceafb16f32e62629b56ae4be7510ecd116ad06a69ac85b6c254dbc6",
+      "source_score": 65.0,
+      "source_identity_similarity": 0.286948,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s1_p74.png",
+      "sha256": "f544ab10092886c420d97310d4852a67a537d21d86db6bd76e9165989c600aee",
+      "face_box": [
+        698,
+        209,
+        1121,
+        722
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/hai_rui_prime__c01.png",
+      "source_sha256": "a13837897ceafb16f32e62629b56ae4be7510ecd116ad06a69ac85b6c254dbc6",
+      "source_score": 65.0,
+      "source_identity_similarity": 0.286948,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s1_p64.png",
+      "sha256": "bbaa902334965f2e8c853dcec0eb02c3349000bc65e2a15b044e1288f18b84c2",
+      "face_box": [
+        698,
+        209,
+        1121,
+        722
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/hai_rui_prime__c01.png",
+      "source_sha256": "127bba02eedf1837c0111645b573504f7a2d6ba2ba6ebd0cc84db5ebc9afc659",
+      "source_score": 60.6,
+      "source_identity_similarity": 0.208397,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s2_p92.png",
+      "sha256": "0cb450d0a9715034e738bc96a45cb41f37934a9043c517cdd9326dcfec15c789",
+      "face_box": [
+        694,
+        207,
+        1127,
+        729
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/hai_rui_prime__c01.png",
+      "source_sha256": "127bba02eedf1837c0111645b573504f7a2d6ba2ba6ebd0cc84db5ebc9afc659",
+      "source_score": 60.6,
+      "source_identity_similarity": 0.208397,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s2_p84.png",
+      "sha256": "4860d08578817df1ec87714ec13c53260da5375dc218b20a92f6476294671c0e",
+      "face_box": [
+        694,
+        207,
+        1127,
+        729
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/hai_rui_prime__c01.png",
+      "source_sha256": "127bba02eedf1837c0111645b573504f7a2d6ba2ba6ebd0cc84db5ebc9afc659",
+      "source_score": 60.6,
+      "source_identity_similarity": 0.208397,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s2_p74.png",
+      "sha256": "ccbd363775b6de4f8b53b01bc9c2574b684278c76c94d9e8ab38373874b2f6e9",
+      "face_box": [
+        694,
+        207,
+        1127,
+        729
+      ]
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/hai_rui_prime__c01.png",
+      "source_sha256": "127bba02eedf1837c0111645b573504f7a2d6ba2ba6ebd0cc84db5ebc9afc659",
+      "source_score": 60.6,
+      "source_identity_similarity": 0.208397,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/hai_rui_prime__boost_s2_p64.png",
+      "sha256": "9dc04ac3efd3d93363adb13da14a2a7978b5f006e6214b5431bbedbda136af7f",
+      "face_box": [
+        694,
+        207,
+        1127,
+        729
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/he_xinyi_prime.png",
+      "source_sha256": "6e1086c6b02ca6bdbd62da3612a0bb65102427040353c2b13a1a539dfed905bc",
+      "source_score": 59.6,
+      "source_identity_similarity": 0.290431,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s1_p92.png",
+      "sha256": "630d1b3fe9b662ad5f706955c1f416cd8fd6a7079f300a6374899ed353be1ac2",
+      "face_box": [
+        735,
+        166,
+        1083,
+        621
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/he_xinyi_prime.png",
+      "source_sha256": "6e1086c6b02ca6bdbd62da3612a0bb65102427040353c2b13a1a539dfed905bc",
+      "source_score": 59.6,
+      "source_identity_similarity": 0.290431,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s1_p84.png",
+      "sha256": "960d9d452730da2a65101654d63ac5f0277ceb6d79fa87ccef3fc949fb4a1dd4",
+      "face_box": [
+        735,
+        166,
+        1083,
+        621
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/he_xinyi_prime.png",
+      "source_sha256": "6e1086c6b02ca6bdbd62da3612a0bb65102427040353c2b13a1a539dfed905bc",
+      "source_score": 59.6,
+      "source_identity_similarity": 0.290431,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s1_p74.png",
+      "sha256": "fe51699e66746c4f73a16a551768f786e35534f2643753ae39df67278e1190c5",
+      "face_box": [
+        735,
+        166,
+        1083,
+        621
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/he_xinyi_prime.png",
+      "source_sha256": "6e1086c6b02ca6bdbd62da3612a0bb65102427040353c2b13a1a539dfed905bc",
+      "source_score": 59.6,
+      "source_identity_similarity": 0.290431,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s1_p64.png",
+      "sha256": "b6b3abb79ed69022923c2051a57b73887e80a8a97ce39afc45991f58e9a0b04d",
+      "face_box": [
+        735,
+        166,
+        1083,
+        621
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/he_xinyi_prime__c01.png",
+      "source_sha256": "31cfa9c28f68ce0892213778ff29c8e1764335e94d5cbfb4a8c5631292139df0",
+      "source_score": 59.2,
+      "source_identity_similarity": 0.241751,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s2_p92.png",
+      "sha256": "f4b8f46418f64c3a74726b1bf5ed1c01b9abd166e1739bc872490007ea066990",
+      "face_box": [
+        733,
+        164,
+        1073,
+        633
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/he_xinyi_prime__c01.png",
+      "source_sha256": "31cfa9c28f68ce0892213778ff29c8e1764335e94d5cbfb4a8c5631292139df0",
+      "source_score": 59.2,
+      "source_identity_similarity": 0.241751,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s2_p84.png",
+      "sha256": "9c49d06706fafa14eec5fa65afbb064375e125ef399ebc4493c1d5d18213b8c1",
+      "face_box": [
+        733,
+        164,
+        1073,
+        633
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/he_xinyi_prime__c01.png",
+      "source_sha256": "31cfa9c28f68ce0892213778ff29c8e1764335e94d5cbfb4a8c5631292139df0",
+      "source_score": 59.2,
+      "source_identity_similarity": 0.241751,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s2_p74.png",
+      "sha256": "26be229f205df048696e9df0831daefa40bf439f2dc9089e344ab2b5f612a60f",
+      "face_box": [
+        733,
+        164,
+        1073,
+        633
+      ]
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/he_xinyi_prime__c01.png",
+      "source_sha256": "31cfa9c28f68ce0892213778ff29c8e1764335e94d5cbfb4a8c5631292139df0",
+      "source_score": 59.2,
+      "source_identity_similarity": 0.241751,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/he_xinyi_prime__boost_s2_p64.png",
+      "sha256": "9b25fec6f786f3957cfc707751397b9009043381a95426a11f705c6f70e4c3a9",
+      "face_box": [
+        733,
+        164,
+        1073,
+        633
+      ]
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "fec65486efa1c89556cab31fce2a7d4714e60624111763149a0a5d960bcd5b43",
+      "source_score": 83.2,
+      "source_identity_similarity": 0.697194,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s1_p92.png",
+      "sha256": "92dfddada4e5705b12c30282cc07cf32c1d971eefe70b6694ff78e41c8df2e54",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "fec65486efa1c89556cab31fce2a7d4714e60624111763149a0a5d960bcd5b43",
+      "source_score": 83.2,
+      "source_identity_similarity": 0.697194,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s1_p84.png",
+      "sha256": "020aed10c5a3a195c97d00ce1d3c51645938521d36b4e994f0285f7bbca93090",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "fec65486efa1c89556cab31fce2a7d4714e60624111763149a0a5d960bcd5b43",
+      "source_score": 83.2,
+      "source_identity_similarity": 0.697194,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s1_p74.png",
+      "sha256": "4a8fc12fa280c9f6d15379c29250be18bc68ea7acb3ca71ba76fafea16183513",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "fec65486efa1c89556cab31fce2a7d4714e60624111763149a0a5d960bcd5b43",
+      "source_score": 83.2,
+      "source_identity_similarity": 0.697194,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s1_p64.png",
+      "sha256": "cba1aa4ac7e6e7eb45f47a03751685c5b5f02922b74f832d34d62daf0b355b20",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "e7412e3b8c1ec4ab0a2ec907f6136c51d29193b17c13b3ce2c03385800d0315a",
+      "source_score": 73.1,
+      "source_identity_similarity": 0.486402,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s2_p92.png",
+      "sha256": "b75cb67142ac9f60414df3092deba1a55600cb082f714bd66725ce62d9ebeb5e",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "e7412e3b8c1ec4ab0a2ec907f6136c51d29193b17c13b3ce2c03385800d0315a",
+      "source_score": 73.1,
+      "source_identity_similarity": 0.486402,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s2_p84.png",
+      "sha256": "5a647eb80e96e6ce091846f93f0d3a9a6cb4a1a98aae073e451206e839b4469e",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "e7412e3b8c1ec4ab0a2ec907f6136c51d29193b17c13b3ce2c03385800d0315a",
+      "source_score": 73.1,
+      "source_identity_similarity": 0.486402,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s2_p74.png",
+      "sha256": "ee37d065c418bbaea5fccc28b957083150a5417f11b0921dc66718391011c8c7",
+      "face_box": null
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kato_kiyomasa_prime__c01.png",
+      "source_sha256": "e7412e3b8c1ec4ab0a2ec907f6136c51d29193b17c13b3ce2c03385800d0315a",
+      "source_score": 73.1,
+      "source_identity_similarity": 0.486402,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kato_kiyomasa_prime__boost_s2_p64.png",
+      "sha256": "5f699eccd56bf7a7537617ff8c4f7778c9fd18cbd092c534f44a8b3e89255a2d",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/kong_youde_prime__c01.png",
+      "source_sha256": "7d942224b1e22d89f4dd3434f9daab80e03d2f401c80b15f35c1bc2a4d028d78",
+      "source_score": 58.8,
+      "source_identity_similarity": 0.184715,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s1_p92.png",
+      "sha256": "1b82243a4f08ccfccfad32fc0a5f21dc9d5a03471c50d9051ce064476310c3c1",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/kong_youde_prime__c01.png",
+      "source_sha256": "7d942224b1e22d89f4dd3434f9daab80e03d2f401c80b15f35c1bc2a4d028d78",
+      "source_score": 58.8,
+      "source_identity_similarity": 0.184715,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s1_p84.png",
+      "sha256": "34ffb61f2478710ef26643087016257a8d51b122aeb90626ce6d98270866b12c",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/kong_youde_prime__c01.png",
+      "source_sha256": "7d942224b1e22d89f4dd3434f9daab80e03d2f401c80b15f35c1bc2a4d028d78",
+      "source_score": 58.8,
+      "source_identity_similarity": 0.184715,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s1_p74.png",
+      "sha256": "f4d12d9fd0caa310fac1aaf06ffd647726976cd32eb08148af06e6b8a7225523",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/kong_youde_prime__c01.png",
+      "source_sha256": "7d942224b1e22d89f4dd3434f9daab80e03d2f401c80b15f35c1bc2a4d028d78",
+      "source_score": 58.8,
+      "source_identity_similarity": 0.184715,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s1_p64.png",
+      "sha256": "182ebebf6642c1f845f8d6c44478b37172edcf2c20e4e3f659071f87bf3b026e",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kong_youde_prime__c01.png",
+      "source_sha256": "b2af216f3b59517da791a0a01d993a78a251d6a6ffee0a579f9c3f1483eb77a8",
+      "source_score": 57.9,
+      "source_identity_similarity": 0.169147,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s2_p92.png",
+      "sha256": "6b011de57905927379da7b09af877f50d8425fa13a32b64f9cb20010b6199541",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kong_youde_prime__c01.png",
+      "source_sha256": "b2af216f3b59517da791a0a01d993a78a251d6a6ffee0a579f9c3f1483eb77a8",
+      "source_score": 57.9,
+      "source_identity_similarity": 0.169147,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s2_p84.png",
+      "sha256": "bd98f0e57856dbc33bfa1c021a0e2f828e3cbe0db471a9ab18459826039a3271",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kong_youde_prime__c01.png",
+      "source_sha256": "b2af216f3b59517da791a0a01d993a78a251d6a6ffee0a579f9c3f1483eb77a8",
+      "source_score": 57.9,
+      "source_identity_similarity": 0.169147,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s2_p74.png",
+      "sha256": "ae96a3f8e38a1ac6f00bc190a636984c44878a3e1b5ebc9913a6ab714cc8c604",
+      "face_box": null
+    },
+    {
+      "base_name": "kong_youde_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/kong_youde_prime__c01.png",
+      "source_sha256": "b2af216f3b59517da791a0a01d993a78a251d6a6ffee0a579f9c3f1483eb77a8",
+      "source_score": 57.9,
+      "source_identity_similarity": 0.169147,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/kong_youde_prime__boost_s2_p64.png",
+      "sha256": "d6cc073c137d34ecd6dc1c3f99b89c29688cd08bfc11a42aa589c139f0ff3030",
+      "face_box": null
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_sancai_prime.png",
+      "source_sha256": "9fb3f238ac2f4ab3cd46554eb1cf2b436652f3db549d5e8a1dfb0d657cfa514e",
+      "source_score": 65.7,
+      "source_identity_similarity": 0.207438,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s1_p92.png",
+      "sha256": "b9f2d170db29b72abe00ccf4844118acb208192812fa2ccec0fba6eb8c7f6eef",
+      "face_box": [
+        758,
+        94,
+        1025,
+        431
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_sancai_prime.png",
+      "source_sha256": "9fb3f238ac2f4ab3cd46554eb1cf2b436652f3db549d5e8a1dfb0d657cfa514e",
+      "source_score": 65.7,
+      "source_identity_similarity": 0.207438,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s1_p84.png",
+      "sha256": "07d7e52f99a471f70498a04f8cb5020c13d578efc3416dc87539501aa7db8145",
+      "face_box": [
+        758,
+        94,
+        1025,
+        431
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_sancai_prime.png",
+      "source_sha256": "9fb3f238ac2f4ab3cd46554eb1cf2b436652f3db549d5e8a1dfb0d657cfa514e",
+      "source_score": 65.7,
+      "source_identity_similarity": 0.207438,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s1_p74.png",
+      "sha256": "7f7644aa654e949578bda626574efb48d09acaa7a3e327247229727d24a157f2",
+      "face_box": [
+        758,
+        94,
+        1025,
+        431
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_sancai_prime.png",
+      "source_sha256": "9fb3f238ac2f4ab3cd46554eb1cf2b436652f3db549d5e8a1dfb0d657cfa514e",
+      "source_score": 65.7,
+      "source_identity_similarity": 0.207438,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s1_p64.png",
+      "sha256": "5013bb3fb03f8c2f958a469c86736cb89d053bd78d88cc732a4d889425a31a4c",
+      "face_box": [
+        758,
+        94,
+        1025,
+        431
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/li_sancai_prime__c01.png",
+      "source_sha256": "b660f5e8bcb1430fe9acf356a4768277b41235eb1f192d192d1c6cefbff72664",
+      "source_score": 61.5,
+      "source_identity_similarity": 0.168765,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s2_p92.png",
+      "sha256": "4767e7cd07199ff2cc91c1fd7090722dd94b54bc571862b1514b91cc5141aaf0",
+      "face_box": [
+        745,
+        98,
+        1051,
+        469
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/li_sancai_prime__c01.png",
+      "source_sha256": "b660f5e8bcb1430fe9acf356a4768277b41235eb1f192d192d1c6cefbff72664",
+      "source_score": 61.5,
+      "source_identity_similarity": 0.168765,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s2_p84.png",
+      "sha256": "8425b2bf79739d35d2769d9079d2427b69bdbb58c31fd2e5d2ab6655af7dc9a0",
+      "face_box": [
+        745,
+        98,
+        1051,
+        469
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/li_sancai_prime__c01.png",
+      "source_sha256": "b660f5e8bcb1430fe9acf356a4768277b41235eb1f192d192d1c6cefbff72664",
+      "source_score": 61.5,
+      "source_identity_similarity": 0.168765,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s2_p74.png",
+      "sha256": "60a5a2f0b56e6af36dcfd0b58fc182e942a26b3e5d42209978542a1f9e834800",
+      "face_box": [
+        745,
+        98,
+        1051,
+        469
+      ]
+    },
+    {
+      "base_name": "li_sancai_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/li_sancai_prime__c01.png",
+      "source_sha256": "b660f5e8bcb1430fe9acf356a4768277b41235eb1f192d192d1c6cefbff72664",
+      "source_score": 61.5,
+      "source_identity_similarity": 0.168765,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_sancai_prime__boost_s2_p64.png",
+      "sha256": "3c40ad65b0ec97dbe36540d89e7df9e2c0e908f3bcdad37f5cf3415bc49c3044",
+      "face_box": [
+        745,
+        98,
+        1051,
+        469
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__c01.png",
+      "source_sha256": "8a179430c0c0cafdd544657c75bb7c4ffbe79213fb27b8056038745d7a1429e2",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.617803,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s1_p92.png",
+      "sha256": "b7605bf45d40bd7b46963e05acab54508dedc01f53cbd2b45f67d51153b26593",
+      "face_box": [
+        659,
+        193,
+        1078,
+        682
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__c01.png",
+      "source_sha256": "8a179430c0c0cafdd544657c75bb7c4ffbe79213fb27b8056038745d7a1429e2",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.617803,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s1_p84.png",
+      "sha256": "77b91e1cf8fd22e1718c9cef259be819b1c773b983751f220c2460f91329768f",
+      "face_box": [
+        659,
+        193,
+        1078,
+        682
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__c01.png",
+      "source_sha256": "8a179430c0c0cafdd544657c75bb7c4ffbe79213fb27b8056038745d7a1429e2",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.617803,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s1_p74.png",
+      "sha256": "3e1029e4ebf8137f4381c619239d71b543807ec072d0d0f263aeaa0b835949ce",
+      "face_box": [
+        659,
+        193,
+        1078,
+        682
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__c01.png",
+      "source_sha256": "8a179430c0c0cafdd544657c75bb7c4ffbe79213fb27b8056038745d7a1429e2",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.617803,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s1_p64.png",
+      "sha256": "bc988080448412b17b46df8f3a62f4ac1393adde7c9420b881a45699409986fd",
+      "face_box": [
+        659,
+        193,
+        1078,
+        682
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/li_zicheng_prime__c01.png",
+      "source_sha256": "f6eac0e36803bd17bd649d3ef57adc5b6b296eeaf814dff35d3311d0415e7df8",
+      "source_score": 66.9,
+      "source_identity_similarity": 0.575928,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s2_p92.png",
+      "sha256": "1110388d41a189fad41ef9d055e0c528a7e3c6bcb96dbc1d657c9572f6879679",
+      "face_box": [
+        664,
+        194,
+        1079,
+        683
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/li_zicheng_prime__c01.png",
+      "source_sha256": "f6eac0e36803bd17bd649d3ef57adc5b6b296eeaf814dff35d3311d0415e7df8",
+      "source_score": 66.9,
+      "source_identity_similarity": 0.575928,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s2_p84.png",
+      "sha256": "d7d43ced4792ec3c775b3264801d9c0131985f4528b460cd875cdf591f198c7d",
+      "face_box": [
+        664,
+        194,
+        1079,
+        683
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/li_zicheng_prime__c01.png",
+      "source_sha256": "f6eac0e36803bd17bd649d3ef57adc5b6b296eeaf814dff35d3311d0415e7df8",
+      "source_score": 66.9,
+      "source_identity_similarity": 0.575928,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s2_p74.png",
+      "sha256": "6547dda83ab87a2b06a88fd75b21b1a79f03b2e60d76af17b1cd5614339585f7",
+      "face_box": [
+        664,
+        194,
+        1079,
+        683
+      ]
+    },
+    {
+      "base_name": "li_zicheng_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/li_zicheng_prime__c01.png",
+      "source_sha256": "f6eac0e36803bd17bd649d3ef57adc5b6b296eeaf814dff35d3311d0415e7df8",
+      "source_score": 66.9,
+      "source_identity_similarity": 0.575928,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/li_zicheng_prime__boost_s2_p64.png",
+      "sha256": "8af5d43168c7096f65841f86ede1331164245d321fcd0c1a1274fee4fa2cca1e",
+      "face_box": [
+        664,
+        194,
+        1079,
+        683
+      ]
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/liu_ting_prime.png",
+      "source_sha256": "d44d125cda452cb6400e7366a4883c9306c78da578b40f8cb82c65debb0701b1",
+      "source_score": 84.0,
+      "source_identity_similarity": 0.629114,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s1_p92.png",
+      "sha256": "fe4817519ffcbeef083623e632546fbfc971760c4b35862c701c0a8cf2cc7a66",
+      "face_box": [
+        722,
+        233,
+        1039,
+        699
+      ]
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/liu_ting_prime.png",
+      "source_sha256": "d44d125cda452cb6400e7366a4883c9306c78da578b40f8cb82c65debb0701b1",
+      "source_score": 84.0,
+      "source_identity_similarity": 0.629114,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s1_p84.png",
+      "sha256": "eeabcc897a4d7b4fd8889796ec1bb7c6cd9c2d651e33e0754fdfaf4a4bd37c20",
+      "face_box": [
+        722,
+        233,
+        1039,
+        699
+      ]
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/liu_ting_prime.png",
+      "source_sha256": "d44d125cda452cb6400e7366a4883c9306c78da578b40f8cb82c65debb0701b1",
+      "source_score": 84.0,
+      "source_identity_similarity": 0.629114,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s1_p74.png",
+      "sha256": "9ae1d6e2c8b0f7c251959a89da110844aac4870699990e60d2ddf306db916f56",
+      "face_box": [
+        722,
+        233,
+        1039,
+        699
+      ]
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/liu_ting_prime.png",
+      "source_sha256": "d44d125cda452cb6400e7366a4883c9306c78da578b40f8cb82c65debb0701b1",
+      "source_score": 84.0,
+      "source_identity_similarity": 0.629114,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s1_p64.png",
+      "sha256": "213104b05c43b1c27f4719ebdbf6b0775232c6b1446e656c2e2606525063c104",
+      "face_box": [
+        722,
+        233,
+        1039,
+        699
+      ]
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/liu_ting_prime__c01.png",
+      "source_sha256": "fbc28479b6e280dbfc39c539ef55b84414bf6e089e445f2a066259c6a72b36ce",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.532184,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s2_p92.png",
+      "sha256": "443b8296e779c3eaf84244be72c5b3113e34ef6b0791bd9898543d75a3b1ba92",
+      "face_box": null
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/liu_ting_prime__c01.png",
+      "source_sha256": "fbc28479b6e280dbfc39c539ef55b84414bf6e089e445f2a066259c6a72b36ce",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.532184,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s2_p84.png",
+      "sha256": "de41d03fd812c53926deb182d2af2ac64b39ffb38d2ee0035230de20ab464121",
+      "face_box": null
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/liu_ting_prime__c01.png",
+      "source_sha256": "fbc28479b6e280dbfc39c539ef55b84414bf6e089e445f2a066259c6a72b36ce",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.532184,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s2_p74.png",
+      "sha256": "eee93ac76b16f1b05b28bbdcc35287c14ab30d89f32fe631f71381f7d41b1be1",
+      "face_box": null
+    },
+    {
+      "base_name": "liu_ting_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/liu_ting_prime__c01.png",
+      "source_sha256": "fbc28479b6e280dbfc39c539ef55b84414bf6e089e445f2a066259c6a72b36ce",
+      "source_score": 74.7,
+      "source_identity_similarity": 0.532184,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/liu_ting_prime__boost_s2_p64.png",
+      "sha256": "12828050e170c1e5206dc5a1ac07bd87aca9bc233493f96ebfdfbd4a3b1ce5de",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__c01.png",
+      "source_sha256": "9a6ac5afdd484eb93c53831f453301d921e81dacbbb716c980d629edfcd694fd",
+      "source_score": 77.0,
+      "source_identity_similarity": 0.687089,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s1_p92.png",
+      "sha256": "4885b366a4d174b098e7613075592edd0f12cffbf471f286fa87f9842d26db6e",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__c01.png",
+      "source_sha256": "9a6ac5afdd484eb93c53831f453301d921e81dacbbb716c980d629edfcd694fd",
+      "source_score": 77.0,
+      "source_identity_similarity": 0.687089,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s1_p84.png",
+      "sha256": "152373076d1a4da2a2cf31ee39b7738be1f6fbf432a09673ecd624c24e9c575f",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__c01.png",
+      "source_sha256": "9a6ac5afdd484eb93c53831f453301d921e81dacbbb716c980d629edfcd694fd",
+      "source_score": 77.0,
+      "source_identity_similarity": 0.687089,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s1_p74.png",
+      "sha256": "22611011e85de2d33f32c3f5546e9f3223ae398a7ecb4b64c901e99bf8cc4185",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__c01.png",
+      "source_sha256": "9a6ac5afdd484eb93c53831f453301d921e81dacbbb716c980d629edfcd694fd",
+      "source_score": 77.0,
+      "source_identity_similarity": 0.687089,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s1_p64.png",
+      "sha256": "1d589f57bf6af12746eb0da9f33e42a7acace7b322fc78537e003dba9c608bfb",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/longqing_prime.png",
+      "source_sha256": "927b7d8885d9b2c5300a3a43b823b24f39f65da74e9af485827849d477481cc3",
+      "source_score": 72.5,
+      "source_identity_similarity": 0.417477,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s2_p92.png",
+      "sha256": "17ec481aeaf189066c4c27a9867aae06180899085e884b78f64318c811127288",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/longqing_prime.png",
+      "source_sha256": "927b7d8885d9b2c5300a3a43b823b24f39f65da74e9af485827849d477481cc3",
+      "source_score": 72.5,
+      "source_identity_similarity": 0.417477,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s2_p84.png",
+      "sha256": "a0f835c062681dd77f75e954dd6ff7cf5e5565e716f32326647e0a29849389ea",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/longqing_prime.png",
+      "source_sha256": "927b7d8885d9b2c5300a3a43b823b24f39f65da74e9af485827849d477481cc3",
+      "source_score": 72.5,
+      "source_identity_similarity": 0.417477,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s2_p74.png",
+      "sha256": "49d4d98c04d30dadfa9f4c9dd6536d1ce06c41b6e1c13fed8594e20e028f0b83",
+      "face_box": null
+    },
+    {
+      "base_name": "longqing_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/longqing_prime.png",
+      "source_sha256": "927b7d8885d9b2c5300a3a43b823b24f39f65da74e9af485827849d477481cc3",
+      "source_score": 72.5,
+      "source_identity_similarity": 0.417477,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/longqing_prime__boost_s2_p64.png",
+      "sha256": "9b2f522df947e23ae62e22fb0339d599aff8182ffe74e750ac28bb3cb8b2cedb",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/luo_longwen_prime__c01.png",
+      "source_sha256": "30e8c90de38c023afea951a83c8b66b5a9307bba74cbdff09a5dadff00f6428c",
+      "source_score": 83.0,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s1_p92.png",
+      "sha256": "b0337f4367c46c4398a2e218341742025fd7a011fe0c0ad53b11179c8eef2b70",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/luo_longwen_prime__c01.png",
+      "source_sha256": "30e8c90de38c023afea951a83c8b66b5a9307bba74cbdff09a5dadff00f6428c",
+      "source_score": 83.0,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s1_p84.png",
+      "sha256": "8efacb1ee2931b8084db88fc68501eb9d896dadb97c7c604af371655c6ec5c55",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/luo_longwen_prime__c01.png",
+      "source_sha256": "30e8c90de38c023afea951a83c8b66b5a9307bba74cbdff09a5dadff00f6428c",
+      "source_score": 83.0,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s1_p74.png",
+      "sha256": "5d6541d7759336c9d352075293e2ed05a8376d6323a48e74b1ee06499e313c5f",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/luo_longwen_prime__c01.png",
+      "source_sha256": "30e8c90de38c023afea951a83c8b66b5a9307bba74cbdff09a5dadff00f6428c",
+      "source_score": 83.0,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s1_p64.png",
+      "sha256": "dd40cf12febbef0fead69b5d26b8f0e151de172c84a49f4159060f514f538853",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/luo_longwen_prime__c01.png",
+      "source_sha256": "c61408c94429709b7adc942736b8c9b38bdf44552bf9013ad74aa0c4b2d40dbe",
+      "source_score": 82.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s2_p92.png",
+      "sha256": "fb9a0e5cda9a43968ecafc4e252bb43c6aba4d011eb145d3605c7ea349372aff",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/luo_longwen_prime__c01.png",
+      "source_sha256": "c61408c94429709b7adc942736b8c9b38bdf44552bf9013ad74aa0c4b2d40dbe",
+      "source_score": 82.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s2_p84.png",
+      "sha256": "e7e9b965fd945099b7ef92dacc376cf268557d35a58a76c3ac4f0162fc39e857",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/luo_longwen_prime__c01.png",
+      "source_sha256": "c61408c94429709b7adc942736b8c9b38bdf44552bf9013ad74aa0c4b2d40dbe",
+      "source_score": 82.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s2_p74.png",
+      "sha256": "595b63f7ca87e2d2596b8053f9afe25867f2ddfbd12b1d5c53cb69b9cb8c7987",
+      "face_box": null
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/luo_longwen_prime__c01.png",
+      "source_sha256": "c61408c94429709b7adc942736b8c9b38bdf44552bf9013ad74aa0c4b2d40dbe",
+      "source_score": 82.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/luo_longwen_prime__boost_s2_p64.png",
+      "sha256": "50fe9dff7aff575a96410a9e9355c2bbf858962937801540ff0e3349d3768340",
+      "face_box": null
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__c01.png",
+      "source_sha256": "6b4a4ce633000f030abe5ae22c4d055d564133eb6111ffa50ceac3efa8fee1d6",
+      "source_score": 43.6,
+      "source_identity_similarity": 0.492272,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s1_p92.png",
+      "sha256": "8340410bea5c55c194a716bf8b5b32e0679c2012380390bb267567f5b340f768",
+      "face_box": [
+        687,
+        166,
+        1108,
+        653
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__c01.png",
+      "source_sha256": "6b4a4ce633000f030abe5ae22c4d055d564133eb6111ffa50ceac3efa8fee1d6",
+      "source_score": 43.6,
+      "source_identity_similarity": 0.492272,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s1_p84.png",
+      "sha256": "1d1d1f70fd502b4818919cccad590261b9c0df68d16bbfa76454741544fc0d1f",
+      "face_box": [
+        687,
+        166,
+        1108,
+        653
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__c01.png",
+      "source_sha256": "6b4a4ce633000f030abe5ae22c4d055d564133eb6111ffa50ceac3efa8fee1d6",
+      "source_score": 43.6,
+      "source_identity_similarity": 0.492272,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s1_p74.png",
+      "sha256": "8d44a3e3574a06a36629a4c1bf7e2e1365c3e467ff34a79532143e3233ae12af",
+      "face_box": [
+        687,
+        166,
+        1108,
+        653
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__c01.png",
+      "source_sha256": "6b4a4ce633000f030abe5ae22c4d055d564133eb6111ffa50ceac3efa8fee1d6",
+      "source_score": 43.6,
+      "source_identity_similarity": 0.492272,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s1_p64.png",
+      "sha256": "9469b6d385a7ec1a89edf664240f3c51bb84c19257b9a7fdbb7eaf3dcf3a3a78",
+      "face_box": [
+        687,
+        166,
+        1108,
+        653
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/man_gui_prime__c01.png",
+      "source_sha256": "5f04ad62a13a4930da654247814f5009b5ad0c55626ed811efe5ad50e7f5ae67",
+      "source_score": 52.2,
+      "source_identity_similarity": 0.416938,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s2_p92.png",
+      "sha256": "ee73d8cac07895a0d6fe89b7acf125db45c95ac69a6e3a96bcc6f2c3fdb70bb8",
+      "face_box": [
+        696,
+        168,
+        1104,
+        638
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/man_gui_prime__c01.png",
+      "source_sha256": "5f04ad62a13a4930da654247814f5009b5ad0c55626ed811efe5ad50e7f5ae67",
+      "source_score": 52.2,
+      "source_identity_similarity": 0.416938,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s2_p84.png",
+      "sha256": "7a2916245428ddfc5dc23428f8612cdd29a4616511a7f00cc3a464e10a1e8b1c",
+      "face_box": [
+        696,
+        168,
+        1104,
+        638
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/man_gui_prime__c01.png",
+      "source_sha256": "5f04ad62a13a4930da654247814f5009b5ad0c55626ed811efe5ad50e7f5ae67",
+      "source_score": 52.2,
+      "source_identity_similarity": 0.416938,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s2_p74.png",
+      "sha256": "760f34402bf8b9c9c15da0a65de987535c54dcf5fd118b6abcf8bc3aff446ba0",
+      "face_box": [
+        696,
+        168,
+        1104,
+        638
+      ]
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/man_gui_prime__c01.png",
+      "source_sha256": "5f04ad62a13a4930da654247814f5009b5ad0c55626ed811efe5ad50e7f5ae67",
+      "source_score": 52.2,
+      "source_identity_similarity": 0.416938,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/man_gui_prime__boost_s2_p64.png",
+      "sha256": "3a3a7f74bcdb9043ccc32bd462e7e8ce215964fc517443e8f52c642b0e993caf",
+      "face_box": [
+        696,
+        168,
+        1104,
+        638
+      ]
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_shixing_prime.png",
+      "source_sha256": "9b87e6d8eacad738ae606e931b628180e1c783b6ea64a5b9ba744da970fe23f6",
+      "source_score": 84.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__boost_s1_p92.png",
+      "sha256": "709a0c16001c05e25bb00ec9ebe9fb550ff99c5c31ca7b0ba10c3dd27fad3421",
+      "face_box": null
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_shixing_prime.png",
+      "source_sha256": "9b87e6d8eacad738ae606e931b628180e1c783b6ea64a5b9ba744da970fe23f6",
+      "source_score": 84.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__boost_s1_p84.png",
+      "sha256": "56603398edf84c55cd3735de17f4fa433daf916b439067ac827c6462a582a161",
+      "face_box": null
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_shixing_prime.png",
+      "source_sha256": "9b87e6d8eacad738ae606e931b628180e1c783b6ea64a5b9ba744da970fe23f6",
+      "source_score": 84.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__boost_s1_p74.png",
+      "sha256": "2cdade87f7dd3668d6a8a4706d088089a1d813805f4cb0cabac26dab8e1f928b",
+      "face_box": null
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_shixing_prime.png",
+      "source_sha256": "9b87e6d8eacad738ae606e931b628180e1c783b6ea64a5b9ba744da970fe23f6",
+      "source_score": 84.4,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_shixing_prime__boost_s1_p64.png",
+      "sha256": "b6fefa0a7f3cf2381820af953fb9153691b7b82b14c4855717c3e35939ebd55d",
+      "face_box": null
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_xijue_prime__c01.png",
+      "source_sha256": "3ed2ba9a7fd1a7b360e394e6a6594878c2dd5f22cc12f592a39b8f70129c6565",
+      "source_score": 69.3,
+      "source_identity_similarity": 0.291548,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s1_p92.png",
+      "sha256": "510584c06d669e8cf9b76a5455607bbd9a0542eb06bd8b181c9b4ced52537a5e",
+      "face_box": [
+        731,
+        149,
+        1067,
+        581
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_xijue_prime__c01.png",
+      "source_sha256": "3ed2ba9a7fd1a7b360e394e6a6594878c2dd5f22cc12f592a39b8f70129c6565",
+      "source_score": 69.3,
+      "source_identity_similarity": 0.291548,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s1_p84.png",
+      "sha256": "bd4f074d8dc10e034961c5729d476fefbfb64f72c59f050bfa3fc2c0d2b2dd85",
+      "face_box": [
+        731,
+        149,
+        1067,
+        581
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_xijue_prime__c01.png",
+      "source_sha256": "3ed2ba9a7fd1a7b360e394e6a6594878c2dd5f22cc12f592a39b8f70129c6565",
+      "source_score": 69.3,
+      "source_identity_similarity": 0.291548,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s1_p74.png",
+      "sha256": "704c9163fa94cb91567b5e47992af15c9ee6045b09e0560a716fc831fbc8e364",
+      "face_box": [
+        731,
+        149,
+        1067,
+        581
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_xijue_prime__c01.png",
+      "source_sha256": "3ed2ba9a7fd1a7b360e394e6a6594878c2dd5f22cc12f592a39b8f70129c6565",
+      "source_score": 69.3,
+      "source_identity_similarity": 0.291548,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s1_p64.png",
+      "sha256": "865993f53252c62e834aa6a94ed225efb67f72d3cb66e949dfc7a51858bf36eb",
+      "face_box": [
+        731,
+        149,
+        1067,
+        581
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_xijue_prime.png",
+      "source_sha256": "28033bdd89ea0bf21c2aa55353452b5f3a0af24279b9c3e4ac517f9711b29765",
+      "source_score": 69.2,
+      "source_identity_similarity": 0.290835,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s2_p92.png",
+      "sha256": "5107f34b0a653a9d0326a140c33b2ca494ee638fe47e7ab0c2a80a19cf29be3a",
+      "face_box": [
+        738,
+        152,
+        1053,
+        583
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_xijue_prime.png",
+      "source_sha256": "28033bdd89ea0bf21c2aa55353452b5f3a0af24279b9c3e4ac517f9711b29765",
+      "source_score": 69.2,
+      "source_identity_similarity": 0.290835,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s2_p84.png",
+      "sha256": "0981f617cff5247f102f4d084353c902d4c9ceebe931d7354a6e555dbc0437f8",
+      "face_box": [
+        738,
+        152,
+        1053,
+        583
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_xijue_prime.png",
+      "source_sha256": "28033bdd89ea0bf21c2aa55353452b5f3a0af24279b9c3e4ac517f9711b29765",
+      "source_score": 69.2,
+      "source_identity_similarity": 0.290835,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s2_p74.png",
+      "sha256": "a289e95f8ad0e83da797095176141c6a93445aef49e32075c695910d0a20b375",
+      "face_box": [
+        738,
+        152,
+        1053,
+        583
+      ]
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_xijue_prime.png",
+      "source_sha256": "28033bdd89ea0bf21c2aa55353452b5f3a0af24279b9c3e4ac517f9711b29765",
+      "source_score": 69.2,
+      "source_identity_similarity": 0.290835,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_xijue_prime__boost_s2_p64.png",
+      "sha256": "3617b03113a03bfc24f0a072109a64a06ac149bfc14a4e2f777fd2e0b94d5461",
+      "face_box": [
+        738,
+        152,
+        1053,
+        583
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/wang_zhi_eunuch_prime.png",
+      "source_sha256": "a7a17a43e1d82102f79e65ec2f9bfab2743832409b2d97e6f81671014a362a5f",
+      "source_score": 92.5,
+      "source_identity_similarity": 0.824233,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s1_p92.png",
+      "sha256": "7e8a68b2dc257a437498b1ff914d50c6e036b1291a206b8425cc45dd5fce5d34",
+      "face_box": [
+        666,
+        196,
+        1100,
+        696
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/wang_zhi_eunuch_prime.png",
+      "source_sha256": "a7a17a43e1d82102f79e65ec2f9bfab2743832409b2d97e6f81671014a362a5f",
+      "source_score": 92.5,
+      "source_identity_similarity": 0.824233,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s1_p84.png",
+      "sha256": "39fde8768a2b9b268dfd3eeec3a178c2246fb4c97668e9f74910bf2d5bcd3cec",
+      "face_box": [
+        666,
+        196,
+        1100,
+        696
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/wang_zhi_eunuch_prime.png",
+      "source_sha256": "a7a17a43e1d82102f79e65ec2f9bfab2743832409b2d97e6f81671014a362a5f",
+      "source_score": 92.5,
+      "source_identity_similarity": 0.824233,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s1_p74.png",
+      "sha256": "5555b747f8ce6978a7cf54d7f8435d3e7e6fcadf65cf6b0db8ccb9deb6ea1a7e",
+      "face_box": [
+        666,
+        196,
+        1100,
+        696
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/wang_zhi_eunuch_prime.png",
+      "source_sha256": "a7a17a43e1d82102f79e65ec2f9bfab2743832409b2d97e6f81671014a362a5f",
+      "source_score": 92.5,
+      "source_identity_similarity": 0.824233,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s1_p64.png",
+      "sha256": "d5b82e4b74c6688c6511972e0e48bf7d7050b8aa8735f15bc20979c19fdc03a6",
+      "face_box": [
+        666,
+        196,
+        1100,
+        696
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/wang_zhi_eunuch_prime__ainc.png",
+      "source_sha256": "4d4a787fe85525be53c34d3cd031e203e1becef22b95fb80fc99cd81d38ff9d8",
+      "source_score": 81.2,
+      "source_identity_similarity": 0.736838,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s2_p92.png",
+      "sha256": "869b15daef5a1f763727849cad7b3e2054253c040053f29f2f1391fd95508681",
+      "face_box": [
+        658,
+        119,
+        1106,
+        637
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/wang_zhi_eunuch_prime__ainc.png",
+      "source_sha256": "4d4a787fe85525be53c34d3cd031e203e1becef22b95fb80fc99cd81d38ff9d8",
+      "source_score": 81.2,
+      "source_identity_similarity": 0.736838,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s2_p84.png",
+      "sha256": "60ce9db95bab31cdd4a4b99b0a3aec298a97ebacaae5e4654fb532fb7243ca82",
+      "face_box": [
+        658,
+        119,
+        1106,
+        637
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/wang_zhi_eunuch_prime__ainc.png",
+      "source_sha256": "4d4a787fe85525be53c34d3cd031e203e1becef22b95fb80fc99cd81d38ff9d8",
+      "source_score": 81.2,
+      "source_identity_similarity": 0.736838,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s2_p74.png",
+      "sha256": "1c5120b67d5e3bcbbec6a777002b74475273d1b766c77b30dae8de654872ece1",
+      "face_box": [
+        658,
+        119,
+        1106,
+        637
+      ]
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/wang_zhi_eunuch_prime__ainc.png",
+      "source_sha256": "4d4a787fe85525be53c34d3cd031e203e1becef22b95fb80fc99cd81d38ff9d8",
+      "source_score": 81.2,
+      "source_identity_similarity": 0.736838,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_eunuch_prime__boost_s2_p64.png",
+      "sha256": "2501a67db58c0e8ea23757fd2c0642aab72e98f83d3dab95154bbb06b8a0fd4e",
+      "face_box": [
+        658,
+        119,
+        1106,
+        637
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_zhi_prime.png",
+      "source_sha256": "5cdb57263971b55fdff1c4aaa514246e5095c7766aa9502b57f64233b0bb649e",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.295479,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s1_p92.png",
+      "sha256": "6e2a4abf950859fb2315da081c7f0b4b992366d4a79db578c7af8a947dd48730",
+      "face_box": [
+        780,
+        86,
+        1043,
+        433
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_zhi_prime.png",
+      "source_sha256": "5cdb57263971b55fdff1c4aaa514246e5095c7766aa9502b57f64233b0bb649e",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.295479,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s1_p84.png",
+      "sha256": "978f137dd948ced9949b042dfe754e1498bb23c28c4c82eb8b465b604e5eab17",
+      "face_box": [
+        780,
+        86,
+        1043,
+        433
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_zhi_prime.png",
+      "source_sha256": "5cdb57263971b55fdff1c4aaa514246e5095c7766aa9502b57f64233b0bb649e",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.295479,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s1_p74.png",
+      "sha256": "496a69d1106b041348f2ac858576398e038c80aacca219ddff0879693d90c156",
+      "face_box": [
+        780,
+        86,
+        1043,
+        433
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wang_zhi_prime.png",
+      "source_sha256": "5cdb57263971b55fdff1c4aaa514246e5095c7766aa9502b57f64233b0bb649e",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.295479,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s1_p64.png",
+      "sha256": "af5414381d84113af104bac56aefc879080783f459984cb1c641d6b65d76582e",
+      "face_box": [
+        780,
+        86,
+        1043,
+        433
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_zhi_prime__c01.png",
+      "source_sha256": "13e5c2b20e03f0adc52917e4e67f9d7b082f80fcf816cb1263933d400ea58b4c",
+      "source_score": 62.4,
+      "source_identity_similarity": 0.205557,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s2_p92.png",
+      "sha256": "e6f8260ff62dd7b2e0c45f9d08d7113efc4f66d36eff4e338491aa11302a80b1",
+      "face_box": [
+        706,
+        156,
+        1062,
+        571
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_zhi_prime__c01.png",
+      "source_sha256": "13e5c2b20e03f0adc52917e4e67f9d7b082f80fcf816cb1263933d400ea58b4c",
+      "source_score": 62.4,
+      "source_identity_similarity": 0.205557,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s2_p84.png",
+      "sha256": "d254b4f2a1c8d46111f01da6eb4bbabe5305afa6569c6b9cb3a22c7be2602239",
+      "face_box": [
+        706,
+        156,
+        1062,
+        571
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_zhi_prime__c01.png",
+      "source_sha256": "13e5c2b20e03f0adc52917e4e67f9d7b082f80fcf816cb1263933d400ea58b4c",
+      "source_score": 62.4,
+      "source_identity_similarity": 0.205557,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s2_p74.png",
+      "sha256": "767b8a858cce4eadb16ccd9993d042bf2ec1ba6a1f79f90b9d5a68a0186a79f4",
+      "face_box": [
+        706,
+        156,
+        1062,
+        571
+      ]
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/wang_zhi_prime__c01.png",
+      "source_sha256": "13e5c2b20e03f0adc52917e4e67f9d7b082f80fcf816cb1263933d400ea58b4c",
+      "source_score": 62.4,
+      "source_identity_similarity": 0.205557,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__boost_s2_p64.png",
+      "sha256": "1f4e22500a3121f367dda3fd1f60289253441e666d4270b33c681cc8655a85c6",
+      "face_box": [
+        706,
+        156,
+        1062,
+        571
+      ]
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__c01.png",
+      "source_sha256": "7b502cf80698199eb6cfd694894bab06f19253c1cfc6f70c4879582e1a15f36c",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.648058,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s1_p92.png",
+      "sha256": "cdbe0f5e9fb7e52764d59b004937186053ec93b899c65362b8853c0aead61876",
+      "face_box": null
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__c01.png",
+      "source_sha256": "7b502cf80698199eb6cfd694894bab06f19253c1cfc6f70c4879582e1a15f36c",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.648058,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s1_p84.png",
+      "sha256": "1742c2c73378dc43f244713d6eaf8134864506022295432613259a4d44b46bf4",
+      "face_box": null
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__c01.png",
+      "source_sha256": "7b502cf80698199eb6cfd694894bab06f19253c1cfc6f70c4879582e1a15f36c",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.648058,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s1_p74.png",
+      "sha256": "beffa9d4f45399922af22f98d95e3ce45c6aa2b7b1b6d98e4a7f9c9b6a21d4e1",
+      "face_box": null
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__c01.png",
+      "source_sha256": "7b502cf80698199eb6cfd694894bab06f19253c1cfc6f70c4879582e1a15f36c",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.648058,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s1_p64.png",
+      "sha256": "0b0bbe8c6f6c878762ec3bd7f3c26a102adac1ca69c9647d58119b7bcfcaddc7",
+      "face_box": null
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wu_weizhong_prime.png",
+      "source_sha256": "abf7115f8a68d3de0eb37542a3ed60717e9b62d5b4aa67d3173789ad6133d98d",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.430096,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p92.png",
+      "sha256": "c115458d703308af50e2e17f8e0e89d84f12c95967a8d7da93804252d398b259",
+      "face_box": [
+        688,
+        247,
+        1072,
+        775
+      ]
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wu_weizhong_prime.png",
+      "source_sha256": "abf7115f8a68d3de0eb37542a3ed60717e9b62d5b4aa67d3173789ad6133d98d",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.430096,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p84.png",
+      "sha256": "a8a22a8838acc6666aeb61f5e55bf28a53650f662ada84b6c5568aa1f947db43",
+      "face_box": [
+        688,
+        247,
+        1072,
+        775
+      ]
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wu_weizhong_prime.png",
+      "source_sha256": "abf7115f8a68d3de0eb37542a3ed60717e9b62d5b4aa67d3173789ad6133d98d",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.430096,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p74.png",
+      "sha256": "054d0c3a47ad0f8eab4acf340945aadb9b2d4f08dbf7bd1508eb3061240ee790",
+      "face_box": [
+        688,
+        247,
+        1072,
+        775
+      ]
+    },
+    {
+      "base_name": "wu_weizhong_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/wu_weizhong_prime.png",
+      "source_sha256": "abf7115f8a68d3de0eb37542a3ed60717e9b62d5b4aa67d3173789ad6133d98d",
+      "source_score": 67.2,
+      "source_identity_similarity": 0.430096,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/wu_weizhong_prime__boost_s2_p64.png",
+      "sha256": "e3b94b46a61427d77ea7613147912ace3e34fc38bccd0ffa30b5a4fb5ced4bf6",
+      "face_box": [
+        688,
+        247,
+        1072,
+        775
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__c01.png",
+      "source_sha256": "7880df4a12c1fa68a8722220a8df6cfab211778ce7927eb858b9164003701607",
+      "source_score": 60.9,
+      "source_identity_similarity": 0.163176,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s1_p92.png",
+      "sha256": "68afb389ba9f1873e5d5f3df7e34f487db1b151d8ae0936b5bee33517a92419a",
+      "face_box": [
+        711,
+        199,
+        1073,
+        680
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__c01.png",
+      "source_sha256": "7880df4a12c1fa68a8722220a8df6cfab211778ce7927eb858b9164003701607",
+      "source_score": 60.9,
+      "source_identity_similarity": 0.163176,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s1_p84.png",
+      "sha256": "3ba8d17288f64ebb5bed7d3ddee057f1ff076f5dfd53bc8b223ce3f5c80dc066",
+      "face_box": [
+        711,
+        199,
+        1073,
+        680
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__c01.png",
+      "source_sha256": "7880df4a12c1fa68a8722220a8df6cfab211778ce7927eb858b9164003701607",
+      "source_score": 60.9,
+      "source_identity_similarity": 0.163176,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s1_p74.png",
+      "sha256": "c2f3918a523d83c28cc05a3870ad187295c732a4567c852fecab83c871c73e3b",
+      "face_box": [
+        711,
+        199,
+        1073,
+        680
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__c01.png",
+      "source_sha256": "7880df4a12c1fa68a8722220a8df6cfab211778ce7927eb858b9164003701607",
+      "source_score": 60.9,
+      "source_identity_similarity": 0.163176,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s1_p64.png",
+      "sha256": "ba0f15fd44c739e6efb3debca44c834b88af3d0c0a4f65e3e878fcd6581b5da0",
+      "face_box": [
+        711,
+        199,
+        1073,
+        680
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_late__c01.png",
+      "source_sha256": "5eb0840ee1956f216d7d0cc297d9b842990e0514f2a257ab0b688dbefaeeeaad",
+      "source_score": 59.1,
+      "source_identity_similarity": 0.121935,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s2_p92.png",
+      "sha256": "705eca13928288947314a1e88cf2979757d7ab9874e0e043cff79f4edf5d16b4",
+      "face_box": [
+        727,
+        200,
+        1064,
+        678
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_late__c01.png",
+      "source_sha256": "5eb0840ee1956f216d7d0cc297d9b842990e0514f2a257ab0b688dbefaeeeaad",
+      "source_score": 59.1,
+      "source_identity_similarity": 0.121935,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s2_p84.png",
+      "sha256": "4b63b62b964f8c854548f2f6ea6d905f87a95349a304a4fa399e8b52dc338127",
+      "face_box": [
+        727,
+        200,
+        1064,
+        678
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_late__c01.png",
+      "source_sha256": "5eb0840ee1956f216d7d0cc297d9b842990e0514f2a257ab0b688dbefaeeeaad",
+      "source_score": 59.1,
+      "source_identity_similarity": 0.121935,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s2_p74.png",
+      "sha256": "a49308d6912a982494cb0143da3ec5742846eae7f360cfb2f635fabac6caa16f",
+      "face_box": [
+        727,
+        200,
+        1064,
+        678
+      ]
+    },
+    {
+      "base_name": "xu_wei_late",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_late__c01.png",
+      "source_sha256": "5eb0840ee1956f216d7d0cc297d9b842990e0514f2a257ab0b688dbefaeeeaad",
+      "source_score": 59.1,
+      "source_identity_similarity": 0.121935,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_late__boost_s2_p64.png",
+      "sha256": "b5761acd34aee3dd939abc415dbc6807b7c80426ecb3af3721284eedce42c2e1",
+      "face_box": [
+        727,
+        200,
+        1064,
+        678
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/xu_wei_prime__c01.png",
+      "source_sha256": "31975f65131b17b7ea9d8e66b2ef0a9baa7c42c4e0f830644391729df10d257f",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.158747,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s1_p92.png",
+      "sha256": "08390c5b8e68936b1b52188058f42f0f469f5112c7b7e3e099dfdcbb11ff52e0",
+      "face_box": [
+        741,
+        219,
+        1043,
+        614
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/xu_wei_prime__c01.png",
+      "source_sha256": "31975f65131b17b7ea9d8e66b2ef0a9baa7c42c4e0f830644391729df10d257f",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.158747,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s1_p84.png",
+      "sha256": "9cb4ef82ba4224bdabef0b2b26ac1b10a209da77c431b3d18469e327d0de1a2e",
+      "face_box": [
+        741,
+        219,
+        1043,
+        614
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/xu_wei_prime__c01.png",
+      "source_sha256": "31975f65131b17b7ea9d8e66b2ef0a9baa7c42c4e0f830644391729df10d257f",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.158747,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s1_p74.png",
+      "sha256": "0b09d20affc35b618f219761f8aae4c54839b62f533b71fedc403e8e29f9f72f",
+      "face_box": [
+        741,
+        219,
+        1043,
+        614
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/xu_wei_prime__c01.png",
+      "source_sha256": "31975f65131b17b7ea9d8e66b2ef0a9baa7c42c4e0f830644391729df10d257f",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.158747,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s1_p64.png",
+      "sha256": "c9592377e06a3258a1e498cde7d0257025039f3222b57a290dd16721aa09db94",
+      "face_box": [
+        741,
+        219,
+        1043,
+        614
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_prime__c01.png",
+      "source_sha256": "a07d9e55f065fd205cb3ec7ce0dc10485e9d60a42bf85ea69c8ed2cecc9e7662",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.143814,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s2_p92.png",
+      "sha256": "f0bc794b43c969c136baf5d335b2536c94cec78e8ca5c712745e6c71f97b37e2",
+      "face_box": [
+        745,
+        227,
+        1033,
+        612
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_prime__c01.png",
+      "source_sha256": "a07d9e55f065fd205cb3ec7ce0dc10485e9d60a42bf85ea69c8ed2cecc9e7662",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.143814,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s2_p84.png",
+      "sha256": "73a3b9af2e6464c7dadbb6ca7580e3ab1cec5e68111b7153f9399b80e6b505c0",
+      "face_box": [
+        745,
+        227,
+        1033,
+        612
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_prime__c01.png",
+      "source_sha256": "a07d9e55f065fd205cb3ec7ce0dc10485e9d60a42bf85ea69c8ed2cecc9e7662",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.143814,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s2_p74.png",
+      "sha256": "2f199320f3dfbd9d3837afe2fae94534b7aaaea60d1669759e0876910571c81f",
+      "face_box": [
+        745,
+        227,
+        1033,
+        612
+      ]
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass3/xu_wei_prime__c01.png",
+      "source_sha256": "a07d9e55f065fd205cb3ec7ce0dc10485e9d60a42bf85ea69c8ed2cecc9e7662",
+      "source_score": 59.4,
+      "source_identity_similarity": 0.143814,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/xu_wei_prime__boost_s2_p64.png",
+      "sha256": "182518141ba9cabb4ddc29346a040d7eb0104e1841e3e4cfbbd8e8894078a5f5",
+      "face_box": [
+        745,
+        227,
+        1033,
+        612
+      ]
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__c01.png",
+      "source_sha256": "a8ce513d50596f459fb6331297c40e1bd8ece473fd746ff2eecdcd67cb55e704",
+      "source_score": 73.4,
+      "source_identity_similarity": 0.367225,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s1_p92.png",
+      "sha256": "6efef725f81000123d36bbfa0c2070497651ea234907ee775e839ba13e42f766",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__c01.png",
+      "source_sha256": "a8ce513d50596f459fb6331297c40e1bd8ece473fd746ff2eecdcd67cb55e704",
+      "source_score": 73.4,
+      "source_identity_similarity": 0.367225,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s1_p84.png",
+      "sha256": "a1f8141f460a118b821208a62e719f0c61c3e5e1164c808c6187ade3b9a6b5a3",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__c01.png",
+      "source_sha256": "a8ce513d50596f459fb6331297c40e1bd8ece473fd746ff2eecdcd67cb55e704",
+      "source_score": 73.4,
+      "source_identity_similarity": 0.367225,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s1_p74.png",
+      "sha256": "f598a15f0299d450cd6a3a9154279bbf601bd46806a71f86e546b5f17fb8532e",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__c01.png",
+      "source_sha256": "a8ce513d50596f459fb6331297c40e1bd8ece473fd746ff2eecdcd67cb55e704",
+      "source_score": 73.4,
+      "source_identity_similarity": 0.367225,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s1_p64.png",
+      "sha256": "4804bd36375aff4793f37c53d57e03c9054287a98b403267b60fc200a304e857",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yin_shidan_prime__c01.png",
+      "source_sha256": "2dd8c2e2f3219ec5e32df1b8321907b65f5a70e4522815ce0a73425ac51e69ac",
+      "source_score": 69.1,
+      "source_identity_similarity": 0.322332,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s2_p92.png",
+      "sha256": "c26e1944fc7632ac6c8cd1567049ab839670868e85a8e04333709b2a06c1fcb7",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yin_shidan_prime__c01.png",
+      "source_sha256": "2dd8c2e2f3219ec5e32df1b8321907b65f5a70e4522815ce0a73425ac51e69ac",
+      "source_score": 69.1,
+      "source_identity_similarity": 0.322332,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s2_p84.png",
+      "sha256": "cac30932fbc74472484da590818db6b3cba70892c22b948bd67ed64835197f43",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yin_shidan_prime__c01.png",
+      "source_sha256": "2dd8c2e2f3219ec5e32df1b8321907b65f5a70e4522815ce0a73425ac51e69ac",
+      "source_score": 69.1,
+      "source_identity_similarity": 0.322332,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s2_p74.png",
+      "sha256": "50697a74552000183613d214ade2d1df938e4296549748bd838593da0624c5c6",
+      "face_box": null
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yin_shidan_prime__c01.png",
+      "source_sha256": "2dd8c2e2f3219ec5e32df1b8321907b65f5a70e4522815ce0a73425ac51e69ac",
+      "source_score": 69.1,
+      "source_identity_similarity": 0.322332,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yin_shidan_prime__boost_s2_p64.png",
+      "sha256": "e81ba85f95e3c2011580e4f904b5466b66b460f621c8fbe6c16e763f97fa48a9",
+      "face_box": null
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__c01.png",
+      "source_sha256": "01d9f7194549e046c789ff5c32c1b52cf5839457a09863fd6ebcb3ee911b974e",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.813977,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s1_p92.png",
+      "sha256": "98ae6d8171bc45188557aaaa5f2bf4a49b50786c251045b7dcd88d1c30fe95e5",
+      "face_box": [
+        679,
+        285,
+        1058,
+        752
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__c01.png",
+      "source_sha256": "01d9f7194549e046c789ff5c32c1b52cf5839457a09863fd6ebcb3ee911b974e",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.813977,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s1_p84.png",
+      "sha256": "a22f0ed6e42204dfb0fcdcf72cdbdfe3cd26ec0cce2164aef4a02fd421557031",
+      "face_box": [
+        679,
+        285,
+        1058,
+        752
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__c01.png",
+      "source_sha256": "01d9f7194549e046c789ff5c32c1b52cf5839457a09863fd6ebcb3ee911b974e",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.813977,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s1_p74.png",
+      "sha256": "65aea3202016f2f45a2239d270df73973136cb4dcb6c64589228b6c08ea0da5d",
+      "face_box": [
+        679,
+        285,
+        1058,
+        752
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__c01.png",
+      "source_sha256": "01d9f7194549e046c789ff5c32c1b52cf5839457a09863fd6ebcb3ee911b974e",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.813977,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s1_p64.png",
+      "sha256": "de09dc98f6589e862cf81aa680b5cd180cba5167ef972fcdf93d1b3173cbe905",
+      "face_box": [
+        679,
+        285,
+        1058,
+        752
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yu_dayou_elder__c01.png",
+      "source_sha256": "6d9145c4c13e86003bc51a5bcd725d7b4c9e3ebf0e7ccf2711ba4a80b6f286e6",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.76216,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s2_p92.png",
+      "sha256": "26c0b3cc6dc5fbaef6135ec9e0551ae9da3ebd0de430efb2b3e29c1e784c91f9",
+      "face_box": [
+        656,
+        230,
+        1069,
+        772
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yu_dayou_elder__c01.png",
+      "source_sha256": "6d9145c4c13e86003bc51a5bcd725d7b4c9e3ebf0e7ccf2711ba4a80b6f286e6",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.76216,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s2_p84.png",
+      "sha256": "d0e76c74cf4e11dca204897afec56ef3f918ca86e3c13e72e120267f97266396",
+      "face_box": [
+        656,
+        230,
+        1069,
+        772
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yu_dayou_elder__c01.png",
+      "source_sha256": "6d9145c4c13e86003bc51a5bcd725d7b4c9e3ebf0e7ccf2711ba4a80b6f286e6",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.76216,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s2_p74.png",
+      "sha256": "3324cf516108d1996a77613f75ee4cfcd764418bf21fcaeea86bc99ed6009e37",
+      "face_box": [
+        656,
+        230,
+        1069,
+        772
+      ]
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/yu_dayou_elder__c01.png",
+      "source_sha256": "6d9145c4c13e86003bc51a5bcd725d7b4c9e3ebf0e7ccf2711ba4a80b6f286e6",
+      "source_score": 44.9,
+      "source_identity_similarity": 0.76216,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yu_dayou_elder__boost_s2_p64.png",
+      "sha256": "980e7b7a34c693f1fee65df82f5e445b68a6a1f62d4ae8413cb0caf46db12c07",
+      "face_box": [
+        656,
+        230,
+        1069,
+        772
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 1,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/zhao_zhenji_prime__c01.png",
+      "source_sha256": "48ea374dd34b2cc5d1c0becb6544b896a9c8a33c8d5d703404e7ead294cfc41b",
+      "source_score": 65.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s1_p92.png",
+      "sha256": "c4216b9d15484a4cd3450694c409dda1007caf437d6f67e2b26cf22804b9a128",
+      "face_box": [
+        674,
+        174,
+        1063,
+        647
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 1,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/zhao_zhenji_prime__c01.png",
+      "source_sha256": "48ea374dd34b2cc5d1c0becb6544b896a9c8a33c8d5d703404e7ead294cfc41b",
+      "source_score": 65.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s1_p84.png",
+      "sha256": "2aae08c85e895cc194edb54094ded9262c86f21276f457b3abd3e70c510e1c02",
+      "face_box": [
+        674,
+        174,
+        1063,
+        647
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 1,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/zhao_zhenji_prime__c01.png",
+      "source_sha256": "48ea374dd34b2cc5d1c0becb6544b896a9c8a33c8d5d703404e7ead294cfc41b",
+      "source_score": 65.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s1_p74.png",
+      "sha256": "44498265f8e23cb86b1c383d89027300949679d4a55741f42df2196ee1d04bbc",
+      "face_box": [
+        674,
+        174,
+        1063,
+        647
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 1,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass2/zhao_zhenji_prime__c01.png",
+      "source_sha256": "48ea374dd34b2cc5d1c0becb6544b896a9c8a33c8d5d703404e7ead294cfc41b",
+      "source_score": 65.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s1_p64.png",
+      "sha256": "954f116536d41da47335c4f19817e227d64d47bae257755c888f5370cf9d5ead",
+      "face_box": [
+        674,
+        174,
+        1063,
+        647
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 2,
+      "profile_index": 1,
+      "profile": {
+        "name": "p92",
+        "face_original_weight": 0.92,
+        "colors": 8,
+        "edge_soften": 0.5,
+        "mean_shift_spatial": 7.0,
+        "mean_shift_color": 16.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/zhao_zhenji_prime__c01.png",
+      "source_sha256": "62e980acfecf5b0c7336bc9854beaca1549f40b3628e958f383c95851f2b286c",
+      "source_score": 61.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s2_p92.png",
+      "sha256": "fa357587aa49fb6b0824a6276d463f7a2adef3a1ab6f4e1ce3785e0634ec0b19",
+      "face_box": [
+        675,
+        179,
+        1057,
+        642
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 2,
+      "profile_index": 2,
+      "profile": {
+        "name": "p84",
+        "face_original_weight": 0.84,
+        "colors": 6,
+        "edge_soften": 0.65,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 18.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/zhao_zhenji_prime__c01.png",
+      "source_sha256": "62e980acfecf5b0c7336bc9854beaca1549f40b3628e958f383c95851f2b286c",
+      "source_score": 61.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s2_p84.png",
+      "sha256": "5879f6282b47d91065c987953879c05d0c5fcaa9f9bcd8c66b989b3bde898fe6",
+      "face_box": [
+        675,
+        179,
+        1057,
+        642
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 2,
+      "profile_index": 3,
+      "profile": {
+        "name": "p74",
+        "face_original_weight": 0.74,
+        "colors": 6,
+        "edge_soften": 0.8,
+        "mean_shift_spatial": 8.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/zhao_zhenji_prime__c01.png",
+      "source_sha256": "62e980acfecf5b0c7336bc9854beaca1549f40b3628e958f383c95851f2b286c",
+      "source_score": 61.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s2_p74.png",
+      "sha256": "18918b7fb4b32475053e624d620a7993494cabaa8242f91dec290187456793fc",
+      "face_box": [
+        675,
+        179,
+        1057,
+        642
+      ]
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "source_index": 2,
+      "profile_index": 4,
+      "profile": {
+        "name": "p64",
+        "face_original_weight": 0.64,
+        "colors": 8,
+        "edge_soften": 0.95,
+        "mean_shift_spatial": 9.0,
+        "mean_shift_color": 22.0
+      },
+      "source_path": "productions/621_882_head_candidates_20261209/style_postpass/zhao_zhenji_prime__c01.png",
+      "source_sha256": "62e980acfecf5b0c7336bc9854beaca1549f40b3628e958f383c95851f2b286c",
+      "source_score": 61.2,
+      "source_identity_similarity": null,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/zhao_zhenji_prime__boost_s2_p64.png",
+      "sha256": "df8a5fae4554743b501a8bac6e3f9823459bd0668e36f08edb5dc01f21ab53f9",
+      "face_box": [
+        675,
+        179,
+        1057,
+        642
+      ]
+    }
+  ]
+}

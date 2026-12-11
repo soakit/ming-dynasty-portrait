@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "base_count": 1,
+  "candidate_count": 7,
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "identity_blend",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__identity_blend_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__identity_blend_s1_235df3bb15.png",
+      "sha256": "007683c73020d402b1f94bf2548bbb79e4b37b9f13e8fe26767ab85f71072fc2",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 1.0,
+      "scale_y": 1.0
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_narrow",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_narrow_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_narrow_s1_235df3bb15.png",
+      "sha256": "de68fe064c51e801d9f1c7f43b514a785376bb08c4e9e39c9e5881af254e99da",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 0.78,
+      "scale_y": 1.14
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_broad",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_broad_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_broad_s1_235df3bb15.png",
+      "sha256": "cf0f8108d4e5cca2f4e21c7d2f839070c9aa7e1979c0dbb12da79175be545f9d",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 1.22,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_tall",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_tall_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_tall_s1_235df3bb15.png",
+      "sha256": "fb0e8b85ddc0f021a567d76e55246b583ae374de274e4ebd26a8957b082e0497",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 0.86,
+      "scale_y": 1.24
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_compact",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_compact_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_compact_s1_235df3bb15.png",
+      "sha256": "02fc33ef762e4eb8263d019e34dba45905c138426d3e12c06f94670cb14026be",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 1.14,
+      "scale_y": 0.82
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_identity_split",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_identity_split_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_identity_split_s1_235df3bb15.png",
+      "sha256": "090d8fe82eca2c85de4796092f2ec30b7b0ff24d819f2139192df7b554b591aa",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 1.12,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "yan_song_elder",
+      "source_index": 1,
+      "source_path": "productions/609_identity_global_rebuild_20261208/yan_song_palette_candidates/yan_song_elder.png",
+      "blend_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/yan_song_minister__ainc.png",
+      "variant": "warp_identity_split2",
+      "blend_original_weight": 0.1,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/yan_song_elder__warp_identity_split2_s1_235df3bb15.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\yan_song_elder__warp_identity_split2_s1_235df3bb15.png",
+      "sha256": "4ab1d052063b7b30a120f7f2d67bda2b2d1711957bfb3913d4852c98f999efb6",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        886.371,
+        383.321
+      ],
+      "scale_x": 1.1,
+      "scale_y": 0.9
+    }
+  ]
+}

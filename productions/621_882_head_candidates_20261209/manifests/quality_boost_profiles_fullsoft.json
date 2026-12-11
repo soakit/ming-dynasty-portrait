@@ -1,0 +1,64 @@
+{
+  "profiles": [
+    {
+      "name": "fullsoft16",
+      "face_original_weight": 0.0,
+      "colors": 16,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 0.80,
+      "mean_shift_spatial": 4.0,
+      "mean_shift_color": 12.0
+    },
+    {
+      "name": "fullsoft12",
+      "face_original_weight": 0.0,
+      "colors": 12,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 1.20,
+      "mean_shift_spatial": 5.0,
+      "mean_shift_color": 14.0
+    },
+    {
+      "name": "fullsoft10",
+      "face_original_weight": 0.0,
+      "colors": 10,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 1.50,
+      "mean_shift_spatial": 6.0,
+      "mean_shift_color": 16.0
+    },
+    {
+      "name": "fullsoft8",
+      "face_original_weight": 0.0,
+      "colors": 8,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 1.80,
+      "mean_shift_spatial": 7.0,
+      "mean_shift_color": 18.0
+    },
+    {
+      "name": "fullsoft6",
+      "face_original_weight": 0.0,
+      "colors": 6,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 2.10,
+      "mean_shift_spatial": 8.0,
+      "mean_shift_color": 20.0
+    },
+    {
+      "name": "fullsoft4",
+      "face_original_weight": 0.0,
+      "colors": 4,
+      "face_mask_scale": 1.0,
+      "median_kernel": 3,
+      "edge_soften": 2.40,
+      "mean_shift_spatial": 9.0,
+      "mean_shift_color": 22.0
+    }
+  ]
+}

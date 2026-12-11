@@ -1,0 +1,30 @@
+﻿{
+    "schema_version":  1,
+    "status":  "applied",
+    "candidate_count":  3,
+    "identity_floor":  0.191077,
+    "quarantine_root":  "D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\rejected_candidates\\wang_zhi_anchorstyle_identity_failed_20261210",
+    "candidates":  [
+                       {
+                           "source_path":  "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c03.png",
+                           "quarantine_path":  "review/head_review/rejected_candidates/wang_zhi_anchorstyle_identity_failed_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c03.png",
+                           "sha256":  "a0d91684371b19ef3649fa36f9af16491dce0fb47028d0455ffabf82186fc964",
+                           "identity_similarity":  0.14804,
+                           "reason":  "identity_below_historical_reference_floor_0.191077"
+                       },
+                       {
+                           "source_path":  "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c01.png",
+                           "quarantine_path":  "review/head_review/rejected_candidates/wang_zhi_anchorstyle_identity_failed_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c01.png",
+                           "sha256":  "c7df45b3fcbac21718e3bd65d4f80fae32b0ef7e903e5afa1d3d29abed6454f7",
+                           "identity_similarity":  0.184968,
+                           "reason":  "identity_below_historical_reference_floor_0.191077"
+                       },
+                       {
+                           "source_path":  "productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c02.png",
+                           "quarantine_path":  "review/head_review/rejected_candidates/wang_zhi_anchorstyle_identity_failed_20261210/productions/621_882_head_candidates_20261209/candidates/wang_zhi_prime__anchorstyle_c02.png",
+                           "sha256":  "08c1e044a95f4947c4f73f3d196a96e3b272dcc84ecd6a84096987039df83e1c",
+                           "identity_similarity":  0.155574,
+                           "reason":  "identity_below_historical_reference_floor_0.191077"
+                       }
+                   ]
+}

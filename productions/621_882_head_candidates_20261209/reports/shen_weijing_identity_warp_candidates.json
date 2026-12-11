@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "base_count": 1,
+  "candidate_count": 10,
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "identity_blend",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__identity_blend_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__identity_blend_s1_ec620b375d.png",
+      "sha256": "ec620b375db395aa37b59f562259925d9a03d59616efcd11783bad5ea74b9667",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.0,
+      "scale_y": 1.0
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_narrow",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_narrow_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_narrow_s1_ec620b375d.png",
+      "sha256": "196e251e0275f1ce13627d8d848cb4193c8f26a1e4ea82ac16041dabd02ea461",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 0.78,
+      "scale_y": 1.14
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_broad",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_broad_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_broad_s1_ec620b375d.png",
+      "sha256": "27e90b1b01c0785ac924f17456b0598652d3a5bbab3b61c806cf9f56ee89e38c",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.22,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_tall",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_tall_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_tall_s1_ec620b375d.png",
+      "sha256": "322f035d5cc1556bbf3901eedf93663279a4ad263beed7a30997bff31a9fd692",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 0.86,
+      "scale_y": 1.24
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_compact",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_compact_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_compact_s1_ec620b375d.png",
+      "sha256": "ef27728aa12b824d5b2d0dafe4ccd8f137e626cf560180915851a13cec47e025",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.14,
+      "scale_y": 0.82
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_identity_split",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_identity_split_s1_ec620b375d.png",
+      "sha256": "b23693e9dac3b22aec9bc621d0922731f3f8e29f32cca00cb4f9898f6b7aa245",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.12,
+      "scale_y": 0.88
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_identity_split2",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_split2_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_identity_split2_s1_ec620b375d.png",
+      "sha256": "087d71a676ba71654cbb131597bbafd294c28f47fe79696187a65d2cddf764e2",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.1,
+      "scale_y": 0.9
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_identity_deep_narrow",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_narrow_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_identity_deep_narrow_s1_ec620b375d.png",
+      "sha256": "877a539921d1eb9d87c7b5e798e5da22508c85e01f69b1454d88af5685823c02",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.15,
+      "scale_y": 0.65
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_identity_deep_broad",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_broad_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_identity_deep_broad_s1_ec620b375d.png",
+      "sha256": "b2be0af14a66f43d18dbd6ca66b1a4a32fdc35d0ea1fd9afa36c2d7f2f76cbe5",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.25,
+      "scale_y": 0.75
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "source_index": 1,
+      "source_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "blend_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_weijing_prime.png",
+      "variant": "warp_identity_deep_tall",
+      "blend_original_weight": 0.0,
+      "relative_path": "productions/621_882_head_candidates_20261209/candidates/shen_weijing_prime__warp_identity_deep_tall_s1_ec620b375d.png",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\candidates\\shen_weijing_prime__warp_identity_deep_tall_s1_ec620b375d.png",
+      "sha256": "a690c48fd6bb1bce28225c92a3c8a241deb40afa4a4fb32c11ddd4db9e0e5c20",
+      "width": 1792,
+      "height": 1024,
+      "center": [
+        920.935,
+        374.811
+      ],
+      "scale_x": 1.45,
+      "scale_y": 0.95
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "profiles": [
+    {
+      "name": "p96c4",
+      "face_original_weight": 0.96,
+      "colors": 4,
+      "face_mask_scale": 0.82,
+      "median_kernel": 3,
+      "edge_soften": 0.45,
+      "mean_shift_spatial": 10.0,
+      "mean_shift_color": 26.0
+    },
+    {
+      "name": "p88c4",
+      "face_original_weight": 0.88,
+      "colors": 4,
+      "face_mask_scale": 0.82,
+      "median_kernel": 3,
+      "edge_soften": 0.90,
+      "mean_shift_spatial": 10.0,
+      "mean_shift_color": 28.0
+    },
+    {
+      "name": "p80c5",
+      "face_original_weight": 0.80,
+      "colors": 5,
+      "face_mask_scale": 0.78,
+      "median_kernel": 3,
+      "edge_soften": 1.10,
+      "mean_shift_spatial": 11.0,
+      "mean_shift_color": 28.0
+    },
+    {
+      "name": "p70c6",
+      "face_original_weight": 0.70,
+      "colors": 6,
+      "face_mask_scale": 0.72,
+      "median_kernel": 3,
+      "edge_soften": 1.30,
+      "mean_shift_spatial": 11.0,
+      "mean_shift_color": 30.0
+    }
+  ]
+}

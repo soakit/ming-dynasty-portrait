@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "generated",
+  "record_count": 2,
+  "skipped": [],
+  "records": [
+    {
+      "base_name": "hai_rui_prime",
+      "source_path": "character_refs/web_source/hai_rui_reference.webp",
+      "relative_path": "productions/621_882_head_candidates_20261209/reference_style_masters/hai_rui_prime.png",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\hai_rui_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\reference_style_masters\\hai_rui_prime.png",
+      "source_face_box": [
+        278,
+        204,
+        406,
+        359
+      ],
+      "crop_box": [
+        0,
+        58,
+        909,
+        577
+      ],
+      "width": 1792,
+      "height": 1024,
+      "source_sha256": "c29e93217300aafb76485c2d8ad2cd4e41f0a739e1c3322239d253d430aa4575",
+      "output_sha256": "45737ea2028b9ff630411203499217485996884beca7f3b07e7c99894dafc84e"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "source_path": "character_refs/web_source/man_gui_reference.webp",
+      "relative_path": "productions/621_882_head_candidates_20261209/reference_style_masters/man_gui_prime.png",
+      "source": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\man_gui_reference.webp",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_882_head_candidates_20261209\\reference_style_masters\\man_gui_prime.png",
+      "source_face_box": null,
+      "crop_box": null,
+      "width": 1792,
+      "height": 1024,
+      "source_sha256": "17ecab0ceacd62d2808b9cdd545d83ffe5e844ac0402f5f234f7f73435ace298",
+      "output_sha256": "966b809bf8b60452fe18e93f273df6032751dbc9a071580b56df88a79329bd45"
+    }
+  ]
+}

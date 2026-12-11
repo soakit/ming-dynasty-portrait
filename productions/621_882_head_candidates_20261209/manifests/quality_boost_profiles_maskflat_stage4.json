@@ -1,0 +1,104 @@
+{
+  "profiles": [
+    {
+      "name": "q65",
+      "face_original_weight": 0.95,
+      "colors": 4,
+      "face_mask_scale": 0.65,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "q70",
+      "face_original_weight": 1.0,
+      "colors": 4,
+      "face_mask_scale": 0.70,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "q75",
+      "face_original_weight": 1.0,
+      "colors": 4,
+      "face_mask_scale": 0.75,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "q80",
+      "face_original_weight": 0.90,
+      "colors": 4,
+      "face_mask_scale": 0.80,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "q85",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z35",
+      "face_original_weight": 0.35,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z45",
+      "face_original_weight": 0.45,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z55",
+      "face_original_weight": 0.55,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "n65",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.55,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 38.0
+    },
+    {
+      "name": "n70",
+      "face_original_weight": 0.80,
+      "colors": 4,
+      "face_mask_scale": 0.60,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 38.0
+    }
+  ]
+}

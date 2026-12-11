@@ -1,0 +1,134 @@
+{
+  "profiles": [
+    {
+      "name": "nz50",
+      "face_original_weight": 0.50,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "nz45",
+      "face_original_weight": 0.45,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "nz40",
+      "face_original_weight": 0.40,
+      "colors": 4,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "nz50c3",
+      "face_original_weight": 0.50,
+      "colors": 3,
+      "face_mask_scale": 0.90,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z82",
+      "face_original_weight": 0.82,
+      "colors": 4,
+      "face_mask_scale": 0.82,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z83",
+      "face_original_weight": 0.83,
+      "colors": 4,
+      "face_mask_scale": 0.83,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "z88",
+      "face_original_weight": 0.88,
+      "colors": 4,
+      "face_mask_scale": 0.88,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0
+    },
+    {
+      "name": "zr10",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0,
+      "restore_source_weight": 0.10,
+      "restore_face_mask_scale": 0.80
+    },
+    {
+      "name": "zr15",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0,
+      "restore_source_weight": 0.15,
+      "restore_face_mask_scale": 0.80
+    },
+    {
+      "name": "zr20",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0,
+      "restore_source_weight": 0.20,
+      "restore_face_mask_scale": 0.85
+    },
+    {
+      "name": "zr25",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0,
+      "restore_source_weight": 0.25,
+      "restore_face_mask_scale": 0.85
+    },
+    {
+      "name": "zr30",
+      "face_original_weight": 0.85,
+      "colors": 4,
+      "face_mask_scale": 0.85,
+      "median_kernel": 3,
+      "edge_soften": 3.0,
+      "mean_shift_spatial": 15.0,
+      "mean_shift_color": 36.0,
+      "restore_source_weight": 0.30,
+      "restore_face_mask_scale": 0.90
+    }
+  ]
+}
