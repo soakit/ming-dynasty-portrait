@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "libraries": {
+    "609_882": {
+      "library_id": "609_882",
+      "base_count": 122,
+      "candidate_count": 1098,
+      "contact_sheet_count": 13,
+      "review_index": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_pending_head_candidates_20261210\\review\\index.html",
+      "stage_candidates": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_pending_head_candidates_20261210\\review\\stage_candidates.csv"
+    },
+    "1_608": {
+      "library_id": "1_608",
+      "base_count": 128,
+      "candidate_count": 1152,
+      "contact_sheet_count": 13,
+      "review_index": "D:\\workspace\\ming-dynasty-portrait\\productions\\1_608_pending_head_candidates_20261210\\review\\index.html",
+      "stage_candidates": "D:\\workspace\\ming-dynasty-portrait\\productions\\1_608_pending_head_candidates_20261210\\review\\stage_candidates.csv"
+    }
+  }
+}

@@ -1,0 +1,3910 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "anda_prime": 9,
+    "atai_prime": 9,
+    "cao_jixiang_prime": 9,
+    "cao_wenzhao_prime": 9,
+    "chang_yuchun_prime": 0,
+    "chen_dong_prime": 9,
+    "chen_lin_prime": 9,
+    "chen_qiyu_prime": 9,
+    "chen_youliang_prime": 9,
+    "chen_zuyi_prime": 9,
+    "cui_chengxiu_prime": 9,
+    "daishan_prime": 1,
+    "deng_zilong_prime": 9,
+    "dong_yiyuan_prime": 9,
+    "dorgon_prime": 9,
+    "du_song_prime": 9,
+    "fang_xiaoru_prime": 9,
+    "feng_bao_prime": 9,
+    "feng_sheng_prime": 2,
+    "fu_youde_prime": 9,
+    "gao_panlong_prime": 1,
+    "gao_yingxiang_prime": 9,
+    "giocangga_prime": 9,
+    "gu_dayong_prime": 9,
+    "gu_lin_prime": 6,
+    "gu_xiancheng_prime": 1,
+    "gui_e_prime": 9,
+    "guo_xun_prime": 9,
+    "guo_zixing_prime": 1,
+    "hai_rui_prime": 9,
+    "han_lin_er_prime": 9,
+    "han_yong_prime": 9,
+    "he_xinyi_prime": 9,
+    "hong_chengchou_prime": 4,
+    "hong_taiji_prime": 4,
+    "hu_guang_prime": 9,
+    "hu_weiyong_prime": 9,
+    "huai_en_prime": 9,
+    "huang_daozhou_prime": 9,
+    "huang_zicheng_prime": 9,
+    "huo_tao_prime": 8,
+    "ji_fei_prime": 9,
+    "ji_gang_prime": 9,
+    "jiang_bin_prime": 9,
+    "jiang_taihou_prime": 9,
+    "jiao_fang_prime": 1,
+    "jiao_shengguang_prime": 5,
+    "jingwen_prime": 9,
+    "kang_maocai_prime": 9,
+    "kato_kiyomasa_prime": 5,
+    "ke_shi_prime": 9,
+    "kong_youde_prime": 9,
+    "konishi_yukinaga_prime": 9,
+    "lan_yu_prime": 9,
+    "li_chengliang_prime": 4,
+    "li_dongyang_prime": 9,
+    "li_jinglong_prime": 9,
+    "li_menyang_prime": 9,
+    "li_rubai_prime": 0,
+    "li_rusong_prime": 7,
+    "li_sancai_prime": 8,
+    "li_shanzhang_prime": 1,
+    "li_shishi_prime": 9,
+    "li_shizhen_prime": 9,
+    "li_taihou_prime": 9,
+    "li_xian_prime": 9,
+    "li_xuanshi_prime": 9,
+    "li_zicheng_prime": 8,
+    "liang_fang_prime": 9,
+    "lin_run_prime": 9,
+    "liu_daxia_prime": 0,
+    "liu_ji_prime": 9,
+    "liu_jian_minister_prime": 9,
+    "liu_jin_prime": 9,
+    "liu_qiu_prime": 9,
+    "liu_ting_prime": 7,
+    "liu_yangzheng_prime": 9,
+    "longqing_prime": 9,
+    "lu_xiangsheng_prime": 3,
+    "luo_longwen_prime": 0,
+    "ma_gui_prime": 9,
+    "ma_huanghou_prime": 3,
+    "ma_lin_prime": 9,
+    "ma_shun_prime": 9,
+    "ma_ye_prime": 9,
+    "man_gui_prime": 9,
+    "mao_haifeng_prime": 9,
+    "mao_wenlong_prime": 9,
+    "nikan_wailan_prime": 9,
+    "nurhaci_prime": 7,
+    "qi_jiguang_elder": 0,
+    "qi_jiguang_prime": 1,
+    "qi_tai_prime": 9,
+    "qian_huanghou_prime": 9,
+    "qian_ning_prime": 9,
+    "qian_qianyi_prime": 9,
+    "qiu_fu_prime": 9,
+    "ryu_seong_ryong_prime": 7,
+    "seonjo_prime": 9,
+    "shang_lu_prime": 9,
+    "shang_ming_prime": 9,
+    "shao_daxia_prime": 9,
+    "shen_shixing_prime": 9,
+    "shen_weijing_prime": 9,
+    "shen_yiguan_prime": 9,
+    "sheng_yong_prime": 9,
+    "shi_heng_prime": 9,
+    "shi_xing_prime": 9,
+    "shimazu_yoshihiro_prime": 1,
+    "song_yingchang_prime": 0,
+    "sun_chengzong_prime": 8,
+    "sun_chuanting_prime": 0,
+    "sun_sui_prime": 7,
+    "sun_taihou_prime": 9,
+    "taksi_prime": 9,
+    "tan_lun_prime": 8,
+    "tang_shunzhi_prime": 4,
+    "tang_xianzu_prime": 9,
+    "tang_yin_prime": 9,
+    "tie_xuan_prime": 9,
+    "toyotomi_hideyoshi_prime": 9,
+    "wan_guifei_prime": 9,
+    "wang_an_prime": 9,
+    "wang_ao_prime": 7,
+    "wang_baobao_prime": 9,
+    "wang_bengu_prime": 9,
+    "wang_chonggu_prime": 9,
+    "wang_cuiqiao_prime": 9,
+    "wang_dachen_prime": 9,
+    "wang_furen_prime": 9,
+    "wang_gao_prime": 9,
+    "wang_hua_prime": 9,
+    "wang_huazhen_prime": 9,
+    "wang_jiabing_prime": 7,
+    "wang_qiong_prime": 9,
+    "wang_shizhen_prime": 8,
+    "wang_shouren_general": 8,
+    "wang_shouren_philosopher": 8,
+    "wang_xijue_prime": 9,
+    "wang_yue_prime": 9,
+    "wang_zhen_prime": 9,
+    "wang_zhi_eunuch_prime": 9,
+    "wang_zhi_prime": 2,
+    "wang_zhicai_prime": 0,
+    "wanli_prime": 5,
+    "wei_zhongxian_prime": 9,
+    "wen_tiren_prime": 7,
+    "wu_weizhong_prime": 9,
+    "xi_shu_prime": 9,
+    "xia_yan_prime": 9,
+    "xia_yuanji_prime": 2,
+    "xia_zheng_prime": 9,
+    "xie_qian_prime": 9,
+    "xingxian_wang_prime": 9,
+    "xiong_tingbi_prime": 9,
+    "xiong_wencan_prime": 9,
+    "xu_da_prime": 9,
+    "xu_hai_prime": 9,
+    "xu_hong_prime": 9,
+    "xu_huizu_prime": 1,
+    "xu_qianxue_prime": 0,
+    "xu_shouhui_prime": 9,
+    "xu_tai_prime": 9,
+    "xu_wei_late": 4,
+    "xu_wei_prime": 6,
+    "xu_weixue_prime": 9,
+    "xu_xiake_prime": 9,
+    "xu_youzhen_prime": 2,
+    "yan_song_minister": 9,
+    "yang_hao_prime": 9,
+    "yang_hong_prime": 9,
+    "yang_lian_prime": 8,
+    "yang_pu_prime": 9,
+    "yang_rong_prime": 0,
+    "yang_shen_prime": 9,
+    "yang_shiqi_prime": 4,
+    "yang_sichang_prime": 0,
+    "yang_tinghe_prime": 9,
+    "yang_xian_prime": 9,
+    "yang_yiqing_prime": 4,
+    "yao_guangxiao_prime": 6,
+    "ye_xian_prime": 9,
+    "ye_xianggao_prime": 1,
+    "yi_sun_sin_prime": 6,
+    "yin_shidan_prime": 9,
+    "yu_dayou_elder": 7,
+    "yu_dayou_prime": 8,
+    "yu_qian_prime": 9,
+    "yuan_bin_prime": 9,
+    "yuan_chonghuan_prime": 4,
+    "yuan_shundi_prime": 9,
+    "zhang_cai_prime": 9,
+    "zhang_cha_prime": 9,
+    "zhang_cong_prime": 9,
+    "zhang_dingbian_prime": 9,
+    "zhang_fu_prime": 9,
+    "zhang_huanghou_prime": 9,
+    "zhang_min_prime": 9,
+    "zhang_shicheng_prime": 9,
+    "zhang_siwei_prime": 7,
+    "zhang_wenda_prime": 6,
+    "zhang_xianzhong_prime": 9,
+    "zhang_yong_prime": 9,
+    "zhang_yu_prime": 9,
+    "zhang_zhong_prime": 9,
+    "zhao_nanxing_prime": 8,
+    "zhao_quan_prime": 9,
+    "zhao_zhenji_prime": 9,
+    "zheng_guifei_prime": 9,
+    "zheng_guotai_prime": 9,
+    "zheng_he_prime": 9,
+    "zhou_yanru_prime": 9,
+    "zhu_biao_prime": 2,
+    "zhu_changluo_prime": 9,
+    "zhu_changxun_prime": 2,
+    "zhu_chenhao_prime": 9,
+    "zhu_di_elder": 9,
+    "zhu_di_emperor": 9,
+    "zhu_di_prince": 9,
+    "zhu_gaochi_prime": 9,
+    "zhu_gaoxu_prince": 5,
+    "zhu_gaoxu_rebel": 1,
+    "zhu_houcong_emperor": 9,
+    "zhu_houcong_young": 9,
+    "zhu_houzhao_emperor": 6,
+    "zhu_houzhao_general": 7,
+    "zhu_jianshen_elder": 9,
+    "zhu_jianshen_emperor": 9,
+    "zhu_liangzu_prime": 9,
+    "zhu_neng_prime": 9,
+    "zhu_qiyu_emperor": 9,
+    "zhu_qiyu_regent": 9,
+    "zhu_qizhen_captive": 8,
+    "zhu_qizhen_restored": 8,
+    "zhu_qizhen_young_emperor": 8,
+    "zhu_wenzheng_prime": 8,
+    "zhu_youjian_prime": 9,
+    "zhu_youtang_prime": 9,
+    "zhu_youxiao_prime": 6,
+    "zhu_yuanzhang_elder": 9,
+    "zhu_yuanzhang_emperor": 9,
+    "zhu_yuanzhang_monk": 9,
+    "zhu_yuanzhang_rebel": 9,
+    "zhu_yunwen_prime": 9,
+    "zhu_zhanji_emperor": 1,
+    "zhu_zhanji_prince": 3,
+    "zou_yinglong_prime": 9,
+    "zu_chengxun_prime": 8,
+    "zu_dashou_prime": 3,
+    "zuo_guangdou_prime": 0
+  },
+  "rejected": {
+    "chang_yuchun_prime": [
+      {
+        "name": "r1__chang_yuchun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__chang_yuchun_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__chang_yuchun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__chang_yuchun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__chang_yuchun_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__chang_yuchun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__chang_yuchun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__chang_yuchun_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__chang_yuchun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "daishan_prime": [
+      {
+        "name": "r1__daishan_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__daishan_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__daishan_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__daishan_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__daishan_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__daishan_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__daishan_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__daishan_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "feng_sheng_prime": [
+      {
+        "name": "r1__feng_sheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__feng_sheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__feng_sheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__feng_sheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__feng_sheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__feng_sheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__feng_sheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "gao_panlong_prime": [
+      {
+        "name": "r1__gao_panlong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__gao_panlong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__gao_panlong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gao_panlong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gao_panlong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gao_panlong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__gao_panlong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__gao_panlong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "gu_lin_prime": [
+      {
+        "name": "r1__gu_lin_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__gu_lin_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gu_lin_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "gu_xiancheng_prime": [
+      {
+        "name": "r1__gu_xiancheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__gu_xiancheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__gu_xiancheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gu_xiancheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__gu_xiancheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__gu_xiancheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__gu_xiancheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__gu_xiancheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "guo_zixing_prime": [
+      {
+        "name": "r1__guo_zixing_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__guo_zixing_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__guo_zixing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__guo_zixing_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__guo_zixing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__guo_zixing_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__guo_zixing_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__guo_zixing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "hong_chengchou_prime": [
+      {
+        "name": "r1__hong_chengchou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__hong_chengchou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__hong_chengchou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__hong_chengchou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__hong_chengchou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "hong_taiji_prime": [
+      {
+        "name": "r1__hong_taiji_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__hong_taiji_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__hong_taiji_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__hong_taiji_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__hong_taiji_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "huo_tao_prime": [
+      {
+        "name": "r1__huo_tao_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "jiao_fang_prime": [
+      {
+        "name": "r1__jiao_fang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__jiao_fang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__jiao_fang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__jiao_fang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__jiao_fang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__jiao_fang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__jiao_fang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__jiao_fang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "jiao_shengguang_prime": [
+      {
+        "name": "r1__jiao_shengguang_prime__geometry",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "r1__jiao_shengguang_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "r2__jiao_shengguang_prime__geometry",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "r3__jiao_shengguang_prime__geometry",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "kato_kiyomasa_prime": [
+      {
+        "name": "r1__kato_kiyomasa_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__kato_kiyomasa_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__kato_kiyomasa_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__kato_kiyomasa_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_chengliang_prime": [
+      {
+        "name": "r2__li_chengliang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_chengliang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_chengliang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_chengliang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_chengliang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_rubai_prime": [
+      {
+        "name": "r1__li_rubai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__li_rubai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__li_rubai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_rubai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_rubai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_rubai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_rubai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_rubai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_rubai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_rusong_prime": [
+      {
+        "name": "r1__li_rusong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_rusong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_sancai_prime": [
+      {
+        "name": "r1__li_sancai_prime__stylized",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "li_shanzhang_prime": [
+      {
+        "name": "r1__li_shanzhang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__li_shanzhang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__li_shanzhang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_shanzhang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__li_shanzhang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_shanzhang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_shanzhang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__li_shanzhang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_zicheng_prime": [
+      {
+        "name": "r3__li_zicheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "liu_daxia_prime": [
+      {
+        "name": "r1__liu_daxia_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__liu_daxia_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__liu_daxia_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__liu_daxia_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__liu_daxia_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__liu_daxia_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__liu_daxia_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__liu_daxia_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__liu_daxia_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "liu_ting_prime": [
+      {
+        "name": "r1__liu_ting_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__liu_ting_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "lu_xiangsheng_prime": [
+      {
+        "name": "r1__lu_xiangsheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__lu_xiangsheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__lu_xiangsheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__lu_xiangsheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__lu_xiangsheng_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__lu_xiangsheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "luo_longwen_prime": [
+      {
+        "name": "r1__luo_longwen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__luo_longwen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__luo_longwen_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__luo_longwen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__luo_longwen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__luo_longwen_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__luo_longwen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__luo_longwen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__luo_longwen_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "ma_huanghou_prime": [
+      {
+        "name": "r1__ma_huanghou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__ma_huanghou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__ma_huanghou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__ma_huanghou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ma_huanghou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ma_huanghou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "nurhaci_prime": [
+      {
+        "name": "r1__nurhaci_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__nurhaci_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "qi_jiguang_elder": [
+      {
+        "name": "r1__qi_jiguang_elder__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__qi_jiguang_elder__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__qi_jiguang_elder__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_elder__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_elder__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_elder__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__qi_jiguang_elder__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__qi_jiguang_elder__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__qi_jiguang_elder__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "qi_jiguang_prime": [
+      {
+        "name": "r1__qi_jiguang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__qi_jiguang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__qi_jiguang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__qi_jiguang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__qi_jiguang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__qi_jiguang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "ryu_seong_ryong_prime": [
+      {
+        "name": "r2__ryu_seong_ryong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ryu_seong_ryong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "shimazu_yoshihiro_prime": [
+      {
+        "name": "r1__shimazu_yoshihiro_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__shimazu_yoshihiro_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__shimazu_yoshihiro_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__shimazu_yoshihiro_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__shimazu_yoshihiro_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__shimazu_yoshihiro_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__shimazu_yoshihiro_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__shimazu_yoshihiro_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "song_yingchang_prime": [
+      {
+        "name": "r1__song_yingchang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__song_yingchang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__song_yingchang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__song_yingchang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__song_yingchang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__song_yingchang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__song_yingchang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__song_yingchang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__song_yingchang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "sun_chengzong_prime": [
+      {
+        "name": "r1__sun_chengzong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "sun_chuanting_prime": [
+      {
+        "name": "r1__sun_chuanting_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__sun_chuanting_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__sun_chuanting_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__sun_chuanting_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__sun_chuanting_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__sun_chuanting_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__sun_chuanting_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__sun_chuanting_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__sun_chuanting_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "sun_sui_prime": [
+      {
+        "name": "r1__sun_sui_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__sun_sui_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "tan_lun_prime": [
+      {
+        "name": "r3__tan_lun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "tang_shunzhi_prime": [
+      {
+        "name": "r1__tang_shunzhi_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__tang_shunzhi_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__tang_shunzhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__tang_shunzhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__tang_shunzhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_ao_prime": [
+      {
+        "name": "r1__wang_ao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_ao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_jiabing_prime": [
+      {
+        "name": "r2__wang_jiabing_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_jiabing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_shizhen_prime": [
+      {
+        "name": "r3__wang_shizhen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_shouren_general": [
+      {
+        "name": "r3__wang_shouren_general__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_shouren_philosopher": [
+      {
+        "name": "r2__wang_shouren_philosopher__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_zhi_prime": [
+      {
+        "name": "r1__wang_zhi_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__wang_zhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_zhi_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_zhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhi_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhi_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wang_zhicai_prime": [
+      {
+        "name": "r1__wang_zhicai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__wang_zhicai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__wang_zhicai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_zhicai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_zhicai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wang_zhicai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhicai_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhicai_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wang_zhicai_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wanli_prime": [
+      {
+        "name": "r1__wanli_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__wanli_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wanli_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__wanli_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "wen_tiren_prime": [
+      {
+        "name": "r1__wen_tiren_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__wen_tiren_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xia_yuanji_prime": [
+      {
+        "name": "r1__xia_yuanji_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xia_yuanji_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xia_yuanji_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xia_yuanji_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xia_yuanji_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xia_yuanji_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xia_yuanji_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_huizu_prime": [
+      {
+        "name": "r1__xu_huizu_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xu_huizu_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xu_huizu_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_huizu_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_huizu_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_huizu_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_huizu_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_huizu_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_qianxue_prime": [
+      {
+        "name": "r1__xu_qianxue_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xu_qianxue_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xu_qianxue_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_qianxue_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_qianxue_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_qianxue_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_qianxue_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_qianxue_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_qianxue_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_wei_late": [
+      {
+        "name": "r1__xu_wei_late__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_wei_late__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_wei_late__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_wei_late__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_wei_late__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_wei_prime": [
+      {
+        "name": "r1__xu_wei_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_wei_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_wei_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_youzhen_prime": [
+      {
+        "name": "r1__xu_youzhen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__xu_youzhen_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_youzhen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_youzhen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__xu_youzhen_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_youzhen_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__xu_youzhen_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_lian_prime": [
+      {
+        "name": "r3__yang_lian_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_rong_prime": [
+      {
+        "name": "r1__yang_rong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__yang_rong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__yang_rong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_rong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_rong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_rong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_rong_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_rong_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_rong_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_shiqi_prime": [
+      {
+        "name": "r1__yang_shiqi_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__yang_shiqi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_shiqi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_shiqi_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_shiqi_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_sichang_prime": [
+      {
+        "name": "r1__yang_sichang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__yang_sichang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__yang_sichang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_sichang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_sichang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_sichang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_sichang_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_sichang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_sichang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yang_yiqing_prime": [
+      {
+        "name": "r1__yang_yiqing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_yiqing_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yang_yiqing_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_yiqing_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yang_yiqing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yao_guangxiao_prime": [
+      {
+        "name": "r1__yao_guangxiao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yao_guangxiao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yao_guangxiao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "ye_xianggao_prime": [
+      {
+        "name": "r1__ye_xianggao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__ye_xianggao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__ye_xianggao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__ye_xianggao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__ye_xianggao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ye_xianggao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ye_xianggao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__ye_xianggao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yi_sun_sin_prime": [
+      {
+        "name": "r1__yi_sun_sin_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yi_sun_sin_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yi_sun_sin_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yu_dayou_elder": [
+      {
+        "name": "r1__yu_dayou_elder__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yu_dayou_elder__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yu_dayou_prime": [
+      {
+        "name": "r1__yu_dayou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "yuan_chonghuan_prime": [
+      {
+        "name": "r1__yuan_chonghuan_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yuan_chonghuan_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__yuan_chonghuan_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yuan_chonghuan_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__yuan_chonghuan_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhang_siwei_prime": [
+      {
+        "name": "r2__zhang_siwei_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhang_siwei_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhang_wenda_prime": [
+      {
+        "name": "r2__zhang_wenda_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhang_wenda_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhang_wenda_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhao_nanxing_prime": [
+      {
+        "name": "r3__zhao_nanxing_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_biao_prime": [
+      {
+        "name": "r1__zhu_biao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_biao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_biao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_biao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_biao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_biao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_biao_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_changxun_prime": [
+      {
+        "name": "r1__zhu_changxun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_changxun_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_changxun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_changxun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_changxun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_changxun_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_changxun_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_gaoxu_prince": [
+      {
+        "name": "r1__zhu_gaoxu_prince__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_gaoxu_prince__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_gaoxu_prince__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_gaoxu_prince__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_gaoxu_rebel": [
+      {
+        "name": "r1__zhu_gaoxu_rebel__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_gaoxu_rebel__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_gaoxu_rebel__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_gaoxu_rebel__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_gaoxu_rebel__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_gaoxu_rebel__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_gaoxu_rebel__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_gaoxu_rebel__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_houzhao_emperor": [
+      {
+        "name": "r1__zhu_houzhao_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_houzhao_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_houzhao_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_houzhao_general": [
+      {
+        "name": "r1__zhu_houzhao_general__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_houzhao_general__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qizhen_captive": [
+      {
+        "name": "r2__zhu_qizhen_captive__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qizhen_restored": [
+      {
+        "name": "r1__zhu_qizhen_restored__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qizhen_young_emperor": [
+      {
+        "name": "r3__zhu_qizhen_young_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_wenzheng_prime": [
+      {
+        "name": "r3__zhu_wenzheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_youxiao_prime": [
+      {
+        "name": "r1__zhu_youxiao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_youxiao_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_youxiao_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_zhanji_emperor": [
+      {
+        "name": "r1__zhu_zhanji_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_zhanji_emperor__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_zhanji_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_zhanji_emperor__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_zhanji_emperor__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_zhanji_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_zhanji_emperor__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_zhanji_emperor__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_zhanji_prince": [
+      {
+        "name": "r1__zhu_zhanji_prince__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zhu_zhanji_prince__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_zhanji_prince__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zhu_zhanji_prince__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_zhanji_prince__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zhu_zhanji_prince__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zu_chengxun_prime": [
+      {
+        "name": "r2__zu_chengxun_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zu_dashou_prime": [
+      {
+        "name": "r1__zu_dashou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zu_dashou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zu_dashou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zu_dashou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zu_dashou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zu_dashou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zuo_guangdou_prime": [
+      {
+        "name": "r1__zuo_guangdou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zuo_guangdou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r1__zuo_guangdou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zuo_guangdou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zuo_guangdou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r2__zuo_guangdou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zuo_guangdou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zuo_guangdou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "r3__zuo_guangdou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "chang_yuchun_prime",
+    "li_rubai_prime",
+    "liu_daxia_prime",
+    "luo_longwen_prime",
+    "qi_jiguang_elder",
+    "song_yingchang_prime",
+    "sun_chuanting_prime",
+    "wang_zhicai_prime",
+    "xu_qianxue_prime",
+    "yang_rong_prime",
+    "yang_sichang_prime",
+    "zuo_guangdou_prime"
+  ],
+  "measurement_count": 2250,
+  "expected_bases": [
+    "anda_prime",
+    "atai_prime",
+    "cao_jixiang_prime",
+    "cao_wenzhao_prime",
+    "chang_yuchun_prime",
+    "chen_dong_prime",
+    "chen_lin_prime",
+    "chen_qiyu_prime",
+    "chen_youliang_prime",
+    "chen_zuyi_prime",
+    "cui_chengxiu_prime",
+    "daishan_prime",
+    "deng_zilong_prime",
+    "dong_yiyuan_prime",
+    "dorgon_prime",
+    "du_song_prime",
+    "fang_xiaoru_prime",
+    "feng_bao_prime",
+    "feng_sheng_prime",
+    "fu_youde_prime",
+    "gao_panlong_prime",
+    "gao_yingxiang_prime",
+    "giocangga_prime",
+    "gu_dayong_prime",
+    "gu_lin_prime",
+    "gu_xiancheng_prime",
+    "gui_e_prime",
+    "guo_xun_prime",
+    "guo_zixing_prime",
+    "hai_rui_prime",
+    "han_lin_er_prime",
+    "han_yong_prime",
+    "he_xinyi_prime",
+    "hong_chengchou_prime",
+    "hong_taiji_prime",
+    "hu_guang_prime",
+    "hu_weiyong_prime",
+    "huai_en_prime",
+    "huang_daozhou_prime",
+    "huang_zicheng_prime",
+    "huo_tao_prime",
+    "ji_fei_prime",
+    "ji_gang_prime",
+    "jiang_bin_prime",
+    "jiang_taihou_prime",
+    "jiao_fang_prime",
+    "jiao_shengguang_prime",
+    "jingwen_prime",
+    "kang_maocai_prime",
+    "kato_kiyomasa_prime",
+    "ke_shi_prime",
+    "kong_youde_prime",
+    "konishi_yukinaga_prime",
+    "lan_yu_prime",
+    "li_chengliang_prime",
+    "li_dongyang_prime",
+    "li_jinglong_prime",
+    "li_menyang_prime",
+    "li_rubai_prime",
+    "li_rusong_prime",
+    "li_sancai_prime",
+    "li_shanzhang_prime",
+    "li_shishi_prime",
+    "li_shizhen_prime",
+    "li_taihou_prime",
+    "li_xian_prime",
+    "li_xuanshi_prime",
+    "li_zicheng_prime",
+    "liang_fang_prime",
+    "lin_run_prime",
+    "liu_daxia_prime",
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "liu_jin_prime",
+    "liu_qiu_prime",
+    "liu_ting_prime",
+    "liu_yangzheng_prime",
+    "longqing_prime",
+    "lu_xiangsheng_prime",
+    "luo_longwen_prime",
+    "ma_gui_prime",
+    "ma_huanghou_prime",
+    "ma_lin_prime",
+    "ma_shun_prime",
+    "ma_ye_prime",
+    "man_gui_prime",
+    "mao_haifeng_prime",
+    "mao_wenlong_prime",
+    "nikan_wailan_prime",
+    "nurhaci_prime",
+    "qi_jiguang_elder",
+    "qi_jiguang_prime",
+    "qi_tai_prime",
+    "qian_huanghou_prime",
+    "qian_ning_prime",
+    "qian_qianyi_prime",
+    "qiu_fu_prime",
+    "ryu_seong_ryong_prime",
+    "seonjo_prime",
+    "shang_lu_prime",
+    "shang_ming_prime",
+    "shao_daxia_prime",
+    "shen_shixing_prime",
+    "shen_weijing_prime",
+    "shen_yiguan_prime",
+    "sheng_yong_prime",
+    "shi_heng_prime",
+    "shi_xing_prime",
+    "shimazu_yoshihiro_prime",
+    "song_yingchang_prime",
+    "sun_chengzong_prime",
+    "sun_chuanting_prime",
+    "sun_sui_prime",
+    "sun_taihou_prime",
+    "taksi_prime",
+    "tan_lun_prime",
+    "tang_shunzhi_prime",
+    "tang_xianzu_prime",
+    "tang_yin_prime",
+    "tie_xuan_prime",
+    "toyotomi_hideyoshi_prime",
+    "wan_guifei_prime",
+    "wang_an_prime",
+    "wang_ao_prime",
+    "wang_baobao_prime",
+    "wang_bengu_prime",
+    "wang_chonggu_prime",
+    "wang_cuiqiao_prime",
+    "wang_dachen_prime",
+    "wang_furen_prime",
+    "wang_gao_prime",
+    "wang_hua_prime",
+    "wang_huazhen_prime",
+    "wang_jiabing_prime",
+    "wang_qiong_prime",
+    "wang_shizhen_prime",
+    "wang_shouren_general",
+    "wang_shouren_philosopher",
+    "wang_xijue_prime",
+    "wang_yue_prime",
+    "wang_zhen_prime",
+    "wang_zhi_eunuch_prime",
+    "wang_zhi_prime",
+    "wang_zhicai_prime",
+    "wanli_prime",
+    "wei_zhongxian_prime",
+    "wen_tiren_prime",
+    "wu_weizhong_prime",
+    "xi_shu_prime",
+    "xia_yan_prime",
+    "xia_yuanji_prime",
+    "xia_zheng_prime",
+    "xie_qian_prime",
+    "xingxian_wang_prime",
+    "xiong_tingbi_prime",
+    "xiong_wencan_prime",
+    "xu_da_prime",
+    "xu_hai_prime",
+    "xu_hong_prime",
+    "xu_huizu_prime",
+    "xu_qianxue_prime",
+    "xu_shouhui_prime",
+    "xu_tai_prime",
+    "xu_wei_late",
+    "xu_wei_prime",
+    "xu_weixue_prime",
+    "xu_xiake_prime",
+    "xu_youzhen_prime",
+    "yan_song_minister",
+    "yang_hao_prime",
+    "yang_hong_prime",
+    "yang_lian_prime",
+    "yang_pu_prime",
+    "yang_rong_prime",
+    "yang_shen_prime",
+    "yang_shiqi_prime",
+    "yang_sichang_prime",
+    "yang_tinghe_prime",
+    "yang_xian_prime",
+    "yang_yiqing_prime",
+    "yao_guangxiao_prime",
+    "ye_xian_prime",
+    "ye_xianggao_prime",
+    "yi_sun_sin_prime",
+    "yin_shidan_prime",
+    "yu_dayou_elder",
+    "yu_dayou_prime",
+    "yu_qian_prime",
+    "yuan_bin_prime",
+    "yuan_chonghuan_prime",
+    "yuan_shundi_prime",
+    "zhang_cai_prime",
+    "zhang_cha_prime",
+    "zhang_cong_prime",
+    "zhang_dingbian_prime",
+    "zhang_fu_prime",
+    "zhang_huanghou_prime",
+    "zhang_min_prime",
+    "zhang_shicheng_prime",
+    "zhang_siwei_prime",
+    "zhang_wenda_prime",
+    "zhang_xianzhong_prime",
+    "zhang_yong_prime",
+    "zhang_yu_prime",
+    "zhang_zhong_prime",
+    "zhao_nanxing_prime",
+    "zhao_quan_prime",
+    "zhao_zhenji_prime",
+    "zheng_guifei_prime",
+    "zheng_guotai_prime",
+    "zheng_he_prime",
+    "zhou_yanru_prime",
+    "zhu_biao_prime",
+    "zhu_changluo_prime",
+    "zhu_changxun_prime",
+    "zhu_chenhao_prime",
+    "zhu_di_elder",
+    "zhu_di_emperor",
+    "zhu_di_prince",
+    "zhu_gaochi_prime",
+    "zhu_gaoxu_prince",
+    "zhu_gaoxu_rebel",
+    "zhu_houcong_emperor",
+    "zhu_houcong_young",
+    "zhu_houzhao_emperor",
+    "zhu_houzhao_general",
+    "zhu_jianshen_elder",
+    "zhu_jianshen_emperor",
+    "zhu_liangzu_prime",
+    "zhu_neng_prime",
+    "zhu_qiyu_emperor",
+    "zhu_qiyu_regent",
+    "zhu_qizhen_captive",
+    "zhu_qizhen_restored",
+    "zhu_qizhen_young_emperor",
+    "zhu_wenzheng_prime",
+    "zhu_youjian_prime",
+    "zhu_youtang_prime",
+    "zhu_youxiao_prime",
+    "zhu_yuanzhang_elder",
+    "zhu_yuanzhang_emperor",
+    "zhu_yuanzhang_monk",
+    "zhu_yuanzhang_rebel",
+    "zhu_yunwen_prime",
+    "zhu_zhanji_emperor",
+    "zhu_zhanji_prince",
+    "zou_yinglong_prime",
+    "zu_chengxun_prime",
+    "zu_dashou_prime",
+    "zuo_guangdou_prime"
+  ],
+  "identity_optional_bases": [
+    "anda_prime",
+    "atai_prime",
+    "cao_jixiang_prime",
+    "cao_wenzhao_prime",
+    "chen_dong_prime",
+    "chen_qiyu_prime",
+    "chen_zuyi_prime",
+    "cui_chengxiu_prime",
+    "deng_zilong_prime",
+    "dong_yiyuan_prime",
+    "dorgon_prime",
+    "du_song_prime",
+    "feng_bao_prime",
+    "fu_youde_prime",
+    "gao_yingxiang_prime",
+    "giocangga_prime",
+    "gu_dayong_prime",
+    "gui_e_prime",
+    "guo_xun_prime",
+    "hai_rui_prime",
+    "han_lin_er_prime",
+    "han_yong_prime",
+    "he_xinyi_prime",
+    "hu_guang_prime",
+    "hu_weiyong_prime",
+    "huai_en_prime",
+    "huang_daozhou_prime",
+    "huang_zicheng_prime",
+    "huo_tao_prime",
+    "ji_fei_prime",
+    "ji_gang_prime",
+    "jiang_bin_prime",
+    "jiang_taihou_prime",
+    "jiao_shengguang_prime",
+    "jingwen_prime",
+    "kang_maocai_prime",
+    "ke_shi_prime",
+    "kong_youde_prime",
+    "konishi_yukinaga_prime",
+    "lan_yu_prime",
+    "li_dongyang_prime",
+    "li_jinglong_prime",
+    "li_menyang_prime",
+    "li_sancai_prime",
+    "li_shishi_prime",
+    "li_shizhen_prime",
+    "li_taihou_prime",
+    "li_xian_prime",
+    "li_xuanshi_prime",
+    "liang_fang_prime",
+    "lin_run_prime",
+    "liu_ji_prime",
+    "liu_jian_minister_prime",
+    "liu_jin_prime",
+    "liu_qiu_prime",
+    "liu_yangzheng_prime",
+    "ma_gui_prime",
+    "ma_lin_prime",
+    "ma_shun_prime",
+    "ma_ye_prime",
+    "man_gui_prime",
+    "mao_haifeng_prime",
+    "mao_wenlong_prime",
+    "nikan_wailan_prime",
+    "qi_tai_prime",
+    "qian_huanghou_prime",
+    "qian_ning_prime",
+    "qiu_fu_prime",
+    "seonjo_prime",
+    "shang_lu_prime",
+    "shang_ming_prime",
+    "shao_daxia_prime",
+    "shen_shixing_prime",
+    "shen_weijing_prime",
+    "shen_yiguan_prime",
+    "sheng_yong_prime",
+    "shi_heng_prime",
+    "shi_xing_prime",
+    "sun_taihou_prime",
+    "taksi_prime",
+    "tang_yin_prime",
+    "tie_xuan_prime",
+    "toyotomi_hideyoshi_prime",
+    "wan_guifei_prime",
+    "wang_an_prime",
+    "wang_baobao_prime",
+    "wang_bengu_prime",
+    "wang_chonggu_prime",
+    "wang_cuiqiao_prime",
+    "wang_dachen_prime",
+    "wang_furen_prime",
+    "wang_gao_prime",
+    "wang_hua_prime",
+    "wang_huazhen_prime",
+    "wang_qiong_prime",
+    "wang_xijue_prime",
+    "wang_yue_prime",
+    "wang_zhen_prime",
+    "wang_zhi_eunuch_prime",
+    "xi_shu_prime",
+    "xia_zheng_prime",
+    "xie_qian_prime",
+    "xingxian_wang_prime",
+    "xiong_tingbi_prime",
+    "xiong_wencan_prime",
+    "xu_da_prime",
+    "xu_hai_prime",
+    "xu_hong_prime",
+    "xu_tai_prime",
+    "xu_weixue_prime",
+    "yang_hao_prime",
+    "yang_hong_prime",
+    "yang_pu_prime",
+    "yang_tinghe_prime",
+    "yang_xian_prime",
+    "yin_shidan_prime",
+    "yu_qian_prime",
+    "yuan_bin_prime",
+    "zhang_cai_prime",
+    "zhang_cha_prime",
+    "zhang_dingbian_prime",
+    "zhang_fu_prime",
+    "zhang_huanghou_prime",
+    "zhang_min_prime",
+    "zhang_xianzhong_prime",
+    "zhang_yong_prime",
+    "zhang_yu_prime",
+    "zhang_zhong_prime",
+    "zhao_quan_prime",
+    "zhao_zhenji_prime",
+    "zheng_guifei_prime",
+    "zheng_guotai_prime",
+    "zheng_he_prime",
+    "zhou_yanru_prime",
+    "zhu_chenhao_prime",
+    "zhu_neng_prime",
+    "zhu_qiyu_emperor",
+    "zhu_qiyu_regent",
+    "zhu_yunwen_prime",
+    "zou_yinglong_prime",
+    "zu_chengxun_prime"
+  ],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "chang_yuchun_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__chang_yuchun_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__chang_yuchun_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__chang_yuchun_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__chang_yuchun_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__chang_yuchun_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__chang_yuchun_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__chang_yuchun_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__chang_yuchun_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__chang_yuchun_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "li_rubai_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__li_rubai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__li_rubai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__li_rubai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__li_rubai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__li_rubai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__li_rubai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__li_rubai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__li_rubai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__li_rubai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_daxia_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__liu_daxia_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__liu_daxia_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__liu_daxia_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__liu_daxia_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__liu_daxia_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__liu_daxia_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__liu_daxia_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__liu_daxia_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__liu_daxia_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__luo_longwen_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__luo_longwen_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__luo_longwen_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__luo_longwen_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__luo_longwen_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__luo_longwen_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__luo_longwen_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__luo_longwen_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__luo_longwen_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__qi_jiguang_elder__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__qi_jiguang_elder__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__qi_jiguang_elder__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__qi_jiguang_elder__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__qi_jiguang_elder__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__qi_jiguang_elder__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__qi_jiguang_elder__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__qi_jiguang_elder__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__qi_jiguang_elder__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "song_yingchang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__song_yingchang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__song_yingchang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__song_yingchang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__song_yingchang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__song_yingchang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__song_yingchang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__song_yingchang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__song_yingchang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__song_yingchang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "sun_chuanting_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__sun_chuanting_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__sun_chuanting_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__sun_chuanting_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__sun_chuanting_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__sun_chuanting_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__sun_chuanting_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__sun_chuanting_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__sun_chuanting_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__sun_chuanting_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "wang_zhicai_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__wang_zhicai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__wang_zhicai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__wang_zhicai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__wang_zhicai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__wang_zhicai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__wang_zhicai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__wang_zhicai_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__wang_zhicai_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__wang_zhicai_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__xu_qianxue_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__xu_qianxue_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__xu_qianxue_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__xu_qianxue_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__xu_qianxue_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__xu_qianxue_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__xu_qianxue_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__xu_qianxue_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__xu_qianxue_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yang_rong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__yang_rong_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__yang_rong_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__yang_rong_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_rong_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_rong_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_rong_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_rong_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_rong_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_rong_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "yang_sichang_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__yang_sichang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__yang_sichang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__yang_sichang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_sichang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_sichang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__yang_sichang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_sichang_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_sichang_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__yang_sichang_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "zuo_guangdou_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "r1__zuo_guangdou_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__zuo_guangdou_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r1__zuo_guangdou_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__zuo_guangdou_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__zuo_guangdou_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r2__zuo_guangdou_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__zuo_guangdou_prime__geometry",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__zuo_guangdou_prime__balanced",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        },
+        {
+          "name": "r3__zuo_guangdou_prime__stylized",
+          "reasons": [
+            "identity_below_floor"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null,
+  "solver_status": null,
+  "solver_message": "blocked before optimization",
+  "search_complete": true
+}

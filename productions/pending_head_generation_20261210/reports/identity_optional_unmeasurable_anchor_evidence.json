@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "scope": "pending_head_generation_20261210",
+  "items": [
+    {
+      "base_name": "anda_prime",
+      "role_id": "anda",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\anda.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "cao_jixiang_prime",
+      "role_id": "cao_jixiang",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\cao_jixiang_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "chen_zuyi_prime",
+      "role_id": "chen_zuyi",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\chen_zuyi_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "dong_yiyuan_prime",
+      "role_id": "dong_yiyuan",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\dong_yiyuan.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "dorgon_prime",
+      "role_id": "dorgon",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\dorgon.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "role_id": "feng_bao",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\feng_bao.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "fu_youde_prime",
+      "role_id": "fu_youde",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\fu_youde_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "gui_e_prime",
+      "role_id": "gui_e",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\gui_e_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "role_id": "hai_rui",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\hai_rui.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "huai_en_prime",
+      "role_id": "huai_en",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\huai_en_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "huang_daozhou_prime",
+      "role_id": "huang_daozhou",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\huang_daozhou.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "huang_zicheng_prime",
+      "role_id": "huang_zicheng",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\huang_zicheng_reference.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "huo_tao_prime",
+      "role_id": "huo_tao",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\huo_tao_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 8,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "kang_maocai_prime",
+      "role_id": "kang_maocai",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\kang_maocai_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "konishi_yukinaga_prime",
+      "role_id": "konishi_yukinaga",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\konishi_yukinaga.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "li_dongyang_prime",
+      "role_id": "li_dongyang",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\li_dongyang_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "li_jinglong_prime",
+      "role_id": "li_jinglong",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\li_jinglong_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "li_shizhen_prime",
+      "role_id": "li_shizhen",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\li_shizhen_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "liu_ji_prime",
+      "role_id": "liu_ji",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\liu_ji_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "liu_jin_prime",
+      "role_id": "liu_jin",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\liu_jin_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "liu_qiu_prime",
+      "role_id": "liu_qiu",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\liu_qiu_reference.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "man_gui_prime",
+      "role_id": "man_gui",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\man_gui.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "mao_wenlong_prime",
+      "role_id": "mao_wenlong",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\mao_wenlong.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "seonjo_prime",
+      "role_id": "seonjo",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\seonjo.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "shang_lu_prime",
+      "role_id": "shang_lu",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\shang_lu_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "role_id": "shen_shixing",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\shen_shixing.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "shen_weijing_prime",
+      "role_id": "shen_weijing",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\shen_weijing_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "shen_yiguan_prime",
+      "role_id": "shen_yiguan",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\shen_yiguan.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "shi_heng_prime",
+      "role_id": "shi_heng",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\shi_heng_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "taksi_prime",
+      "role_id": "taksi",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\taksi.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "tie_xuan_prime",
+      "role_id": "tie_xuan",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\tie_xuan_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "toyotomi_hideyoshi_prime",
+      "role_id": "toyotomi_hideyoshi",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\toyotomi_hideyoshi.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "wan_guifei_prime",
+      "role_id": "wan_guifei",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\wan_guifei_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "wang_baobao_prime",
+      "role_id": "wang_baobao",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\wang_baobao_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "wang_zhi_eunuch_prime",
+      "role_id": "wang_zhi_eunuch",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\wang_zhi_eunuch_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "xie_qian_prime",
+      "role_id": "xie_qian",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\xie_qian_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "xiong_tingbi_prime",
+      "role_id": "xiong_tingbi",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\xiong_tingbi.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "xu_da_prime",
+      "role_id": "xu_da",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\xu_da_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "yang_tinghe_prime",
+      "role_id": "yang_tinghe",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\web_source\\yang_tinghe_reference.webp",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "yu_qian_prime",
+      "role_id": "yu_qian",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\yu_qian_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zhang_xianzhong_prime",
+      "role_id": "zhang_xianzhong",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhang_xianzhong_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "role_id": "zhao_zhenji",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\reference_heads\\zhao_zhenji.png",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zheng_he_prime",
+      "role_id": "zheng_he",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zheng_he_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zhu_qiyu_emperor",
+      "role_id": "zhu_qiyu",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhu_qiyu_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zhu_qiyu_regent",
+      "role_id": "zhu_qiyu",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhu_qiyu_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    },
+    {
+      "base_name": "zhu_yunwen_prime",
+      "role_id": "zhu_yunwen",
+      "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\character_refs\\preferred_refs\\zhu_yunwen_reference.jpg",
+      "candidate_count": 9,
+      "single_face_candidate_count": 9,
+      "reason": "identity reference anchor has no YuNet-measurable qualifying face"
+    }
+  ],
+  "count": 46
+}

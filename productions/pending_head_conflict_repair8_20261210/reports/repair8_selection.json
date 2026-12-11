@@ -1,0 +1,281 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "jiang_bin_prime": 0,
+    "lan_yu_prime": 0
+  },
+  "rejected": {
+    "jiang_bin_prime": [
+      {
+        "name": "repair8a__jiang_bin_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8a__jiang_bin_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8a__jiang_bin_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__jiang_bin_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__jiang_bin_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__jiang_bin_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__jiang_bin_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__jiang_bin_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__jiang_bin_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "lan_yu_prime": [
+      {
+        "name": "repair8a__lan_yu_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8a__lan_yu_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair8a__lan_yu_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__lan_yu_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__lan_yu_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8b__lan_yu_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__lan_yu_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__lan_yu_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair8c__lan_yu_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "jiang_bin_prime",
+    "lan_yu_prime"
+  ],
+  "measurement_count": 18,
+  "expected_bases": [
+    "jiang_bin_prime",
+    "lan_yu_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "jiang_bin_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "repair8a__jiang_bin_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8a__jiang_bin_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8a__jiang_bin_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__jiang_bin_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__jiang_bin_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__jiang_bin_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__jiang_bin_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__jiang_bin_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__jiang_bin_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "lan_yu_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "repair8a__lan_yu_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8a__lan_yu_prime__balanced",
+          "reasons": [
+            "face_count_not_one",
+            "face_area_below_floor",
+            "identity_unmeasurable",
+            "image_size_not_1792x1024",
+            "flat_ratio_below_floor",
+            "edge_density_above_ceiling",
+            "palette_80_above_ceiling"
+          ]
+        },
+        {
+          "name": "repair8a__lan_yu_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__lan_yu_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__lan_yu_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8b__lan_yu_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__lan_yu_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__lan_yu_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair8c__lan_yu_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

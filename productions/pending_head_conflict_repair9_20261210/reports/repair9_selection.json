@@ -1,0 +1,410 @@
+{
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "qualified_counts": {
+    "jiao_fang_prime": 6,
+    "li_jinglong_prime": 0,
+    "li_shishi_prime": 0,
+    "liu_jian_minister_prime": 0
+  },
+  "rejected": {
+    "jiao_fang_prime": [
+      {
+        "name": "repair9a__jiao_fang_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair9b__jiao_fang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair9c__jiao_fang_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "li_jinglong_prime": [
+      {
+        "name": "repair9a__li_jinglong_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__li_jinglong_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__li_jinglong_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_jinglong_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_jinglong_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_jinglong_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_jinglong_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_jinglong_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_jinglong_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "li_shishi_prime": [
+      {
+        "name": "repair9a__li_shishi_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__li_shishi_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__li_shishi_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_shishi_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_shishi_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__li_shishi_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_shishi_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_shishi_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__li_shishi_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ],
+    "liu_jian_minister_prime": [
+      {
+        "name": "repair9a__liu_jian_minister_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__liu_jian_minister_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9a__liu_jian_minister_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__liu_jian_minister_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__liu_jian_minister_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9b__liu_jian_minister_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__liu_jian_minister_prime__geometry",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__liu_jian_minister_prime__balanced",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      },
+      {
+        "name": "repair9c__liu_jian_minister_prime__stylized",
+        "reasons": [
+          "identity_unmeasurable"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [
+    "li_jinglong_prime",
+    "li_shishi_prime",
+    "liu_jian_minister_prime"
+  ],
+  "measurement_count": 36,
+  "expected_bases": [
+    "jiao_fang_prime",
+    "li_jinglong_prime",
+    "li_shishi_prime",
+    "liu_jian_minister_prime"
+  ],
+  "identity_optional_bases": [],
+  "schema_version": 1,
+  "status": "blocked_no_qualified_candidate",
+  "accepted": false,
+  "selected_count": 0,
+  "selected": {},
+  "selected_pairs": [],
+  "group_issues": [
+    {
+      "base_name": "li_jinglong_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "repair9a__li_jinglong_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__li_jinglong_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__li_jinglong_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_jinglong_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_jinglong_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_jinglong_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_jinglong_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_jinglong_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_jinglong_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "li_shishi_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "repair9a__li_shishi_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__li_shishi_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__li_shishi_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_shishi_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_shishi_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__li_shishi_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_shishi_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_shishi_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__li_shishi_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    },
+    {
+      "base_name": "liu_jian_minister_prime",
+      "issue": "all candidates failed identity/style/face gates",
+      "rejected": [
+        {
+          "name": "repair9a__liu_jian_minister_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__liu_jian_minister_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9a__liu_jian_minister_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__liu_jian_minister_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__liu_jian_minister_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9b__liu_jian_minister_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__liu_jian_minister_prime__geometry",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__liu_jian_minister_prime__balanced",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        },
+        {
+          "name": "repair9c__liu_jian_minister_prime__stylized",
+          "reasons": [
+            "identity_unmeasurable"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_max": null,
+  "cross_violations": 0,
+  "stage_min": null
+}

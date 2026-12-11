@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "quota_exhausted",
+  "scope": "pending_head_conflict_repair10_20261210 only; incomplete files excluded from joint gate",
+  "events": [
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round1.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.532258+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__geometry",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round1\\qian_ning_prime__geometry.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013535595037488268d9d6nu9gWPpk)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-sunburst",
+        "prompt_sha256": "21b40d9d11d8d29258e2ea72ddf114886651790c842efde6993109d0a277aa56",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round1.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.557805+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__stylized",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round1\\qian_ning_prime__stylized.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013534908709578268d9d6w9t3tRPe)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6",
+        "prompt_sha256": "bd3639da8a449ec50872d5f8fbf045ff25f344564eb0da60902770c3802aacf6",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round1.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:16:07.599236+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__geometry",
+        "output": "productions\\pending_head_conflict_repair10_20261210\\candidates\\round1\\qian_ning_prime__geometry.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102016086629077178268d9d6CtzeRcZm)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-sunburst",
+        "prompt_sha256": "21b40d9d11d8d29258e2ea72ddf114886651790c842efde6993109d0a277aa56",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round2.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.708389+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__geometry",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round2\\qian_ning_prime__geometry.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013537494459508268d9d6zKwjbTfj)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-sunburst",
+        "prompt_sha256": "21b40d9d11d8d29258e2ea72ddf114886651790c842efde6993109d0a277aa56",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round3.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.682486+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__stylized",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__stylized.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013537442474248268d9d6EOBA3mMp)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6",
+        "prompt_sha256": "bd3639da8a449ec50872d5f8fbf045ff25f344564eb0da60902770c3802aacf6",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round3.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.692132+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__geometry",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__geometry.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013537608211288268d9d6PKFuBFDZ)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-sunburst",
+        "prompt_sha256": "21b40d9d11d8d29258e2ea72ddf114886651790c842efde6993109d0a277aa56",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    },
+    {
+      "state_file": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\generation\\round3.jsonl",
+      "record": {
+        "timestamp": "2026-12-10T20:13:52.697637+00:00",
+        "status": "failed",
+        "name": "qian_ning_prime__balanced",
+        "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__balanced.png",
+        "size": "1792*1024",
+        "retryable": false,
+        "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612102013537295453938268d9d67LIkNhni)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-flare",
+        "prompt_sha256": "b4d3163f46f23df2c294680398b7d7dbd241c6a1d7810dfea82de62d5b074e6a",
+        "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+        "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+        "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+        "error_code": "quota_exhausted"
+      }
+    }
+  ]
+}

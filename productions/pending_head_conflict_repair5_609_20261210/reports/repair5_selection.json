@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 5,
+  "selected_count": 5,
+  "accepted": true,
+  "selected": {
+    "ma_huanghou_prime": {
+      "role_id": "ma_huanghou",
+      "base_name": "ma_huanghou_prime",
+      "name": "repair5a3__ma_huanghou_prime__balanced",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair5_1608_20261210\\candidates\\round3\\ma_huanghou_prime__balanced.png",
+      "sha256": "1f2cbfb84f5004af6b7d819c1c885518c369e2018ca0d33cdf5874c5f18f4cec",
+      "face_count": 1,
+      "face_area": 114968,
+      "detection_score": 0.8986516338761183,
+      "quality": 1.0486516338761183,
+      "issues": [],
+      "identity_similarity": 0.197056,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          35.0
+        ],
+        "border_abs_rgb": 9.5369,
+        "mean_luma": 54.8704,
+        "median_luma": 36.0,
+        "mean_saturation": 0.2027,
+        "edge_density": 0.0445,
+        "laplacian_energy": 4439.4575,
+        "flat_ratio": 0.8377,
+        "palette_80": 7,
+        "distinct_colors": 319
+      }
+    },
+    "xu_wei_late": {
+      "role_id": "xu_wei",
+      "base_name": "xu_wei_late",
+      "name": "repair5b1__xu_wei_late__stylized",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair5_609_20261210\\candidates\\round1\\xu_wei_late__stylized.png",
+      "sha256": "13858ccd7722735bdc79ccc0864720a59b661c3e86d64fbf51539742376cd7b3",
+      "face_count": 1,
+      "face_area": 130920,
+      "detection_score": 0.9147797959845454,
+      "quality": 1.0647797959845453,
+      "issues": [],
+      "identity_similarity": 0.245348,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          34.0,
+          34.0,
+          34.0
+        ],
+        "border_abs_rgb": 11.7681,
+        "mean_luma": 52.7333,
+        "median_luma": 34.0,
+        "mean_saturation": 0.0794,
+        "edge_density": 0.0486,
+        "laplacian_energy": 5000.8706,
+        "flat_ratio": 0.7897,
+        "palette_80": 6,
+        "distinct_colors": 252
+      }
+    },
+    "xu_wei_prime": {
+      "role_id": "xu_wei",
+      "base_name": "xu_wei_prime",
+      "name": "repair5b3__xu_wei_prime__geometry",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair5_609_20261210\\candidates\\round3\\xu_wei_prime__geometry.png",
+      "sha256": "9ba3ef4ddd0267a34b7d2351dde43816a1ba70e245e9803e22670b66a48c2a41",
+      "face_count": 1,
+      "face_area": 150534,
+      "detection_score": 0.8957372069405716,
+      "quality": 1.0457372069405715,
+      "issues": [],
+      "identity_similarity": 0.238545,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          36.0,
+          35.0
+        ],
+        "border_abs_rgb": 9.5608,
+        "mean_luma": 53.2663,
+        "median_luma": 36.0,
+        "mean_saturation": 0.111,
+        "edge_density": 0.0482,
+        "laplacian_energy": 5116.6787,
+        "flat_ratio": 0.8067,
+        "palette_80": 5,
+        "distinct_colors": 222
+      }
+    },
+    "zhu_qizhen_captive": {
+      "role_id": "zhu_qizhen",
+      "base_name": "zhu_qizhen_captive",
+      "name": "repair5a3__zhu_qizhen_captive__geometry",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair5_1608_20261210\\candidates\\round3\\zhu_qizhen_captive__geometry.png",
+      "sha256": "e49abf0db22b315d6a62197624bc928a272cd2f8ab26c5645b263a7abd0719b0",
+      "face_count": 1,
+      "face_area": 140411,
+      "detection_score": 0.9027872086796576,
+      "quality": 1.0527872086796575,
+      "issues": [],
+      "identity_similarity": 0.29121,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          38.0,
+          39.0
+        ],
+        "border_abs_rgb": 15.1768,
+        "mean_luma": 60.3178,
+        "median_luma": 40.0,
+        "mean_saturation": 0.2294,
+        "edge_density": 0.0604,
+        "laplacian_energy": 3881.4739,
+        "flat_ratio": 0.7785,
+        "palette_80": 11,
+        "distinct_colors": 346
+      }
+    },
+    "zhu_qizhen_young_emperor": {
+      "role_id": "zhu_qizhen",
+      "base_name": "zhu_qizhen_young_emperor",
+      "name": "repair5a3__zhu_qizhen_young_emperor__balanced",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair5_1608_20261210\\candidates\\round3\\zhu_qizhen_young_emperor__balanced.png",
+      "sha256": "933ef93455cd9dcf9a2f40fd43d453f965a831c2a3760c3b5103957a0eae37d1",
+      "face_count": 1,
+      "face_area": 125472,
+      "detection_score": 0.9067304092087184,
+      "quality": 1.0567304092087184,
+      "issues": [],
+      "identity_similarity": 0.244205,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          39.0,
+          37.0
+        ],
+        "border_abs_rgb": 23.9419,
+        "mean_luma": 68.2056,
+        "median_luma": 40.0,
+        "mean_saturation": 0.2323,
+        "edge_density": 0.0621,
+        "laplacian_energy": 5061.1353,
+        "flat_ratio": 0.7929,
+        "palette_80": 6,
+        "distinct_colors": 276
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "first": "xu_wei_late",
+      "second": "xu_wei_prime",
+      "similarity": 0.6724249124526978,
+      "relation": "same_role",
+      "passed": true
+    },
+    {
+      "first": "zhu_qizhen_captive",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.6308479309082031,
+      "relation": "same_role",
+      "passed": true
+    },
+    {
+      "first": "ma_huanghou_prime",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.36821579933166504,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "xu_wei_late",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.3642353415489197,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "xu_wei_prime",
+      "second": "zhu_qizhen_young_emperor",
+      "similarity": 0.33824795484542847,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "xu_wei_prime",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.3222932815551758,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "ma_huanghou_prime",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.30903422832489014,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "ma_huanghou_prime",
+      "second": "xu_wei_prime",
+      "similarity": 0.2878926396369934,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "xu_wei_late",
+      "second": "zhu_qizhen_captive",
+      "similarity": 0.2657049596309662,
+      "relation": "different_roles",
+      "passed": true
+    },
+    {
+      "first": "ma_huanghou_prime",
+      "second": "xu_wei_late",
+      "similarity": 0.20913507044315338,
+      "relation": "different_roles",
+      "passed": true
+    }
+  ],
+  "cross_max": 0.36821579933166504,
+  "cross_violations": 0,
+  "stage_min": 0.6308479309082031,
+  "quality_min": 1.0457372069405715,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "ma_huanghou_prime": 1,
+    "xu_wei_late": 6,
+    "xu_wei_prime": 5,
+    "zhu_qizhen_captive": 9,
+    "zhu_qizhen_young_emperor": 7
+  },
+  "rejected": {
+    "ma_huanghou_prime": [
+      {
+        "name": "repair5a1__ma_huanghou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a1__ma_huanghou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a1__ma_huanghou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a2__ma_huanghou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a2__ma_huanghou_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a2__ma_huanghou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a3__ma_huanghou_prime__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a3__ma_huanghou_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_wei_late": [
+      {
+        "name": "repair5b1__xu_wei_late__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5b2__xu_wei_late__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5b3__xu_wei_late__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "xu_wei_prime": [
+      {
+        "name": "repair5b1__xu_wei_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5b1__xu_wei_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5b3__xu_wei_prime__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5b3__xu_wei_prime__stylized",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ],
+    "zhu_qizhen_young_emperor": [
+      {
+        "name": "repair5a1__zhu_qizhen_young_emperor__geometry",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair5a2__zhu_qizhen_young_emperor__balanced",
+        "reasons": [
+          "identity_below_floor"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [],
+  "measurement_count": 45,
+  "expected_bases": [
+    "ma_huanghou_prime",
+    "xu_wei_late",
+    "xu_wei_prime",
+    "zhu_qizhen_captive",
+    "zhu_qizhen_young_emperor"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 28
+}
