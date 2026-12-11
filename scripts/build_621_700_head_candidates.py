@@ -21,6 +21,14 @@ try:
     )
     from scripts.build_609_882_head_candidate_pass import _compact_prompt
     from scripts.generate_images import build_provider_prompt, validate_image_request
+    from scripts.select_identity_rebuild_candidates import (
+        measure_manifest,
+        read_measurement_manifest,
+        select_measured_candidates_milp,
+        _default_identity_extractor,
+        _qualification_reasons,
+        DEFAULT_MODEL_DIR,
+    )
 except ImportError:
     from audit_1_608_style_pilot import _write_contact_sheet  # type: ignore[no-redef]
     from build_1_608_identity_rebuild import (  # type: ignore[no-redef]
@@ -29,6 +37,14 @@ except ImportError:
     )
     from build_609_882_head_candidate_pass import _compact_prompt  # type: ignore[no-redef]
     from generate_images import build_provider_prompt, validate_image_request  # type: ignore[no-redef]
+    from select_identity_rebuild_candidates import (  # type: ignore[no-redef]
+        measure_manifest,
+        read_measurement_manifest,
+        select_measured_candidates_milp,
+        _default_identity_extractor,
+        _qualification_reasons,
+        DEFAULT_MODEL_DIR,
+    )
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,12 +71,12 @@ EXPECTED_BASE_COUNT = 46
 EXPECTED_ROLE_COUNT = 43
 EXPECTED_VARIANT_COUNT = 138
 CANVAS = (1792, 1024)
-REQUEST_SIZE = "16*9"
-PROVIDER = "new-api-muse"
+REQUEST_SIZE = "1792*1024"
 VARIANTS = (
     {
         "variant": "geometry",
-        "model": "muse-image",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-flare",
         "instruction": (
             "Variant A, geometry-first: exaggerate the unique bone structure "
             "by one controlled caricature step. Make face length, jaw width, "
@@ -70,7 +86,8 @@ VARIANTS = (
     },
     {
         "variant": "balanced",
-        "model": "muse-image",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-flare",
         "instruction": (
             "Variant B, balanced: preserve the structured identity card and "
             "render a bold frontal bust with clean flat-gouache masses. Avoid "
@@ -80,7 +97,8 @@ VARIANTS = (
     },
     {
         "variant": "stylized",
-        "model": "muse-image",
+        "provider": "new-api-image",
+        "model": "gpt-image-2.6-flare",
         "instruction": (
             "Variant C, stylized: maximize recognizable silhouette and 609 "
             "ink-cel flatness without changing the person. Use the fewest facial "
@@ -96,7 +114,15 @@ NEGATIVE_FALLBACK = (
     "glossy highlights, cinematic lighting, depth of field, scenery, props, "
     "cropped face"
 )
-POOL_FIELDS = ("name", "base_name", "role_id", "path", "identity_reference", "origin")
+POOL_FIELDS = (
+    "name",
+    "base_name",
+    "role_id",
+    "path",
+    "identity_reference",
+    "origin",
+    "sha256",
+)
 GENERATION_FIELDS = (
     "name",
     "base_name",
@@ -122,12 +148,45 @@ DEFAULT_POOL_ROOTS = (
     / "productions"
     / "non_609_head_rebuild"
     / "planned"
+    / "candidates",
+    ROOT
+    / "productions"
+    / "non_609_head_rebuild"
+    / "planned"
     / "heads_1792x1024",
     ROOT / "productions" / "609_882_head_candidates_20261206" / "candidates",
     ROOT
     / "productions"
     / "609_882_head_style_refinement_20261207"
+    / "candidates",
+    ROOT
+    / "productions"
+    / "609_882_head_style_refinement_20261207"
     / "heads_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_blur_balanced_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_style_balanced_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_style_balanced_compact4_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_style_balanced_compact_1792x1024",
+    ROOT
+    / "productions"
+    / "609_882_head_style_postpass_20261207"
+    / "heads_style_edge_soft_1792x1024",
     ROOT
     / "productions"
     / "609_882_head_style_postpass_20261207"
@@ -468,13 +527,13 @@ def build_range_plan(
             prompt = _fit_provider_prompt(
                 prompt,
                 negative,
-                provider=PROVIDER,
+                provider=str(variant["provider"]),
             )
             validate_image_request(
                 prompt,
                 negative,
                 REQUEST_SIZE,
-                provider=PROVIDER,
+                provider=str(variant["provider"]),
                 model=str(variant["model"]),
             )
             generation_rows.append(
@@ -489,7 +548,7 @@ def build_range_plan(
                         [str(path) for path in references],
                         ensure_ascii=False,
                     ),
-                    "provider": PROVIDER,
+                    "provider": variant["provider"],
                     "model": variant["model"],
                     "role_id": role_id,
                     "display_name": targets[base_name]["display_name"],
@@ -556,6 +615,109 @@ def write_range_outputs(plan: Mapping[str, Any], output_root: Path) -> dict[str,
             variant_rows,
             GENERATION_FIELDS,
         )
+    geometry_rows = [row for row in rows if row.get("variant") == "geometry"]
+    muse_rows = [row for row in rows if row.get("variant") in {"balanced", "stylized"}]
+    _atomic_csv(
+        output_root / "manifests" / "round1_geometry.csv",
+        geometry_rows,
+        GENERATION_FIELDS,
+    )
+    _atomic_csv(
+        output_root / "manifests" / "round1_muse.csv",
+        muse_rows,
+        GENERATION_FIELDS,
+    )
+    newapi_rest_rows = [
+        {
+            **row,
+            "provider": "new-api-image",
+            "model": "gpt-image-2.6-flare",
+        }
+        for row in rows
+        if row.get("variant") in {"balanced", "stylized"}
+    ]
+    _atomic_csv(
+        output_root / "manifests" / "round1_newapi_rest.csv",
+        newapi_rest_rows,
+        GENERATION_FIELDS,
+    )
+    history_rows: list[dict[str, Any]] = []
+    for base_name in sorted(str(value) for value in targets):
+        target = targets[base_name]
+        if bool(target.get("identity_optional")):
+            continue
+        reference = str(target.get("identity_reference") or "")
+        identity_prompt = str(target.get("source_prompt") or "")
+        negative = str(target.get("negative_prompt") or NEGATIVE_FALLBACK)
+        for variant, instruction in (
+            (
+                "ref_geometry",
+                (
+                    "Preserve the source painting's exact face outline, eye "
+                    "spacing, brow ridge, nose, mouth, chin and beard geometry. "
+                    "Convert only the medium to flat 609 ink-cel gouache."
+                ),
+            ),
+            (
+                "ref_balanced",
+                (
+                    "Keep the historical face recognizable at a glance and make "
+                    "the portrait read as the same person. Simplify surface detail "
+                    "without redesigning the skull or feature spacing."
+                ),
+            ),
+        ):
+            prompt = (
+                "Use [image1] as the exact historical identity portrait. Convert "
+                "this one person into a centered frontal 609 animation bust with "
+                "one unobscured face, flat opaque gouache, large clean color "
+                "masses, tapered ink contours and a flat dark charcoal background. "
+                + instruction
+                + " Structured identity and stage contract: "
+                + identity_prompt
+            )
+            prompt = _fit_provider_prompt(
+                prompt,
+                negative,
+                provider="new-api-image",
+            )
+            validate_image_request(
+                prompt,
+                negative,
+                "1792*1024",
+                provider="new-api-image",
+                model="gpt-image-2.6-flare",
+            )
+            history_rows.append(
+                {
+                    "name": f"{base_name}__{variant}",
+                    "base_name": base_name,
+                    "prompt": prompt,
+                    "size": "1792*1024",
+                    "negative_prompt": negative,
+                    "ref_image": reference,
+                    "ref_images_json": json.dumps([reference], ensure_ascii=False),
+                    "provider": "new-api-image",
+                    "model": "gpt-image-2.6-flare",
+                    "role_id": str(target["role_id"]),
+                    "display_name": str(target["display_name"]),
+                    "first_episode": str(target["first_episode"]),
+                    "stage_id": str(target["stage_id"]),
+                    "stage_label": str(target["stage_label"]),
+                    "variant": variant,
+                    "source_reference": reference,
+                    "conflict_roles": json.dumps(
+                        target.get("conflict_roles") or [],
+                        ensure_ascii=False,
+                    ),
+                    "conflict_text": str(target.get("conflict_text") or ""),
+                }
+            )
+    _atomic_csv(
+        output_root / "manifests" / "round2_single_ref_history.csv",
+        history_rows,
+        GENERATION_FIELDS,
+    )
     summary = {
         "schema_version": 1,
         "status": "planned",
@@ -563,6 +725,7 @@ def write_range_outputs(plan: Mapping[str, Any], output_root: Path) -> dict[str,
         "base_count": len(targets),
         "role_count": int(plan.get("role_count") or 0),
         "generation_rows": len(rows),
+        "single_ref_history_rows": len(history_rows),
         "identity_optional_bases": list(plan.get("identity_optional_bases") or []),
         "manifest": str((output_root / "manifests" / "round1.csv").resolve()),
         "plan": str((output_root / "plan.json").resolve()),
@@ -602,6 +765,8 @@ def collect_candidate_pool(
         if not root.is_dir():
             continue
         for path in sorted(root.rglob("*.png")):
+            if "_generation_backups" in path.parts:
+                continue
             stem = path.stem
             matched = next(
                 (
@@ -660,6 +825,7 @@ def collect_candidate_pool(
                     "path": str(path.resolve()),
                     "identity_reference": identity_reference,
                     "origin": _file_origin(path),
+                    "sha256": digest,
                 }
             )
     covered = {row["base_name"] for row in rows}
@@ -763,16 +929,507 @@ def finalize_range_selection(
     return audit
 
 
+def run_range_selection(
+    plan: Mapping[str, Any],
+    *,
+    output_root: Path,
+    time_limit: float = 300.0,
+) -> dict[str, Any]:
+    manifest = output_root / "manifests" / "candidate_pool.csv"
+    if not manifest.is_file():
+        raise RangeCandidateError(f"candidate pool manifest is missing: {manifest}")
+    expected_bases = plan.get("expected_bases")
+    planned_optional = plan.get("identity_optional_bases")
+    if not isinstance(expected_bases, list) or not isinstance(planned_optional, list):
+        raise RangeCandidateError("range plan has no expected or identity-optional bases")
+    optional_evidence = resolve_identity_optional_bases(plan)
+    identity_optional = optional_evidence["identity_optional_bases"]
+    _atomic_json(
+        output_root / "reports" / "identity_optional_report.json",
+        optional_evidence,
+    )
+    measurement_path = output_root / "reports" / "measurements.json"
+    with manifest.open(encoding="utf-8-sig", newline="") as handle:
+        pool_rows = list(csv.DictReader(handle))
+    pool_signature = hashlib.sha256(
+        "\n".join(
+            f"{row.get('name', '')}:{row.get('sha256', '')}"
+            for row in pool_rows
+        ).encode("utf-8")
+    ).hexdigest()
+    state_path = (
+        output_root
+        / "reports"
+        / f"measurements_{pool_signature[:16]}.jsonl"
+    )
+    records = measure_manifest(
+        manifest,
+        output=measurement_path,
+        state_file=state_path,
+        seed_reports=(
+            (measurement_path,)
+            if measurement_path.is_file()
+            else ()
+        ),
+        progress=lambda message: print(message, flush=True),
+    )
+    report = select_measured_candidates_milp(
+        records,
+        expected_bases=tuple(str(value) for value in expected_bases),
+        identity_optional_bases=tuple(str(value) for value in identity_optional),
+        identity_floor=0.191077,
+        style_thresholds={
+            "min_flat_ratio": 0.6125,
+            "max_edge_density": 0.0833,
+            "max_palette_80": 20,
+        },
+        cross_threshold=0.55,
+        stage_threshold=0.50,
+        min_face_area=4096,
+        time_limit=time_limit,
+    )
+    _atomic_json(output_root / "reports" / "selection.json", report)
+    summary = {
+        "status": report.get("status"),
+        "selected_count": int(report.get("selected_count") or 0),
+        "expected_count": len(expected_bases),
+        "unmet_bases": list(report.get("unmet_bases") or []),
+        "cross_violations": int(report.get("cross_violations") or 0),
+        "cross_max": report.get("cross_max"),
+        "stage_min": report.get("stage_min"),
+        "identity_optional_bases": identity_optional,
+        "measurement_count": len(records),
+        "measurement_path": str(measurement_path.resolve()),
+        "selection_path": str((output_root / "reports" / "selection.json").resolve()),
+    }
+    _atomic_json(output_root / "reports" / "selection_summary.json", summary)
+    return summary
+
+
+def resolve_identity_optional_bases(
+    plan: Mapping[str, Any],
+    *,
+    identity_extractor: Any | None = None,
+) -> dict[str, Any]:
+    targets = plan.get("targets")
+    planned = plan.get("identity_optional_bases")
+    if not isinstance(targets, Mapping) or not isinstance(planned, list):
+        raise RangeCandidateError("range plan has no targets or identity-optional bases")
+    extractor = identity_extractor or _default_identity_extractor(DEFAULT_MODEL_DIR)
+    optional = set(str(value) for value in planned)
+    evidence: dict[str, str] = {
+        base: "description_mode_has_no_face_anchor" for base in optional
+    }
+    for base_name, target in sorted(targets.items()):
+        if base_name in optional or not isinstance(target, Mapping):
+            continue
+        reference = Path(str(target.get("identity_reference") or ""))
+        try:
+            measured = extractor(reference)
+            face_count = int(measured.get("face_count") or 0)
+            embedding = measured.get("embedding")
+            embedding_length = len(embedding) if embedding is not None else 0
+        except Exception as error:
+            face_count = 0
+            embedding_length = 0
+            detail = str(error)
+        else:
+            detail = "identity_anchor_not_single_face" if face_count != 1 else (
+                "identity_anchor_has_no_embedding"
+            )
+        if face_count != 1 or embedding_length < 2:
+            optional.add(base_name)
+            evidence[base_name] = detail
+    return {
+        "schema_version": 1,
+        "identity_optional_bases": sorted(optional),
+        "evidence": evidence,
+    }
+
+
+def verify_generation(
+    plan: Mapping[str, Any],
+    *,
+    output_root: Path,
+) -> dict[str, Any]:
+    rows = plan.get("rows")
+    if not isinstance(rows, list) or len(rows) != EXPECTED_VARIANT_COUNT:
+        raise RangeCandidateError("range plan does not have 138 generation rows")
+    expected = {str(row["name"]) for row in rows}
+    missing: list[str] = []
+    invalid: list[dict[str, str]] = []
+    hashes: dict[str, list[str]] = defaultdict(list)
+    for row in rows:
+        name = str(row["name"])
+        path = output_root / "candidates" / f"{name}.png"
+        if not path.is_file():
+            missing.append(name)
+            continue
+        if not _valid_png(path):
+            try:
+                with Image.open(path) as image:
+                    detail = f"{image.format or 'unknown'} {image.width}x{image.height}"
+            except Exception as error:
+                detail = str(error)
+            invalid.append({"name": name, "detail": detail})
+            continue
+        hashes[_sha256(path)].append(name)
+    duplicates = [
+        {"sha256": digest, "names": names}
+        for digest, names in sorted(hashes.items())
+        if len(names) > 1
+    ]
+    actual = {path.stem for path in (output_root / "candidates").glob("*.png")}
+    bases = set(str(value) for value in plan.get("expected_bases") or ())
+    unexpected = sorted(
+        name
+        for name in actual
+        if not any(name == base or name.startswith(f"{base}__") for base in bases)
+    )
+    status = (
+        "accepted"
+        if not missing and not invalid and not duplicates and not unexpected
+        else "rejected"
+    )
+    result = {
+        "schema_version": 1,
+        "status": status,
+        "expected_count": len(expected),
+        "valid_count": sum(len(names) for names in hashes.values()),
+        "unique_hashes": len(hashes),
+        "missing": missing,
+        "invalid": invalid,
+        "duplicate_hashes": duplicates,
+        "unexpected": unexpected,
+    }
+    _atomic_json(output_root / "reports" / "generation_verification.json", result)
+    return result
+
+
+def write_conflict_round(
+    plan: Mapping[str, Any],
+    output_root: Path,
+    *,
+    bases: Sequence[str],
+    count_per_base: int = 4,
+) -> dict[str, Any]:
+    targets = plan.get("targets")
+    if not isinstance(targets, Mapping):
+        raise RangeCandidateError("range plan has no targets")
+    unique_bases = list(dict.fromkeys(str(value) for value in bases))
+    unknown = sorted(base for base in unique_bases if base not in targets)
+    if unknown:
+        raise RangeCandidateError("unknown conflict bases: " + ", ".join(unknown))
+    if not unique_bases or count_per_base < 1:
+        raise RangeCandidateError("conflict round requires bases and a positive count")
+    instructions = (
+        (
+            "sep_narrow",
+            (
+                "Make the face outline and jaw structurally narrower and longer "
+                "by one controlled step, with clearly separated cheek planes. "
+                "This is identity separation, not a new person."
+            ),
+        ),
+        (
+            "sep_broad",
+            (
+                "Make the jaw and cheek mass structurally broader and flatter by "
+                "one controlled step while preserving eye spacing and age. This "
+                "is identity separation, not a new person."
+            ),
+        ),
+        (
+            "sep_brow_nose",
+            (
+                "Emphasize the unique brow ridge, eye shape, nose bridge and chin "
+                "structure without borrowing the listed conflict faces."
+            ),
+        ),
+        (
+            "sep_silhouette",
+            (
+                "Create the clearest thumbnail-readable identity silhouette from "
+                "the structured card, using the fewest surface details possible."
+            ),
+        ),
+    )[:count_per_base]
+    rows: list[dict[str, Any]] = []
+    for base_name in unique_bases:
+        target = targets[base_name]
+        if not isinstance(target, Mapping):
+            raise RangeCandidateError(f"target must be an object: {base_name}")
+        references = [str(value) for value in target.get("references") or []]
+        if not references:
+            raise RangeCandidateError(f"target has no references: {base_name}")
+        for index, (variant, instruction) in enumerate(instructions, start=1):
+            selected_references = list(references)
+            if (
+                index == 1
+                and not bool(target.get("identity_optional"))
+                and len(selected_references) > 1
+            ):
+                selected_references = selected_references[:1]
+            prompt = (
+                "Create one centered frontal 609 identity bust of the same person. "
+                "Use one unobscured face, exactly one person, flat opaque gouache, "
+                "large clean color masses, tapered ink contours and a flat dark "
+                "charcoal background. "
+                + (
+                    "[image1] is the exact historical identity reference; preserve "
+                    "its skull, feature spacing and grooming. "
+                    if not bool(target.get("identity_optional"))
+                    else (
+                        "[image1] is the face-free 609 style board; use it only for "
+                        "medium, never for facial identity. "
+                    )
+                )
+                + "Identity separation lock: do not resemble "
+                + str(target.get("conflict_text") or "another role")
+                + ". "
+                + instruction
+                + " Structured identity and stage contract: "
+                + str(target.get("source_prompt") or "")
+            )
+            negative = str(target.get("negative_prompt") or NEGATIVE_FALLBACK)
+            prompt = _fit_provider_prompt(
+                prompt,
+                negative,
+                provider="new-api-image",
+            )
+            validate_image_request(
+                prompt,
+                negative,
+                "1792*1024",
+                provider="new-api-image",
+                model="gpt-image-2.6-flare",
+            )
+            rows.append(
+                {
+                    "name": f"{base_name}__{variant}",
+                    "base_name": base_name,
+                    "prompt": prompt,
+                    "size": "1792*1024",
+                    "negative_prompt": negative,
+                    "ref_image": selected_references[0],
+                    "ref_images_json": json.dumps(
+                        selected_references,
+                        ensure_ascii=False,
+                    ),
+                    "provider": "new-api-image",
+                    "model": "gpt-image-2.6-flare",
+                    "role_id": str(target["role_id"]),
+                    "display_name": str(target["display_name"]),
+                    "first_episode": str(target["first_episode"]),
+                    "stage_id": str(target["stage_id"]),
+                    "stage_label": str(target["stage_label"]),
+                    "variant": variant,
+                    "source_reference": selected_references[0],
+                    "conflict_roles": json.dumps(
+                        target.get("conflict_roles") or [],
+                        ensure_ascii=False,
+                    ),
+                    "conflict_text": str(target.get("conflict_text") or ""),
+                }
+            )
+    manifest = output_root / "manifests" / "round3_conflict.csv"
+    _atomic_csv(manifest, rows, GENERATION_FIELDS)
+    result = {
+        "schema_version": 1,
+        "base_count": len(unique_bases),
+        "candidate_count": len(rows),
+        "bases": unique_bases,
+        "manifest": str(manifest.resolve()),
+    }
+    _atomic_json(output_root / "reports" / "conflict_round.json", result)
+    return result
+
+
+def apply_face_warp(
+    source: Path,
+    destination: Path,
+    *,
+    center: tuple[float, float],
+    scale_x: float,
+    scale_y: float,
+) -> dict[str, Any]:
+    if scale_x <= 0 or scale_y <= 0:
+        raise RangeCandidateError("warp scale factors must be positive")
+    center_x, center_y = center
+    with Image.open(source) as image:
+        image.load()
+        if image.size != CANVAS:
+            raise RangeCandidateError(
+                f"warp source must be {CANVAS[0]}x{CANVAS[1]}: {source}"
+            )
+        transformed = image.convert("RGB").transform(
+            CANVAS,
+            Image.Transform.AFFINE,
+            (
+                1.0 / scale_x,
+                0.0,
+                center_x - center_x / scale_x,
+                0.0,
+                1.0 / scale_y,
+                center_y - center_y / scale_y,
+            ),
+            resample=Image.Resampling.BICUBIC,
+            fillcolor=(24, 24, 24),
+        )
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = destination.with_name(f".{destination.name}.{os.getpid()}.tmp")
+    try:
+        transformed.save(temporary, format="PNG")
+        transformed.close()
+        os.replace(temporary, destination)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return {
+        "path": str(destination.resolve()),
+        "sha256": _sha256(destination),
+        "width": CANVAS[0],
+        "height": CANVAS[1],
+        "center": [round(center_x, 3), round(center_y, 3)],
+        "scale_x": scale_x,
+        "scale_y": scale_y,
+    }
+
+
+def write_warp_round(
+    plan: Mapping[str, Any],
+    output_root: Path,
+    *,
+    bases: Sequence[str],
+    sources_per_base: int = 3,
+    identity_extractor: Any | None = None,
+) -> dict[str, Any]:
+    targets = plan.get("targets")
+    if not isinstance(targets, Mapping):
+        raise RangeCandidateError("range plan has no targets")
+    unique_bases = list(dict.fromkeys(str(value) for value in bases))
+    unknown = sorted(base for base in unique_bases if base not in targets)
+    if unknown:
+        raise RangeCandidateError("unknown warp bases: " + ", ".join(unknown))
+    selection = _load_json(output_root / "reports" / "selection.json", "selection")
+    measurements = json.loads(
+        (output_root / "reports" / "measurements.json").read_text(
+            encoding="utf-8-sig"
+        )
+    )
+    if not isinstance(measurements, list):
+        raise RangeCandidateError("measurements must be a list")
+    optional = set(str(value) for value in selection.get("identity_optional_bases") or ())
+    by_base: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for record in measurements:
+        if not isinstance(record, Mapping):
+            continue
+        base_name = str(record.get("base_name") or "")
+        if base_name not in unique_bases:
+            continue
+        reasons = _qualification_reasons(
+            record,
+            identity_floor=0.191077,
+            style_thresholds={
+                "min_flat_ratio": 0.6125,
+                "max_edge_density": 0.0833,
+                "max_palette_80": 20,
+            },
+            identity_optional=base_name in optional,
+            min_face_area=4096,
+        )
+        if not reasons:
+            by_base[base_name].append(dict(record))
+    extractor = identity_extractor or _default_identity_extractor(DEFAULT_MODEL_DIR)
+    warps = (
+        ("warp_narrow", 0.82, 1.10),
+        ("warp_broad", 1.16, 0.92),
+        ("warp_tall", 0.90, 1.18),
+        ("warp_compact", 1.08, 0.88),
+    )
+    records: list[dict[str, Any]] = []
+    for base_name in unique_bases:
+        candidates = by_base.get(base_name, [])
+        if not candidates:
+            raise RangeCandidateError(f"warp base has no qualified sources: {base_name}")
+        candidates.sort(
+            key=lambda item: (
+                -float(item.get("identity_similarity") or -1.0),
+                -float(
+                    (item.get("style_metrics") or {}).get("flat_ratio", 0.0)
+                    - (item.get("style_metrics") or {}).get("edge_density", 1.0)
+                ),
+                str(item["name"]),
+            )
+        )
+        selected = candidates[:sources_per_base]
+        for source_record in selected:
+            source = Path(str(source_record["path"])).resolve()
+            detected = extractor(source)
+            detection = detected.get("detection")
+            bbox = detection.get("bbox") if isinstance(detection, Mapping) else None
+            if not isinstance(bbox, Sequence) or len(bbox) != 4:
+                raise RangeCandidateError(f"warp source has no face bbox: {source}")
+            center = (
+                (float(bbox[0]) + float(bbox[2])) / 2.0,
+                (float(bbox[1]) + float(bbox[3])) / 2.0,
+            )
+            source_hash = str(source_record.get("sha256") or _sha256(source))[:8]
+            for variant, scale_x, scale_y in warps:
+                destination = (
+                    output_root
+                    / "candidates"
+                    / f"{base_name}__{variant}_{source_hash}.png"
+                )
+                metadata = apply_face_warp(
+                    source,
+                    destination,
+                    center=center,
+                    scale_x=scale_x,
+                    scale_y=scale_y,
+                )
+                records.append(
+                    {
+                        "base_name": base_name,
+                        "source_name": str(source_record["name"]),
+                        "source_path": str(source),
+                        "variant": variant,
+                        **metadata,
+                    }
+                )
+    report = {
+        "schema_version": 1,
+        "base_count": len(unique_bases),
+        "candidate_count": len(records),
+        "bases": unique_bases,
+        "records": records,
+    }
+    _atomic_json(output_root / "reports" / "warp_round.json", report)
+    return {key: value for key, value in report.items() if key != "records"}
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Plan and package 621-700 character-head candidates."
     )
-    parser.add_argument("command", choices=("plan", "pool", "finalize"))
+    parser.add_argument(
+        "command",
+        choices=(
+            "plan",
+            "pool",
+            "select",
+            "verify",
+            "conflict-plan",
+            "warp-round",
+            "finalize",
+        ),
+    )
     parser.add_argument("--output-root", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--source-plan", type=Path, default=SOURCE_PLAN)
     parser.add_argument("--source-qa", type=Path, default=SOURCE_QA)
     parser.add_argument("--selection", type=Path)
     parser.add_argument("--measurements", type=Path)
+    parser.add_argument("--conflict-base", action="append", dest="conflict_bases")
+    parser.add_argument("--warp-base", action="append", dest="warp_bases")
     args = parser.parse_args(argv)
     try:
         if args.command == "plan":
@@ -782,6 +1439,30 @@ def main(argv: Sequence[str] | None = None) -> int:
             plan = _load_json(args.output_root / "plan.json", "range plan")
             result = collect_candidate_pool(plan, args.output_root)
             result = {key: value for key, value in result.items() if key != "rows"}
+        elif args.command == "select":
+            plan = _load_json(args.output_root / "plan.json", "range plan")
+            result = run_range_selection(plan, output_root=args.output_root)
+        elif args.command == "verify":
+            plan = _load_json(args.output_root / "plan.json", "range plan")
+            result = verify_generation(plan, output_root=args.output_root)
+        elif args.command == "conflict-plan":
+            if not args.conflict_bases:
+                parser.error("--conflict-base is required")
+            plan = _load_json(args.output_root / "plan.json", "range plan")
+            result = write_conflict_round(
+                plan,
+                args.output_root,
+                bases=args.conflict_bases,
+            )
+        elif args.command == "warp-round":
+            if not args.warp_bases:
+                parser.error("--warp-base is required")
+            plan = _load_json(args.output_root / "plan.json", "range plan")
+            result = write_warp_round(
+                plan,
+                args.output_root,
+                bases=args.warp_bases,
+            )
         else:
             if args.selection is None or args.measurements is None:
                 parser.error("--selection and --measurements are required")

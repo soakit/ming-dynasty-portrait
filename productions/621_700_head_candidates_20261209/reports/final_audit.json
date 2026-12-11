@@ -1,0 +1,1296 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "selected_count": 46,
+  "expected_count": 46,
+  "cross_violation_count": 0,
+  "stage_violation_count": 0,
+  "identity_floor": 0.191077,
+  "identity_optional_bases": [
+    "anda_prime",
+    "chen_dong_prime",
+    "feng_bao_prime",
+    "hai_rui_prime",
+    "he_xinyi_prime",
+    "konishi_yukinaga_prime",
+    "li_taihou_prime",
+    "lin_run_prime",
+    "ma_ye_prime",
+    "mao_haifeng_prime",
+    "shao_daxia_prime",
+    "shen_shixing_prime",
+    "toyotomi_hideyoshi_prime",
+    "wang_bengu_prime",
+    "wang_chonggu_prime",
+    "wang_cuiqiao_prime",
+    "wang_dachen_prime",
+    "wang_furen_prime",
+    "wang_xijue_prime",
+    "wang_zhi_prime",
+    "xia_zheng_prime",
+    "xu_hai_prime",
+    "xu_hong_prime",
+    "xu_wei_late",
+    "xu_wei_prime",
+    "xu_weixue_prime",
+    "yin_shidan_prime",
+    "zhao_quan_prime",
+    "zhao_zhenji_prime",
+    "zou_yinglong_prime"
+  ],
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "unique_sha256_count": 46,
+  "selected_dir": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\selected",
+  "selection_pairs": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\reports\\selection_pairs.json",
+  "review_sheet": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\review\\final_selected.jpg",
+  "selected": [
+    {
+      "name": "anda_prime__p94bccee5",
+      "base_name": "anda_prime",
+      "role_id": "anda",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\anda_prime.png",
+      "sha256": "94bccee5bd63041556c9245d865ec52c016114663a03fe3d412d7448c2d55f77",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          44.0,
+          38.0,
+          33.0
+        ],
+        "border_abs_rgb": 18.855,
+        "mean_luma": 50.8787,
+        "median_luma": 39.0,
+        "mean_saturation": 0.3357,
+        "edge_density": 0.073,
+        "laplacian_energy": 2199.9397,
+        "flat_ratio": 0.6907,
+        "palette_80": 5,
+        "distinct_colors": 83
+      }
+    },
+    {
+      "name": "chen_dong_prime__balanced",
+      "base_name": "chen_dong_prime",
+      "role_id": "chen_dong",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\chen_dong_prime__balanced.png",
+      "sha256": "9c3b5dee62e4adf092e810aa09aebd2824efd6a1546be20af11d44067f512f02",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          32.0,
+          31.0,
+          29.0
+        ],
+        "border_abs_rgb": 7.4135,
+        "mean_luma": 46.8467,
+        "median_luma": 31.0,
+        "mean_saturation": 0.1616,
+        "edge_density": 0.0493,
+        "laplacian_energy": 3191.5088,
+        "flat_ratio": 0.7205,
+        "palette_80": 8,
+        "distinct_colors": 330
+      }
+    },
+    {
+      "name": "feng_bao_prime__p38f99a1d",
+      "base_name": "feng_bao_prime",
+      "role_id": "feng_bao",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\feng_bao_prime.png",
+      "sha256": "38f99a1deba56d50198215cbf47cdb5ec12a05f25751a369770ac346bc9e8997",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          32.0,
+          31.0
+        ],
+        "border_abs_rgb": 15.8628,
+        "mean_luma": 49.0845,
+        "median_luma": 32.0,
+        "mean_saturation": 0.2084,
+        "edge_density": 0.0808,
+        "laplacian_energy": 3145.6851,
+        "flat_ratio": 0.6972,
+        "palette_80": 5,
+        "distinct_colors": 69
+      }
+    },
+    {
+      "name": "gu_lin_prime",
+      "base_name": "gu_lin_prime",
+      "role_id": "gu_lin",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\gu_lin_prime.png",
+      "sha256": "84b5b0d359b1b392d6f26f72da84cf18a5b12e5861bab6eb5803832757febd59",
+      "face_count": 1,
+      "identity_similarity": 0.589583,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          39.0,
+          37.0,
+          35.0
+        ],
+        "border_abs_rgb": 1.446,
+        "mean_luma": 48.1618,
+        "median_luma": 38.0,
+        "mean_saturation": 0.1119,
+        "edge_density": 0.0298,
+        "laplacian_energy": 2498.1038,
+        "flat_ratio": 0.8054,
+        "palette_80": 3,
+        "distinct_colors": 87
+      }
+    },
+    {
+      "name": "hai_rui_prime",
+      "base_name": "hai_rui_prime",
+      "role_id": "hai_rui",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\hai_rui_prime.png",
+      "sha256": "e47279ba7a490c3da79fe590264c8138c539ae7bdae3e2bbc14b7c659b990f5a",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          33.0,
+          34.0
+        ],
+        "border_abs_rgb": 4.7367,
+        "mean_luma": 42.0469,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1253,
+        "edge_density": 0.0388,
+        "laplacian_energy": 1909.2307,
+        "flat_ratio": 0.7671,
+        "palette_80": 4,
+        "distinct_colors": 95
+      }
+    },
+    {
+      "name": "he_xinyi_prime__warp_broad_10ad866f",
+      "base_name": "he_xinyi_prime",
+      "role_id": "he_xinyi",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\he_xinyi_prime__warp_broad_10ad866f.png",
+      "sha256": "68862456026a5021e2749eec8a23de58ca6e27b2567c334d26767dd627048bd2",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          34.0,
+          33.0,
+          33.0
+        ],
+        "border_abs_rgb": 7.1933,
+        "mean_luma": 51.824,
+        "median_luma": 34.0,
+        "mean_saturation": 0.0926,
+        "edge_density": 0.0414,
+        "laplacian_energy": 2265.8867,
+        "flat_ratio": 0.8262,
+        "palette_80": 5,
+        "distinct_colors": 177
+      }
+    },
+    {
+      "name": "kato_kiyomasa_prime__p9152cd13",
+      "base_name": "kato_kiyomasa_prime",
+      "role_id": "kato_kiyomasa",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\kato_kiyomasa_prime.png",
+      "sha256": "9152cd13de5cc646f105a6c1a6514f1850d0f7855ce8f3d394e38583ea69be6d",
+      "face_count": 1,
+      "identity_similarity": 0.458139,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          42.0,
+          38.0,
+          34.0
+        ],
+        "border_abs_rgb": 7.1927,
+        "mean_luma": 53.2985,
+        "median_luma": 39.0,
+        "mean_saturation": 0.2465,
+        "edge_density": 0.0665,
+        "laplacian_energy": 2502.2041,
+        "flat_ratio": 0.6207,
+        "palette_80": 5,
+        "distinct_colors": 43
+      }
+    },
+    {
+      "name": "konishi_yukinaga_prime__p9d1144de",
+      "base_name": "konishi_yukinaga_prime",
+      "role_id": "konishi_yukinaga",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\konishi_yukinaga_prime.png",
+      "sha256": "9d1144de813a289b55c5c51148073127b93a0854947ab3eb221c6c2e103e1907",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 8.503,
+        "mean_luma": 43.8212,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1309,
+        "edge_density": 0.0552,
+        "laplacian_energy": 1543.6146,
+        "flat_ratio": 0.7259,
+        "palette_80": 4,
+        "distinct_colors": 59
+      }
+    },
+    {
+      "name": "li_taihou_prime",
+      "base_name": "li_taihou_prime",
+      "role_id": "li_taihou",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\li_taihou_prime.png",
+      "sha256": "66c5d56f54981cb35450ad6a31e3bc27c1789b6b99048cdfb744580f20734ae7",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          32.0,
+          29.0,
+          26.0
+        ],
+        "border_abs_rgb": 5.5843,
+        "mean_luma": 41.2915,
+        "median_luma": 30.0,
+        "mean_saturation": 0.1957,
+        "edge_density": 0.0343,
+        "laplacian_energy": 1769.7336,
+        "flat_ratio": 0.8123,
+        "palette_80": 4,
+        "distinct_colors": 106
+      }
+    },
+    {
+      "name": "lin_run_prime__p7c554430",
+      "base_name": "lin_run_prime",
+      "role_id": "lin_run",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_refinement_20261207\\heads_1792x1024\\lin_run_prime.png",
+      "sha256": "7c5544309d3a8a3f2e6735da775abeb5133afa513c3283557879ccf0ddaa9fef",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 5.6363,
+        "mean_luma": 47.4527,
+        "median_luma": 34.0,
+        "mean_saturation": 0.1699,
+        "edge_density": 0.042,
+        "laplacian_energy": 3266.937,
+        "flat_ratio": 0.8048,
+        "palette_80": 5,
+        "distinct_colors": 132
+      }
+    },
+    {
+      "name": "longqing_prime__pa4e72627",
+      "base_name": "longqing_prime",
+      "role_id": "longqing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\longqing_prime.png",
+      "sha256": "a4e72627b3f914ebeb12acef704416e8c4f5b5071761bdeccedc70a67402df16",
+      "face_count": 1,
+      "identity_similarity": 0.733722,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          39.0,
+          35.0
+        ],
+        "border_abs_rgb": 25.0841,
+        "mean_luma": 68.6692,
+        "median_luma": 39.0,
+        "mean_saturation": 0.249,
+        "edge_density": 0.0806,
+        "laplacian_energy": 5117.7866,
+        "flat_ratio": 0.7304,
+        "palette_80": 6,
+        "distinct_colors": 190
+      }
+    },
+    {
+      "name": "luo_longwen_prime__pa55ee58f",
+      "base_name": "luo_longwen_prime",
+      "role_id": "luo_longwen",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\luo_longwen_prime.png",
+      "sha256": "a55ee58feadc25222e8d361b8544fe5e0d5a69c666062b30cb765d30d7ed2a9b",
+      "face_count": 1,
+      "identity_similarity": 0.6067,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          32.0
+        ],
+        "border_abs_rgb": 9.3456,
+        "mean_luma": 49.3489,
+        "median_luma": 36.0,
+        "mean_saturation": 0.2429,
+        "edge_density": 0.0658,
+        "laplacian_energy": 5007.0098,
+        "flat_ratio": 0.7812,
+        "palette_80": 5,
+        "distinct_colors": 154
+      }
+    },
+    {
+      "name": "ma_ye_prime__p3e92bb10",
+      "base_name": "ma_ye_prime",
+      "role_id": "ma_ye",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_blur_balanced_1792x1024\\ma_ye_prime.png",
+      "sha256": "3e92bb10003f0328362bb0759b9f5b39dd3f320bcbb6bbe7d9daf9afd686571b",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          26.0,
+          25.0,
+          23.0
+        ],
+        "border_abs_rgb": 6.1519,
+        "mean_luma": 37.3737,
+        "median_luma": 26.0,
+        "mean_saturation": 0.2361,
+        "edge_density": 0.0438,
+        "laplacian_energy": 1167.6196,
+        "flat_ratio": 0.7929,
+        "palette_80": 6,
+        "distinct_colors": 63
+      }
+    },
+    {
+      "name": "mao_haifeng_prime",
+      "base_name": "mao_haifeng_prime",
+      "role_id": "mao_haifeng",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\mao_haifeng_prime.png",
+      "sha256": "d2c2eb0583d2c512861b50e9446493ead969ee81703cbbf6e30f85bc80e753c5",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          25.0,
+          23.0,
+          21.0
+        ],
+        "border_abs_rgb": 4.7848,
+        "mean_luma": 33.236,
+        "median_luma": 26.0,
+        "mean_saturation": 0.1801,
+        "edge_density": 0.0421,
+        "laplacian_energy": 1318.2222,
+        "flat_ratio": 0.6451,
+        "palette_80": 8,
+        "distinct_colors": 65
+      }
+    },
+    {
+      "name": "qi_jiguang_elder__p537a5e4c",
+      "base_name": "qi_jiguang_elder",
+      "role_id": "qi_jiguang",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\qi_jiguang_elder.png",
+      "sha256": "537a5e4cc8f3823758d26731323075a077534444f7be5fbdad39b85dea1a0301",
+      "face_count": 1,
+      "identity_similarity": 0.734197,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          39.0,
+          36.0,
+          33.0
+        ],
+        "border_abs_rgb": 29.3093,
+        "mean_luma": 59.8228,
+        "median_luma": 37.0,
+        "mean_saturation": 0.3061,
+        "edge_density": 0.0799,
+        "laplacian_energy": 3389.9258,
+        "flat_ratio": 0.6616,
+        "palette_80": 8,
+        "distinct_colors": 146
+      }
+    },
+    {
+      "name": "qi_jiguang_prime",
+      "base_name": "qi_jiguang_prime",
+      "role_id": "qi_jiguang",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\qi_jiguang_prime.png",
+      "sha256": "23973a7e180e975ecf9507aa1212457a844b8dff69a4b44c20947125e62ee5bd",
+      "face_count": 1,
+      "identity_similarity": 0.6503,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          38.0,
+          34.0
+        ],
+        "border_abs_rgb": 26.597,
+        "mean_luma": 61.8524,
+        "median_luma": 38.0,
+        "mean_saturation": 0.3185,
+        "edge_density": 0.0806,
+        "laplacian_energy": 3729.8408,
+        "flat_ratio": 0.7052,
+        "palette_80": 8,
+        "distinct_colors": 232
+      }
+    },
+    {
+      "name": "shao_daxia_prime__warp_broad_73f8baae",
+      "base_name": "shao_daxia_prime",
+      "role_id": "shao_daxia",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\shao_daxia_prime__warp_broad_73f8baae.png",
+      "sha256": "c336f1137cdef7b42f0a155a7a11d5f4808855afca15151cc7d81d7a28cd8357",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          25.0,
+          24.0,
+          23.0
+        ],
+        "border_abs_rgb": 4.5803,
+        "mean_luma": 37.2798,
+        "median_luma": 24.0,
+        "mean_saturation": 0.1693,
+        "edge_density": 0.0272,
+        "laplacian_energy": 2059.3425,
+        "flat_ratio": 0.8674,
+        "palette_80": 5,
+        "distinct_colors": 92
+      }
+    },
+    {
+      "name": "shen_shixing_prime__pd00c6adb",
+      "base_name": "shen_shixing_prime",
+      "role_id": "shen_shixing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\shen_shixing_prime.png",
+      "sha256": "d00c6adb37ded69e390d0e7a75f65bf08484d29515c0f0f8a79f728da8154914",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          35.0,
+          33.0
+        ],
+        "border_abs_rgb": 15.9981,
+        "mean_luma": 58.1371,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1857,
+        "edge_density": 0.0717,
+        "laplacian_energy": 4040.167,
+        "flat_ratio": 0.7156,
+        "palette_80": 6,
+        "distinct_colors": 111
+      }
+    },
+    {
+      "name": "shimazu_yoshihiro_prime__pbd0297e6",
+      "base_name": "shimazu_yoshihiro_prime",
+      "role_id": "shimazu_yoshihiro",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\shimazu_yoshihiro_prime.png",
+      "sha256": "bd0297e642f3040c0262a15beea686495cda73a2efb37bbea5eb5ea7474e78ac",
+      "face_count": 1,
+      "identity_similarity": 0.619866,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 5.833,
+        "mean_luma": 44.675,
+        "median_luma": 35.0,
+        "mean_saturation": 0.2435,
+        "edge_density": 0.0308,
+        "laplacian_energy": 955.6089,
+        "flat_ratio": 0.7127,
+        "palette_80": 6,
+        "distinct_colors": 58
+      }
+    },
+    {
+      "name": "tan_lun_prime__p8760edcc",
+      "base_name": "tan_lun_prime",
+      "role_id": "tan_lun",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\tan_lun_prime.png",
+      "sha256": "8760edcc35f2b85f4f24405f80be709cc04061ea8549aa37e667f686b81d7f7a",
+      "face_count": 1,
+      "identity_similarity": 0.475066,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          33.0,
+          31.0
+        ],
+        "border_abs_rgb": 8.1425,
+        "mean_luma": 43.8736,
+        "median_luma": 33.0,
+        "mean_saturation": 0.2196,
+        "edge_density": 0.0781,
+        "laplacian_energy": 1342.5802,
+        "flat_ratio": 0.6839,
+        "palette_80": 4,
+        "distinct_colors": 47
+      }
+    },
+    {
+      "name": "tang_shunzhi_prime__p73237124",
+      "base_name": "tang_shunzhi_prime",
+      "role_id": "tang_shunzhi",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\tang_shunzhi_prime.png",
+      "sha256": "73237124da910fe5e4f0301f07df881fdcd1346ffab535120bbe4d7987df7b8e",
+      "face_count": 1,
+      "identity_similarity": 0.677543,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          43.0,
+          41.0,
+          37.0
+        ],
+        "border_abs_rgb": 11.2956,
+        "mean_luma": 58.6618,
+        "median_luma": 41.0,
+        "mean_saturation": 0.2694,
+        "edge_density": 0.0627,
+        "laplacian_energy": 5067.4595,
+        "flat_ratio": 0.6973,
+        "palette_80": 9,
+        "distinct_colors": 278
+      }
+    },
+    {
+      "name": "toyotomi_hideyoshi_prime__pd7b40974",
+      "base_name": "toyotomi_hideyoshi_prime",
+      "role_id": "toyotomi_hideyoshi",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\toyotomi_hideyoshi_prime.png",
+      "sha256": "d7b40974c1795df9539b75b809fb33031341f95cbd02555277cd3d6bd2519c27",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          42.0,
+          39.0,
+          35.0
+        ],
+        "border_abs_rgb": 56.1852,
+        "mean_luma": 89.0963,
+        "median_luma": 39.0,
+        "mean_saturation": 0.2186,
+        "edge_density": 0.0634,
+        "laplacian_energy": 5182.1084,
+        "flat_ratio": 0.7032,
+        "palette_80": 5,
+        "distinct_colors": 138
+      }
+    },
+    {
+      "name": "wang_bengu_prime",
+      "base_name": "wang_bengu_prime",
+      "role_id": "wang_bengu",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\wang_bengu_prime.png",
+      "sha256": "069cac8fbf0785d3631ce230804dd267df3c8971bcb444fa27db27807d2afca5",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          28.0,
+          28.0,
+          26.0
+        ],
+        "border_abs_rgb": 9.5128,
+        "mean_luma": 36.8712,
+        "median_luma": 28.0,
+        "mean_saturation": 0.2518,
+        "edge_density": 0.0222,
+        "laplacian_energy": 1832.2932,
+        "flat_ratio": 0.8414,
+        "palette_80": 3,
+        "distinct_colors": 87
+      }
+    },
+    {
+      "name": "wang_chonggu_prime__warp_tall_1de90a81",
+      "base_name": "wang_chonggu_prime",
+      "role_id": "wang_chonggu",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_chonggu_prime__warp_tall_1de90a81.png",
+      "sha256": "6ab11e9509b8b90fee97d175dc251229679e202db7a68c31e69760b1fa55212c",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          26.0,
+          26.0,
+          25.0
+        ],
+        "border_abs_rgb": 2.8991,
+        "mean_luma": 30.3977,
+        "median_luma": 30.0,
+        "mean_saturation": 0.1846,
+        "edge_density": 0.0148,
+        "laplacian_energy": 228.9483,
+        "flat_ratio": 0.8179,
+        "palette_80": 4,
+        "distinct_colors": 49
+      }
+    },
+    {
+      "name": "wang_cuiqiao_prime__pef9a5a3d",
+      "base_name": "wang_cuiqiao_prime",
+      "role_id": "wang_cuiqiao",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_blur_balanced_1792x1024\\wang_cuiqiao_prime.png",
+      "sha256": "ef9a5a3db1a3088b14255ef73c96d6b4738681922cbffb3880484a929993e7f5",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          32.0,
+          29.0
+        ],
+        "border_abs_rgb": 5.3374,
+        "mean_luma": 40.8032,
+        "median_luma": 34.0,
+        "mean_saturation": 0.2066,
+        "edge_density": 0.0226,
+        "laplacian_energy": 1151.2834,
+        "flat_ratio": 0.8293,
+        "palette_80": 5,
+        "distinct_colors": 78
+      }
+    },
+    {
+      "name": "wang_dachen_prime__p23cfc984",
+      "base_name": "wang_dachen_prime",
+      "role_id": "wang_dachen",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_refinement_20261207\\heads_1792x1024\\wang_dachen_prime.png",
+      "sha256": "23cfc984163c655707b2c28cce5e4353c62dc39e37eb5edf078ff4d30e2cecda",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          33.0
+        ],
+        "border_abs_rgb": 9.5327,
+        "mean_luma": 51.8028,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1482,
+        "edge_density": 0.05,
+        "laplacian_energy": 3622.7075,
+        "flat_ratio": 0.8094,
+        "palette_80": 5,
+        "distinct_colors": 162
+      }
+    },
+    {
+      "name": "wang_furen_prime__balanced",
+      "base_name": "wang_furen_prime",
+      "role_id": "wang_furen",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_furen_prime__balanced.png",
+      "sha256": "731bc344436d2e422f6d8a63ae1909905b76c2078f737a33da025ffb6916e354",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          32.0,
+          31.0,
+          31.0
+        ],
+        "border_abs_rgb": 5.5144,
+        "mean_luma": 45.5957,
+        "median_luma": 31.0,
+        "mean_saturation": 0.1284,
+        "edge_density": 0.0371,
+        "laplacian_energy": 2877.5288,
+        "flat_ratio": 0.8143,
+        "palette_80": 6,
+        "distinct_colors": 284
+      }
+    },
+    {
+      "name": "wang_shizhen_prime__pbda4c601",
+      "base_name": "wang_shizhen_prime",
+      "role_id": "wang_shizhen",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wang_shizhen_prime.png",
+      "sha256": "bda4c601e14e26e0d2b894938a91b36b6b0c7c364924123a143e05464785404d",
+      "face_count": 1,
+      "identity_similarity": 0.681442,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          34.0,
+          32.0
+        ],
+        "border_abs_rgb": 6.9065,
+        "mean_luma": 46.3421,
+        "median_luma": 34.0,
+        "mean_saturation": 0.1098,
+        "edge_density": 0.0319,
+        "laplacian_energy": 1566.3429,
+        "flat_ratio": 0.7103,
+        "palette_80": 7,
+        "distinct_colors": 166
+      }
+    },
+    {
+      "name": "wang_xijue_prime__warp_broad_7cdb90b1",
+      "base_name": "wang_xijue_prime",
+      "role_id": "wang_xijue",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_xijue_prime__warp_broad_7cdb90b1.png",
+      "sha256": "80819233be88e026eaeeab1919d26815f24115540bd166011274b97b69cfc676",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          32.0,
+          30.0
+        ],
+        "border_abs_rgb": 6.6625,
+        "mean_luma": 48.4354,
+        "median_luma": 33.0,
+        "mean_saturation": 0.264,
+        "edge_density": 0.0461,
+        "laplacian_energy": 2516.1055,
+        "flat_ratio": 0.7961,
+        "palette_80": 7,
+        "distinct_colors": 173
+      }
+    },
+    {
+      "name": "wang_zhi_prime__geometry",
+      "base_name": "wang_zhi_prime",
+      "role_id": "wang_zhi",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\wang_zhi_prime__geometry.png",
+      "sha256": "9127f894fe9b8443fb824ca00c39f052dd848fda668378d8b587290dc1617d82",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          30.0,
+          29.0,
+          29.0
+        ],
+        "border_abs_rgb": 8.8224,
+        "mean_luma": 45.595,
+        "median_luma": 29.0,
+        "mean_saturation": 0.1718,
+        "edge_density": 0.0364,
+        "laplacian_energy": 2611.5908,
+        "flat_ratio": 0.8482,
+        "palette_80": 4,
+        "distinct_colors": 187
+      }
+    },
+    {
+      "name": "wanli_prime__p61696e48",
+      "base_name": "wanli_prime",
+      "role_id": "wanli",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\wanli_prime.png",
+      "sha256": "61696e48a8b26919f352aedf380bcb91b60266df9901f841fc92ab519df01fa5",
+      "face_count": 1,
+      "identity_similarity": 0.841744,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          39.0,
+          35.0
+        ],
+        "border_abs_rgb": 27.4433,
+        "mean_luma": 69.9719,
+        "median_luma": 39.0,
+        "mean_saturation": 0.2633,
+        "edge_density": 0.0757,
+        "laplacian_energy": 5636.144,
+        "flat_ratio": 0.6799,
+        "palette_80": 15,
+        "distinct_colors": 898
+      }
+    },
+    {
+      "name": "xia_zheng_prime__p3cbfeaac",
+      "base_name": "xia_zheng_prime",
+      "role_id": "xia_zheng",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xia_zheng_prime.png",
+      "sha256": "3cbfeaac2bf50add4092ed43f081f4a32c1d42a808f18c788bafab8bbe714ffa",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          37.0,
+          35.0,
+          32.0
+        ],
+        "border_abs_rgb": 4.7503,
+        "mean_luma": 41.7614,
+        "median_luma": 37.0,
+        "mean_saturation": 0.1984,
+        "edge_density": 0.0305,
+        "laplacian_energy": 1293.8464,
+        "flat_ratio": 0.7408,
+        "palette_80": 8,
+        "distinct_colors": 207
+      }
+    },
+    {
+      "name": "xu_hai_prime__warp_broad_cb932c3a",
+      "base_name": "xu_hai_prime",
+      "role_id": "xu_hai",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\xu_hai_prime__warp_broad_cb932c3a.png",
+      "sha256": "27ab8b2f81386c82fc2f29b34d9bc532a20ae4a7449b3f5cc61ff7ea91df2f1e",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          38.0,
+          37.0
+        ],
+        "border_abs_rgb": 9.5999,
+        "mean_luma": 54.9233,
+        "median_luma": 38.0,
+        "mean_saturation": 0.1329,
+        "edge_density": 0.0544,
+        "laplacian_energy": 2538.2036,
+        "flat_ratio": 0.7576,
+        "palette_80": 8,
+        "distinct_colors": 234
+      }
+    },
+    {
+      "name": "xu_hong_prime__p1c786a90",
+      "base_name": "xu_hong_prime",
+      "role_id": "xu_hong",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xu_hong_prime.png",
+      "sha256": "1c786a900d2c1bf7ad46846a4365c18626f4908cb970eba25c87e1b455a67fdc",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          31.0,
+          28.0,
+          24.0
+        ],
+        "border_abs_rgb": 4.5855,
+        "mean_luma": 38.8875,
+        "median_luma": 29.0,
+        "mean_saturation": 0.3244,
+        "edge_density": 0.0238,
+        "laplacian_energy": 2355.533,
+        "flat_ratio": 0.8332,
+        "palette_80": 6,
+        "distinct_colors": 225
+      }
+    },
+    {
+      "name": "xu_qianxue_prime__pe03ac3ed",
+      "base_name": "xu_qianxue_prime",
+      "role_id": "xu_qianxue",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xu_qianxue_prime.png",
+      "sha256": "e03ac3ed08ea3d7d14c1ab2d1c27767d1468bf0a87060e54e95fb723a4a42b16",
+      "face_count": 1,
+      "identity_similarity": 0.624046,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          46.0,
+          41.0,
+          37.0
+        ],
+        "border_abs_rgb": 16.8096,
+        "mean_luma": 65.8925,
+        "median_luma": 42.0,
+        "mean_saturation": 0.3369,
+        "edge_density": 0.0411,
+        "laplacian_energy": 986.0995,
+        "flat_ratio": 0.6211,
+        "palette_80": 16,
+        "distinct_colors": 266
+      }
+    },
+    {
+      "name": "xu_wei_late__sep_narrow",
+      "base_name": "xu_wei_late",
+      "role_id": "xu_wei",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\xu_wei_late__sep_narrow.png",
+      "sha256": "9580e19b876dd768ad055ea35e15a53c951877023630ec7bb255beac99f93da5",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          35.0,
+          35.0
+        ],
+        "border_abs_rgb": 11.11,
+        "mean_luma": 54.4954,
+        "median_luma": 35.0,
+        "mean_saturation": 0.084,
+        "edge_density": 0.0419,
+        "laplacian_energy": 2130.2422,
+        "flat_ratio": 0.8038,
+        "palette_80": 5,
+        "distinct_colors": 211
+      }
+    },
+    {
+      "name": "xu_wei_prime__p124acf75",
+      "base_name": "xu_wei_prime",
+      "role_id": "xu_wei",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\xu_wei_prime.png",
+      "sha256": "124acf7505776488ad4e6533cf14325fa1a7ab7fb909acb6763c4c1bab5cf40c",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          29.0,
+          29.0,
+          25.0
+        ],
+        "border_abs_rgb": 4.5401,
+        "mean_luma": 39.7534,
+        "median_luma": 31.0,
+        "mean_saturation": 0.2576,
+        "edge_density": 0.0303,
+        "laplacian_energy": 2014.4487,
+        "flat_ratio": 0.7249,
+        "palette_80": 7,
+        "distinct_colors": 218
+      }
+    },
+    {
+      "name": "xu_weixue_prime__p1ad4aead",
+      "base_name": "xu_weixue_prime",
+      "role_id": "xu_weixue",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_blur_balanced_1792x1024\\xu_weixue_prime.png",
+      "sha256": "1ad4aeadb3625066e122886bc92e35304a44b36b4b1e90c9cfcbb3c49420a954",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          22.0,
+          21.0,
+          19.0
+        ],
+        "border_abs_rgb": 7.9552,
+        "mean_luma": 31.7294,
+        "median_luma": 21.0,
+        "mean_saturation": 0.1566,
+        "edge_density": 0.0362,
+        "laplacian_energy": 1182.9362,
+        "flat_ratio": 0.7295,
+        "palette_80": 4,
+        "distinct_colors": 54
+      }
+    },
+    {
+      "name": "yi_sun_sin_prime__pbd682223",
+      "base_name": "yi_sun_sin_prime",
+      "role_id": "yi_sun_sin",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024\\yi_sun_sin_prime.png",
+      "sha256": "bd6822230f07fc2e9d5cb58164dfd717360987b4a9d4b392bf5d619e9a49a81c",
+      "face_count": 1,
+      "identity_similarity": 0.688435,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          40.0,
+          36.0,
+          33.0
+        ],
+        "border_abs_rgb": 9.931,
+        "mean_luma": 49.0761,
+        "median_luma": 37.0,
+        "mean_saturation": 0.2574,
+        "edge_density": 0.0426,
+        "laplacian_energy": 1847.1077,
+        "flat_ratio": 0.6142,
+        "palette_80": 15,
+        "distinct_colors": 297
+      }
+    },
+    {
+      "name": "yin_shidan_prime__sep_brow_nose",
+      "base_name": "yin_shidan_prime",
+      "role_id": "yin_shidan",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\yin_shidan_prime__sep_brow_nose.png",
+      "sha256": "d1d2b08d7b7a8c2e32d2a33a9e5bf055737c89b48b67aff9465b9df39c551a26",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          33.0,
+          33.0
+        ],
+        "border_abs_rgb": 11.4927,
+        "mean_luma": 54.0088,
+        "median_luma": 33.0,
+        "mean_saturation": 0.1352,
+        "edge_density": 0.0415,
+        "laplacian_energy": 3073.0298,
+        "flat_ratio": 0.8071,
+        "palette_80": 4,
+        "distinct_colors": 247
+      }
+    },
+    {
+      "name": "yu_dayou_elder__p5b6a0a1f",
+      "base_name": "yu_dayou_elder",
+      "role_id": "yu_dayou",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\yu_dayou_elder.png",
+      "sha256": "5b6a0a1fd13b79636f7f771b8132fdaabaa25985ab97a98d0751889cfb0e99bd",
+      "face_count": 1,
+      "identity_similarity": 0.775274,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          33.0,
+          28.0
+        ],
+        "border_abs_rgb": 13.4145,
+        "mean_luma": 53.0608,
+        "median_luma": 34.0,
+        "mean_saturation": 0.2378,
+        "edge_density": 0.0811,
+        "laplacian_energy": 1617.9977,
+        "flat_ratio": 0.6776,
+        "palette_80": 9,
+        "distinct_colors": 86
+      }
+    },
+    {
+      "name": "yu_dayou_prime__ref_balanced",
+      "base_name": "yu_dayou_prime",
+      "role_id": "yu_dayou",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\yu_dayou_prime__ref_balanced.png",
+      "sha256": "f43636927da7e71e74eeaf74ac175c321e29f7e478473b318bae41e341153be9",
+      "face_count": 1,
+      "identity_similarity": 0.401413,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          41.0,
+          40.0,
+          37.0
+        ],
+        "border_abs_rgb": 8.0245,
+        "mean_luma": 52.3213,
+        "median_luma": 40.0,
+        "mean_saturation": 0.2136,
+        "edge_density": 0.058,
+        "laplacian_energy": 2087.749,
+        "flat_ratio": 0.7287,
+        "palette_80": 8,
+        "distinct_colors": 177
+      }
+    },
+    {
+      "name": "zhang_siwei_prime",
+      "base_name": "zhang_siwei_prime",
+      "role_id": "zhang_siwei",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024\\zhang_siwei_prime.png",
+      "sha256": "d81834dc2b2f271f62f6922697d6c73d65a8eb83fefb8de46ddcec6f951fcfad",
+      "face_count": 1,
+      "identity_similarity": 0.660086,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          50.0,
+          46.0,
+          43.0
+        ],
+        "border_abs_rgb": 5.2164,
+        "mean_luma": 56.5578,
+        "median_luma": 48.0,
+        "mean_saturation": 0.2585,
+        "edge_density": 0.0145,
+        "laplacian_energy": 599.0779,
+        "flat_ratio": 0.8782,
+        "palette_80": 3,
+        "distinct_colors": 115
+      }
+    },
+    {
+      "name": "zhao_quan_prime__warp_compact_b9834eef",
+      "base_name": "zhao_quan_prime",
+      "role_id": "zhao_quan",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\zhao_quan_prime__warp_compact_b9834eef.png",
+      "sha256": "b716a984d790575e09028c86f43e143b4264f5a8ec214f73b43e501e41071417",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          26.0,
+          24.0,
+          24.0
+        ],
+        "border_abs_rgb": 1.4669,
+        "mean_luma": 34.3894,
+        "median_luma": 27.0,
+        "mean_saturation": 0.2128,
+        "edge_density": 0.018,
+        "laplacian_energy": 1046.0009,
+        "flat_ratio": 0.8401,
+        "palette_80": 3,
+        "distinct_colors": 65
+      }
+    },
+    {
+      "name": "zhao_zhenji_prime__warp_tall_e9da93be",
+      "base_name": "zhao_zhenji_prime",
+      "role_id": "zhao_zhenji",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\zhao_zhenji_prime__warp_tall_e9da93be.png",
+      "sha256": "5ef71e98966705353e977342c1707202177eb8c9916a49aedb66023437b0ff14",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          35.0,
+          33.0
+        ],
+        "border_abs_rgb": 12.597,
+        "mean_luma": 49.1002,
+        "median_luma": 35.0,
+        "mean_saturation": 0.1373,
+        "edge_density": 0.0362,
+        "laplacian_energy": 2569.77,
+        "flat_ratio": 0.8338,
+        "palette_80": 4,
+        "distinct_colors": 147
+      }
+    },
+    {
+      "name": "zou_yinglong_prime__warp_broad_7668dcc9",
+      "base_name": "zou_yinglong_prime",
+      "role_id": "zou_yinglong",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates\\zou_yinglong_prime__warp_broad_7668dcc9.png",
+      "sha256": "36e4be39de6f7643901c9307f67ee009aaebc65c4ad36c39187c1f19bfe9d735",
+      "face_count": 1,
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          28.0,
+          28.0,
+          28.0
+        ],
+        "border_abs_rgb": 5.7024,
+        "mean_luma": 44.4665,
+        "median_luma": 29.0,
+        "mean_saturation": 0.1048,
+        "edge_density": 0.038,
+        "laplacian_energy": 2905.9697,
+        "flat_ratio": 0.8405,
+        "palette_80": 4,
+        "distinct_colors": 225
+      }
+    }
+  ]
+}

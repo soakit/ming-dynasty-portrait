@@ -2,54 +2,54 @@
   "schema_version": 1,
   "base_count": 46,
   "covered_base_count": 46,
-  "candidate_count": 131,
+  "candidate_count": 704,
   "candidates_by_base": {
-    "anda_prime": 2,
-    "chen_dong_prime": 6,
-    "feng_bao_prime": 2,
-    "gu_lin_prime": 3,
-    "hai_rui_prime": 3,
-    "he_xinyi_prime": 2,
-    "kato_kiyomasa_prime": 2,
-    "konishi_yukinaga_prime": 3,
-    "li_taihou_prime": 3,
-    "lin_run_prime": 3,
-    "longqing_prime": 3,
-    "luo_longwen_prime": 5,
-    "ma_ye_prime": 3,
-    "mao_haifeng_prime": 3,
-    "qi_jiguang_elder": 2,
-    "qi_jiguang_prime": 2,
-    "shao_daxia_prime": 3,
-    "shen_shixing_prime": 2,
-    "shimazu_yoshihiro_prime": 3,
-    "tan_lun_prime": 2,
-    "tang_shunzhi_prime": 3,
-    "toyotomi_hideyoshi_prime": 3,
-    "wang_bengu_prime": 3,
-    "wang_chonggu_prime": 3,
-    "wang_cuiqiao_prime": 3,
-    "wang_dachen_prime": 3,
-    "wang_furen_prime": 3,
-    "wang_shizhen_prime": 3,
-    "wang_xijue_prime": 3,
-    "wang_zhi_prime": 3,
-    "wanli_prime": 3,
-    "xia_zheng_prime": 3,
-    "xu_hai_prime": 2,
-    "xu_hong_prime": 3,
-    "xu_qianxue_prime": 3,
-    "xu_wei_late": 3,
-    "xu_wei_prime": 3,
-    "xu_weixue_prime": 3,
-    "yi_sun_sin_prime": 3,
-    "yin_shidan_prime": 3,
-    "yu_dayou_elder": 2,
-    "yu_dayou_prime": 2,
-    "zhang_siwei_prime": 3,
-    "zhao_quan_prime": 3,
-    "zhao_zhenji_prime": 2,
-    "zou_yinglong_prime": 3
+    "anda_prime": 13,
+    "chen_dong_prime": 11,
+    "feng_bao_prime": 13,
+    "gu_lin_prime": 9,
+    "hai_rui_prime": 9,
+    "he_xinyi_prime": 23,
+    "kato_kiyomasa_prime": 11,
+    "konishi_yukinaga_prime": 14,
+    "li_taihou_prime": 7,
+    "lin_run_prime": 7,
+    "longqing_prime": 14,
+    "luo_longwen_prime": 14,
+    "ma_ye_prime": 7,
+    "mao_haifeng_prime": 23,
+    "qi_jiguang_elder": 13,
+    "qi_jiguang_prime": 13,
+    "shao_daxia_prime": 19,
+    "shen_shixing_prime": 13,
+    "shimazu_yoshihiro_prime": 13,
+    "tan_lun_prime": 13,
+    "tang_shunzhi_prime": 13,
+    "toyotomi_hideyoshi_prime": 14,
+    "wang_bengu_prime": 7,
+    "wang_chonggu_prime": 23,
+    "wang_cuiqiao_prime": 7,
+    "wang_dachen_prime": 12,
+    "wang_furen_prime": 7,
+    "wang_shizhen_prime": 9,
+    "wang_xijue_prime": 23,
+    "wang_zhi_prime": 15,
+    "wanli_prime": 14,
+    "xia_zheng_prime": 19,
+    "xu_hai_prime": 27,
+    "xu_hong_prime": 7,
+    "xu_qianxue_prime": 9,
+    "xu_wei_late": 23,
+    "xu_wei_prime": 23,
+    "xu_weixue_prime": 19,
+    "yi_sun_sin_prime": 9,
+    "yin_shidan_prime": 23,
+    "yu_dayou_elder": 29,
+    "yu_dayou_prime": 29,
+    "zhang_siwei_prime": 9,
+    "zhao_quan_prime": 23,
+    "zhao_zhenji_prime": 29,
+    "zou_yinglong_prime": 23
   },
   "identity_optional_bases": [
     "chen_dong_prime",
@@ -77,17 +77,60 @@
     "zou_yinglong_prime"
   ],
   "pool_roots": [
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\candidates",
     "D:\\workspace\\ming-dynasty-portrait\\productions\\non_609_head_rebuild\\planned\\heads_1792x1024",
     "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_candidates_20261206\\candidates",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_refinement_20261207\\candidates",
     "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_refinement_20261207\\heads_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_blur_balanced_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024",
+    "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024",
     "D:\\workspace\\ming-dynasty-portrait\\productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024",
     "D:\\workspace\\ming-dynasty-portrait\\review\\head_review\\candidates",
     "D:\\workspace\\ming-dynasty-portrait\\productions\\621_700_head_candidates_20261209\\candidates"
   ],
   "rejected": [
     {
+      "base_name": "anda_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\anda_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "anda_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\anda_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\chen_dong_prime.png",
+      "reason": "duplicate_sha256:chen_dong_prime__p5334befd"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\chen_dong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "chen_dong_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\chen_dong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "feng_bao_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\feng_bao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\feng_bao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "feng_bao_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\feng_bao_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -96,8 +139,108 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\gu_lin_prime.png",
+      "reason": "duplicate_sha256:gu_lin_prime"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\gu_lin_prime.png",
+      "reason": "duplicate_sha256:gu_lin_prime"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\gu_lin_prime.png",
+      "reason": "duplicate_sha256:gu_lin_prime"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\gu_lin_prime.png",
+      "reason": "duplicate_sha256:gu_lin_prime"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\gu_lin_prime.png",
+      "reason": "duplicate_sha256:gu_lin_prime"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\gu_lin_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "gu_lin_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\gu_lin_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "hai_rui_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\hai_rui_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\hai_rui_prime.png",
+      "reason": "duplicate_sha256:hai_rui_prime"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\hai_rui_prime.png",
+      "reason": "duplicate_sha256:hai_rui_prime"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\hai_rui_prime.png",
+      "reason": "duplicate_sha256:hai_rui_prime"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\hai_rui_prime.png",
+      "reason": "duplicate_sha256:hai_rui_prime"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\hai_rui_prime.png",
+      "reason": "duplicate_sha256:hai_rui_prime"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\hai_rui_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "hai_rui_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\hai_rui_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\he_xinyi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "he_xinyi_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\he_xinyi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\kato_kiyomasa_prime.png",
+      "reason": "duplicate_sha256:kato_kiyomasa_prime__p5080cc93"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\kato_kiyomasa_prime.png",
+      "reason": "duplicate_sha256:kato_kiyomasa_prime__p2df5ded9"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\kato_kiyomasa_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "kato_kiyomasa_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\kato_kiyomasa_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -106,8 +249,53 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "konishi_yukinaga_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\konishi_yukinaga_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "konishi_yukinaga_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\konishi_yukinaga_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "li_taihou_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\li_taihou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\li_taihou_prime.png",
+      "reason": "duplicate_sha256:li_taihou_prime"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\li_taihou_prime.png",
+      "reason": "duplicate_sha256:li_taihou_prime"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\li_taihou_prime.png",
+      "reason": "duplicate_sha256:li_taihou_prime"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\li_taihou_prime.png",
+      "reason": "duplicate_sha256:li_taihou_prime"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\li_taihou_prime.png",
+      "reason": "duplicate_sha256:li_taihou_prime"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\li_taihou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "li_taihou_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\li_taihou_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -116,8 +304,53 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\lin_run_prime.png",
+      "reason": "duplicate_sha256:lin_run_prime"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\lin_run_prime.png",
+      "reason": "duplicate_sha256:lin_run_prime"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\lin_run_prime.png",
+      "reason": "duplicate_sha256:lin_run_prime"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\lin_run_prime.png",
+      "reason": "duplicate_sha256:lin_run_prime"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\lin_run_prime.png",
+      "reason": "duplicate_sha256:lin_run_prime"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\lin_run_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "lin_run_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\lin_run_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "longqing_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\longqing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "longqing_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\longqing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "longqing_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\longqing_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -126,8 +359,78 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "luo_longwen_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\luo_longwen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "luo_longwen_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\luo_longwen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\ma_ye_prime.png",
+      "reason": "duplicate_sha256:ma_ye_prime"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\ma_ye_prime.png",
+      "reason": "duplicate_sha256:ma_ye_prime"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\ma_ye_prime.png",
+      "reason": "duplicate_sha256:ma_ye_prime"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\ma_ye_prime.png",
+      "reason": "duplicate_sha256:ma_ye_prime"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\ma_ye_prime.png",
+      "reason": "duplicate_sha256:ma_ye_prime"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\ma_ye_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "ma_ye_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\ma_ye_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "mao_haifeng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\mao_haifeng_prime.png",
+      "reason": "duplicate_sha256:mao_haifeng_prime__p21f7ea30"
+    },
+    {
+      "base_name": "mao_haifeng_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\mao_haifeng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "mao_haifeng_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\mao_haifeng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "qi_jiguang_elder",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\qi_jiguang_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\qi_jiguang_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "qi_jiguang_elder",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\qi_jiguang_elder.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -136,8 +439,53 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "qi_jiguang_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\qi_jiguang_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "qi_jiguang_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\qi_jiguang_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "shao_daxia_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\shao_daxia_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\shao_daxia_prime.png",
+      "reason": "duplicate_sha256:shao_daxia_prime"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\shao_daxia_prime.png",
+      "reason": "duplicate_sha256:shao_daxia_prime"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\shao_daxia_prime.png",
+      "reason": "duplicate_sha256:shao_daxia_prime"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\shao_daxia_prime.png",
+      "reason": "duplicate_sha256:shao_daxia_prime"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\shao_daxia_prime.png",
+      "reason": "duplicate_sha256:shao_daxia_prime"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\shao_daxia_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shao_daxia_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\shao_daxia_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -146,8 +494,43 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "shen_shixing_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\shen_shixing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shen_shixing_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\shen_shixing_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shimazu_yoshihiro_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\shimazu_yoshihiro_prime.png",
+      "reason": "duplicate_sha256:shimazu_yoshihiro_prime__p44a9962e"
+    },
+    {
+      "base_name": "shimazu_yoshihiro_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\shimazu_yoshihiro_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "shimazu_yoshihiro_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\shimazu_yoshihiro_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "tan_lun_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\tan_lun_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "tan_lun_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\tan_lun_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "tan_lun_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\tan_lun_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -156,8 +539,103 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "tang_shunzhi_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\tang_shunzhi_prime.png",
+      "reason": "duplicate_sha256:tang_shunzhi_prime__ped979095"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\tang_shunzhi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "tang_shunzhi_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\tang_shunzhi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "toyotomi_hideyoshi_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\toyotomi_hideyoshi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "toyotomi_hideyoshi_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\toyotomi_hideyoshi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "wang_bengu_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_bengu_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_bengu_prime.png",
+      "reason": "duplicate_sha256:wang_bengu_prime"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_bengu_prime.png",
+      "reason": "duplicate_sha256:wang_bengu_prime"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_bengu_prime.png",
+      "reason": "duplicate_sha256:wang_bengu_prime"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_bengu_prime.png",
+      "reason": "duplicate_sha256:wang_bengu_prime"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_bengu_prime.png",
+      "reason": "duplicate_sha256:wang_bengu_prime"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_bengu_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_bengu_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_bengu_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_chonggu_prime.png",
+      "reason": "duplicate_sha256:wang_chonggu_prime"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_chonggu_prime.png",
+      "reason": "duplicate_sha256:wang_chonggu_prime"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_chonggu_prime.png",
+      "reason": "duplicate_sha256:wang_chonggu_prime"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_chonggu_prime.png",
+      "reason": "duplicate_sha256:wang_chonggu_prime"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_chonggu_prime.png",
+      "reason": "duplicate_sha256:wang_chonggu_prime"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_chonggu_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_chonggu_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_chonggu_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -166,8 +644,88 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_cuiqiao_prime.png",
+      "reason": "duplicate_sha256:wang_cuiqiao_prime"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_cuiqiao_prime.png",
+      "reason": "duplicate_sha256:wang_cuiqiao_prime"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_cuiqiao_prime.png",
+      "reason": "duplicate_sha256:wang_cuiqiao_prime"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_cuiqiao_prime.png",
+      "reason": "duplicate_sha256:wang_cuiqiao_prime"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_cuiqiao_prime.png",
+      "reason": "duplicate_sha256:wang_cuiqiao_prime"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_cuiqiao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_cuiqiao_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_cuiqiao_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "wang_dachen_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_dachen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_dachen_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_dachen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_dachen_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_dachen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_furen_prime.png",
+      "reason": "duplicate_sha256:wang_furen_prime"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_furen_prime.png",
+      "reason": "duplicate_sha256:wang_furen_prime"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_furen_prime.png",
+      "reason": "duplicate_sha256:wang_furen_prime"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_furen_prime.png",
+      "reason": "duplicate_sha256:wang_furen_prime"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_furen_prime.png",
+      "reason": "duplicate_sha256:wang_furen_prime"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_furen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_furen_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_furen_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -176,8 +734,93 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_shizhen_prime.png",
+      "reason": "duplicate_sha256:wang_shizhen_prime"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_shizhen_prime.png",
+      "reason": "duplicate_sha256:wang_shizhen_prime"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_shizhen_prime.png",
+      "reason": "duplicate_sha256:wang_shizhen_prime"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_shizhen_prime.png",
+      "reason": "duplicate_sha256:wang_shizhen_prime"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_shizhen_prime.png",
+      "reason": "duplicate_sha256:wang_shizhen_prime"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_shizhen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_shizhen_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_shizhen_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "wang_xijue_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\wang_xijue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\wang_xijue_prime.png",
+      "reason": "duplicate_sha256:wang_xijue_prime"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\wang_xijue_prime.png",
+      "reason": "duplicate_sha256:wang_xijue_prime"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\wang_xijue_prime.png",
+      "reason": "duplicate_sha256:wang_xijue_prime"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\wang_xijue_prime.png",
+      "reason": "duplicate_sha256:wang_xijue_prime"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_xijue_prime.png",
+      "reason": "duplicate_sha256:wang_xijue_prime"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_xijue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_xijue_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_xijue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\wang_zhi_prime.png",
+      "reason": "duplicate_sha256:wang_zhi_prime__p5cdb5726"
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wang_zhi_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wang_zhi_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wang_zhi_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -186,8 +829,63 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "wanli_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\wanli_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "wanli_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\wanli_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "xia_zheng_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\xia_zheng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xia_zheng_prime.png",
+      "reason": "duplicate_sha256:xia_zheng_prime"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xia_zheng_prime.png",
+      "reason": "duplicate_sha256:xia_zheng_prime"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xia_zheng_prime.png",
+      "reason": "duplicate_sha256:xia_zheng_prime"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xia_zheng_prime.png",
+      "reason": "duplicate_sha256:xia_zheng_prime"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xia_zheng_prime.png",
+      "reason": "duplicate_sha256:xia_zheng_prime"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xia_zheng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xia_zheng_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xia_zheng_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_hai_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_hai_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_hai_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -196,8 +894,78 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_hong_prime.png",
+      "reason": "duplicate_sha256:xu_hong_prime"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xu_hong_prime.png",
+      "reason": "duplicate_sha256:xu_hong_prime"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xu_hong_prime.png",
+      "reason": "duplicate_sha256:xu_hong_prime"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_hong_prime.png",
+      "reason": "duplicate_sha256:xu_hong_prime"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xu_hong_prime.png",
+      "reason": "duplicate_sha256:xu_hong_prime"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_hong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_hong_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_hong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "xu_qianxue_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_qianxue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_qianxue_prime.png",
+      "reason": "duplicate_sha256:xu_qianxue_prime"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xu_qianxue_prime.png",
+      "reason": "duplicate_sha256:xu_qianxue_prime"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xu_qianxue_prime.png",
+      "reason": "duplicate_sha256:xu_qianxue_prime"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_qianxue_prime.png",
+      "reason": "duplicate_sha256:xu_qianxue_prime"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xu_qianxue_prime.png",
+      "reason": "duplicate_sha256:xu_qianxue_prime"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_qianxue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_qianxue_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_qianxue_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -206,8 +974,113 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_wei_late.png",
+      "reason": "duplicate_sha256:xu_wei_late"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xu_wei_late.png",
+      "reason": "duplicate_sha256:xu_wei_late"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xu_wei_late.png",
+      "reason": "duplicate_sha256:xu_wei_late"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_wei_late.png",
+      "reason": "duplicate_sha256:xu_wei_late"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xu_wei_late.png",
+      "reason": "duplicate_sha256:xu_wei_late"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_wei_late.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_wei_late",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_wei_late.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "xu_wei_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\xu_wei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_wei_prime.png",
+      "reason": "duplicate_sha256:xu_wei_prime"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xu_wei_prime.png",
+      "reason": "duplicate_sha256:xu_wei_prime"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xu_wei_prime.png",
+      "reason": "duplicate_sha256:xu_wei_prime"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_wei_prime.png",
+      "reason": "duplicate_sha256:xu_wei_prime"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xu_wei_prime.png",
+      "reason": "duplicate_sha256:xu_wei_prime"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_wei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_wei_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_wei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\xu_weixue_prime.png",
+      "reason": "duplicate_sha256:xu_weixue_prime"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\xu_weixue_prime.png",
+      "reason": "duplicate_sha256:xu_weixue_prime"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\xu_weixue_prime.png",
+      "reason": "duplicate_sha256:xu_weixue_prime"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\xu_weixue_prime.png",
+      "reason": "duplicate_sha256:xu_weixue_prime"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\xu_weixue_prime.png",
+      "reason": "duplicate_sha256:xu_weixue_prime"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\xu_weixue_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "xu_weixue_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\xu_weixue_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -216,8 +1089,88 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\heads_1792x1024\\yi_sun_sin_prime.png",
+      "reason": "duplicate_sha256:yi_sun_sin_prime__pc7333bc4"
+    },
+    {
+      "base_name": "yi_sun_sin_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\yi_sun_sin_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\yin_shidan_prime.png",
+      "reason": "duplicate_sha256:yin_shidan_prime"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\yin_shidan_prime.png",
+      "reason": "duplicate_sha256:yin_shidan_prime"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\yin_shidan_prime.png",
+      "reason": "duplicate_sha256:yin_shidan_prime"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\yin_shidan_prime.png",
+      "reason": "duplicate_sha256:yin_shidan_prime"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\yin_shidan_prime.png",
+      "reason": "duplicate_sha256:yin_shidan_prime"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\yin_shidan_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yin_shidan_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\yin_shidan_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "yu_dayou_elder",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\yu_dayou_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\yu_dayou_elder.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yu_dayou_elder",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\yu_dayou_elder.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -226,8 +1179,53 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "yu_dayou_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\yu_dayou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "yu_dayou_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\yu_dayou_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "zhang_siwei_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\zhang_siwei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhang_siwei_prime.png",
+      "reason": "duplicate_sha256:zhang_siwei_prime"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\zhang_siwei_prime.png",
+      "reason": "duplicate_sha256:zhang_siwei_prime"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\zhang_siwei_prime.png",
+      "reason": "duplicate_sha256:zhang_siwei_prime"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zhang_siwei_prime.png",
+      "reason": "duplicate_sha256:zhang_siwei_prime"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\zhang_siwei_prime.png",
+      "reason": "duplicate_sha256:zhang_siwei_prime"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\zhang_siwei_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhang_siwei_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\zhang_siwei_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
@@ -236,13 +1234,93 @@
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zhao_quan_prime.png",
+      "reason": "duplicate_sha256:zhao_quan_prime"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\zhao_quan_prime.png",
+      "reason": "duplicate_sha256:zhao_quan_prime"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\zhao_quan_prime.png",
+      "reason": "duplicate_sha256:zhao_quan_prime"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zhao_quan_prime.png",
+      "reason": "duplicate_sha256:zhao_quan_prime"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\zhao_quan_prime.png",
+      "reason": "duplicate_sha256:zhao_quan_prime"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\zhao_quan_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhao_quan_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\zhao_quan_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "zhao_zhenji_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\zhao_zhenji_prime.png",
       "reason": "not_1792x1024_png"
     },
     {
+      "base_name": "zhao_zhenji_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\zhao_zhenji_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zhao_zhenji_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\zhao_zhenji_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
       "base_name": "zou_yinglong_prime",
       "path": "productions\\609_882_head_candidates_20261206\\candidates\\zou_yinglong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_1792x1024\\zou_yinglong_prime.png",
+      "reason": "duplicate_sha256:zou_yinglong_prime"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact4_1792x1024\\zou_yinglong_prime.png",
+      "reason": "duplicate_sha256:zou_yinglong_prime"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_compact_1792x1024\\zou_yinglong_prime.png",
+      "reason": "duplicate_sha256:zou_yinglong_prime"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_balanced_final_1792x1024\\zou_yinglong_prime.png",
+      "reason": "duplicate_sha256:zou_yinglong_prime"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_postpass_20261207\\heads_style_edge_soft_1792x1024\\zou_yinglong_prime.png",
+      "reason": "duplicate_sha256:zou_yinglong_prime"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\609_882_head_style_refinement_20261207\\candidates\\zou_yinglong_prime.png",
+      "reason": "not_1792x1024_png"
+    },
+    {
+      "base_name": "zou_yinglong_prime",
+      "path": "productions\\non_609_head_rebuild\\planned\\candidates\\zou_yinglong_prime.png",
       "reason": "not_1792x1024_png"
     }
   ]
