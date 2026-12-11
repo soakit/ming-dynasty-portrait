@@ -377,6 +377,13 @@ def _approved_image(
             "B-历史画像或雕塑",
             "部分",
         )
+    if source_kind == "user-provided-direct-image":
+        return (
+            str(record["local_file"]),
+            "历史画像／雕塑",
+            "B-用户提供人物参考",
+            "部分",
+        )
     return "", "人物想象", "E-想象设定", "否"
 
 

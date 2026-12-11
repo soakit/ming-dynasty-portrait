@@ -60,6 +60,22 @@ def manifest_record(
 
 
 class CharacterReferenceTableTests(unittest.TestCase):
+    def test_user_provided_direct_image_is_accepted_as_person_reference(self) -> None:
+        image, reference_type, confidence, is_imagined = module._approved_image(
+            manifest_record(
+                "chen_youliang",
+                "Chen Youliang",
+                source_kind="user-provided-direct-image",
+                local_file="provided.jpg",
+            ),
+            ["Chen Youliang"],
+        )
+
+        self.assertEqual(image, "provided.jpg")
+        self.assertEqual(reference_type, "历史画像／雕塑")
+        self.assertEqual(confidence, "B-用户提供人物参考")
+        self.assertEqual(is_imagined, "部分")
+
     def test_table_merges_jiajing_and_zhu_houcong_but_not_two_wang_zhi(self) -> None:
         bibles = [
             {

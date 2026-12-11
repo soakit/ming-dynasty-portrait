@@ -11,12 +11,13 @@
   },
   "source_policy": "One verified primary reference per role. Prefer Wikidata P18 and Wikimedia Commons; then the relevant Wikipedia page image; then a name-matched Bing image search result as an explicitly unverified private research reference. Every downloaded file records its source page, license label, dimensions and SHA-256.",
   "summary": {
-    "collected": 211,
-    "missing": 38,
+    "collected": 132,
+    "missing": 117,
     "by_source": {
-      "360-image-search": 61,
-      "baidu-baike": 145,
-      "existing-reference": 5
+      "360-image-search": 10,
+      "baidu-baike": 113,
+      "existing-reference": 5,
+      "user-provided-direct-image": 4
     }
   },
   "roles": [
@@ -63,22 +64,22 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/guo_zixing_reference.webp",
+      "local_file": "character_refs/web_source/guo_zixing_reference.jpg",
       "title": "郭子兴 亳州制节元帅、滁阳王",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/0df3d7ca7bcb0a46f21fc874df35e1246b600c33017d?x-bce-process=image/format,f_auto",
-      "source_page": "http://baike.baidu.com/subview/324534/20385603.htm",
+      "image_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/f80ec534d8004df89a590a7e16cda78b~tplv-xv4ileqgde-resize-w:360.image",
+      "source_page": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/f80ec534d8004df89a590a7e16cda78b~tplv-xv4ileqgde-resize-w:360.image",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 873,
       "height": 799,
       "mime": "image/webp",
-      "source_kind": "baidu-baike",
+      "source_kind": "user-provided-direct-image",
       "description": "郭子兴（？—1355年），濠州定远（今安徽省定远县）人，原籍曹州(今山东省菏泽市)，明太祖朱元璋的岳父，元末江淮地区红巾军领袖。人物生平：郭子兴原为富豪，喜好结交壮士。元至正十二年（1352年）正月，郭子兴与孙德崖、俞志明、曹四七等率众起义，起义军以红巾为号。二月攻克濠州城，孙德崖等均称元帅，郭子兴称亳州制节元帅。闰三月，朱元璋来投。因与孙德崖、赵均用不合，险遭杀害，得朱元璋之力得免。1353年五月，派朱元璋返乡募兵七百人，陞其为镇抚。1354年五月，因为朱元璋一举收服壮士三千人，陞朱元璋为管军总管。六月，郭子兴与彭大、赵均用等克盱眙、泗州。1355年正月，派张天祐攻克和州，三月病逝。明洪武三年（1370年），郭子兴被追封为滁阳王。人际关系：郭子兴是孝慈高皇后之养父，由此成为明太祖朱元璋岳父。艺术形象：学者淡泊在其评注作品《水浒传全揭秘》提出，梁上好汉卢俊义的原型是郭子兴；在2016年电视...",
       "artist": "",
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 171398,
-      "sha256": "9f55be37980f057fc382d7513eb261b4c0af05af9db88ad12bdeb20f383370b3",
+      "bytes": 84461,
+      "sha256": "7cd4fdc29da5d9076eb5b9c303d125dec500a1c9b736532570c21923410c2188",
       "confidence": "verified-name-matched-reference",
       "match_scope": "identity"
     },
@@ -146,22 +147,22 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_shanzhang_reference.webp",
+      "local_file": "character_refs/web_source/li_shanzhang_reference.jpg",
       "title": "李善长 明朝开国功臣",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/77c6a7efce1b9d16fdfad16a0484a38f8c5494eece3f?x-bce-process=image/format,f_auto",
-      "source_page": "http://baike.baidu.com/subview/109699/109699.htm",
+      "image_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/86817e69d86c4130a070d3c49680d510~tplv-xv4ileqgde-resize-w:360.image",
+      "source_page": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/86817e69d86c4130a070d3c49680d510~tplv-xv4ileqgde-resize-w:360.image",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1024,
       "height": 1626,
       "mime": "image/webp",
-      "source_kind": "baidu-baike",
+      "source_kind": "user-provided-direct-image",
       "description": "李善长（1314年—1390年），字百室，濠州定远（今安徽定远）人，为明朝开国元勋，官至太师、中书左丞相，是明初淮西勋贵集团核心人物，南明弘光帝时追谥“襄愍”。人物生平：他少时喜读书，预判事务多有应验。朱元璋平定滁州时他前往投奔，被留掌文史书籍，建议朱元璋效法汉高祖豁达知人、不滥杀以平定天下，此后以幕僚身份随军参谋机要，深受信任。朱元璋称吴王后，他出任右相国，吴元年晋左相国、封宣国公，朱元璋外出征战时，他受命留守后方、转运粮饷。明朝建立后，他兼任太子少师。洪武三年大封功臣，他位列开国六公爵之首，获封韩国公、岁禄四千石，得赐免死铁券，诏书将其比作汉初名相萧何。洪武四年他因病辞官，病愈后受命管理濠州屯田；洪武九年其子李祺娶临安公主，李家权势达于鼎盛，后因他行事苛刻，逐渐被朱元璋忌惮。洪武二十三年，他因请求赦免丁斌触怒朱元璋，又受胡惟庸案供词牵连，被认定知晓逆谋却观望不告，最终全家抄斩。主要成就...",
       "artist": "",
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 87688,
-      "sha256": "9628835c3d90b9729052f94d660fdd7443ac3a968ae5f475839d9744ea0df04b",
+      "bytes": 23219,
+      "sha256": "005a88013a34847910496c90abc74dbc301f845e2d276b23bd2c137e20667688",
       "confidence": "verified-name-matched-reference",
       "match_scope": "identity"
     },
@@ -203,22 +204,22 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/chen_youliang_reference.webp",
+      "local_file": "character_refs/web_source/chen_youliang_reference.jpg",
       "title": "陈友谅 元末农民起义军领袖、陈汉政权建立者",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/d1160924ab18972bd407ed5b099b6c899e510fb39c51?x-bce-process=image/format,f_auto",
-      "source_page": "http://baike.baidu.com/subview/24701/5074719.htm",
+      "image_url": "https://p2.itc.cn/images01/20210612/89627268732c45ab9aa425c9a6b9c922.jpeg",
+      "source_page": "https://p2.itc.cn/images01/20210612/89627268732c45ab9aa425c9a6b9c922.jpeg",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 549,
       "height": 789,
       "mime": "image/webp",
-      "source_kind": "baidu-baike",
+      "source_kind": "user-provided-direct-image",
       "description": "陈友谅（1320年—1363年），湖北沔阳（今湖北仙桃）人。元末农民起义军领袖，“陈汉”政权的建立者。陈友谅出身于渔家，曾为县吏。参加天完红巾军，隶丞相倪文俊为簿书掾，以功升元帅。至正十七年（1357年），以倪文俊谋害天完帝徐寿辉，杀文俊，遂并其军。自称宣慰使，旋改称平章政事，掌兵权。与元兵交战，连克安庆、池州、龙兴、瑞州、邵武、吉安、抚州、赣州、信州、襄阳等诸地。至正十九年（1359年），挟持徐寿辉，移都江州（今江西九江），自称汉王。次年闰五月，在采石杀徐寿辉自立为帝，国号大汉，年号大义。以恢复汉族王朝的统治为号召。以邹普胜为太师，张必先为丞相，张定边为太尉。大汉政权建立后，一面继续进行反元战争，一面把军事重心放在对邻境朱元璋部的战争上。历龙湾、江州、鄱阳湖几次重大战役。至正二十三年（1363年），陈友谅在鄱阳湖大战中流矢身亡。作为元末农民战争的重要领袖，陈友谅领导的农民战争打击了元朝在...",
       "artist": "",
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 80344,
-      "sha256": "b34db222f42c984afa8389ce4a9433c08e9b3db97503d719f68583d8e40c36c6",
+      "bytes": 48850,
+      "sha256": "6be67fbd65ab861182340532337e47ee18208fbe72d90068b5d7add8d75beaf9",
       "confidence": "verified-name-matched-reference",
       "match_scope": "identity"
     },
@@ -230,22 +231,22 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xu_shouhui_reference.webp",
+      "local_file": "character_refs/web_source/xu_shouhui_reference.jpg",
       "title": "徐寿辉 元末农民起义军领袖、天完政权建立者",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800a22f1ea67a63533fa828bea2b?x-bce-process=image/format,f_auto",
-      "source_page": "http://baike.baidu.com/view/40638.htm",
+      "image_url": "https://p7.itc.cn/images01/20230302/ecc0e5abd960475abe01742a7067672c.jpeg",
+      "source_page": "https://p7.itc.cn/images01/20230302/ecc0e5abd960475abe01742a7067672c.jpeg",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 495,
       "height": 664,
       "mime": "image/webp",
-      "source_kind": "baidu-baike",
+      "source_kind": "user-provided-direct-image",
       "description": "徐寿辉（1320年—1360年），又名徐真一、徐真逸，蕲州罗田县多云乡上五堡（今湖北省罗田县九资河镇，一说河铺镇）人，原籍湖南，元末农民起义军领袖、天完政权创建者，死后被明玉珍追尊为应天启运献武皇帝，庙号世宗。人物生平：徐寿辉早年贩布为生。至正十一年借白莲教发动起义，旬日聚众过万，十月于蕲水称帝，建元治平，遣将攻略东南，拥众数十万。1353 年元军攻破蕲水，他率残部退守黄梅山区与沔阳。1356 年迁都汉阳，先后遭倪文俊、陈友谅挟持，形同傀儡。至正二十年，陈友谅挟其东征朱元璋，于采石弑杀徐寿辉，天完政权覆灭。主要成就：徐寿辉建立元末南方首个正规农民政权，建置中央莲台省、六部与地方行省，军队设百户、千户、万户，建制完备。他提出 “摧富益贫”，深得民心，义军横扫东南，重创元朝南方统治；又铸天启、天定钱币，便利辖区经济。。徐寿辉的历史评价分化明显，封建史书多诬其为“盗首”，称其性格宽纵、权落臣下徒...",
       "artist": "",
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 56402,
-      "sha256": "a7fef35586adbe69a6e57d7a422abba1d3019d8574e93ed10aac600693b799ca",
+      "bytes": 77938,
+      "sha256": "25c4ea80b849507dab6bb7669c9e910f2217bb8a051ad699fa2a6b098d7c185e",
       "confidence": "verified-name-matched-reference",
       "match_scope": "identity"
     },
@@ -345,9 +346,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/han_lin_er_reference.webp",
+      "local_file": "",
       "title": "韩林儿 中国元末大宋红巾军领袖",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fa513dfbe963b52a6d55fbb2fb6c73?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/124920/124920.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 958,
@@ -359,10 +360,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 317556,
-      "sha256": "8e8342674cff75f79a788dae1e5b3c088fae09baa4e87a346e438528d8fc6f5c",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/han_lin_er_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fa513dfbe963b52a6d55fbb2fb6c73?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 317556,
+        "previous_sha256": "8e8342674cff75f79a788dae1e5b3c088fae09baa4e87a346e438528d8fc6f5c",
+        "previous_source_page": "http://baike.baidu.com/subview/124920/124920.htm",
+        "previous_source_title": "韩林儿 中国元末大宋红巾军领袖",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\han_lin_er_reference.webp"
+      }
     },
     {
       "key": "kang_maocai",
@@ -399,9 +413,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_dingbian_reference.webp",
+      "local_file": "",
       "title": "张定边 元末著名将领",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb938fed34b9ec2628535e5ddc276?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/1078278.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 880,
@@ -413,10 +427,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 252788,
-      "sha256": "594139fbeb679c35ae1dc4fe146e1f4421921ffb03bbdceff4623a929dc61e14",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_dingbian_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb938fed34b9ec2628535e5ddc276?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 252788,
+        "previous_sha256": "594139fbeb679c35ae1dc4fe146e1f4421921ffb03bbdceff4623a929dc61e14",
+        "previous_source_page": "http://baike.baidu.com/view/1078278.htm",
+        "previous_source_title": "张定边 元末著名将领",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_dingbian_reference.webp"
+      }
     },
     {
       "key": "wang_baobao",
@@ -485,9 +512,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/lan_yu_reference.webp",
+      "local_file": "",
       "title": "蓝玉 明朝开国名将",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/1f178a82b9014a90f603853a5c2d2e12b31bb15140ba?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/84565/7548585.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1024,
@@ -499,10 +526,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 90234,
-      "sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/lan_yu_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/1f178a82b9014a90f603853a5c2d2e12b31bb15140ba?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 90234,
+        "previous_sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
+        "previous_source_page": "http://baike.baidu.com/subview/84565/7548585.htm",
+        "previous_source_title": "蓝玉 明朝开国名将",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\lan_yu_reference.webp"
+      }
     },
     {
       "key": "ma_huanghou",
@@ -542,9 +582,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/hu_weiyong_reference.webp",
+      "local_file": "",
       "title": "胡惟庸 明朝初年宰相",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/500fd9f9d72a6059252d9417df6e239b033b5bb50c31?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/63744/63744.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1024,
@@ -556,10 +596,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 40964,
-      "sha256": "bb80ac12eda413026b4d8d15f242c8173c9340b43abb78c3869dceb6267c1f79",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/hu_weiyong_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/500fd9f9d72a6059252d9417df6e239b033b5bb50c31?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 40964,
+        "previous_sha256": "bb80ac12eda413026b4d8d15f242c8173c9340b43abb78c3869dceb6267c1f79",
+        "previous_source_page": "http://baike.baidu.com/subview/63744/63744.htm",
+        "previous_source_title": "胡惟庸 明朝初年宰相",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\hu_weiyong_reference.webp"
+      }
     },
     {
       "key": "yang_xian",
@@ -569,9 +622,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yang_xian_reference.jpg",
+      "local_file": "",
       "title": "杨宪参奏李善长,首次恩科出事故",
-      "image_url": "https://pic.rmb.bdstatic.com/bjh/ef5cdbc71b25123a597a2f5380a97ea5.jpeg?for=bg",
+      "image_url": "",
       "source_page": "http://quanmin.baidu.com/sv?source=share-h5&pd=qm_share_search&vid=4441454320424162775",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 720,
@@ -581,12 +634,25 @@
       "description": "quanmin.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t041b25123a597a2f53.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 88399,
-      "sha256": "482be74a5d6466abd53459a028c3e4e13f83d28c5488b2daffa23156d2f45f9a",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yang_xian_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/bjh/ef5cdbc71b25123a597a2f5380a97ea5.jpeg?for=bg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t041b25123a597a2f53.jpg",
+        "previous_bytes": 88399,
+        "previous_sha256": "482be74a5d6466abd53459a028c3e4e13f83d28c5488b2daffa23156d2f45f9a",
+        "previous_source_page": "http://quanmin.baidu.com/sv?source=share-h5&pd=qm_share_search&vid=4441454320424162775",
+        "previous_source_title": "杨宪参奏李善长,首次恩科出事故",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_xian_reference.jpg"
+      }
     },
     {
       "key": "zhu_biao",
@@ -679,9 +745,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yang_pu_reference.jpg",
+      "local_file": "",
       "title": "杨溥:10年牢狱,7年首辅,历经5朝,他虽伟大,却沦为盛世的残阳",
-      "image_url": "https://p0.ssl.img.360kuai.com/t019c7fbb40de6029fc.jpg?size=518x729",
+      "image_url": "",
       "source_page": "https://www.360kuai.com/pc/9448451491a83e60e?cota=3&kuai_so=1",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 518,
@@ -691,12 +757,25 @@
       "description": "www.360kuai.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t010e4b877a1600eb93.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 149997,
-      "sha256": "a6323d183f7274bdb91c5aa1db576b86d6311e9ad358cfc2e94dc24535758ff2",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yang_pu_reference.jpg",
+        "previous_image_url": "https://p0.ssl.img.360kuai.com/t019c7fbb40de6029fc.jpg?size=518x729",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t010e4b877a1600eb93.jpg",
+        "previous_bytes": 149997,
+        "previous_sha256": "a6323d183f7274bdb91c5aa1db576b86d6311e9ad358cfc2e94dc24535758ff2",
+        "previous_source_page": "https://www.360kuai.com/pc/9448451491a83e60e?cota=3&kuai_so=1",
+        "previous_source_title": "杨溥:10年牢狱,7年首辅,历经5朝,他虽伟大,却沦为盛世的残阳",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_pu_reference.jpg"
+      }
     },
     {
       "key": "zhu_di",
@@ -825,9 +904,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/qi_tai_reference.png",
+      "local_file": "",
       "title": "齐泰与黄子澄:明朝忠臣的悲剧命运",
-      "image_url": "https://www.456gushi.com/img/in/95628f518649e74e.jpg",
+      "image_url": "",
       "source_page": "https://www.456gushi.com/lishi/73023.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 400,
@@ -837,12 +916,25 @@
       "description": "www.456gushi.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t047940bed3f71e5187.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 208010,
-      "sha256": "34c24aff3476b1e4ee7d3e9e7e0faa34f7e44a83333275a607f81260d3347833",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/qi_tai_reference.png",
+        "previous_image_url": "https://www.456gushi.com/img/in/95628f518649e74e.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t047940bed3f71e5187.png",
+        "previous_bytes": 208010,
+        "previous_sha256": "34c24aff3476b1e4ee7d3e9e7e0faa34f7e44a83333275a607f81260d3347833",
+        "previous_source_page": "https://www.456gushi.com/lishi/73023.html",
+        "previous_source_title": "齐泰与黄子澄:明朝忠臣的悲剧命运",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qi_tai_reference.png"
+      }
     },
     {
       "key": "zhu_gaochi",
@@ -938,9 +1030,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_yu_reference.jpg",
+      "local_file": "",
       "title": "张玉:佐朱棣,死沙场,他的家族超越了徐达,成为了明朝第一勋贵",
-      "image_url": "https://p5.itc.cn/images01/20220421/ab8b21d30cbf4a0c867facbae6dc2daa.jpeg",
+      "image_url": "",
       "source_page": "https://m.sohu.com/coo/hsdt/539768181_120348456",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1146,
@@ -950,12 +1042,25 @@
       "description": "m.sohu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t01adf533a9b4837f1d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 782977,
-      "sha256": "da981a5bf22ab1ac3327e73b42d2bb4a85ab9b0f817f6125247065abd72031f9",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_yu_reference.jpg",
+        "previous_image_url": "https://p5.itc.cn/images01/20220421/ab8b21d30cbf4a0c867facbae6dc2daa.jpeg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t01adf533a9b4837f1d.jpg",
+        "previous_bytes": 782977,
+        "previous_sha256": "da981a5bf22ab1ac3327e73b42d2bb4a85ab9b0f817f6125247065abd72031f9",
+        "previous_source_page": "https://m.sohu.com/coo/hsdt/539768181_120348456",
+        "previous_source_title": "张玉:佐朱棣,死沙场,他的家族超越了徐达,成为了明朝第一勋贵",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_yu_reference.jpg"
+      }
     },
     {
       "key": "zheng_he",
@@ -995,9 +1100,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhu_neng_reference.webp",
+      "local_file": "",
       "title": "朱能 明朝靖难名将",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/aa18972bd40735fa736832049a510fb30e2408f6?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/168753/6586244.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 800,
@@ -1009,10 +1114,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 91314,
-      "sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhu_neng_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/aa18972bd40735fa736832049a510fb30e2408f6?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 91314,
+        "previous_sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
+        "previous_source_page": "http://baike.baidu.com/subview/168753/6586244.htm",
+        "previous_source_title": "朱能 明朝靖难名将",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhu_neng_reference.webp"
+      }
     },
     {
       "key": "ji_gang",
@@ -1022,9 +1140,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ji_gang_reference.jpg",
+      "local_file": "",
       "title": "纪纲作为锦衣卫指挥使,为朱棣做了许多事,为何最终却被凌迟处死",
-      "image_url": "https://pic.rmb.bdstatic.com/bjh/cms/241121/1bb7c9130cfc4d57719cc30ed88f37f7_1732174257.3327_455.jpeg",
+      "image_url": "",
       "source_page": "http://baijiahao.baidu.com/s?id=1816316389854810987&wfr=spider&for=pc",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -1034,12 +1152,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t04d90ce5e221589d82.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 66556,
-      "sha256": "4d36f5f2cc9e2cded687b1af4e2b115fb76586033259d2ab35d269778538fa54",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ji_gang_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/bjh/cms/241121/1bb7c9130cfc4d57719cc30ed88f37f7_1732174257.3327_455.jpeg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t04d90ce5e221589d82.jpg",
+        "previous_bytes": 66556,
+        "previous_sha256": "4d36f5f2cc9e2cded687b1af4e2b115fb76586033259d2ab35d269778538fa54",
+        "previous_source_page": "http://baijiahao.baidu.com/s?id=1816316389854810987&wfr=spider&for=pc",
+        "previous_source_title": "纪纲作为锦衣卫指挥使,为朱棣做了许多事,为何最终却被凌迟处死",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ji_gang_reference.jpg"
+      }
     },
     {
       "key": "huang_zicheng",
@@ -1076,9 +1207,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/qiu_fu_reference.webp",
+      "local_file": "",
       "title": "丘福:燕王第一将,靖难第一功,朱棣不杀功臣,为何将他毁家夺爵",
-      "image_url": "https://q7.itc.cn/q_70/images01/20250126/e89a2d93bc814e7e93fdcf3db0ad6321.jpeg",
+      "image_url": "",
       "source_page": "http://news.sohu.com/a/853612989_121136706",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 560,
@@ -1088,12 +1219,25 @@
       "description": "news.sohu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t04266de49c05682fa9.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 59640,
-      "sha256": "d01b3aae6942dd68ee203eb5d9f9bc6495e04d2df934569783b514e950a94268",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/qiu_fu_reference.webp",
+        "previous_image_url": "https://q7.itc.cn/q_70/images01/20250126/e89a2d93bc814e7e93fdcf3db0ad6321.jpeg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t04266de49c05682fa9.jpg",
+        "previous_bytes": 59640,
+        "previous_sha256": "d01b3aae6942dd68ee203eb5d9f9bc6495e04d2df934569783b514e950a94268",
+        "previous_source_page": "http://news.sohu.com/a/853612989_121136706",
+        "previous_source_title": "丘福:燕王第一将,靖难第一功,朱棣不杀功臣,为何将他毁家夺爵",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qiu_fu_reference.webp"
+      }
     },
     {
       "key": "yao_guangxiao",
@@ -1133,9 +1277,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/sheng_yong_reference.jpg",
+      "local_file": "",
       "title": "盛庸的悲壮结局",
-      "image_url": "https://gips1.baidu.com/it/u=922705381,1313054873&fm=3074&app=3074&f=JPEG",
+      "image_url": "",
       "source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 944,
@@ -1145,12 +1289,25 @@
       "description": "mbd.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t0483c52a8169f6717e.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 119030,
-      "sha256": "7fa410f98a6032dd371dfed35c937c848228696725930bb60958dda74020a0e4",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/sheng_yong_reference.jpg",
+        "previous_image_url": "https://gips1.baidu.com/it/u=922705381,1313054873&fm=3074&app=3074&f=JPEG",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t0483c52a8169f6717e.jpg",
+        "previous_bytes": 119030,
+        "previous_sha256": "7fa410f98a6032dd371dfed35c937c848228696725930bb60958dda74020a0e4",
+        "previous_source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid",
+        "previous_source_title": "盛庸的悲壮结局",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sheng_yong_reference.jpg"
+      }
     },
     {
       "key": "tie_xuan",
@@ -1241,9 +1398,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/hu_guang_reference.webp",
+      "local_file": "",
       "title": "胡广 明朝初期文学家、内阁首辅",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786c91775b2f051de3d70cf3bc7fa4d?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/195355/6500208.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 520,
@@ -1255,10 +1412,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 30126,
-      "sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/hu_guang_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786c91775b2f051de3d70cf3bc7fa4d?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 30126,
+        "previous_sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
+        "previous_source_page": "http://baike.baidu.com/subview/195355/6500208.htm",
+        "previous_source_title": "胡广 明朝初期文学家、内阁首辅",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\hu_guang_reference.webp"
+      }
     },
     {
       "key": "yang_rong",
@@ -1380,9 +1550,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_fu_reference.webp",
+      "local_file": "",
       "title": "张辅 明朝初年重臣、名将",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258506892699e82d158cdbf4edc?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/221502/6586272.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 469,
@@ -1394,10 +1564,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 49348,
-      "sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_fu_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258506892699e82d158cdbf4edc?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 49348,
+        "previous_sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
+        "previous_source_page": "http://baike.baidu.com/subview/221502/6586272.htm",
+        "previous_source_title": "张辅 明朝初年重臣、名将",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_fu_reference.webp"
+      }
     },
     {
       "key": "yu_qian",
@@ -1434,9 +1617,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_zhen_reference.jpg",
+      "local_file": "",
       "title": "王振,明朝第一代专权宦官,为了荣华富贵抛弃举人身份,自阉入宫",
-      "image_url": "http://p0.qhimgs4.com/t01202554613a583808.jpg",
+      "image_url": "",
       "source_page": "http://www.360kuai.com/pc/92aa80c89b48b83a2?cota=3&kuai_so=1",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 2213,
@@ -1446,12 +1629,25 @@
       "description": "www.360kuai.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t01a984750a1edcb97b.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 277996,
-      "sha256": "19a6338f68d4f73a0a23f019e5a1d3993622235b51b327d4b199d3b02bb6fa87",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_zhen_reference.jpg",
+        "previous_image_url": "http://p0.qhimgs4.com/t01202554613a583808.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t01a984750a1edcb97b.jpg",
+        "previous_bytes": 277996,
+        "previous_sha256": "19a6338f68d4f73a0a23f019e5a1d3993622235b51b327d4b199d3b02bb6fa87",
+        "previous_source_page": "http://www.360kuai.com/pc/92aa80c89b48b83a2?cota=3&kuai_so=1",
+        "previous_source_title": "王振,明朝第一代专权宦官,为了荣华富贵抛弃举人身份,自阉入宫",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_zhen_reference.jpg"
+      }
     },
     {
       "key": "liu_qiu",
@@ -1521,9 +1717,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ma_shun_reference.webp",
+      "local_file": "",
       "title": "马顺 中国明朝正统年间锦衣卫指挥同知",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c526f4d8afbf2b21192138ae4?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/2330102/2330102.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 348,
@@ -1535,10 +1731,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 24322,
-      "sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ma_shun_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c526f4d8afbf2b21192138ae4?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 24322,
+        "previous_sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
+        "previous_source_page": "http://baike.baidu.com/subview/2330102/2330102.htm",
+        "previous_source_title": "马顺 中国明朝正统年间锦衣卫指挥同知",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ma_shun_reference.webp"
+      }
     },
     {
       "key": "ye_xian",
@@ -1577,9 +1786,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/han_yong_reference.gif",
+      "local_file": "",
       "title": "韩雍传原文及译文赏析.docx",
-      "image_url": "https://view-cache.book118.com/view18/M03/3B/31/wKh2D2BVb9-AdQf3AADOiiEdmlw510.png",
+      "image_url": "",
       "source_page": "https://max.book118.com/html/2021/0319/8037012042003062.shtm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 792,
@@ -1589,12 +1798,25 @@
       "description": "max.book118.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t01fb176f54ddbab567.gif",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 52874,
-      "sha256": "d38cbce631fa64ed751ab0e4be4bbc101b94b558006120bf3cccb3b80dc79b71",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/han_yong_reference.gif",
+        "previous_image_url": "https://view-cache.book118.com/view18/M03/3B/31/wKh2D2BVb9-AdQf3AADOiiEdmlw510.png",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t01fb176f54ddbab567.gif",
+        "previous_bytes": 52874,
+        "previous_sha256": "d38cbce631fa64ed751ab0e4be4bbc101b94b558006120bf3cccb3b80dc79b71",
+        "previous_source_page": "https://max.book118.com/html/2021/0319/8037012042003062.shtm",
+        "previous_source_title": "韩雍传原文及译文赏析.docx",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\han_yong_reference.gif"
+      }
     },
     {
       "key": "shang_lu",
@@ -1631,9 +1853,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_yue_reference.jpg",
+      "local_file": "",
       "title": "王岳下线 《回到明朝当王爷》 该弃剧了",
-      "image_url": "https://ss2.meipian.me/user/22371620/c83b382813a00001751623c77e105b20.jpg-mobile",
+      "image_url": "",
       "source_page": "http://www.meipian.cn/1rf3bfww",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 426,
@@ -1643,12 +1865,25 @@
       "description": "www.meipian.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t01d9e1232ac7a28e9d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 14797,
-      "sha256": "1b0c5e8d52c93adb46bf079f26a81294ed21441093ba880162bd09b99f3d6fad",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_yue_reference.jpg",
+        "previous_image_url": "https://ss2.meipian.me/user/22371620/c83b382813a00001751623c77e105b20.jpg-mobile",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t01d9e1232ac7a28e9d.jpg",
+        "previous_bytes": 14797,
+        "previous_sha256": "1b0c5e8d52c93adb46bf079f26a81294ed21441093ba880162bd09b99f3d6fad",
+        "previous_source_page": "http://www.meipian.cn/1rf3bfww",
+        "previous_source_title": "王岳下线 《回到明朝当王爷》 该弃剧了",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_yue_reference.jpg"
+      }
     },
     {
       "key": "qian_huanghou",
@@ -1658,9 +1893,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/qian_huanghou_reference.webp",
+      "local_file": "",
       "title": "孝庄钱皇后 明英宗朱祁镇皇后",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd7398a308ab644ad34588224a8?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/6826174/6958685.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 2887,
@@ -1672,10 +1907,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 1590236,
-      "sha256": "186f0ab97a09f9d127bbc63c66ef4841f4ecc68a3cc35a7384d699d4bcc96674",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/qian_huanghou_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd7398a308ab644ad34588224a8?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 1590236,
+        "previous_sha256": "186f0ab97a09f9d127bbc63c66ef4841f4ecc68a3cc35a7384d699d4bcc96674",
+        "previous_source_page": "http://baike.baidu.com/subview/6826174/6958685.htm",
+        "previous_source_title": "孝庄钱皇后 明英宗朱祁镇皇后",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qian_huanghou_reference.webp"
+      }
     },
     {
       "key": "zhu_qiyu",
@@ -1743,9 +1991,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yang_hong_reference.jpg",
+      "local_file": "",
       "title": "杨洪 历史名人杨洪 历代名人 杨洪的画像",
-      "image_url": "https://www.qqlqq.com/UploadFiles/common/mingren/200642414010.jpg",
+      "image_url": "",
       "source_page": "https://www.qqlqq.com/mingren/%D1%EE%BA%E9.htm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 400,
@@ -1755,12 +2003,25 @@
       "description": "www.qqlqq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t01db955a041209497d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 22806,
-      "sha256": "be0b4810f59d73c12459255c21f3dbe1ed357a8cbc1a516b03e24b62a2016eb5",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yang_hong_reference.jpg",
+        "previous_image_url": "https://www.qqlqq.com/UploadFiles/common/mingren/200642414010.jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t01db955a041209497d.jpg",
+        "previous_bytes": 22806,
+        "previous_sha256": "be0b4810f59d73c12459255c21f3dbe1ed357a8cbc1a516b03e24b62a2016eb5",
+        "previous_source_page": "https://www.qqlqq.com/mingren/%D1%EE%BA%E9.htm",
+        "previous_source_title": "杨洪 历史名人杨洪 历代名人 杨洪的画像",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_hong_reference.jpg"
+      }
     },
     {
       "key": "yuan_bin",
@@ -1770,9 +2031,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yuan_bin_reference.jpg",
+      "local_file": "",
       "title": "袁彬:明朝中期官员,跟着朱祁镇一起北狩,用胸膛为朱祁镇暖",
-      "image_url": "https://nimg.ws.126.net/?url=http://dingyue.ws.126.net/2020/1217/230945c4j00qlgvz5002dc000go00bjm.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "http://www.163.com/dy/article/HV0E4L050553FPHK.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 600,
@@ -1782,12 +2043,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t04bdbedbde3f7db2fc.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 69378,
-      "sha256": "c250e75ce10c7d106e053b751a6dfe752a3a5c3dc9bd4c58250f5145ad852f6e",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yuan_bin_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http://dingyue.ws.126.net/2020/1217/230945c4j00qlgvz5002dc000go00bjm.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t04bdbedbde3f7db2fc.jpg",
+        "previous_bytes": 69378,
+        "previous_sha256": "c250e75ce10c7d106e053b751a6dfe752a3a5c3dc9bd4c58250f5145ad852f6e",
+        "previous_source_page": "http://www.163.com/dy/article/HV0E4L050553FPHK.html",
+        "previous_source_title": "袁彬:明朝中期官员,跟着朱祁镇一起北狩,用胸膛为朱祁镇暖",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yuan_bin_reference.jpg"
+      }
     },
     {
       "key": "sun_taihou",
@@ -1797,9 +2071,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/sun_taihou_reference.jpg",
+      "local_file": "",
       "title": "孙太后将朱祁钰扶上帝位,为何不让朱祁钰还政于归来的朱祁镇呢?",
-      "image_url": "http://i1.go2yd.com/image.php?url=0OPkOUhA0L",
+      "image_url": "",
       "source_page": "http://www.yidianzixun.com/article/0OPkOUAG",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 400,
@@ -1809,12 +2083,25 @@
       "description": "www.yidianzixun.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01d5b4872665e05c7a.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 59314,
-      "sha256": "a663b1f37910d003631fd82f1b0e60892dbb6b2f5c4ba24a2b44994aa6753d1a",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/sun_taihou_reference.jpg",
+        "previous_image_url": "http://i1.go2yd.com/image.php?url=0OPkOUhA0L",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01d5b4872665e05c7a.jpg",
+        "previous_bytes": 59314,
+        "previous_sha256": "a663b1f37910d003631fd82f1b0e60892dbb6b2f5c4ba24a2b44994aa6753d1a",
+        "previous_source_page": "http://www.yidianzixun.com/article/0OPkOUAG",
+        "previous_source_title": "孙太后将朱祁钰扶上帝位,为何不让朱祁钰还政于归来的朱祁镇呢?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sun_taihou_reference.jpg"
+      }
     },
     {
       "key": "xu_youzhen",
@@ -1880,9 +2167,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_xian_reference.webp",
+      "local_file": "",
       "title": "李贤 唐朝章怀太子",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf416ebfba261094b36acaf2c3a?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/217062/5080272.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 2015,
@@ -1894,10 +2181,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 1108108,
-      "sha256": "68797dd30ead32a9ae862d2a13b945efff86db4848782b56c8f6b46b07803233",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_xian_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf416ebfba261094b36acaf2c3a?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 1108108,
+        "previous_sha256": "68797dd30ead32a9ae862d2a13b945efff86db4848782b56c8f6b46b07803233",
+        "previous_source_page": "http://baike.baidu.com/subview/217062/5080272.htm",
+        "previous_source_title": "李贤 唐朝章怀太子",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_xian_reference.webp"
+      }
     },
     {
       "key": "shang_ming",
@@ -1909,9 +2209,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/shang_ming_reference.jpg",
+      "local_file": "",
       "title": "《论明代之宦祸》(香港中文大学 繁体原版)1964年版 内部抽印本※ [明代历史明史研究:宦官干政 专政太监、明太祖 朱元璋 禁内臣、明英宗 王振 土木堡之变、汪直 尚铭 李广、正德 刘瑾 豹房、万历天启 魏忠贤 锦衣卫 东厂 东林党人]",
-      "image_url": "http://www.kfzimg.com/G06/M00/AD/87/p4YBAFqwixGARu2XAANOCjzFgCU226_b.jpg",
+      "image_url": "",
       "source_page": "http://mbook.kongfz.com/151391/868113029/",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1200,
@@ -1921,12 +2221,25 @@
       "description": "mbook.kongfz.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t01874af0a39b8f737f.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 167412,
-      "sha256": "c5b409f0ae3970037a6ec05abf41f317cf33b211a601ce6beedb3c770bd158fd",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/shang_ming_reference.jpg",
+        "previous_image_url": "http://www.kfzimg.com/G06/M00/AD/87/p4YBAFqwixGARu2XAANOCjzFgCU226_b.jpg",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t01874af0a39b8f737f.jpg",
+        "previous_bytes": 167412,
+        "previous_sha256": "c5b409f0ae3970037a6ec05abf41f317cf33b211a601ce6beedb3c770bd158fd",
+        "previous_source_page": "http://mbook.kongfz.com/151391/868113029/",
+        "previous_source_title": "《论明代之宦祸》(香港中文大学 繁体原版)1964年版 内部抽印本※ [明代历史明史研究:宦官干政 专政太监、明太祖 朱元璋 禁内臣、明英宗 王振 土木堡之变、汪直 尚铭 李广、正德 刘瑾 豹房、万历天启 魏忠贤 锦衣卫 东厂 东林党人]",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\shang_ming_reference.jpg"
+      }
     },
     {
       "key": "wang_zhi_eunuch",
@@ -1969,9 +2282,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/tang_yin_reference.jpg",
+      "local_file": "",
       "title": "唐寅(唐伯虎) - 图片、照片、画像库",
-      "image_url": "https://www.121xx.cn/fs/cnmr/f3a45aa4bb9617947f6d93f4381b3736.jpg",
+      "image_url": "",
       "source_page": "https://www.121xx.cn/cnmr/info/3770-TANG_YIN",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 500,
@@ -1981,12 +2294,25 @@
       "description": "www.121xx.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t04ff147c16bad76183.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 198082,
-      "sha256": "3855bb42c8f73716f5f399773a805ca6d1973e82a6dd3c0bc508aafd7b1c4703",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/tang_yin_reference.jpg",
+        "previous_image_url": "https://www.121xx.cn/fs/cnmr/f3a45aa4bb9617947f6d93f4381b3736.jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t04ff147c16bad76183.jpg",
+        "previous_bytes": 198082,
+        "previous_sha256": "3855bb42c8f73716f5f399773a805ca6d1973e82a6dd3c0bc508aafd7b1c4703",
+        "previous_source_page": "https://www.121xx.cn/cnmr/info/3770-TANG_YIN",
+        "previous_source_title": "唐寅(唐伯虎) - 图片、照片、画像库",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\tang_yin_reference.jpg"
+      }
     },
     {
       "key": "zhu_jianshen",
@@ -2058,9 +2384,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ji_fei_reference.jpg",
+      "local_file": "",
       "title": "明朝那些事儿纪姑娘的肚子太争气,偷偷生下皇子",
-      "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2FOs2Zpdz7OTmC4srTAwYtMqtSHzTQdHtB5qa9LwSDJJBgf1540616610523.jpeg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "https://www.163.com/dy/article/DV4IS7V30523OLU1.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 660,
@@ -2070,12 +2396,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t012ea129ce37de7220.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 33063,
-      "sha256": "31982902444bce1645ebaf45199b165fd9c57cd37e0093e47d232bf7a61d3c33",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ji_fei_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2FOs2Zpdz7OTmC4srTAwYtMqtSHzTQdHtB5qa9LwSDJJBgf1540616610523.jpeg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t012ea129ce37de7220.jpg",
+        "previous_bytes": 33063,
+        "previous_sha256": "31982902444bce1645ebaf45199b165fd9c57cd37e0093e47d232bf7a61d3c33",
+        "previous_source_page": "https://www.163.com/dy/article/DV4IS7V30523OLU1.html",
+        "previous_source_title": "明朝那些事儿纪姑娘的肚子太争气,偷偷生下皇子",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ji_fei_reference.jpg"
+      }
     },
     {
       "key": "zhang_min",
@@ -2085,9 +2424,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_min_reference.gif",
+      "local_file": "",
       "title": "明代宦官张敏简介张敏人物结局.docx",
-      "image_url": "https://view-cache.book118.com/view18/M03/08/01/wKh2D2CGpLqASWZpAADh4o2N9t0880.png",
+      "image_url": "",
       "source_page": "https://max.book118.com/html/2021/0420/6124031110003143.shtm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 860,
@@ -2097,12 +2436,25 @@
       "description": "max.book118.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t048f19b16cddda2a8b.gif",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 57826,
-      "sha256": "2e4e5e06c8dbacdd4b9766c3e326c1e4eab4474afb02439748218f0695da0870",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_min_reference.gif",
+        "previous_image_url": "https://view-cache.book118.com/view18/M03/08/01/wKh2D2CGpLqASWZpAADh4o2N9t0880.png",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t048f19b16cddda2a8b.gif",
+        "previous_bytes": 57826,
+        "previous_sha256": "2e4e5e06c8dbacdd4b9766c3e326c1e4eab4474afb02439748218f0695da0870",
+        "previous_source_page": "https://max.book118.com/html/2021/0420/6124031110003143.shtm",
+        "previous_source_title": "明代宦官张敏简介张敏人物结局.docx",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_min_reference.gif"
+      }
     },
     {
       "key": "liang_fang",
@@ -2112,9 +2464,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/liang_fang_reference.jpg",
+      "local_file": "",
       "title": "梁芳(明代)",
-      "image_url": "https://pic.gerenjianli.com/mingren_larger/2495/56183414.jpg",
+      "image_url": "",
       "source_page": "https://m.gerenjianli.com/Mingren/65/db9p47rs7s.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 450,
@@ -2124,12 +2476,25 @@
       "description": "m.gerenjianli.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t01c708be414d4ce7b9.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 51259,
-      "sha256": "42071ffa7d3893ea50e68b0df6ee3ce6edfaa2ce18c4e7157c773bfcfa0433f9",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/liang_fang_reference.jpg",
+        "previous_image_url": "https://pic.gerenjianli.com/mingren_larger/2495/56183414.jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t01c708be414d4ce7b9.jpg",
+        "previous_bytes": 51259,
+        "previous_sha256": "42071ffa7d3893ea50e68b0df6ee3ce6edfaa2ce18c4e7157c773bfcfa0433f9",
+        "previous_source_page": "https://m.gerenjianli.com/Mingren/65/db9p47rs7s.html",
+        "previous_source_title": "梁芳(明代)",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liang_fang_reference.jpg"
+      }
     },
     {
       "key": "huai_en",
@@ -2220,9 +2585,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_huanghou_reference.jpg",
+      "local_file": "",
       "title": "为什么明孝宗朱佑樘只娶了一个张皇后而没有其他嫔妃?",
-      "image_url": "https://pics0.baidu.com/feed/d31b0ef41bd5ad6e344138e77087aaddb7fd3cd2.jpeg?token=ec82f6a407fab50f9404a8ab4de9ee4a",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1665092953806925190",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -2232,12 +2597,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01fd8f144fded682c6.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 72063,
-      "sha256": "0f9a75012e0cd6aa849352389af19fba6c50fb7195cfbde6e0e68a07585b0c5c",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_huanghou_reference.jpg",
+        "previous_image_url": "https://pics0.baidu.com/feed/d31b0ef41bd5ad6e344138e77087aaddb7fd3cd2.jpeg?token=ec82f6a407fab50f9404a8ab4de9ee4a",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01fd8f144fded682c6.jpg",
+        "previous_bytes": 72063,
+        "previous_sha256": "0f9a75012e0cd6aa849352389af19fba6c50fb7195cfbde6e0e68a07585b0c5c",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1665092953806925190",
+        "previous_source_title": "为什么明孝宗朱佑樘只娶了一个张皇后而没有其他嫔妃?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_huanghou_reference.jpg"
+      }
     },
     {
       "key": "li_dongyang",
@@ -2276,9 +2654,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/liu_jian_minister_reference.webp",
+      "local_file": "",
       "title": "刘健作为明朝内阁首辅,真的是把一生奉献给大明朝了?",
-      "image_url": "https://iknow-pic.cdn.bcebos.com/3801213fb80e7becb9b7b49f3f2eb9389b506b5b?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_600%2Ch_800%2Climit_1%2Fquality%2Cq_85%2Fformat%2Cf_auto",
+      "image_url": "",
       "source_page": "https://zhidao.baidu.com/question/1762284046499483628.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 418,
@@ -2288,12 +2666,25 @@
       "description": "zhidao.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t0443cab45d7248bb79.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 70400,
-      "sha256": "c92808e4ecca55531108e72a34a1919b07d58aec3858f028b1b2e64abd7a1d73",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/liu_jian_minister_reference.webp",
+        "previous_image_url": "https://iknow-pic.cdn.bcebos.com/3801213fb80e7becb9b7b49f3f2eb9389b506b5b?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_600%2Ch_800%2Climit_1%2Fquality%2Cq_85%2Fformat%2Cf_auto",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t0443cab45d7248bb79.png",
+        "previous_bytes": 70400,
+        "previous_sha256": "c92808e4ecca55531108e72a34a1919b07d58aec3858f028b1b2e64abd7a1d73",
+        "previous_source_page": "https://zhidao.baidu.com/question/1762284046499483628.html",
+        "previous_source_title": "刘健作为明朝内阁首辅,真的是把一生奉献给大明朝了?",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liu_jian_minister_reference.webp"
+      }
     },
     {
       "key": "xie_qian",
@@ -2357,9 +2748,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_menyang_reference.jpg",
+      "local_file": "",
       "title": "李梦阳是明朝文学家,官员,以文学复古运动闻名.他的诗歌理论与批评对",
-      "image_url": "https://pic.rmb.bdstatic.com/5f49be449e54334b7b006da8ea041bc6@c_1,w_800,h_533,x_0,y_341",
+      "image_url": "",
       "source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4820004758030748218",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 800,
@@ -2369,12 +2760,25 @@
       "description": "mbd.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t04bb20396052cfc305.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 589628,
-      "sha256": "3f04284f814bc1296586b1573e4d825d122347e2b41411801050a82c25935adc",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_menyang_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/5f49be449e54334b7b006da8ea041bc6@c_1,w_800,h_533,x_0,y_341",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t04bb20396052cfc305.jpg",
+        "previous_bytes": 589628,
+        "previous_sha256": "3f04284f814bc1296586b1573e4d825d122347e2b41411801050a82c25935adc",
+        "previous_source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4820004758030748218",
+        "previous_source_title": "李梦阳是明朝文学家,官员,以文学复古运动闻名.他的诗歌理论与批评对",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_menyang_reference.jpg"
+      }
     },
     {
       "key": "jiang_bin",
@@ -2384,9 +2788,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/jiang_bin_reference.png",
+      "local_file": "",
       "title": "江彬:明朝边将的兴衰沉浮与佞臣末路",
-      "image_url": "https://imgres.qulishi.com/qulishi/131/652213-202511261730026926c89acbd95.jpg",
+      "image_url": "",
       "source_page": "https://www.qulishi.com/mingxing/a652213.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 411,
@@ -2396,12 +2800,25 @@
       "description": "www.qulishi.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t044b259c52cbd86f28.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 313786,
-      "sha256": "6a8ae7f72e612f5cc3e950d66b94f99e88f055291401eef15288f1cdab820315",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/jiang_bin_reference.png",
+        "previous_image_url": "https://imgres.qulishi.com/qulishi/131/652213-202511261730026926c89acbd95.jpg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t044b259c52cbd86f28.png",
+        "previous_bytes": 313786,
+        "previous_sha256": "6a8ae7f72e612f5cc3e950d66b94f99e88f055291401eef15288f1cdab820315",
+        "previous_source_page": "https://www.qulishi.com/mingxing/a652213.html",
+        "previous_source_title": "江彬:明朝边将的兴衰沉浮与佞臣末路",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\jiang_bin_reference.png"
+      }
     },
     {
       "key": "liu_daxia",
@@ -2526,9 +2943,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_yong_reference.jpg",
+      "local_file": "",
       "title": "明朝太监张永与当朝大学士杨一清:一段不可思议的友谊",
-      "image_url": "https://pic.rmb.bdstatic.com/bjh/events/dc76c4ac2586b47df6d72e50903b8a061394.jpeg",
+      "image_url": "",
       "source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_3966515144567799215",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 960,
@@ -2538,12 +2955,25 @@
       "description": "mbd.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t042586b47df6d72e50.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 387244,
-      "sha256": "a7cf45dbecbbe234cd70d3909dcdb2bc4d8f9c1465c001fa5d77d3ed5df3f1b6",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_yong_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/bjh/events/dc76c4ac2586b47df6d72e50903b8a061394.jpeg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t042586b47df6d72e50.jpg",
+        "previous_bytes": 387244,
+        "previous_sha256": "a7cf45dbecbbe234cd70d3909dcdb2bc4d8f9c1465c001fa5d77d3ed5df3f1b6",
+        "previous_source_page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_3966515144567799215",
+        "previous_source_title": "明朝太监张永与当朝大学士杨一清:一段不可思议的友谊",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_yong_reference.jpg"
+      }
     },
     {
       "key": "jiao_fang",
@@ -2580,9 +3010,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_hua_reference.jpg",
+      "local_file": "",
       "title": "王华:践行雷锋精神,助力乡村振兴|法治|精神文明|王华(明朝)_网易订阅",
-      "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2023%2F0303%2Fb6416d44j00rqxtsu001bd200m600efg007e004t.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "http://www.163.com/dy/article/HUU0IS850514I5RL.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 660,
@@ -2592,12 +3022,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t04967ef9219c87aeeb.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 34155,
-      "sha256": "a18917604a1661a0de97ff7b2d29f0f588d57f937335db0a5d516c320c83bbb2",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_hua_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2023%2F0303%2Fb6416d44j00rqxtsu001bd200m600efg007e004t.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t04967ef9219c87aeeb.jpg",
+        "previous_bytes": 34155,
+        "previous_sha256": "a18917604a1661a0de97ff7b2d29f0f588d57f937335db0a5d516c320c83bbb2",
+        "previous_source_page": "http://www.163.com/dy/article/HUU0IS850514I5RL.html",
+        "previous_source_title": "王华:践行雷锋精神,助力乡村振兴|法治|精神文明|王华(明朝)_网易订阅",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_hua_reference.jpg"
+      }
     },
     {
       "key": "wang_shouren",
@@ -2638,9 +3081,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_cai_reference.webp",
+      "local_file": "",
       "title": "嚣张的明代贪官张彩:索要性贿赂 不给就下狱",
-      "image_url": "https://imgs0.zupu.cn/zupuls/p551/f6de7186-0694-4429-99c2-835df01fb181.jpg",
+      "image_url": "",
       "source_page": "https://www.zupu.cn/renwu/20191014/155602.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 450,
@@ -2650,12 +3093,25 @@
       "description": "www.zupu.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01039eebe4d53b7c6e.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "identity",
-      "bytes": 5678,
-      "sha256": "85df0328819849aac6644ff34f110745832f097b9427113bd7e11a2bf144f2d5",
-      "confidence": "unverified-source-metadata"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_cai_reference.webp",
+        "previous_image_url": "https://imgs0.zupu.cn/zupuls/p551/f6de7186-0694-4429-99c2-835df01fb181.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01039eebe4d53b7c6e.jpg",
+        "previous_bytes": 5678,
+        "previous_sha256": "85df0328819849aac6644ff34f110745832f097b9427113bd7e11a2bf144f2d5",
+        "previous_source_page": "https://www.zupu.cn/renwu/20191014/155602.html",
+        "previous_source_title": "嚣张的明代贪官张彩:索要性贿赂 不给就下狱",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_cai_reference.webp"
+      }
     },
     {
       "key": "gu_dayong",
@@ -2665,9 +3121,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/gu_dayong_reference.jpg",
+      "local_file": "",
       "title": "谷大用",
-      "image_url": "https://so1.360tres.com/dr/270_500_/t01d02dcfad1bbfcc0e.jpg?size=507x588",
+      "image_url": "",
       "source_page": "https://baike.so.com/doc/297921-315384.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 270,
@@ -2677,12 +3133,25 @@
       "description": "baike.so.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t04e6a457a13760584d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 23838,
-      "sha256": "3251038b1642ad67fb6259d737f4d856b4937775c2a4d6c60e7ac5116e9034e2",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/gu_dayong_reference.jpg",
+        "previous_image_url": "https://so1.360tres.com/dr/270_500_/t01d02dcfad1bbfcc0e.jpg?size=507x588",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t04e6a457a13760584d.jpg",
+        "previous_bytes": 23838,
+        "previous_sha256": "3251038b1642ad67fb6259d737f4d856b4937775c2a4d6c60e7ac5116e9034e2",
+        "previous_source_page": "https://baike.so.com/doc/297921-315384.html",
+        "previous_source_title": "谷大用",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\gu_dayong_reference.jpg"
+      }
     },
     {
       "key": "qian_ning",
@@ -2692,9 +3161,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/qian_ning_reference.jpg",
+      "local_file": "",
       "title": "明朝锦衣卫钱宁简介,因\"开左右弓\"射箭之技,深为明武宗所喜",
-      "image_url": "https://img.dadaojiayuan.com/aiimage/明朝锦衣卫钱宁简介,因开左右弓射箭之技,深为明武宗所喜.png",
+      "image_url": "",
       "source_page": "https://www.dadaojiayuan.com/lishitanjiu/78820.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 900,
@@ -2704,12 +3173,25 @@
       "description": "www.dadaojiayuan.c...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t04110229fc7786150d.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 25983,
-      "sha256": "d11848aa225d9515df357aa33a5b4abe88e4c03eec6d113695c90f8df530f251",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/qian_ning_reference.jpg",
+        "previous_image_url": "https://img.dadaojiayuan.com/aiimage/明朝锦衣卫钱宁简介,因开左右弓射箭之技,深为明武宗所喜.png",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t04110229fc7786150d.jpg",
+        "previous_bytes": 25983,
+        "previous_sha256": "d11848aa225d9515df357aa33a5b4abe88e4c03eec6d113695c90f8df530f251",
+        "previous_source_page": "https://www.dadaojiayuan.com/lishitanjiu/78820.html",
+        "previous_source_title": "明朝锦衣卫钱宁简介,因\"开左右弓\"射箭之技,深为明武宗所喜",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qian_ning_reference.jpg"
+      }
     },
     {
       "key": "zhang_zhong",
@@ -2759,9 +3241,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_shishi_reference.jpg",
+      "local_file": "",
       "title": "宁王朱宸濠:明朝最后一位造反的藩王,起兵43天就被平定",
-      "image_url": "https://p26-sign.toutiaoimg.com/pgc-image/44d5a980646f4f88a9b511a65d66e349~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1780274938&x-signature=S65A8JtIKfNA3gEleHx%2F2clAWEg%3D",
+      "image_url": "",
       "source_page": "https://www.toutiao.com/article/6940931517786964493/",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 728,
@@ -2771,12 +3253,25 @@
       "description": "www.toutiao.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t04874d58849ea98e10.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 45966,
-      "sha256": "2342597622223b1cbd0dac68141633282a05bea049b9d8d99c5d626536253ddb",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_shishi_reference.jpg",
+        "previous_image_url": "https://p26-sign.toutiaoimg.com/pgc-image/44d5a980646f4f88a9b511a65d66e349~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1780274938&x-signature=S65A8JtIKfNA3gEleHx%2F2clAWEg%3D",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t04874d58849ea98e10.jpg",
+        "previous_bytes": 45966,
+        "previous_sha256": "2342597622223b1cbd0dac68141633282a05bea049b9d8d99c5d626536253ddb",
+        "previous_source_page": "https://www.toutiao.com/article/6940931517786964493/",
+        "previous_source_title": "宁王朱宸濠:明朝最后一位造反的藩王,起兵43天就被平定",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_shishi_reference.jpg"
+      }
     },
     {
       "key": "zhu_chenhao",
@@ -2786,9 +3281,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhu_chenhao_reference.jpg",
+      "local_file": "",
       "title": "朱宸濠 _百度百科",
-      "image_url": "http://d.hiphotos.baidu.com/baike/w%3D268%3Bg%3D0/sign=ca27fb870bfa513d51aa6bd8055632c6/314e251f95cad1c8fc2e927c7c3e6709c83d51d7.jpg",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/link?url=PQrqwS2JsMa_bKJHfDUnNPsIBG8F27nR2MQagURlNfG1VlQ_vFsQZ7U8fFWXidzY",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 268,
@@ -2798,12 +3293,25 @@
       "description": "baike.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t01d04c448948b296ce.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 31581,
-      "sha256": "25e5340fc056cc3aeb1d9260672ad58a16c184450f687f3f1f2eccc665a8c2d9",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhu_chenhao_reference.jpg",
+        "previous_image_url": "http://d.hiphotos.baidu.com/baike/w%3D268%3Bg%3D0/sign=ca27fb870bfa513d51aa6bd8055632c6/314e251f95cad1c8fc2e927c7c3e6709c83d51d7.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t01d04c448948b296ce.jpg",
+        "previous_bytes": 31581,
+        "previous_sha256": "25e5340fc056cc3aeb1d9260672ad58a16c184450f687f3f1f2eccc665a8c2d9",
+        "previous_source_page": "http://baike.baidu.com/link?url=PQrqwS2JsMa_bKJHfDUnNPsIBG8F27nR2MQagURlNfG1VlQ_vFsQZ7U8fFWXidzY",
+        "previous_source_title": "朱宸濠 _百度百科",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhu_chenhao_reference.jpg"
+      }
     },
     {
       "key": "wang_qiong",
@@ -2813,9 +3321,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_qiong_reference.webp",
+      "local_file": "",
       "title": "王琼 中国明朝中期名臣",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/8b13632762d0f703918fd2c0aaa2463d269759ee6f2c?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/21994/5118237.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1087,
@@ -2827,10 +3335,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 410130,
-      "sha256": "391f547ab525acda1ac144abdd39e36f33bdce4811d0158f0f7b7a372322f8ed",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_qiong_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/8b13632762d0f703918fd2c0aaa2463d269759ee6f2c?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 410130,
+        "previous_sha256": "391f547ab525acda1ac144abdd39e36f33bdce4811d0158f0f7b7a372322f8ed",
+        "previous_source_page": "http://baike.baidu.com/subview/21994/5118237.htm",
+        "previous_source_title": "王琼 中国明朝中期名臣",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_qiong_reference.webp"
+      }
     },
     {
       "key": "sun_sui",
@@ -2867,9 +3388,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/liu_yangzheng_reference.jpg",
+      "local_file": "",
       "title": "宁王朱宸濠:明朝最后一位造反的藩王,起兵43天就被平定!",
-      "image_url": "https://p0.ssl.img.360kuai.com/t012e9acdcf667a8781.jpg?size=728x359",
+      "image_url": "",
       "source_page": "https://www.360kuai.com/pc/98aa714b99135f630?cota=3&kuai_so=1",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 728,
@@ -2879,12 +3400,25 @@
       "description": "www.360kuai.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t017ac73e9a9662e699.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 75224,
-      "sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/liu_yangzheng_reference.jpg",
+        "previous_image_url": "https://p0.ssl.img.360kuai.com/t012e9acdcf667a8781.jpg?size=728x359",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t017ac73e9a9662e699.jpg",
+        "previous_bytes": 75224,
+        "previous_sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
+        "previous_source_page": "https://www.360kuai.com/pc/98aa714b99135f630?cota=3&kuai_so=1",
+        "previous_source_title": "宁王朱宸濠:明朝最后一位造反的藩王,起兵43天就被平定!",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liu_yangzheng_reference.jpg"
+      }
     },
     {
       "key": "xu_tai",
@@ -2894,9 +3428,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xu_tai_reference.jpg",
+      "local_file": "",
       "title": "许泰",
-      "image_url": "https://ss1.baidu.com/9vo3dSag_xI4khGko9WTAnF6hhy/baike/w=268/sign=aa1db9f0cffc1e17fdbf8b377291f67c/0b7b02087bf40ad18b6dc905572c11dfa8ecce4f.jpg",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/1402612/1402612.htm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 268,
@@ -2906,12 +3440,25 @@
       "description": "baike.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t0418bc3c711c63d99c.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 20176,
-      "sha256": "2fd7f48e5359b3799ed75a4288ebdee51f397c37ef3697eb94882ac274d216a0",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/xu_tai_reference.jpg",
+        "previous_image_url": "https://ss1.baidu.com/9vo3dSag_xI4khGko9WTAnF6hhy/baike/w=268/sign=aa1db9f0cffc1e17fdbf8b377291f67c/0b7b02087bf40ad18b6dc905572c11dfa8ecce4f.jpg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t0418bc3c711c63d99c.jpg",
+        "previous_bytes": 20176,
+        "previous_sha256": "2fd7f48e5359b3799ed75a4288ebdee51f397c37ef3697eb94882ac274d216a0",
+        "previous_source_page": "http://baike.baidu.com/subview/1402612/1402612.htm",
+        "previous_source_title": "许泰",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xu_tai_reference.jpg"
+      }
     },
     {
       "key": "jiang_taihou",
@@ -2990,9 +3537,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xingxian_wang_reference.webp",
+      "local_file": "",
       "title": "9cm67 明兴献王坐像轴绢本设色 237.6×164.",
-      "image_url": "https://pics2.baidu.com/feed/b999a9014c086e06f67a7f59de6898fa0bd1cb46.jpeg@f_auto?token=583dd160f9bde3b9d7bffb4929fa889e",
+      "image_url": "",
       "source_page": "http://baijiahao.baidu.com/s?id",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -3002,12 +3549,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t048bfe2c27b12dbc30.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 64936,
-      "sha256": "98189f02df1c57afc03b67dd7e2183400f1ae052200b97e4abcf90dfd6f7ac51",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/xingxian_wang_reference.webp",
+        "previous_image_url": "https://pics2.baidu.com/feed/b999a9014c086e06f67a7f59de6898fa0bd1cb46.jpeg@f_auto?token=583dd160f9bde3b9d7bffb4929fa889e",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t048bfe2c27b12dbc30.jpg",
+        "previous_bytes": 64936,
+        "previous_sha256": "98189f02df1c57afc03b67dd7e2183400f1ae052200b97e4abcf90dfd6f7ac51",
+        "previous_source_page": "http://baijiahao.baidu.com/s?id",
+        "previous_source_title": "9cm67 明兴献王坐像轴绢本设色 237.6×164.",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xingxian_wang_reference.webp"
+      }
     },
     {
       "key": "zhu_houcong",
@@ -3160,9 +3720,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/guo_xun_reference.jpg",
+      "local_file": "",
       "title": "郭勋",
-      "image_url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/4587387/c75a9e7484170a7d_n.jpg",
+      "image_url": "",
       "source_page": "https://bq.kongfz.com/detail_6752429_3_12/",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 476,
@@ -3172,12 +3732,25 @@
       "description": "bq.kongfz.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t049128dcae3a275146.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 48219,
-      "sha256": "52d8c0b9e7ceda23f0d8f5d4ceebdc58bbd5efc8e5baa2e9b9ff6037aa9321bc",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/guo_xun_reference.jpg",
+        "previous_image_url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/4587387/c75a9e7484170a7d_n.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t049128dcae3a275146.jpg",
+        "previous_bytes": 48219,
+        "previous_sha256": "52d8c0b9e7ceda23f0d8f5d4ceebdc58bbd5efc8e5baa2e9b9ff6037aa9321bc",
+        "previous_source_page": "https://bq.kongfz.com/detail_6752429_3_12/",
+        "previous_source_title": "郭勋",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\guo_xun_reference.jpg"
+      }
     },
     {
       "key": "chou_luan",
@@ -3228,9 +3801,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xi_shu_reference.webp",
+      "local_file": "",
       "title": "席书 明代著名政治家",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a13897f5d8ef603918fa0ecc073?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/2680316.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 300,
@@ -3242,10 +3815,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 31398,
-      "sha256": "6fe01075377f899fbb52a2792b22be6cee6d67616bfe1811643f2b6f53e8a00d",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/xi_shu_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a13897f5d8ef603918fa0ecc073?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 31398,
+        "previous_sha256": "6fe01075377f899fbb52a2792b22be6cee6d67616bfe1811643f2b6f53e8a00d",
+        "previous_source_page": "http://baike.baidu.com/view/2680316.htm",
+        "previous_source_title": "席书 明代著名政治家",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xi_shu_reference.webp"
+      }
     },
     {
       "key": "xia_yan",
@@ -3283,9 +3869,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zeng_xian_reference.jpg",
+      "local_file": "",
       "title": "曾铣是明朝嘉靖时的陕西三边总督,善于用兵,有谋略.一年除",
-      "image_url": "https://pic.rmb.bdstatic.com/bjh/events/c5ea9c6d31cde92bc8b0e905dc412188.png@h_1280",
+      "image_url": "",
       "source_page": "https://mbd.baidu.com/newspage/data/dtlandingwise?nid=dt_5420446945617174341&amp;sourceFrom=homepage",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1123,
@@ -3295,12 +3881,25 @@
       "description": "mbd.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t04aa9c19142b2e5a2b.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 426727,
-      "sha256": "cbb4ee96062f34379560178338811adec38956374340419045577942ad8a15ef",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zeng_xian_reference.jpg",
+        "previous_image_url": "https://pic.rmb.bdstatic.com/bjh/events/c5ea9c6d31cde92bc8b0e905dc412188.png@h_1280",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t04aa9c19142b2e5a2b.jpg",
+        "previous_bytes": 426727,
+        "previous_sha256": "cbb4ee96062f34379560178338811adec38956374340419045577942ad8a15ef",
+        "previous_source_page": "https://mbd.baidu.com/newspage/data/dtlandingwise?nid=dt_5420446945617174341&amp;sourceFrom=homepage",
+        "previous_source_title": "曾铣是明朝嘉靖时的陕西三边总督,善于用兵,有谋略.一年除",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zeng_xian_reference.jpg"
+      }
     },
     {
       "key": "xu_jie",
@@ -3490,9 +4089,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yang_bo_reference.jpg",
+      "local_file": "",
       "title": "杨博生平都做过哪些事情 明朝大臣杨博简介",
-      "image_url": "https://imgs0.zupu.cn/zupuls/p25/132bcc57-5bbe-4833-8631-61a8488f5fe3.jpg",
+      "image_url": "",
       "source_page": "https://www.zupu.cn/renwu/20191014/113023.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 404,
@@ -3502,12 +4101,25 @@
       "description": "www.zupu.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t018c6a3132733582c7.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 36131,
-      "sha256": "0b7eeffc1f6863dad114c66f65747264ad0139d05122a5cfc952cd9899aa6478",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yang_bo_reference.jpg",
+        "previous_image_url": "https://imgs0.zupu.cn/zupuls/p25/132bcc57-5bbe-4833-8631-61a8488f5fe3.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t018c6a3132733582c7.jpg",
+        "previous_bytes": 36131,
+        "previous_sha256": "0b7eeffc1f6863dad114c66f65747264ad0139d05122a5cfc952cd9899aa6478",
+        "previous_source_page": "https://www.zupu.cn/renwu/20191014/113023.html",
+        "previous_source_title": "杨博生平都做过哪些事情 明朝大臣杨博简介",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_bo_reference.jpg"
+      }
     },
     {
       "key": "lu_bing",
@@ -3544,9 +4156,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhang_jing_reference.jpg",
+      "local_file": "",
       "title": "张经",
-      "image_url": "https://www.shinatian.com/static/people/165/206245.jpg",
+      "image_url": "",
       "source_page": "http://www.shinatian.com/people/rZQ42.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 700,
@@ -3556,12 +4168,25 @@
       "description": "www.shinatian.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t04059f69d3e22f4cde.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 64673,
-      "sha256": "09a897e2ca3422413caec911a6f79678cf99ff997d961458fe3634dd5e1881d3",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhang_jing_reference.jpg",
+        "previous_image_url": "https://www.shinatian.com/static/people/165/206245.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t04059f69d3e22f4cde.jpg",
+        "previous_bytes": 64673,
+        "previous_sha256": "09a897e2ca3422413caec911a6f79678cf99ff997d961458fe3634dd5e1881d3",
+        "previous_source_page": "http://www.shinatian.com/people/rZQ42.html",
+        "previous_source_title": "张经",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_jing_reference.jpg"
+      }
     },
     {
       "key": "hu_zongxian",
@@ -3598,9 +4223,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_tianchong_reference.jpg",
+      "local_file": "",
       "title": "将钓鱼岛划归中国领土的第一人,明朝东南七省军事总督,胡宗宪",
-      "image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fcms-bucket.ws.126.net%2F2020%2F0102%2F0efc9372j00q3gubr000sc000hv00b9p.jpg&thumbnail=650x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "https://www.163.com/dy/article/F1T29IDS0543B6JZ.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 643,
@@ -3610,12 +4235,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t01f6a39913531ae8cc.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 30355,
-      "sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_tianchong_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fcms-bucket.ws.126.net%2F2020%2F0102%2F0efc9372j00q3gubr000sc000hv00b9p.jpg&thumbnail=650x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t01f6a39913531ae8cc.jpg",
+        "previous_bytes": 30355,
+        "previous_sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
+        "previous_source_page": "https://www.163.com/dy/article/F1T29IDS0543B6JZ.html",
+        "previous_source_title": "将钓鱼岛划归中国领土的第一人,明朝东南七省军事总督,胡宗宪",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_tianchong_reference.jpg"
+      }
     },
     {
       "key": "jiajing",
@@ -4127,9 +4765,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xu_hong_reference.jpg",
+      "local_file": "",
       "title": "徐洪:萨尔浒大战",
-      "image_url": "http://www.fs7000.com/upFiles/infoImg/coll/20200606/OT20200606134507885.jpg",
+      "image_url": "",
       "source_page": "http://www.fs7000.com/news/?12799.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 239,
@@ -4139,12 +4777,25 @@
       "description": "www.fs7000.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t04cfc849cc6a419d77.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "identity",
-      "bytes": 8191,
-      "sha256": "534688a07d9328ae20c3c515f90f070080e90ed09a29e55bcc442f3377cd6074",
-      "confidence": "unverified-source-metadata"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/xu_hong_reference.jpg",
+        "previous_image_url": "http://www.fs7000.com/upFiles/infoImg/coll/20200606/OT20200606134507885.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t04cfc849cc6a419d77.jpg",
+        "previous_bytes": 8191,
+        "previous_sha256": "534688a07d9328ae20c3c515f90f070080e90ed09a29e55bcc442f3377cd6074",
+        "previous_source_page": "http://www.fs7000.com/news/?12799.html",
+        "previous_source_title": "徐洪:萨尔浒大战",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xu_hong_reference.jpg"
+      }
     },
     {
       "key": "wang_bengu",
@@ -4255,9 +4906,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/tang_shunzhi_reference.webp",
+      "local_file": "",
       "title": "唐顺之 明代儒学家、军事家、散文家、数学家，抗倭英雄",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edf9e794b6d43540923dc547582?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/80533/80533.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 583,
@@ -4269,10 +4920,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 100270,
-      "sha256": "64ec3a5fb626d2217912c76b5c09c725a01bf3fc855f21ffb7750e6039288567",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/tang_shunzhi_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edf9e794b6d43540923dc547582?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 100270,
+        "previous_sha256": "64ec3a5fb626d2217912c76b5c09c725a01bf3fc855f21ffb7750e6039288567",
+        "previous_source_page": "http://baike.baidu.com/subview/80533/80533.htm",
+        "previous_source_title": "唐顺之 明代儒学家、军事家、散文家、数学家，抗倭英雄",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\tang_shunzhi_reference.webp"
+      }
     },
     {
       "key": "wang_furen",
@@ -4358,9 +5022,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zou_yinglong_reference.jpg",
+      "local_file": "",
       "title": "邹应龙斗严嵩,盛名之下其实难副,杨继盛才是大明朝的“爱国贼”",
-      "image_url": "http://i1.go2yd.com/image.php?url=0JEAbJjICz",
+      "image_url": "",
       "source_page": "http://www.yidianzixun.com/0JEAbJ70",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 280,
@@ -4370,12 +5034,25 @@
       "description": "www.yidianzixun.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t01f0f06e3a30f5d0fb.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 14154,
-      "sha256": "73e02254fb554304396a08c6ef1c14ffccfca0f5e9a24baa17ad604b3fcbc8d7",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zou_yinglong_reference.jpg",
+        "previous_image_url": "http://i1.go2yd.com/image.php?url=0JEAbJjICz",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t01f0f06e3a30f5d0fb.jpg",
+        "previous_bytes": 14154,
+        "previous_sha256": "73e02254fb554304396a08c6ef1c14ffccfca0f5e9a24baa17ad604b3fcbc8d7",
+        "previous_source_page": "http://www.yidianzixun.com/0JEAbJ70",
+        "previous_source_title": "邹应龙斗严嵩,盛名之下其实难副,杨继盛才是大明朝的“爱国贼”",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zou_yinglong_reference.jpg"
+      }
     },
     {
       "key": "he_xinyi",
@@ -4388,9 +5065,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/he_xinyi_reference.jpg",
+      "local_file": "",
       "title": "何心隐图",
-      "image_url": "https://www.kfzimg.com/sw/kfzimg/924/a3396da658f324f0_b.jpg",
+      "image_url": "",
       "source_page": "http://book.kongfz.com/15679/1752641488/",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 1080,
@@ -4400,12 +5077,25 @@
       "description": "book.kongfz.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t03c788ef00eafb506e.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 153600,
-      "sha256": "725847f7d797bfdfd881186813daaeb3b1ee8c7b66d12cc0ff81662d31dbaf78",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/he_xinyi_reference.jpg",
+        "previous_image_url": "https://www.kfzimg.com/sw/kfzimg/924/a3396da658f324f0_b.jpg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t03c788ef00eafb506e.jpg",
+        "previous_bytes": 153600,
+        "previous_sha256": "725847f7d797bfdfd881186813daaeb3b1ee8c7b66d12cc0ff81662d31dbaf78",
+        "previous_source_page": "http://book.kongfz.com/15679/1752641488/",
+        "previous_source_title": "何心隐图",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\he_xinyi_reference.jpg"
+      }
     },
     {
       "key": "lin_run",
@@ -4523,9 +5213,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/yin_shidan_reference.webp",
+      "local_file": "",
       "title": "殷士儋",
-      "image_url": "https://imgs0.zupu.cn/photos/items/579/7e8ad116-2232-44b8-8ccd-299847ac3931.jpeg",
+      "image_url": "",
       "source_page": "https://www.zupu.cn/citiao/120694.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 202,
@@ -4535,12 +5225,25 @@
       "description": "www.zupu.cn",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t04aba4230df8366d64.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 8028,
-      "sha256": "65256f6dbd88ed796747a5bafd85f778b0dce1f432853b6aafd103998f9545fb",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/yin_shidan_reference.webp",
+        "previous_image_url": "https://imgs0.zupu.cn/photos/items/579/7e8ad116-2232-44b8-8ccd-299847ac3931.jpeg",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t04aba4230df8366d64.jpg",
+        "previous_bytes": 8028,
+        "previous_sha256": "65256f6dbd88ed796747a5bafd85f778b0dce1f432853b6aafd103998f9545fb",
+        "previous_source_page": "https://www.zupu.cn/citiao/120694.html",
+        "previous_source_title": "殷士儋",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yin_shidan_reference.webp"
+      }
     },
     {
       "key": "longqing",
@@ -4687,9 +5390,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_chonggu_reference.jpg",
+      "local_file": "",
       "title": "王崇古",
-      "image_url": "http://h.hiphotos.baidu.com/baike/w%3D268%3Bg%3D0/sign=fa7e023138f33a879e6d071cfe677705/34fae6cd7b899e5120f4bb1540a7d933c8950dbc.jpg",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/306868/15825165.htm",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 268,
@@ -4699,12 +5402,25 @@
       "description": "baike.baidu.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t019712c12cc531aadd.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 142211,
-      "sha256": "015f74e87c71b8e617c417b172913c420b4c7d9ccc2fd2afd55929823d7a9225",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_chonggu_reference.jpg",
+        "previous_image_url": "http://h.hiphotos.baidu.com/baike/w%3D268%3Bg%3D0/sign=fa7e023138f33a879e6d071cfe677705/34fae6cd7b899e5120f4bb1540a7d933c8950dbc.jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t019712c12cc531aadd.jpg",
+        "previous_bytes": 142211,
+        "previous_sha256": "015f74e87c71b8e617c417b172913c420b4c7d9ccc2fd2afd55929823d7a9225",
+        "previous_source_page": "http://baike.baidu.com/subview/306868/15825165.htm",
+        "previous_source_title": "王崇古",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_chonggu_reference.jpg"
+      }
     },
     {
       "key": "zhao_quan",
@@ -4908,9 +5624,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_xijue_reference.webp",
+      "local_file": "",
       "title": "王锡爵是明朝历史上脾气比名气大的内阁首辅",
-      "image_url": "https://pics5.baidu.com/feed/71cf3bc79f3df8dce3f2c8e8230c428c461028a4.jpeg@f_auto?token=c1efbceb975c7bbf5983338b9ebf1665",
+      "image_url": "",
       "source_page": "https://baijiahao.baidu.com/s?id=1676088336120077985",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 640,
@@ -4920,12 +5636,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t04fcecaef0ab48e59f.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 18338,
-      "sha256": "e0ec13df1d9f3cb860057babecc08ae95eb8f619add492aa95d51bc3fc6be899",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_xijue_reference.webp",
+        "previous_image_url": "https://pics5.baidu.com/feed/71cf3bc79f3df8dce3f2c8e8230c428c461028a4.jpeg@f_auto?token=c1efbceb975c7bbf5983338b9ebf1665",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t04fcecaef0ab48e59f.jpg",
+        "previous_bytes": 18338,
+        "previous_sha256": "e0ec13df1d9f3cb860057babecc08ae95eb8f619add492aa95d51bc3fc6be899",
+        "previous_source_page": "https://baijiahao.baidu.com/s?id=1676088336120077985",
+        "previous_source_title": "王锡爵是明朝历史上脾气比名气大的内阁首辅",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_xijue_reference.webp"
+      }
     },
     {
       "key": "zhang_siwei",
@@ -5000,9 +5729,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/toyotomi_hideyoshi_reference.webp",
+      "local_file": "",
       "title": "丰臣秀吉 日本桃山时代天下人、初代武家关白",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/a8ec8a13632762d0f7036c71b6b41ffa513d279768fe?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/8486/18835368.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1000,
@@ -5014,10 +5743,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 922190,
-      "sha256": "8453d7a74746c153280ded3f5286ea88a03a42c2c440b00826d82b6ffaffe1f3",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/toyotomi_hideyoshi_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/a8ec8a13632762d0f7036c71b6b41ffa513d279768fe?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 922190,
+        "previous_sha256": "8453d7a74746c153280ded3f5286ea88a03a42c2c440b00826d82b6ffaffe1f3",
+        "previous_source_page": "http://baike.baidu.com/subview/8486/18835368.htm",
+        "previous_source_title": "丰臣秀吉 日本桃山时代天下人、初代武家关白",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\toyotomi_hideyoshi_reference.webp"
+      }
     },
     {
       "key": "kato_kiyomasa",
@@ -5030,9 +5772,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/kato_kiyomasa_reference.webp",
+      "local_file": "",
       "title": "加藤清正 日本战国时期的人物",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/574e9258d109b3de203e39c5cebf6c81810a4c9e?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/193004/193004.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 629,
@@ -5044,10 +5786,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 74324,
-      "sha256": "c13bab2a8ba58ca4aaf8934965bebff7a1b528bb7ab62045b000adf0c6b27c1b",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/kato_kiyomasa_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/574e9258d109b3de203e39c5cebf6c81810a4c9e?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 74324,
+        "previous_sha256": "c13bab2a8ba58ca4aaf8934965bebff7a1b528bb7ab62045b000adf0c6b27c1b",
+        "previous_source_page": "http://baike.baidu.com/subview/193004/193004.htm",
+        "previous_source_title": "加藤清正 日本战国时期的人物",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\kato_kiyomasa_reference.webp"
+      }
     },
     {
       "key": "konishi_yukinaga",
@@ -5060,9 +5815,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/konishi_yukinaga_reference.webp",
+      "local_file": "",
       "title": "小西行长 日本安土桃山时代后期武将",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc7a81c79fbd900baa1cd112a8c?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/89363/89363.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 800,
@@ -5074,10 +5829,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 245632,
-      "sha256": "a9c35ea06b447943a9ccf1ec4cb674eb32a12542c3017695ffdb55fc5e016724",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/konishi_yukinaga_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc7a81c79fbd900baa1cd112a8c?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 245632,
+        "previous_sha256": "a9c35ea06b447943a9ccf1ec4cb674eb32a12542c3017695ffdb55fc5e016724",
+        "previous_source_page": "http://baike.baidu.com/subview/89363/89363.htm",
+        "previous_source_title": "小西行长 日本安土桃山时代后期武将",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\konishi_yukinaga_reference.webp"
+      }
     },
     {
       "key": "shimazu_yoshihiro",
@@ -5090,9 +5858,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/shimazu_yoshihiro_reference.webp",
+      "local_file": "",
       "title": "岛津义弘 日本历史人物",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e925873754b639682d158cdbf4efe?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/388209/19062738.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 601,
@@ -5104,10 +5872,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 33638,
-      "sha256": "4e73b31be7de601184fba744543b0fc48eaabe110a8c8e4a52301aaf8684662d",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/shimazu_yoshihiro_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/0823dd54564e925873754b639682d158cdbf4efe?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 33638,
+        "previous_sha256": "4e73b31be7de601184fba744543b0fc48eaabe110a8c8e4a52301aaf8684662d",
+        "previous_source_page": "http://baike.baidu.com/subview/388209/19062738.htm",
+        "previous_source_title": "岛津义弘 日本历史人物",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\shimazu_yoshihiro_reference.webp"
+      }
     },
     {
       "key": "yi_sun_sin",
@@ -5266,9 +6047,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ryu_seong_ryong_reference.webp",
+      "local_file": "",
       "title": "柳成龙 李氏朝鲜政治家",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a785f2bacfc643ad4bd013a5b2?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/1145368.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1024,
@@ -5280,10 +6061,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 102836,
-      "sha256": "1acafba9f61bf13106e813b97758c1e5f46a07e07dc6ef0b3f7a9743489ac5f9",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ryu_seong_ryong_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a785f2bacfc643ad4bd013a5b2?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 102836,
+        "previous_sha256": "1acafba9f61bf13106e813b97758c1e5f46a07e07dc6ef0b3f7a9743489ac5f9",
+        "previous_source_page": "http://baike.baidu.com/view/1145368.htm",
+        "previous_source_title": "柳成龙 李氏朝鲜政治家",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ryu_seong_ryong_reference.webp"
+      }
     },
     {
       "key": "shen_weijing",
@@ -5325,9 +6119,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/song_yingchang_reference.webp",
+      "local_file": "",
       "title": "宋应昌 明朝抗倭名将",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d68854e4cbc0a6c27d1ed31b24eb?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/1337813.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 411,
@@ -5339,10 +6133,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 156606,
-      "sha256": "6dee6e0459c49ec807e302fb06401fc1aa56d6e6e498af4088698c7b853f6f66",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/song_yingchang_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d68854e4cbc0a6c27d1ed31b24eb?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 156606,
+        "previous_sha256": "6dee6e0459c49ec807e302fb06401fc1aa56d6e6e498af4088698c7b853f6f66",
+        "previous_source_page": "http://baike.baidu.com/view/1337813.htm",
+        "previous_source_title": "宋应昌 明朝抗倭名将",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\song_yingchang_reference.webp"
+      }
     },
     {
       "key": "li_rubai",
@@ -5354,9 +6161,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_rubai_reference.webp",
+      "local_file": "",
       "title": "李如柏 明代将领",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/5882b2b7d0a20cf44a352c8679094b36adaf99c6?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/768400/6760618.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 490,
@@ -5368,10 +6175,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 171824,
-      "sha256": "6997ba6fc4197bab2625e517789ee425944f0ec285dba101bfb9a570cc9ae12a",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_rubai_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/5882b2b7d0a20cf44a352c8679094b36adaf99c6?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 171824,
+        "previous_sha256": "6997ba6fc4197bab2625e517789ee425944f0ec285dba101bfb9a570cc9ae12a",
+        "previous_source_page": "http://baike.baidu.com/subview/768400/6760618.htm",
+        "previous_source_title": "李如柏 明代将领",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_rubai_reference.webp"
+      }
     },
     {
       "key": "li_rusong",
@@ -5694,9 +6514,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_jiabing_reference.webp",
+      "local_file": "",
       "title": "王家屏 明朝中后期大臣，内阁首辅",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/6d81800a19d8bc3eb1353d6d04ddb11ea8d3fd1fef44?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/22010/22010.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 559,
@@ -5708,10 +6528,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 39056,
-      "sha256": "901021306d5c88a010883238fbe740063d164c67c18012c0e5ab73cf68190b2e",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_jiabing_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/6d81800a19d8bc3eb1353d6d04ddb11ea8d3fd1fef44?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 39056,
+        "previous_sha256": "901021306d5c88a010883238fbe740063d164c67c18012c0e5ab73cf68190b2e",
+        "previous_source_page": "http://baike.baidu.com/subview/22010/22010.htm",
+        "previous_source_title": "王家屏 明朝中后期大臣，内阁首辅",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_jiabing_reference.webp"
+      }
     },
     {
       "key": "tang_xianzu",
@@ -5814,9 +6647,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/zhao_nanxing_reference.webp",
+      "local_file": "",
       "title": "赵南星 明代官员",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbedab6434afdba6e036afc37831b19f?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/80555/80555.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 444,
@@ -5828,10 +6661,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 33430,
-      "sha256": "3d80a5dad8dd5e79a0ab119d516fd359b83014703719c1395070c5529876b119",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/zhao_nanxing_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbedab6434afdba6e036afc37831b19f?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 33430,
+        "previous_sha256": "3d80a5dad8dd5e79a0ab119d516fd359b83014703719c1395070c5529876b119",
+        "previous_source_page": "http://baike.baidu.com/subview/80555/80555.htm",
+        "previous_source_title": "赵南星 明代官员",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhao_nanxing_reference.webp"
+      }
     },
     {
       "key": "shen_yiguan",
@@ -5989,9 +6835,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/li_sancai_reference.jpg",
+      "local_file": "",
       "title": "李三才(1554-1623)明朝后期大臣_图1.",
-      "image_url": "https://nimg.ws.126.net/?url=http://dingyue.ws.126.net/roGGFZjRO7Ut94RE9wCQ8a75053g6X3UGzcd6FR5Irf9l1517863694421.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "image_url": "",
       "source_page": "http://www.163.com/dy/article/D9UG08H20523JUBR.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 443,
@@ -6001,12 +6847,25 @@
       "description": "www.163.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t04d9f2e9c902556af3.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 48385,
-      "sha256": "e515f5e7bcac54f052c2270a84224b1fa9ef2fcdf9c80d2a3bba70206ccaf0e7",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/li_sancai_reference.jpg",
+        "previous_image_url": "https://nimg.ws.126.net/?url=http://dingyue.ws.126.net/roGGFZjRO7Ut94RE9wCQ8a75053g6X3UGzcd6FR5Irf9l1517863694421.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t04d9f2e9c902556af3.jpg",
+        "previous_bytes": 48385,
+        "previous_sha256": "e515f5e7bcac54f052c2270a84224b1fa9ef2fcdf9c80d2a3bba70206ccaf0e7",
+        "previous_source_page": "http://www.163.com/dy/article/D9UG08H20523JUBR.html",
+        "previous_source_title": "李三才(1554-1623)明朝后期大臣_图1.",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_sancai_reference.jpg"
+      }
     },
     {
       "key": "ye_xianggao",
@@ -6019,9 +6878,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ye_xianggao_reference.webp",
+      "local_file": "",
       "title": "叶向高 明朝历史人物",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/f31fbe096b63f6241ab8c15d8e44ebf81b4ca383?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/109545/109545.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 767,
@@ -6033,10 +6892,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 119978,
-      "sha256": "fea2c8b3643996becb2ab6077ab744fa012b3164311a650e6eb7d24a519faf51",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ye_xianggao_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/f31fbe096b63f6241ab8c15d8e44ebf81b4ca383?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 119978,
+        "previous_sha256": "fea2c8b3643996becb2ab6077ab744fa012b3164311a650e6eb7d24a519faf51",
+        "previous_source_page": "http://baike.baidu.com/subview/109545/109545.htm",
+        "previous_source_title": "叶向高 明朝历史人物",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ye_xianggao_reference.webp"
+      }
     },
     {
       "key": "zhang_cha",
@@ -6092,9 +6964,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wang_zhicai_reference.webp",
+      "local_file": "",
       "title": "王之寀 明代官员",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/503d269759ee3d6d44adae0e44166d224e4ade8f?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/2877404.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 235,
@@ -6106,10 +6978,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 9796,
-      "sha256": "5ca82794f8ef1afa2f121b6c54149eb1596e6e9174c5335f755581dcead7ee98",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wang_zhicai_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/503d269759ee3d6d44adae0e44166d224e4ade8f?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 9796,
+        "previous_sha256": "5ca82794f8ef1afa2f121b6c54149eb1596e6e9174c5335f755581dcead7ee98",
+        "previous_source_page": "http://baike.baidu.com/view/2877404.htm",
+        "previous_source_title": "王之寀 明代官员",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_zhicai_reference.webp"
+      }
     },
     {
       "key": "zhang_wenda",
@@ -6265,9 +7150,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/giocangga_reference.jpg",
+      "local_file": "",
       "title": "觉昌安",
-      "image_url": "https://pic.baike.soso.com/p/20110921/bki-20110921213545-1801157667.jpg",
+      "image_url": "",
       "source_page": "http://baike.soso.com/v42657751.htm?ch=ch.bk.myreferred",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 210,
@@ -6277,12 +7162,25 @@
       "description": "baike.soso.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t01414d15ac0e6eb687.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 10701,
-      "sha256": "520df7796f9ca6ed1b9ed35c0eac038239e81dfb7d2f235ad484b78dacd3b2ec",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/giocangga_reference.jpg",
+        "previous_image_url": "https://pic.baike.soso.com/p/20110921/bki-20110921213545-1801157667.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t01414d15ac0e6eb687.jpg",
+        "previous_bytes": 10701,
+        "previous_sha256": "520df7796f9ca6ed1b9ed35c0eac038239e81dfb7d2f235ad484b78dacd3b2ec",
+        "previous_source_page": "http://baike.soso.com/v42657751.htm?ch=ch.bk.myreferred",
+        "previous_source_title": "觉昌安",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\giocangga_reference.jpg"
+      }
     },
     {
       "key": "nurhaci",
@@ -6325,9 +7223,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/taksi_reference.png",
+      "local_file": "",
       "title": "努尔哈赤为何能够迅速壮大后金?明朝给人给火器,还送一重要官职",
-      "image_url": "https://inews.gtimg.com/newsapp_bt/0/11754742535/1000",
+      "image_url": "",
       "source_page": "https://new.qq.com/omn/20200516/20200516A0C9ZE00.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 457,
@@ -6337,12 +7235,25 @@
       "description": "new.qq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t016bdba5186019f1db.png",
+      "thumbnail_url": "",
       "entity_id": "",
-      "match_scope": "contextual",
-      "bytes": 321064,
-      "sha256": "a47d97e398d791d83a0e84c0248d670a96fc30bb512c14c7c383952db1f54274",
-      "confidence": "contextual-reference-needs-review"
+      "match_scope": "not-a-reference",
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/taksi_reference.png",
+        "previous_image_url": "https://inews.gtimg.com/newsapp_bt/0/11754742535/1000",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t016bdba5186019f1db.png",
+        "previous_bytes": 321064,
+        "previous_sha256": "a47d97e398d791d83a0e84c0248d670a96fc30bb512c14c7c383952db1f54274",
+        "previous_source_page": "https://new.qq.com/omn/20200516/20200516A0C9ZE00.html",
+        "previous_source_title": "努尔哈赤为何能够迅速壮大后金?明朝给人给火器,还送一重要官职",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\taksi_reference.png"
+      }
     },
     {
       "key": "nikan_wailan",
@@ -6932,9 +7843,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/wei_zhongxian_reference.webp",
+      "local_file": "",
       "title": "魏忠贤 明朝宦官",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7b12608cae1dd162d9f2d35c6a?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/19376/19376.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1024,
@@ -6946,10 +7857,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 44144,
-      "sha256": "3d7b98ce4aeb9afcf2f9c66e56743e8e821a6d8d61d2bb593dcacb8a6714047c",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/wei_zhongxian_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7b12608cae1dd162d9f2d35c6a?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 44144,
+        "previous_sha256": "3d7b98ce4aeb9afcf2f9c66e56743e8e821a6d8d61d2bb593dcacb8a6714047c",
+        "previous_source_page": "http://baike.baidu.com/subview/19376/19376.htm",
+        "previous_source_title": "魏忠贤 明朝宦官",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wei_zhongxian_reference.webp"
+      }
     },
     {
       "key": "ke_shi",
@@ -6963,9 +7887,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/ke_shi_reference.png",
+      "local_file": "",
       "title": "客氏 明朝皇帝朱由校乳母",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/c75c10385343fbf2b211c3044a25dd8065380cd721da?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/view/44964.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1954,
@@ -6977,10 +7901,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 155380,
-      "sha256": "9ef3ff09b9dcec2a46727db039af1d5cfa384dcb6cc35152e76c6ec902df815d",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/ke_shi_reference.png",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/c75c10385343fbf2b211c3044a25dd8065380cd721da?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 155380,
+        "previous_sha256": "9ef3ff09b9dcec2a46727db039af1d5cfa384dcb6cc35152e76c6ec902df815d",
+        "previous_source_page": "http://baike.baidu.com/view/44964.htm",
+        "previous_source_title": "客氏 明朝皇帝朱由校乳母",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ke_shi_reference.png"
+      }
     },
     {
       "key": "daishan",
@@ -7216,9 +8153,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/kong_youde_reference.webp",
+      "local_file": "",
       "title": "孔有德画像",
-      "image_url": "https://inews.gtimg.com/newsapp_bt/0/12136315844/641.jpg",
+      "image_url": "",
       "source_page": "http://xw.qq.com/cmsid/20200723A052HS00?ADTAG=amp",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 500,
@@ -7228,12 +8165,25 @@
       "description": "xw.qq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p1.ssl.qhimgs1.com/t04b5d72de1b3a069db.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 144412,
-      "sha256": "d6650de4da195e911dac8f40169d62e7400b00eeecdade0b0323bbd3e7a9d7f6",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/kong_youde_reference.webp",
+        "previous_image_url": "https://inews.gtimg.com/newsapp_bt/0/12136315844/641.jpg",
+        "previous_thumbnail_url": "https://p1.ssl.qhimgs1.com/t04b5d72de1b3a069db.jpg",
+        "previous_bytes": 144412,
+        "previous_sha256": "d6650de4da195e911dac8f40169d62e7400b00eeecdade0b0323bbd3e7a9d7f6",
+        "previous_source_page": "http://xw.qq.com/cmsid/20200723A052HS00?ADTAG=amp",
+        "previous_source_title": "孔有德画像",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\kong_youde_reference.webp"
+      }
     },
     {
       "key": "li_zicheng",
@@ -7309,9 +8259,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/cao_wenzhao_reference.jpg",
+      "local_file": "",
       "title": "曹文诏多厉害?用兵山西势如破竹,击溃农民军,击毙总舵主紫金梁",
-      "image_url": "https://t12.baidu.com/it/u=2869500921,258913420&fm=30&app=106&f=JPEG?w=500&h=722&s=5CB826D54832D6CE1218F07703000069",
+      "image_url": "",
       "source_page": "http://baijiahao.baidu.com/s?id=1824647374889936844&wfr=spider&for=pc",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 500,
@@ -7321,12 +8271,25 @@
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p0.ssl.qhimgs1.com/t0404ff8ab1052f836e.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 72124,
-      "sha256": "da66c416a1f809adbfc13c36d3ca4887d95ecdb0ac153a2c59af0b5f162e72a3",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/cao_wenzhao_reference.jpg",
+        "previous_image_url": "https://t12.baidu.com/it/u=2869500921,258913420&fm=30&app=106&f=JPEG?w=500&h=722&s=5CB826D54832D6CE1218F07703000069",
+        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t0404ff8ab1052f836e.jpg",
+        "previous_bytes": 72124,
+        "previous_sha256": "da66c416a1f809adbfc13c36d3ca4887d95ecdb0ac153a2c59af0b5f162e72a3",
+        "previous_source_page": "http://baijiahao.baidu.com/s?id=1824647374889936844&wfr=spider&for=pc",
+        "previous_source_title": "曹文诏多厉害?用兵山西势如破竹,击溃农民军,击毙总舵主紫金梁",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\cao_wenzhao_reference.jpg"
+      }
     },
     {
       "key": "hong_chengchou",
@@ -7369,9 +8332,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/chen_qiyu_reference.jpg",
+      "local_file": "",
       "title": "陈奇瑜",
-      "image_url": "https://p1.ssl.qhimg.com/dr/270_500_/t018c68de71e0b29868.jpg?size=690x920",
+      "image_url": "",
       "source_page": "https://baike.so.com/doc/5665688-5878347.html",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 270,
@@ -7381,12 +8344,25 @@
       "description": "baike.so.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p2.ssl.qhimgs1.com/t011c6f4b06ff297b9c.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 30614,
-      "sha256": "05ff5a8a012f696df96d26e9587d97a67bbbdf04470af9985b9cadd9672b7b83",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/chen_qiyu_reference.jpg",
+        "previous_image_url": "https://p1.ssl.qhimg.com/dr/270_500_/t018c68de71e0b29868.jpg?size=690x920",
+        "previous_thumbnail_url": "https://p2.ssl.qhimgs1.com/t011c6f4b06ff297b9c.jpg",
+        "previous_bytes": 30614,
+        "previous_sha256": "05ff5a8a012f696df96d26e9587d97a67bbbdf04470af9985b9cadd9672b7b83",
+        "previous_source_page": "https://baike.so.com/doc/5665688-5878347.html",
+        "previous_source_title": "陈奇瑜",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\chen_qiyu_reference.jpg"
+      }
     },
     {
       "key": "gao_yingxiang",
@@ -7400,9 +8376,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/gao_yingxiang_reference.webp",
+      "local_file": "",
       "title": "高迎祥,明末农民起义军领袖,最早的闯王,崇祯元年率众起事,自",
-      "image_url": "https://img0.baidu.com/it/u=915487978,841291691&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1442",
+      "image_url": "",
       "source_page": "http://www.douyin.com/note/7230714469582720308",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 800,
@@ -7412,12 +8388,25 @@
       "description": "www.douyin.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p3.ssl.qhimgs1.com/t040faaa753b0daea69.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 33854,
-      "sha256": "1dcee2a1277a9157aa502ed640079aebf2619fd052457e67eaa2c69330c0035c",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/gao_yingxiang_reference.webp",
+        "previous_image_url": "https://img0.baidu.com/it/u=915487978,841291691&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1442",
+        "previous_thumbnail_url": "https://p3.ssl.qhimgs1.com/t040faaa753b0daea69.jpg",
+        "previous_bytes": 33854,
+        "previous_sha256": "1dcee2a1277a9157aa502ed640079aebf2619fd052457e67eaa2c69330c0035c",
+        "previous_source_page": "http://www.douyin.com/note/7230714469582720308",
+        "previous_source_title": "高迎祥,明末农民起义军领袖,最早的闯王,崇祯元年率众起事,自",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\gao_yingxiang_reference.webp"
+      }
     },
     {
       "key": "lu_xiangsheng",
@@ -7462,9 +8451,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/sun_chuanting_reference.webp",
+      "local_file": "",
       "title": "孙传庭 明末大臣",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/29381f30e924b899a90134f5e54a0a950a7b030858e3?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/213384/213384.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 569,
@@ -7476,10 +8465,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 36076,
-      "sha256": "74734f29a24a814d4de84f1f1fb4163a3eeb3ed1dc33c81508cabea517631046",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/sun_chuanting_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/29381f30e924b899a90134f5e54a0a950a7b030858e3?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 36076,
+        "previous_sha256": "74734f29a24a814d4de84f1f1fb4163a3eeb3ed1dc33c81508cabea517631046",
+        "previous_source_page": "http://baike.baidu.com/subview/213384/213384.htm",
+        "previous_source_title": "孙传庭 明末大臣",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sun_chuanting_reference.webp"
+      }
     },
     {
       "key": "zhou_yanru",
@@ -7565,9 +8567,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/huang_daozhou_reference.webp",
+      "local_file": "",
       "title": "黄道周 明末学者、抗清名臣、民族英雄",
-      "image_url": "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190ef6845c4c2c71b9d16fdfa6074?x-bce-process=image/format,f_auto",
+      "image_url": "",
       "source_page": "http://baike.baidu.com/subview/59189/16382387.htm",
       "license": "Unknown; Baidu Baike private reference only",
       "width": 1375,
@@ -7579,10 +8581,23 @@
       "credit": "Baidu Baike",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 329338,
-      "sha256": "5753d80ac1c4595a80d220b7b872434d8c17e1b17cb40fcd17a235b1cae23d4b",
-      "confidence": "verified-name-matched-reference",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/huang_daozhou_reference.webp",
+        "previous_image_url": "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190ef6845c4c2c71b9d16fdfa6074?x-bce-process=image/format,f_auto",
+        "previous_thumbnail_url": "",
+        "previous_bytes": 329338,
+        "previous_sha256": "5753d80ac1c4595a80d220b7b872434d8c17e1b17cb40fcd17a235b1cae23d4b",
+        "previous_source_page": "http://baike.baidu.com/subview/59189/16382387.htm",
+        "previous_source_title": "黄道周 明末学者、抗清名臣、民族英雄",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\huang_daozhou_reference.webp"
+      }
     },
     {
       "key": "xiong_wencan",
@@ -7594,9 +8609,9 @@
       "stages": [
         "prime"
       ],
-      "local_file": "character_refs/web_source/xiong_wencan_reference.webp",
+      "local_file": "",
       "title": "熊文灿:一个养虎为患的最大投机者,一个行为彻底葬送大明战局",
-      "image_url": "http://inews.gtimg.com/newsapp_bt/0/14096011786/641",
+      "image_url": "",
       "source_page": "https://new.qq.com/rain/a/20211022A00WMJ00",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 300,
@@ -7606,12 +8621,25 @@
       "description": "new.qq.com",
       "artist": "",
       "credit": "360 Image Search",
-      "thumbnail_url": "https://p5.ssl.qhimgs1.com/t04e4f43b0e5a6aa885.jpg",
+      "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 29076,
-      "sha256": "04043e61719f75565f52ade6dbb67bbd43e5b28ed7d836a6c01e25d1916bd616",
-      "confidence": "unverified-source-metadata",
-      "match_scope": "identity"
+      "bytes": 0,
+      "sha256": "",
+      "confidence": "rejected-reference",
+      "match_scope": "not-a-reference",
+      "rejection": {
+        "reason_code": "non-person-or-unidentified-reference",
+        "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+        "reviewed_at": "2026-12-10",
+        "previous_local_file": "character_refs/web_source/xiong_wencan_reference.webp",
+        "previous_image_url": "http://inews.gtimg.com/newsapp_bt/0/14096011786/641",
+        "previous_thumbnail_url": "https://p5.ssl.qhimgs1.com/t04e4f43b0e5a6aa885.jpg",
+        "previous_bytes": 29076,
+        "previous_sha256": "04043e61719f75565f52ade6dbb67bbd43e5b28ed7d836a6c01e25d1916bd616",
+        "previous_source_page": "https://new.qq.com/rain/a/20211022A00WMJ00",
+        "previous_source_title": "熊文灿:一个养虎为患的最大投机者,一个行为彻底葬送大明战局",
+        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xiong_wencan_reference.webp"
+      }
     },
     {
       "key": "jingwen",

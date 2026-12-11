@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-10",
+  "source_policy": "user-provided direct reference image; single-person crop required when the original contains multiple people",
+  "roles": {
+    "guo_zixing": {
+      "source_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/f80ec534d8004df89a590a7e16cda78b~tplv-xv4ileqgde-resize-w:360.image",
+      "local_source": "tmp/user_reference_review/guo_zixing_reference.jpg",
+      "source_archive": "character_refs/_review_candidates/2026-12-10/guo_zixing_source_user.jpg",
+      "reference_file": "character_refs/web_source/guo_zixing_reference.jpg",
+      "crop": null,
+      "verification_note": "用户指定替代来源；原图为单人物画像，YuNet 检测恰好一张脸"
+    },
+    "li_shanzhang": {
+      "source_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/86817e69d86c4130a070d3c49680d510~tplv-xv4ileqgde-resize-w:360.image",
+      "local_source": "tmp/user_reference_review/li_shanzhang_reference.jpg",
+      "source_archive": "character_refs/_review_candidates/2026-12-10/li_shanzhang_source_user.jpg",
+      "reference_file": "character_refs/web_source/li_shanzhang_reference.jpg",
+      "superseded_files": [
+        "character_refs/web_source/li_shanzhang_reference.webp"
+      ],
+      "crop": null,
+      "verification_note": "用户指定来源；原图为单人物画像，YuNet 检测恰好一张脸"
+    },
+    "chen_youliang": {
+      "source_url": "https://p2.itc.cn/images01/20210612/89627268732c45ab9aa425c9a6b9c922.jpeg",
+      "local_source": "tmp/user_reference_review/chen_youliang_reference.jpg",
+      "source_archive": "character_refs/_review_candidates/2026-12-10/chen_youliang_source_statue.jpg",
+      "reference_file": "character_refs/web_source/chen_youliang_reference.jpg",
+      "crop": null,
+      "verification_note": "用户确认为单人雕像；原图完整入库，YuNet 对雕像建筑细节产生的额外面框不作为多人证据"
+    },
+    "xu_shouhui": {
+      "source_url": "https://p7.itc.cn/images01/20230302/ecc0e5abd960475abe01742a7067672c.jpeg",
+      "local_source": "tmp/user_reference_review/xu_shouhui_reference.jpg",
+      "source_archive": "character_refs/_review_candidates/2026-12-10/xu_shouhui_source.jpg",
+      "reference_file": "character_refs/web_source/xu_shouhui_reference.jpg",
+      "crop": null,
+      "verification_note": "用户提供单人物肖像；YuNet 检测恰好一张主脸"
+    }
+  }
+}

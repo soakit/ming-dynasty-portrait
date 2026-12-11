@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-10",
+  "status": "accepted",
+  "summary": {
+    "roles": 4,
+    "reference_files": 4,
+    "superseded_files_quarantined": 1,
+    "generation_manifest_rows_updated": 8
+  },
+  "roles": {
+    "guo_zixing": {
+      "role_id": "guo_zixing",
+      "source_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/f80ec534d8004df89a590a7e16cda78b~tplv-xv4ileqgde-resize-w:360.image",
+      "archive_path": "character_refs/_review_candidates/2026-12-10/guo_zixing_source_user.jpg",
+      "reference_file": "character_refs/web_source/guo_zixing_reference.jpg",
+      "sha256": "7cd4fdc29da5d9076eb5b9c303d125dec500a1c9b736532570c21923410c2188",
+      "bytes": 84461,
+      "width": 360,
+      "height": 453,
+      "format": "JPEG",
+      "mode": "RGB",
+      "verification_note": "用户指定替代来源；原图为单人物画像，YuNet 检测恰好一张脸"
+    },
+    "li_shanzhang": {
+      "role_id": "li_shanzhang",
+      "source_url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/86817e69d86c4130a070d3c49680d510~tplv-xv4ileqgde-resize-w:360.image",
+      "archive_path": "character_refs/_review_candidates/2026-12-10/li_shanzhang_source_user.jpg",
+      "reference_file": "character_refs/web_source/li_shanzhang_reference.jpg",
+      "sha256": "005a88013a34847910496c90abc74dbc301f845e2d276b23bd2c137e20667688",
+      "bytes": 23219,
+      "width": 360,
+      "height": 429,
+      "format": "JPEG",
+      "mode": "RGB",
+      "verification_note": "用户指定来源；原图为单人物画像，YuNet 检测恰好一张脸"
+    },
+    "chen_youliang": {
+      "role_id": "chen_youliang",
+      "source_url": "https://p2.itc.cn/images01/20210612/89627268732c45ab9aa425c9a6b9c922.jpeg",
+      "archive_path": "character_refs/_review_candidates/2026-12-10/chen_youliang_source_statue.jpg",
+      "reference_file": "character_refs/web_source/chen_youliang_reference.jpg",
+      "sha256": "6be67fbd65ab861182340532337e47ee18208fbe72d90068b5d7add8d75beaf9",
+      "bytes": 48850,
+      "width": 620,
+      "height": 534,
+      "format": "JPEG",
+      "mode": "RGB",
+      "verification_note": "用户确认为单人雕像；原图完整入库，YuNet 对雕像建筑细节产生的额外面框不作为多人证据"
+    },
+    "xu_shouhui": {
+      "role_id": "xu_shouhui",
+      "source_url": "https://p7.itc.cn/images01/20230302/ecc0e5abd960475abe01742a7067672c.jpeg",
+      "archive_path": "character_refs/_review_candidates/2026-12-10/xu_shouhui_source.jpg",
+      "reference_file": "character_refs/web_source/xu_shouhui_reference.jpg",
+      "sha256": "25c4ea80b849507dab6bb7669c9e910f2217bb8a051ad699fa2a6b098d7c185e",
+      "bytes": 77938,
+      "width": 954,
+      "height": 1036,
+      "format": "JPEG",
+      "mode": "RGB",
+      "verification_note": "用户提供单人物肖像；YuNet 检测恰好一张主脸"
+    }
+  },
+  "superseded_files": [
+    {
+      "role_id": "li_shanzhang",
+      "source": "character_refs/web_source/li_shanzhang_reference.webp",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_user_reference_superseded\\web_source\\li_shanzhang_reference.webp"
+    }
+  ]
+}

@@ -94,5 +94,39 @@ py -3 scripts\curate_no_reference_portraits.py --execute
 - 总表参考类型已改为“无参考图”。
 - 原图已移至可恢复隔离区：
   `D:\workspace\ming-dynasty-portrait_quarantine\20261206_reference_quality_rejection\chou_luan_reference.webp`。
-- 仇鸾已补齐项目化身份卡，当前身份卡总数为 `60`，无参考图人物为 `38`。
-- 当前审计状态为 `166` 条记录、`128` 张已验证图、`38` 条拒绝记录、`211` 张原始网络参考图。
+- 仇鸾已补齐项目化身份卡；当轮身份卡总数为 `60`，无参考图人物为 `38`。
+- 当轮审计状态为 `166` 条记录、`128` 张已验证图、`38` 条拒绝记录、`211` 张原始网络参考图。
+
+## 2026-12-10 非人物与不可识别参考图清理
+
+总表已经判定为无参考图、但角色圣经仍保留 `reference_file` 的冲突共涉及
+`82` 个唯一角色和 `82` 个文件，包括郭子兴、曾铣、胡惟庸、陈友谅等。
+这些文件的画面不能通过单人物与目标身份核验，继续保留会让网页和下游生成继续
+把非人物或错人物图片当成参考。
+
+本轮处理结果：
+
+- `82` 个文件全部移入
+  `D:\workspace\ming-dynasty-portrait_quarantine\20261210_non_person_reference_cleanup\`；
+- `82` 个角色统一标记为 `no-reliable-portrait`；
+- `reference_file`、`reference_url`、图片 URL、哈希和采集字段全部清空；
+- 原路径、SHA-256、来源与拒绝原因保存在 `rejected_reference`；
+- 参考审计新增 `82` 条拒绝记录；随后恢复郭子兴、李善长、陈友谅和徐寿辉四张
+  用户补充人物参考，当前为 `248` 条记录、`131` 张已验证图、`117` 条拒绝记录；
+- 新生成的 `66` 张身份卡全部通过身份卡审计；当前身份卡总数为 `126`；
+- 当前原始网络参考图为 `132` 张，且 `132/132` 路径与 SHA-256 一致；
+- AI 生成清单移除 `172` 条旧引用；`83` 条当前规划行改为无人物风格板描述模式。
+
+完整角色清单、原文件哈希与隔离路径见
+`docs/NON_PERSON_REFERENCE_CLEANUP_20261210.md` 和
+`character_refs/_non_person_reference_cleanup_20261210.json`。郭子兴、李善长、陈友谅和徐寿辉的
+补充来源、裁剪与哈希见 `docs/USER_REFERENCE_RESTORE_20261210.md`。
+
+复现命令：
+
+```powershell
+py -3 scripts\purge_unapproved_references.py
+py -3 scripts\purge_unapproved_references.py --execute
+py -3 scripts\build_character_reference_table.py
+py -3 scripts\audit_project_state.py --output character_refs\_project_state.json
+```

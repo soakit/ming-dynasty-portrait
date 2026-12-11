@@ -102,7 +102,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 审计报告：`character_refs/_identity_cards_audit.json`
 - 中文审阅表：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
 
-当前 38 个无参考图人物均有完整身份卡；共 60 张身份卡参与跨角色差异审计。
+当前 117 个无参考图人物均有身份卡；共 126 张身份卡参与跨角色差异审计。
 
 ## 目标
 
@@ -119,7 +119,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 1. **A 级**：大型博物馆数字馆藏、Wikidata P18、Wikimedia Commons、中文维基历史人物条目图。
 2. **B 级**：标题明确为画像、坐像、立像、雕像或铜像的搜索结果。
-3. **C 级**：百度百科历史人物词条主图，仅用于补缺，发布前必须人工核验。
+3. **C 级**：百度百科或快懂百科（baike.com）历史人物词条图，仅用于补缺，发布前必须人工核验。
 4. **D 级**：可核实的正史外貌记载，如《明史》原文。
 5. **E 级**：没有可靠画像和史载外貌，根据人物身份、年龄、性格及服饰特点生成想象设定。
 
@@ -127,7 +127,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 当前已在 Wikimedia/Wikidata 批量核查并替换 52 个角色为 A 级来源，其中 7 条元数据明确注明来自故宫博物院、南京博物院或其他博物馆馆藏。
 
-2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图，2026-12-08 再移除仇鸾的影视人物剧照；当前汇总为 166 条审计记录、128 条已验证图像记录、38 个无参考图人物。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md` 和 `docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`。
+2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图，2026-12-08 再移除仇鸾的影视人物剧照；2026-12-10 隔离了角色圣经中仍残留、但总表未接受的 82 张非人物或无法证明身份的参考图，包括郭子兴，随后按用户直接来源恢复郭子兴、李善长、陈友谅和徐寿辉。当前汇总为 248 条审计记录、131 条已验证图像记录、117 个无参考图人物。baike.com 的补缺候选另存 `character_refs/_review_candidates/2026-12-10_baike_com/`，在人工确认前不计入已验证数量；处理记录见 `docs/BAIKE_COM_REFERENCE_CANDIDATES_20261210.md`。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md`、`docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`、`docs/NON_PERSON_REFERENCE_CLEANUP_20261210.md` 和 `docs/USER_REFERENCE_RESTORE_20261210.md`。
 
 表格生成器默认读取核验清单并采用 fail-closed 策略：核验状态不是 `verified`、画面确认字段不是 `true`，或本地文件路径与清单不一致时，图片不会进入总表。
 

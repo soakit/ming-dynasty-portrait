@@ -1,0 +1,757 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-10",
+  "status": "accepted",
+  "policy": "Only verified single-person/target-identity references may remain active. All other locally stored references are quarantined.",
+  "summary": {
+    "roles": 82,
+    "files": 82,
+    "generated_identity_cards": 66,
+    "quarantine_root": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup",
+    "ai_manifest_rows_cleared": 172,
+    "description_manifest_rows_rewritten": 83
+  },
+  "generated_identity_cards": [
+    "chen_youliang",
+    "gu_dayong",
+    "guo_xun",
+    "guo_zixing",
+    "han_lin_er",
+    "han_yong",
+    "hu_guang",
+    "hu_weiyong",
+    "huang_daozhou",
+    "ji_fei",
+    "ji_gang",
+    "jiang_bin",
+    "kato_kiyomasa",
+    "konishi_yukinaga",
+    "lan_yu",
+    "li_menyang",
+    "li_rubai",
+    "li_shishi",
+    "li_tianchong",
+    "li_xian",
+    "liang_fang",
+    "liu_jian_minister",
+    "liu_yangzheng",
+    "ma_shun",
+    "qi_tai",
+    "qian_huanghou",
+    "qian_ning",
+    "qiu_fu",
+    "ryu_seong_ryong",
+    "shang_ming",
+    "sheng_yong",
+    "shimazu_yoshihiro",
+    "song_yingchang",
+    "sun_chuanting",
+    "sun_taihou",
+    "taksi",
+    "tang_shunzhi",
+    "tang_yin",
+    "toyotomi_hideyoshi",
+    "wang_hua",
+    "wang_jiabing",
+    "wang_qiong",
+    "wang_yue",
+    "wang_zhen",
+    "wang_zhicai",
+    "wei_zhongxian",
+    "xi_shu",
+    "xingxian_wang",
+    "xu_shouhui",
+    "xu_tai",
+    "yang_hong",
+    "yang_pu",
+    "yang_xian",
+    "ye_xianggao",
+    "yuan_bin",
+    "zeng_xian",
+    "zhang_cai",
+    "zhang_dingbian",
+    "zhang_fu",
+    "zhang_huanghou",
+    "zhang_min",
+    "zhang_yong",
+    "zhang_yu",
+    "zhao_nanxing",
+    "zhu_chenhao",
+    "zhu_neng"
+  ],
+  "roles": {
+    "cao_wenzhao": {
+      "display_name": "曹文诏",
+      "original_path": "character_refs/web_source/cao_wenzhao_reference.jpg",
+      "sha256": "da66c416a1f809adbfc13c36d3ca4887d95ecdb0ac153a2c59af0b5f162e72a3",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\cao_wenzhao_reference.jpg"
+    },
+    "chen_qiyu": {
+      "display_name": "陈奇瑜",
+      "original_path": "character_refs/web_source/chen_qiyu_reference.jpg",
+      "sha256": "05ff5a8a012f696df96d26e9587d97a67bbbdf04470af9985b9cadd9672b7b83",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\chen_qiyu_reference.jpg"
+    },
+    "chen_youliang": {
+      "display_name": "陈友谅",
+      "original_path": "character_refs/web_source/chen_youliang_reference.webp",
+      "sha256": "b34db222f42c984afa8389ce4a9433c08e9b3db97503d719f68583d8e40c36c6",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\chen_youliang_reference.webp"
+    },
+    "gao_yingxiang": {
+      "display_name": "高迎祥",
+      "original_path": "character_refs/web_source/gao_yingxiang_reference.webp",
+      "sha256": "1dcee2a1277a9157aa502ed640079aebf2619fd052457e67eaa2c69330c0035c",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\gao_yingxiang_reference.webp"
+    },
+    "giocangga": {
+      "display_name": "觉昌安",
+      "original_path": "character_refs/web_source/giocangga_reference.jpg",
+      "sha256": "520df7796f9ca6ed1b9ed35c0eac038239e81dfb7d2f235ad484b78dacd3b2ec",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\giocangga_reference.jpg"
+    },
+    "gu_dayong": {
+      "display_name": "谷大用",
+      "original_path": "character_refs/web_source/gu_dayong_reference.jpg",
+      "sha256": "3251038b1642ad67fb6259d737f4d856b4937775c2a4d6c60e7ac5116e9034e2",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\gu_dayong_reference.jpg"
+    },
+    "guo_xun": {
+      "display_name": "郭勋",
+      "original_path": "character_refs/web_source/guo_xun_reference.jpg",
+      "sha256": "52d8c0b9e7ceda23f0d8f5d4ceebdc58bbd5efc8e5baa2e9b9ff6037aa9321bc",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\guo_xun_reference.jpg"
+    },
+    "guo_zixing": {
+      "display_name": "郭子兴",
+      "original_path": "character_refs/web_source/guo_zixing_reference.webp",
+      "sha256": "9f55be37980f057fc382d7513eb261b4c0af05af9db88ad12bdeb20f383370b3",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\guo_zixing_reference.webp"
+    },
+    "han_lin_er": {
+      "display_name": "韩林儿",
+      "original_path": "character_refs/web_source/han_lin_er_reference.webp",
+      "sha256": "8e8342674cff75f79a788dae1e5b3c088fae09baa4e87a346e438528d8fc6f5c",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\han_lin_er_reference.webp"
+    },
+    "han_yong": {
+      "display_name": "韩雍",
+      "original_path": "character_refs/web_source/han_yong_reference.gif",
+      "sha256": "d38cbce631fa64ed751ab0e4be4bbc101b94b558006120bf3cccb3b80dc79b71",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\han_yong_reference.gif"
+    },
+    "he_xinyi": {
+      "display_name": "何心隐",
+      "original_path": "character_refs/web_source/he_xinyi_reference.jpg",
+      "sha256": "725847f7d797bfdfd881186813daaeb3b1ee8c7b66d12cc0ff81662d31dbaf78",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\he_xinyi_reference.jpg"
+    },
+    "hu_guang": {
+      "display_name": "胡广",
+      "original_path": "character_refs/web_source/hu_guang_reference.webp",
+      "sha256": "b44e6b18c88729904cb58102d5a269413ae7778f56612ec15c41fa83775f56a9",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\hu_guang_reference.webp"
+    },
+    "hu_weiyong": {
+      "display_name": "胡惟庸",
+      "original_path": "character_refs/web_source/hu_weiyong_reference.webp",
+      "sha256": "bb80ac12eda413026b4d8d15f242c8173c9340b43abb78c3869dceb6267c1f79",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\hu_weiyong_reference.webp"
+    },
+    "huang_daozhou": {
+      "display_name": "黄道周",
+      "original_path": "character_refs/web_source/huang_daozhou_reference.webp",
+      "sha256": "5753d80ac1c4595a80d220b7b872434d8c17e1b17cb40fcd17a235b1cae23d4b",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\huang_daozhou_reference.webp"
+    },
+    "ji_fei": {
+      "display_name": "纪妃",
+      "original_path": "character_refs/web_source/ji_fei_reference.jpg",
+      "sha256": "31982902444bce1645ebaf45199b165fd9c57cd37e0093e47d232bf7a61d3c33",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ji_fei_reference.jpg"
+    },
+    "ji_gang": {
+      "display_name": "纪纲",
+      "original_path": "character_refs/web_source/ji_gang_reference.jpg",
+      "sha256": "4d36f5f2cc9e2cded687b1af4e2b115fb76586033259d2ab35d269778538fa54",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ji_gang_reference.jpg"
+    },
+    "jiang_bin": {
+      "display_name": "江彬",
+      "original_path": "character_refs/web_source/jiang_bin_reference.png",
+      "sha256": "6a8ae7f72e612f5cc3e950d66b94f99e88f055291401eef15288f1cdab820315",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\jiang_bin_reference.png"
+    },
+    "kato_kiyomasa": {
+      "display_name": "加藤清正",
+      "original_path": "character_refs/web_source/kato_kiyomasa_reference.webp",
+      "sha256": "c13bab2a8ba58ca4aaf8934965bebff7a1b528bb7ab62045b000adf0c6b27c1b",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\kato_kiyomasa_reference.webp"
+    },
+    "ke_shi": {
+      "display_name": "客氏",
+      "original_path": "character_refs/web_source/ke_shi_reference.png",
+      "sha256": "9ef3ff09b9dcec2a46727db039af1d5cfa384dcb6cc35152e76c6ec902df815d",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ke_shi_reference.png"
+    },
+    "kong_youde": {
+      "display_name": "孔有德",
+      "original_path": "character_refs/web_source/kong_youde_reference.webp",
+      "sha256": "d6650de4da195e911dac8f40169d62e7400b00eeecdade0b0323bbd3e7a9d7f6",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\kong_youde_reference.webp"
+    },
+    "konishi_yukinaga": {
+      "display_name": "小西行长",
+      "original_path": "character_refs/web_source/konishi_yukinaga_reference.webp",
+      "sha256": "a9c35ea06b447943a9ccf1ec4cb674eb32a12542c3017695ffdb55fc5e016724",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\konishi_yukinaga_reference.webp"
+    },
+    "lan_yu": {
+      "display_name": "蓝玉",
+      "original_path": "character_refs/web_source/lan_yu_reference.webp",
+      "sha256": "cc538749a61772183dc9e0cfbe2652cb0a230f93ed63a7a821e62cef17191720",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\lan_yu_reference.webp"
+    },
+    "li_menyang": {
+      "display_name": "李梦阳",
+      "original_path": "character_refs/web_source/li_menyang_reference.jpg",
+      "sha256": "3f04284f814bc1296586b1573e4d825d122347e2b41411801050a82c25935adc",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_menyang_reference.jpg"
+    },
+    "li_rubai": {
+      "display_name": "李如柏",
+      "original_path": "character_refs/web_source/li_rubai_reference.webp",
+      "sha256": "6997ba6fc4197bab2625e517789ee425944f0ec285dba101bfb9a570cc9ae12a",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_rubai_reference.webp"
+    },
+    "li_sancai": {
+      "display_name": "李三才",
+      "original_path": "character_refs/web_source/li_sancai_reference.jpg",
+      "sha256": "e515f5e7bcac54f052c2270a84224b1fa9ef2fcdf9c80d2a3bba70206ccaf0e7",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_sancai_reference.jpg"
+    },
+    "li_shishi": {
+      "display_name": "李士实",
+      "original_path": "character_refs/web_source/li_shishi_reference.jpg",
+      "sha256": "2342597622223b1cbd0dac68141633282a05bea049b9d8d99c5d626536253ddb",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_shishi_reference.jpg"
+    },
+    "li_tianchong": {
+      "display_name": "李天宠",
+      "original_path": "character_refs/web_source/li_tianchong_reference.jpg",
+      "sha256": "c68d5891d9c457559a43049bc1eedc6d66b57c57f8c622107a4d9f06029cf27e",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_tianchong_reference.jpg"
+    },
+    "li_xian": {
+      "display_name": "李贤",
+      "original_path": "character_refs/web_source/li_xian_reference.webp",
+      "sha256": "68797dd30ead32a9ae862d2a13b945efff86db4848782b56c8f6b46b07803233",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\li_xian_reference.webp"
+    },
+    "liang_fang": {
+      "display_name": "梁芳",
+      "original_path": "character_refs/web_source/liang_fang_reference.jpg",
+      "sha256": "42071ffa7d3893ea50e68b0df6ee3ce6edfaa2ce18c4e7157c773bfcfa0433f9",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liang_fang_reference.jpg"
+    },
+    "liu_jian_minister": {
+      "display_name": "刘健",
+      "original_path": "character_refs/web_source/liu_jian_minister_reference.webp",
+      "sha256": "c92808e4ecca55531108e72a34a1919b07d58aec3858f028b1b2e64abd7a1d73",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liu_jian_minister_reference.webp"
+    },
+    "liu_yangzheng": {
+      "display_name": "刘养正",
+      "original_path": "character_refs/web_source/liu_yangzheng_reference.jpg",
+      "sha256": "6b6bc7c198eb56a52e7311f1b1c7c6b1770af6ac1f4ace173f48887878541fc4",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\liu_yangzheng_reference.jpg"
+    },
+    "ma_shun": {
+      "display_name": "马顺",
+      "original_path": "character_refs/web_source/ma_shun_reference.webp",
+      "sha256": "a1d1b1bba4b1c533a6b39f2085369ddba8c85ddfb4582ed4cf65dc21d71e378b",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ma_shun_reference.webp"
+    },
+    "qi_tai": {
+      "display_name": "齐泰",
+      "original_path": "character_refs/web_source/qi_tai_reference.png",
+      "sha256": "34c24aff3476b1e4ee7d3e9e7e0faa34f7e44a83333275a607f81260d3347833",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qi_tai_reference.png"
+    },
+    "qian_huanghou": {
+      "display_name": "钱皇后",
+      "original_path": "character_refs/web_source/qian_huanghou_reference.webp",
+      "sha256": "186f0ab97a09f9d127bbc63c66ef4841f4ecc68a3cc35a7384d699d4bcc96674",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qian_huanghou_reference.webp"
+    },
+    "qian_ning": {
+      "display_name": "钱宁",
+      "original_path": "character_refs/web_source/qian_ning_reference.jpg",
+      "sha256": "d11848aa225d9515df357aa33a5b4abe88e4c03eec6d113695c90f8df530f251",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qian_ning_reference.jpg"
+    },
+    "qiu_fu": {
+      "display_name": "丘福",
+      "original_path": "character_refs/web_source/qiu_fu_reference.webp",
+      "sha256": "d01b3aae6942dd68ee203eb5d9f9bc6495e04d2df934569783b514e950a94268",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\qiu_fu_reference.webp"
+    },
+    "ryu_seong_ryong": {
+      "display_name": "柳成龙",
+      "original_path": "character_refs/web_source/ryu_seong_ryong_reference.webp",
+      "sha256": "1acafba9f61bf13106e813b97758c1e5f46a07e07dc6ef0b3f7a9743489ac5f9",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ryu_seong_ryong_reference.webp"
+    },
+    "shang_ming": {
+      "display_name": "尚铭",
+      "original_path": "character_refs/web_source/shang_ming_reference.jpg",
+      "sha256": "c5b409f0ae3970037a6ec05abf41f317cf33b211a601ce6beedb3c770bd158fd",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\shang_ming_reference.jpg"
+    },
+    "sheng_yong": {
+      "display_name": "盛庸",
+      "original_path": "character_refs/web_source/sheng_yong_reference.jpg",
+      "sha256": "7fa410f98a6032dd371dfed35c937c848228696725930bb60958dda74020a0e4",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sheng_yong_reference.jpg"
+    },
+    "shimazu_yoshihiro": {
+      "display_name": "岛津义弘",
+      "original_path": "character_refs/web_source/shimazu_yoshihiro_reference.webp",
+      "sha256": "4e73b31be7de601184fba744543b0fc48eaabe110a8c8e4a52301aaf8684662d",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\shimazu_yoshihiro_reference.webp"
+    },
+    "song_yingchang": {
+      "display_name": "宋应昌",
+      "original_path": "character_refs/web_source/song_yingchang_reference.webp",
+      "sha256": "6dee6e0459c49ec807e302fb06401fc1aa56d6e6e498af4088698c7b853f6f66",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\song_yingchang_reference.webp"
+    },
+    "sun_chuanting": {
+      "display_name": "孙传庭",
+      "original_path": "character_refs/web_source/sun_chuanting_reference.webp",
+      "sha256": "74734f29a24a814d4de84f1f1fb4163a3eeb3ed1dc33c81508cabea517631046",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sun_chuanting_reference.webp"
+    },
+    "sun_taihou": {
+      "display_name": "孙太后",
+      "original_path": "character_refs/web_source/sun_taihou_reference.jpg",
+      "sha256": "a663b1f37910d003631fd82f1b0e60892dbb6b2f5c4ba24a2b44994aa6753d1a",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\sun_taihou_reference.jpg"
+    },
+    "taksi": {
+      "display_name": "塔克世",
+      "original_path": "character_refs/web_source/taksi_reference.png",
+      "sha256": "a47d97e398d791d83a0e84c0248d670a96fc30bb512c14c7c383952db1f54274",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\taksi_reference.png"
+    },
+    "tang_shunzhi": {
+      "display_name": "唐顺之",
+      "original_path": "character_refs/web_source/tang_shunzhi_reference.webp",
+      "sha256": "64ec3a5fb626d2217912c76b5c09c725a01bf3fc855f21ffb7750e6039288567",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\tang_shunzhi_reference.webp"
+    },
+    "tang_yin": {
+      "display_name": "唐寅",
+      "original_path": "character_refs/web_source/tang_yin_reference.jpg",
+      "sha256": "3855bb42c8f73716f5f399773a805ca6d1973e82a6dd3c0bc508aafd7b1c4703",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\tang_yin_reference.jpg"
+    },
+    "toyotomi_hideyoshi": {
+      "display_name": "丰臣秀吉",
+      "original_path": "character_refs/web_source/toyotomi_hideyoshi_reference.webp",
+      "sha256": "8453d7a74746c153280ded3f5286ea88a03a42c2c440b00826d82b6ffaffe1f3",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\toyotomi_hideyoshi_reference.webp"
+    },
+    "wang_chonggu": {
+      "display_name": "王崇古",
+      "original_path": "character_refs/web_source/wang_chonggu_reference.jpg",
+      "sha256": "015f74e87c71b8e617c417b172913c420b4c7d9ccc2fd2afd55929823d7a9225",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_chonggu_reference.jpg"
+    },
+    "wang_hua": {
+      "display_name": "王华",
+      "original_path": "character_refs/web_source/wang_hua_reference.jpg",
+      "sha256": "a18917604a1661a0de97ff7b2d29f0f588d57f937335db0a5d516c320c83bbb2",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_hua_reference.jpg"
+    },
+    "wang_jiabing": {
+      "display_name": "王家屏",
+      "original_path": "character_refs/web_source/wang_jiabing_reference.webp",
+      "sha256": "901021306d5c88a010883238fbe740063d164c67c18012c0e5ab73cf68190b2e",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_jiabing_reference.webp"
+    },
+    "wang_qiong": {
+      "display_name": "王琼",
+      "original_path": "character_refs/web_source/wang_qiong_reference.webp",
+      "sha256": "391f547ab525acda1ac144abdd39e36f33bdce4811d0158f0f7b7a372322f8ed",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_qiong_reference.webp"
+    },
+    "wang_xijue": {
+      "display_name": "王锡爵",
+      "original_path": "character_refs/web_source/wang_xijue_reference.webp",
+      "sha256": "e0ec13df1d9f3cb860057babecc08ae95eb8f619add492aa95d51bc3fc6be899",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_xijue_reference.webp"
+    },
+    "wang_yue": {
+      "display_name": "王岳",
+      "original_path": "character_refs/web_source/wang_yue_reference.jpg",
+      "sha256": "1b0c5e8d52c93adb46bf079f26a81294ed21441093ba880162bd09b99f3d6fad",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_yue_reference.jpg"
+    },
+    "wang_zhen": {
+      "display_name": "王振",
+      "original_path": "character_refs/web_source/wang_zhen_reference.jpg",
+      "sha256": "19a6338f68d4f73a0a23f019e5a1d3993622235b51b327d4b199d3b02bb6fa87",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_zhen_reference.jpg"
+    },
+    "wang_zhicai": {
+      "display_name": "王之寀",
+      "original_path": "character_refs/web_source/wang_zhicai_reference.webp",
+      "sha256": "5ca82794f8ef1afa2f121b6c54149eb1596e6e9174c5335f755581dcead7ee98",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wang_zhicai_reference.webp"
+    },
+    "wei_zhongxian": {
+      "display_name": "魏忠贤",
+      "original_path": "character_refs/web_source/wei_zhongxian_reference.webp",
+      "sha256": "3d7b98ce4aeb9afcf2f9c66e56743e8e821a6d8d61d2bb593dcacb8a6714047c",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\wei_zhongxian_reference.webp"
+    },
+    "xi_shu": {
+      "display_name": "席书",
+      "original_path": "character_refs/web_source/xi_shu_reference.webp",
+      "sha256": "6fe01075377f899fbb52a2792b22be6cee6d67616bfe1811643f2b6f53e8a00d",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xi_shu_reference.webp"
+    },
+    "xingxian_wang": {
+      "display_name": "兴献王",
+      "original_path": "character_refs/web_source/xingxian_wang_reference.webp",
+      "sha256": "98189f02df1c57afc03b67dd7e2183400f1ae052200b97e4abcf90dfd6f7ac51",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xingxian_wang_reference.webp"
+    },
+    "xiong_wencan": {
+      "display_name": "熊文灿",
+      "original_path": "character_refs/web_source/xiong_wencan_reference.webp",
+      "sha256": "04043e61719f75565f52ade6dbb67bbd43e5b28ed7d836a6c01e25d1916bd616",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xiong_wencan_reference.webp"
+    },
+    "xu_hong": {
+      "display_name": "徐洪",
+      "original_path": "character_refs/web_source/xu_hong_reference.jpg",
+      "sha256": "534688a07d9328ae20c3c515f90f070080e90ed09a29e55bcc442f3377cd6074",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xu_hong_reference.jpg"
+    },
+    "xu_shouhui": {
+      "display_name": "徐寿辉",
+      "original_path": "character_refs/web_source/xu_shouhui_reference.webp",
+      "sha256": "a7fef35586adbe69a6e57d7a422abba1d3019d8574e93ed10aac600693b799ca",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xu_shouhui_reference.webp"
+    },
+    "xu_tai": {
+      "display_name": "许泰",
+      "original_path": "character_refs/web_source/xu_tai_reference.jpg",
+      "sha256": "2fd7f48e5359b3799ed75a4288ebdee51f397c37ef3697eb94882ac274d216a0",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\xu_tai_reference.jpg"
+    },
+    "yang_bo": {
+      "display_name": "杨博",
+      "original_path": "character_refs/web_source/yang_bo_reference.jpg",
+      "sha256": "0b7eeffc1f6863dad114c66f65747264ad0139d05122a5cfc952cd9899aa6478",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_bo_reference.jpg"
+    },
+    "yang_hong": {
+      "display_name": "杨洪",
+      "original_path": "character_refs/web_source/yang_hong_reference.jpg",
+      "sha256": "be0b4810f59d73c12459255c21f3dbe1ed357a8cbc1a516b03e24b62a2016eb5",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_hong_reference.jpg"
+    },
+    "yang_pu": {
+      "display_name": "杨溥",
+      "original_path": "character_refs/web_source/yang_pu_reference.jpg",
+      "sha256": "a6323d183f7274bdb91c5aa1db576b86d6311e9ad358cfc2e94dc24535758ff2",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_pu_reference.jpg"
+    },
+    "yang_xian": {
+      "display_name": "杨宪",
+      "original_path": "character_refs/web_source/yang_xian_reference.jpg",
+      "sha256": "482be74a5d6466abd53459a028c3e4e13f83d28c5488b2daffa23156d2f45f9a",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yang_xian_reference.jpg"
+    },
+    "ye_xianggao": {
+      "display_name": "叶向高",
+      "original_path": "character_refs/web_source/ye_xianggao_reference.webp",
+      "sha256": "fea2c8b3643996becb2ab6077ab744fa012b3164311a650e6eb7d24a519faf51",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\ye_xianggao_reference.webp"
+    },
+    "yin_shidan": {
+      "display_name": "殷士儋",
+      "original_path": "character_refs/web_source/yin_shidan_reference.webp",
+      "sha256": "65256f6dbd88ed796747a5bafd85f778b0dce1f432853b6aafd103998f9545fb",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yin_shidan_reference.webp"
+    },
+    "yuan_bin": {
+      "display_name": "袁彬",
+      "original_path": "character_refs/web_source/yuan_bin_reference.jpg",
+      "sha256": "c250e75ce10c7d106e053b751a6dfe752a3a5c3dc9bd4c58250f5145ad852f6e",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\yuan_bin_reference.jpg"
+    },
+    "zeng_xian": {
+      "display_name": "曾铣",
+      "original_path": "character_refs/web_source/zeng_xian_reference.jpg",
+      "sha256": "cbb4ee96062f34379560178338811adec38956374340419045577942ad8a15ef",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zeng_xian_reference.jpg"
+    },
+    "zhang_cai": {
+      "display_name": "张彩",
+      "original_path": "character_refs/web_source/zhang_cai_reference.webp",
+      "sha256": "85df0328819849aac6644ff34f110745832f097b9427113bd7e11a2bf144f2d5",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_cai_reference.webp"
+    },
+    "zhang_dingbian": {
+      "display_name": "张定边",
+      "original_path": "character_refs/web_source/zhang_dingbian_reference.webp",
+      "sha256": "594139fbeb679c35ae1dc4fe146e1f4421921ffb03bbdceff4623a929dc61e14",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_dingbian_reference.webp"
+    },
+    "zhang_fu": {
+      "display_name": "张辅",
+      "original_path": "character_refs/web_source/zhang_fu_reference.webp",
+      "sha256": "c8ee05468d6c0c950e9d81771d55ebe0dccbcda7cad64cc5e4ec68f32eaf27e0",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_fu_reference.webp"
+    },
+    "zhang_huanghou": {
+      "display_name": "张皇后",
+      "original_path": "character_refs/web_source/zhang_huanghou_reference.jpg",
+      "sha256": "0f9a75012e0cd6aa849352389af19fba6c50fb7195cfbde6e0e68a07585b0c5c",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_huanghou_reference.jpg"
+    },
+    "zhang_jing": {
+      "display_name": "张经",
+      "original_path": "character_refs/web_source/zhang_jing_reference.jpg",
+      "sha256": "09a897e2ca3422413caec911a6f79678cf99ff997d961458fe3634dd5e1881d3",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_jing_reference.jpg"
+    },
+    "zhang_min": {
+      "display_name": "张敏",
+      "original_path": "character_refs/web_source/zhang_min_reference.gif",
+      "sha256": "2e4e5e06c8dbacdd4b9766c3e326c1e4eab4474afb02439748218f0695da0870",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_min_reference.gif"
+    },
+    "zhang_yong": {
+      "display_name": "张永",
+      "original_path": "character_refs/web_source/zhang_yong_reference.jpg",
+      "sha256": "a7cf45dbecbbe234cd70d3909dcdb2bc4d8f9c1465c001fa5d77d3ed5df3f1b6",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_yong_reference.jpg"
+    },
+    "zhang_yu": {
+      "display_name": "张玉",
+      "original_path": "character_refs/web_source/zhang_yu_reference.jpg",
+      "sha256": "da981a5bf22ab1ac3327e73b42d2bb4a85ab9b0f817f6125247065abd72031f9",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhang_yu_reference.jpg"
+    },
+    "zhao_nanxing": {
+      "display_name": "赵南星",
+      "original_path": "character_refs/web_source/zhao_nanxing_reference.webp",
+      "sha256": "3d80a5dad8dd5e79a0ab119d516fd359b83014703719c1395070c5529876b119",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhao_nanxing_reference.webp"
+    },
+    "zhu_chenhao": {
+      "display_name": "朱宸濠",
+      "original_path": "character_refs/web_source/zhu_chenhao_reference.jpg",
+      "sha256": "25e5340fc056cc3aeb1d9260672ad58a16c184450f687f3f1f2eccc665a8c2d9",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhu_chenhao_reference.jpg"
+    },
+    "zhu_neng": {
+      "display_name": "朱能",
+      "original_path": "character_refs/web_source/zhu_neng_reference.webp",
+      "sha256": "676cca21e1dff5e6e1d670ae8bdb0ab6720ee2e4d9a68bc08cd87f4871643877",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zhu_neng_reference.webp"
+    },
+    "zou_yinglong": {
+      "display_name": "邹应龙",
+      "original_path": "character_refs/web_source/zou_yinglong_reference.jpg",
+      "sha256": "73e02254fb554304396a08c6ef1c14ffccfca0f5e9a24baa17ad604b3fcbc8d7",
+      "reason_code": "non-person-or-unidentified-reference",
+      "reason": "现存图片未通过单人物与目标身份核验，画面不能证明是该人物的可靠人物参考；已移入可恢复隔离区，并按无参考图处理。",
+      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261210_non_person_reference_cleanup\\web_source\\zou_yinglong_reference.jpg"
+    }
+  },
+  "follow_up_restorations": {
+    "reviewed_at": "2026-12-10",
+    "roles": [
+      "guo_zixing",
+      "li_shanzhang",
+      "chen_youliang",
+      "xu_shouhui"
+    ],
+    "report": "character_refs/_user_reference_restore_report_20261210.json",
+    "note": "User-provided single-person references restored. Chen Youliang is a confirmed single-person statue; Li Shanzhang old web reference was quarantined as superseded."
+  },
+  "final_counts": {
+    "verified_reference_records": 131,
+    "rejected_reference_records": 117,
+    "no_reference_roles": 117,
+    "web_source_images": 132
+  }
+}
