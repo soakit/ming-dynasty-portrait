@@ -82,7 +82,7 @@
     "liu_ji_prime": 9,
     "liu_jian_minister_prime": 18,
     "liu_jin_prime": 10,
-    "liu_qiu_prime": 9,
+    "liu_qiu_prime": 11,
     "liu_ting_prime": 13,
     "liu_yangzheng_prime": 12,
     "longqing_prime": 14,
@@ -97,14 +97,14 @@
     "mao_haifeng_prime": 19,
     "mao_wenlong_prime": 13,
     "nikan_wailan_prime": 15,
-    "nurhaci_prime": 8,
+    "nurhaci_prime": 11,
     "qi_jiguang_elder": 5,
     "qi_jiguang_prime": 6,
     "qi_tai_prime": 11,
     "qian_huanghou_prime": 11,
-    "qian_ning_prime": 9,
+    "qian_ning_prime": 18,
     "qian_qianyi_prime": 21,
-    "qiu_fu_prime": 9,
+    "qiu_fu_prime": 18,
     "ryu_seong_ryong_prime": 11,
     "seonjo_prime": 14,
     "shang_lu_prime": 11,
@@ -113,7 +113,7 @@
     "shen_shixing_prime": 15,
     "shen_weijing_prime": 14,
     "shen_yiguan_prime": 13,
-    "sheng_yong_prime": 9,
+    "sheng_yong_prime": 18,
     "shi_heng_prime": 10,
     "shi_xing_prime": 15,
     "shimazu_yoshihiro_prime": 6,
@@ -127,7 +127,7 @@
     "tang_shunzhi_prime": 9,
     "tang_xianzu_prime": 14,
     "tang_yin_prime": 21,
-    "tie_xuan_prime": 9,
+    "tie_xuan_prime": 18,
     "toyotomi_hideyoshi_prime": 14,
     "wan_guifei_prime": 9,
     "wang_an_prime": 15,
@@ -147,7 +147,7 @@
     "wang_shouren_general": 11,
     "wang_shouren_philosopher": 13,
     "wang_xijue_prime": 22,
-    "wang_yue_prime": 9,
+    "wang_yue_prime": 11,
     "wang_zhen_prime": 11,
     "wang_zhi_eunuch_prime": 20,
     "wang_zhi_prime": 18,
@@ -252,7 +252,7 @@
     "zhu_yuanzhang_monk": 9,
     "zhu_yuanzhang_rebel": 9,
     "zhu_yunwen_prime": 10,
-    "zhu_zhanji_emperor": 1,
+    "zhu_zhanji_emperor": 7,
     "zhu_zhanji_prince": 3,
     "zou_yinglong_prime": 15,
     "zu_chengxun_prime": 13,
@@ -512,6 +512,31 @@
         "reasons": [
           "identity_below_floor"
         ]
+      },
+      {
+        "name": "repair13__feng_sheng_prime__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair13__feng_sheng_prime__balanced",
+        "reasons": [
+          "identity_below_floor",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair13__feng_sheng_prime__stylized",
+        "reasons": [
+          "identity_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
       }
     ],
     "gao_panlong_prime": [
@@ -765,6 +790,30 @@
         "name": "repair4c__guo_zixing_prime__geometry",
         "reasons": [
           "identity_below_floor"
+        ]
+      },
+      {
+        "name": "repair13__guo_zixing_prime__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair13__guo_zixing_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair13__guo_zixing_prime__stylized",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
         ]
       }
     ],
@@ -1388,6 +1437,78 @@
           "edge_density_above_ceiling",
           "palette_80_above_ceiling"
         ]
+      },
+      {
+        "name": "repair11a__liu_qiu_prime__geometry",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11a__liu_qiu_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11a__liu_qiu_prime__stylized",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11b__liu_qiu_prime__geometry",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11b__liu_qiu_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11c__liu_qiu_prime__geometry",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair11c__liu_qiu_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
       }
     ],
     "liu_ting_prime": [
@@ -1776,6 +1897,53 @@
           "face_area_below_floor",
           "identity_unmeasurable",
           "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12a__nurhaci_prime__geometry",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12a__nurhaci_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__stylized",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__nurhaci_prime__balanced",
+        "reasons": [
           "flat_ratio_below_floor",
           "edge_density_above_ceiling",
           "palette_80_above_ceiling"
@@ -3933,6 +4101,26 @@
         "reasons": [
           "identity_below_floor"
         ]
+      },
+      {
+        "name": "repair12b__zhu_zhanji_emperor__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__zhu_zhanji_emperor__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__zhu_zhanji_emperor__stylized",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
       }
     ],
     "zhu_zhanji_prince": [
@@ -4139,7 +4327,7 @@
     ]
   },
   "unmet_bases": [],
-  "measurement_count": 3612,
+  "measurement_count": 3683,
   "expected_bases": [
     "anda_prime",
     "atai_prime",
@@ -4545,9 +4733,9 @@
   "cross_max": null,
   "cross_violations": 0,
   "stage_min": null,
-  "eligible_candidate_count": 3045,
+  "eligible_candidate_count": 3094,
   "solver_status": 2,
   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
-  "constraint_count": 877875,
+  "constraint_count": 899144,
   "search_complete": true
 }

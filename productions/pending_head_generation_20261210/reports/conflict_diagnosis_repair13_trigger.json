@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "scope": "next low-qualified core after repair12",
+  "status": "diagnosed",
+  "minimum_violation_count": 2,
+  "violations": [
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "repair2c__feng_sheng_prime__geometry",
+      "second": "repair4c__guo_zixing_prime__stylized",
+      "similarity": 0.682362
+    },
+    {
+      "reason": "unrelated_role_similarity",
+      "first": "r1__wang_yue_prime__geometry",
+      "second": "r1__xu_tai_prime__geometry",
+      "similarity": 0.665647
+    }
+  ],
+  "solver_status": 0,
+  "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+}

@@ -70,6 +70,26 @@ def main() -> int:
         / "pending_head_conflict_repair9_20261210"
         / "reports"
         / "repair9_measure.json",
+        ROOT
+        / "productions"
+        / "pending_head_conflict_repair10_20261210"
+        / "reports"
+        / "repair10_measure.json",
+        ROOT
+        / "productions"
+        / "pending_head_conflict_repair11_20261210"
+        / "reports"
+        / "repair11_measure.json",
+        ROOT
+        / "productions"
+        / "pending_head_conflict_repair12_20261210"
+        / "reports"
+        / "repair12_measure.json",
+        ROOT
+        / "productions"
+        / "pending_head_conflict_repair13_20261210"
+        / "reports"
+        / "repair13_partial_measure.json",
     ]
     records_by_path: dict[str, dict[str, object]] = {}
     for path in measurement_paths:

@@ -67,12 +67,12 @@
 
 ## 联合门禁状态
 
-主候选池、既有严格合格候选及 9 组定向冲突修复共同进入联合门禁：
+主候选池、既有严格合格候选及 12 组定向冲突修复共同进入联合门禁：
 
-- measurement records：3612
+- measurement records：3683
 - expected bases：250
-- eligible candidates：3045
-- constraints：877875
+- eligible candidates：3094
+- constraints：899144
 - `unmet_bases=[]`
 - `selected_count=0`
 - MILP：`The problem is infeasible`
@@ -82,21 +82,19 @@
 当前最小增量冲突证据：
 
 ```text
-qian_ning_prime stylized
-vs
-qiu_fu_prime geometry
-cosine = 0.708312
+xu_shouhui_prime stylized
+vs xu_tai_prime stylized
+cosine = 0.558362
 ```
 
 报告：
 
 - `reports/selection_all_seeds.json`
-- `reports/conflict_diagnosis_qiu_fu.json`
-- `reports/conflict_diagnosis.json`
+- `reports/conflict_diagnosis_repair13_trigger.json`
 
 ## 定向冲突修复
 
-门禁阻塞后已执行 9 组针对性修复，新增多套显式结构排斥提示词：
+门禁阻塞后已执行多组针对性修复，新增多套显式结构排斥提示词：
 
 | 批次 | 阶段 | 图片 | 结果 |
 |---|---:|---:|---|
@@ -109,20 +107,44 @@ cosine = 0.708312
 | repair7 | 2 | 18 | 9 张陈友谅候选严格合格 |
 | repair8 | 2 | 18 | 仅用于扩大全局候选池 |
 | repair9 | 4 | 36 | 仅用于扩大全局候选池 |
+| repair10 | 2 | 18 | AINC 完成，组内 max cross 0.119 |
+| repair11 | 3 | 27 | 盛庸 9 张合格；刘球/铁铉身份组未通过 |
+| repair12 | 2 | 18 | AINC 完成，组内 max cross 0.162 |
+| repair13 | 4 | 8 | 部分完成；随后 AINC 额度耗尽 |
 
 这些修复目录位于同级 `pending_head_conflict_repair*_20261210/`。
 
 ## 供应商中断
 
-继续 repair10 时，new-api 返回 HTTP 403：
+最初 freeshengtu/new-api 返回 HTTP 403：
 
 ```text
 insufficient_user_quota
 剩余额度: $0.000000
 ```
 
-repair10 的不完整文件没有进入联合池。证据见
-`reports/provider_quota_report.json`。
+随后按用户要求切换 AINC。repair10–12 使用 `ainc-image` 和
+`gpt-image-2.6` 完成。旧 key 在 repair13 首先返回：
+
+```text
+HTTP 403 key_expired
+```
+
+用户更换 key 后，新 key 已安全写入 DPAPI 并通过指纹校验。源站从
+Cloudflare 530 恢复后，repair13 成功生成 8 张：
+
+- 冯胜 3 张，但未通过严格身份门禁
+- 郭子兴 3 张，但未通过严格身份门禁
+- 王岳 2 张，可用于扩大全局候选池
+
+继续请求时 AINC 返回 `HTTP 402 insufficient_quota`。repair13 未完成，
+仅已完成的 8 张进入部分测量。证据见：
+
+- `reports/provider_quota_report.json`
+- `reports/freeshengtu_retry_20261211.json`
+- `reports/ainc_key_expiry_20261211.json`
+- `reports/ainc_service_status_20261211.json`
+- `reports/ainc_quota_after_repair13_20261211.json`
 
 ## 复现
 

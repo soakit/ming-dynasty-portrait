@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-11T01:44:41+08:00",
+  "provider": "new-api-image",
+  "base_url": "https://api.freeshengtu.com",
+  "status": "quota_exhausted",
+  "latest_error": {
+    "timestamp": "2026-12-11T01:44:40.549116+00:00",
+    "status": "failed",
+    "name": "qian_ning_prime__geometry",
+    "output": "productions\\pending_head_conflict_repair10_20261210\\candidates\\round1\\qian_ning_prime__geometry.png",
+    "size": "1792*1024",
+    "retryable": false,
+    "error": "HTTP 403: {\"error\":{\"message\":\"用户额度不足, 剩余额度: ＄0.000000 (request id: 202612110144417589779388268d9d6ELUDnLVx)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"insufficient_user_quota\"}}",
+    "provider": "new-api-image",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt_sha256": "21b40d9d11d8d29258e2ea72ddf114886651790c842efde6993109d0a277aa56",
+    "negative_prompt_sha256": "68fd51b48073767772e00ad3f046bff15b991317f7d2578ae300e48a45a8f238",
+    "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+    "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]",
+    "error_code": "quota_exhausted"
+  },
+  "credential": {
+    "path": "C:/Users/Administrator/.codex/secrets/ming-609-teleapi/new_api_muse_key.dpapi",
+    "last_write_time": "2026-12-05T09:27:46.2597384+08:00",
+    "user_environment_set": false,
+    "machine_environment_set": false
+  },
+  "recovery_required": "Top up the freeshengtu account or install a new NEW_API_MUSE_KEY credential, then rerun repair10."
+}

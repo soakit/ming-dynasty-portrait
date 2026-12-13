@@ -94,79 +94,31 @@
   },
   "joint_gate": {
     "status": "blocked_no_feasible_combination",
-    "measurement_count": 3612,
+    "measurement_count": 3683,
     "expected_bases": 250,
     "unmet_bases": [],
-    "eligible_candidate_count": 3045,
-    "constraint_count": 877875,
+    "eligible_candidate_count": 3094,
+    "constraint_count": 899144,
     "selected_count": 0,
     "solver_status": 2,
     "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
   },
   "next_blocking_conflict": {
-    "schema_version": 1,
-    "scope": "incremental_low_qualified_core_after_repair9",
     "status": "diagnosed",
-    "base_count": 46,
-    "bases": [
-      "chang_yuchun_prime",
-      "feng_sheng_prime",
-      "gao_panlong_prime",
-      "guo_zixing_prime",
-      "hong_chengchou_prime",
-      "hong_taiji_prime",
-      "huo_tao_prime",
-      "jiang_taihou_prime",
-      "kato_kiyomasa_prime",
-      "li_chengliang_prime",
-      "li_rubai_prime",
-      "li_shanzhang_prime",
-      "liu_daxia_prime",
-      "liu_ji_prime",
-      "liu_qiu_prime",
-      "lu_xiangsheng_prime",
-      "luo_longwen_prime",
-      "ma_huanghou_prime",
-      "nurhaci_prime",
-      "qi_jiguang_elder",
-      "qi_jiguang_prime",
-      "qian_ning_prime",
-      "qiu_fu_prime",
-      "shimazu_yoshihiro_prime",
-      "song_yingchang_prime",
-      "sun_chuanting_prime",
-      "sun_sui_prime",
-      "wang_zhicai_prime",
-      "xia_yuanji_prime",
-      "xu_huizu_prime",
-      "xu_qianxue_prime",
-      "xu_youzhen_prime",
-      "yang_rong_prime",
-      "yang_shiqi_prime",
-      "yang_sichang_prime",
-      "yang_yiqing_prime",
-      "yao_guangxiao_prime",
-      "ye_xianggao_prime",
-      "zhu_biao_prime",
-      "zhu_changxun_prime",
-      "zhu_houzhao_emperor",
-      "zhu_houzhao_general",
-      "zhu_zhanji_emperor",
-      "zhu_zhanji_prince",
-      "zu_dashou_prime",
-      "zuo_guangdou_prime"
-    ],
     "minimum_violation_count": 1,
     "violations": [
       {
         "reason": "unrelated_role_similarity",
-        "first": "r1__qian_ning_prime__stylized",
-        "second": "r1__qiu_fu_prime__geometry",
-        "similarity": 0.708312
+        "first": "r2__xu_shouhui_prime__stylized",
+        "second": "r1__xu_tai_prime__stylized",
+        "similarity": 0.558362
       }
-    ],
-    "solver_status": 0,
-    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    ]
   },
-  "delivery_boundary": "candidate-only; no canonical assets or approvals were modified"
+  "delivery_boundary": "candidate-only; no canonical assets or approvals were modified",
+  "provider_recovery": {
+    "freeshengtu": "quota exhausted",
+    "ainc": "new key installed; service recovered; 8 repair13 images generated before HTTP 402 insufficient_quota; repair13 incomplete",
+    "repair10_12_completed_with_ainc": true
+  }
 }

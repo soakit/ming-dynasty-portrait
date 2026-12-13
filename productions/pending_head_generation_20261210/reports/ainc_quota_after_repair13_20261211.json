@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-11T16:02:00+08:00",
+  "provider": "ainc-image",
+  "model": "gpt-image-2.6",
+  "status": "quota_exhausted",
+  "generated_before_exhaustion": 8,
+  "events": [
+    {
+      "timestamp": "2026-12-11T08:00:33.846206+00:00",
+      "status": "failed",
+      "name": "wang_yue_prime__stylized",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair13_20261210\\candidates\\round1\\wang_yue_prime__stylized.png",
+      "size": "1792*1024",
+      "retryable": false,
+      "error": "HTTP 402: {\"error\":{\"message\":\"剩余次数不足\",\"type\":\"relay_error\",\"code\":\"insufficient_quota\"}}",
+      "provider": "ainc-image",
+      "model": "gpt-image-2.6",
+      "prompt_sha256": "46ebd3fa67439256492155917641d2e7b6ff0387889f0d0e011fffb56316ebfb",
+      "negative_prompt_sha256": "6d78cccccb1c4f8535f639e7a20a42459ce637c8abbc5a1da0f515756ab940d7",
+      "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+      "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]"
+    },
+    {
+      "timestamp": "2026-12-11T08:00:35.575895+00:00",
+      "status": "failed",
+      "name": "xu_tai_prime__geometry",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair13_20261210\\candidates\\round1\\xu_tai_prime__geometry.png",
+      "size": "1792*1024",
+      "retryable": false,
+      "error": "HTTP 402: {\"error\":{\"message\":\"剩余次数不足\",\"type\":\"relay_error\",\"code\":\"insufficient_quota\"}}",
+      "provider": "ainc-image",
+      "model": "gpt-image-2.6",
+      "prompt_sha256": "f0edf829207d80683a8f3446c2e6a295bf1d8ca2a55c4d214d727cd56ea5f2d6",
+      "negative_prompt_sha256": "6d78cccccb1c4f8535f639e7a20a42459ce637c8abbc5a1da0f515756ab940d7",
+      "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+      "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]"
+    },
+    {
+      "timestamp": "2026-12-11T08:00:41.673943+00:00",
+      "status": "failed",
+      "name": "xu_tai_prime__balanced",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair13_20261210\\candidates\\round1\\xu_tai_prime__balanced.png",
+      "size": "1792*1024",
+      "retryable": false,
+      "error": "HTTP 402: {\"error\":{\"message\":\"剩余次数不足\",\"type\":\"relay_error\",\"code\":\"insufficient_quota\"}}",
+      "provider": "ainc-image",
+      "model": "gpt-image-2.6",
+      "prompt_sha256": "9393913635f6ab7fa439aa28d339d6d8f1b4899e1384c5bdb9b4121b11a9ff66",
+      "negative_prompt_sha256": "6d78cccccb1c4f8535f639e7a20a42459ce637c8abbc5a1da0f515756ab940d7",
+      "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+      "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]"
+    },
+    {
+      "timestamp": "2026-12-11T08:00:44.214556+00:00",
+      "status": "failed",
+      "name": "xu_tai_prime__stylized",
+      "output": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair13_20261210\\candidates\\round1\\xu_tai_prime__stylized.png",
+      "size": "1792*1024",
+      "retryable": false,
+      "error": "HTTP 402: {\"error\":{\"message\":\"剩余次数不足\",\"type\":\"relay_error\",\"code\":\"insufficient_quota\"}}",
+      "provider": "ainc-image",
+      "model": "gpt-image-2.6",
+      "prompt_sha256": "47f390be4a71aa570a2757180f4e0597a35e4040b84e650d7819ce7049c46bdc",
+      "negative_prompt_sha256": "6d78cccccb1c4f8535f639e7a20a42459ce637c8abbc5a1da0f515756ab940d7",
+      "reference_sha256": "71501b702039dd4366b87208d4abe42e33ca958e24ee8513b68e24198c4b7ae6",
+      "reference_images_sha256_json": "[\"984715be04f8aaa8aa2777ea7c8484ae4e0477c4478271ec1f5230ea234cd53e\"]"
+    }
+  ],
+  "recovery_required": "Top up AINC account, then rerun repair13 from the existing state file."
+}
