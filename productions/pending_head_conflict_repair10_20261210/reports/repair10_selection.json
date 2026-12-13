@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 2,
+  "selected_count": 2,
+  "accepted": true,
+  "selected": {
+    "qian_ning_prime": {
+      "role_id": "qian_ning",
+      "base_name": "qian_ning_prime",
+      "name": "repair10b__qian_ning_prime__balanced",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round2\\qian_ning_prime__balanced.png",
+      "sha256": "c05c0ea2a32cfc5687df8935c9739c23116a2c8f57350d5edae7a6ce057db9d2",
+      "face_count": 1,
+      "face_area": 140247,
+      "detection_score": 0.9161995032286501,
+      "quality": 1.06619950322865,
+      "issues": [],
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          33.0,
+          31.0,
+          29.0
+        ],
+        "border_abs_rgb": 2.0481,
+        "mean_luma": 43.4227,
+        "median_luma": 32.0,
+        "mean_saturation": 0.1916,
+        "edge_density": 0.024,
+        "laplacian_energy": 2630.6208,
+        "flat_ratio": 0.8399,
+        "palette_80": 4,
+        "distinct_colors": 158
+      }
+    },
+    "qiu_fu_prime": {
+      "role_id": "qiu_fu",
+      "base_name": "qiu_fu_prime",
+      "name": "repair10a__qiu_fu_prime__geometry",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round1\\qiu_fu_prime__geometry.png",
+      "sha256": "604781930e2ca3878a9e9e52bec004f0460869ae8da27242eec130602c86eedd",
+      "face_count": 1,
+      "face_area": 172195,
+      "detection_score": 0.8604967967783784,
+      "quality": 1.0104967967783784,
+      "issues": [],
+      "identity_similarity": null,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          38.0,
+          34.0,
+          30.0
+        ],
+        "border_abs_rgb": 8.9286,
+        "mean_luma": 47.8731,
+        "median_luma": 35.0,
+        "mean_saturation": 0.3413,
+        "edge_density": 0.0387,
+        "laplacian_energy": 1989.5669,
+        "flat_ratio": 0.7964,
+        "palette_80": 5,
+        "distinct_colors": 175
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "first": "qian_ning_prime",
+      "second": "qiu_fu_prime",
+      "similarity": 0.11912412196397781,
+      "relation": "different_roles",
+      "passed": true
+    }
+  ],
+  "cross_max": 0.11912412196397781,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0104967967783784,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "qian_ning_prime": 9,
+    "qiu_fu_prime": 9
+  },
+  "rejected": {},
+  "unmet_bases": [],
+  "measurement_count": 18,
+  "expected_bases": [
+    "qian_ning_prime",
+    "qiu_fu_prime"
+  ],
+  "identity_optional_bases": [
+    "qian_ning_prime",
+    "qiu_fu_prime"
+  ],
+  "eligible_candidate_count": 18
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "status": "rejected",
+  "expected_candidates": 6,
+  "valid_candidates": 0,
+  "base_count": 2,
+  "duplicate_hashes": [],
+  "variant_violations": {},
+  "issues": [
+    {
+      "name": "qian_ning_prime__geometry",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__geometry.png"
+    },
+    {
+      "name": "qian_ning_prime__balanced",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__balanced.png"
+    },
+    {
+      "name": "qian_ning_prime__stylized",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qian_ning_prime__stylized.png"
+    },
+    {
+      "name": "qiu_fu_prime__geometry",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qiu_fu_prime__geometry.png"
+    },
+    {
+      "name": "qiu_fu_prime__balanced",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qiu_fu_prime__balanced.png"
+    },
+    {
+      "name": "qiu_fu_prime__stylized",
+      "code": "missing",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair10_20261210\\candidates\\round3\\qiu_fu_prime__stylized.png"
+    }
+  ]
+}
