@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11",
+  "source_policy": "user-designated reference image; preserve source bytes and update every reference index",
+  "roles": {
+    "zhao_wenhua": {
+      "source_url": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
+      "local_source": "character_refs/_review_candidates/2026-12-10_baike_com/roles/zhao_wenhua/candidate_01_f1508438.png",
+      "source_archive": "character_refs/_review_candidates/2026-12-11/zhao_wenhua_source_user.png",
+      "reference_file": "character_refs/web_source/zhao_wenhua_reference.png",
+      "crop": null,
+      "verification_note": "用户于 2026-12-11 明确指定该图即赵文华参考图；保留完整原图与 SHA-256。胡宗宪继续使用其原有已核验参考图，本图不作为胡宗宪身份依据。"
+    }
+  }
+}

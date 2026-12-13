@@ -102,7 +102,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 - 审计报告：`character_refs/_identity_cards_audit.json`
 - 中文审阅表：`docs/NO_REFERENCE_PORTRAIT_DESCRIPTIONS_2026-12-06.md`
 
-当前 117 个无参考图人物均有身份卡；共 126 张身份卡参与跨角色差异审计。
+当前 116 个无参考图人物均有身份卡；共 126 张身份卡参与跨角色差异审计。
 
 ## 目标
 
@@ -127,7 +127,7 @@ py -3 scripts\cleanup_non609_reference_style.py --execute
 
 当前已在 Wikimedia/Wikidata 批量核查并替换 52 个角色为 A 级来源，其中 7 条元数据明确注明来自故宫博物院、南京博物院或其他博物馆馆藏。
 
-2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图，2026-12-08 再移除仇鸾的影视人物剧照；2026-12-10 隔离了角色圣经中仍残留、但总表未接受的 82 张非人物或无法证明身份的参考图，包括郭子兴，随后按用户直接来源恢复郭子兴、李善长、陈友谅和徐寿辉。当前汇总为 248 条审计记录、131 条已验证图像记录、117 个无参考图人物。baike.com 的补缺候选另存 `character_refs/_review_candidates/2026-12-10_baike_com/`，在人工确认前不计入已验证数量；处理记录见 `docs/BAIKE_COM_REFERENCE_CANDIDATES_20261210.md`。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md`、`docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`、`docs/NON_PERSON_REFERENCE_CLEANUP_20261210.md` 和 `docs/USER_REFERENCE_RESTORE_20261210.md`。
+2026-12-05 首轮已逐图核验 133 条原参考图，当时保留 129 条并移除 4 条。2026-12-06 的补充复核又移除 33 条错误参考图，2026-12-08 再移除仇鸾的影视人物剧照；2026-12-10 隔离了角色圣经中仍残留、但总表未接受的 82 张非人物或无法证明身份的参考图，包括郭子兴，随后按用户直接来源恢复郭子兴、李善长、陈友谅和徐寿辉。2026-12-11 用户确认赵文华的 baike.com 候选图 `candidate_01_f1508438.png` 为正式参考，胡宗宪继续使用原有 Commons 参考图且未改动。当前汇总为 248 条审计记录、132 条已验证图像记录、116 个无参考图人物。baike.com 的其余补缺候选另存 `character_refs/_review_candidates/2026-12-10_baike_com/`，在人工确认前不计入已验证数量；处理记录见 `docs/BAIKE_COM_REFERENCE_CANDIDATES_20261210.md` 和 `docs/USER_REFERENCE_RESTORE_20261211.md`。核验明细、本地文件 SHA-256 与来源页面记录在 `character_refs/_reference_audit.json`，完整结论见 `docs/REFERENCE_AUDIT_2026-12-05.md`、`docs/REFERENCE_IMAGE_RECHECK_2026-12-06.md`、`docs/NON_PERSON_REFERENCE_CLEANUP_20261210.md`、`docs/USER_REFERENCE_RESTORE_20261210.md` 和 `docs/USER_REFERENCE_RESTORE_20261211.md`。
 
 表格生成器默认读取核验清单并采用 fail-closed 策略：核验状态不是 `verified`、画面确认字段不是 `true`，或本地文件路径与清单不一致时，图片不会进入总表。
 

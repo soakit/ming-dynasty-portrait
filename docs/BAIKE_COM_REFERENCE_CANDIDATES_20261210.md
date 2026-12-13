@@ -22,6 +22,17 @@
 | 李三才 | `li_sancai` | 625x420 | 4.64% | 0.873 |
 | 王杲 | `wang_gao` | 819x1215 | 0.90% | 0.787 |
 
+2026-12-11 用户复核确认：
+
+- `zhao_wenhua` 采用本批
+  `candidate_01_f1508438.png`，已入库为
+  `character_refs/web_source/zhao_wenhua_reference.png`，SHA-256
+  `f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf`。
+- `hu_zongxian` 的 baike.com 候选图不采用；胡宗宪继续使用原有
+  `character_refs/web_source/hu_zongxian_reference.jpg`，哈希
+  `6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5`
+  保持不变。
+
 候选根目录：
 `character_refs/_review_candidates/2026-12-10_baike_com/roles/`
 

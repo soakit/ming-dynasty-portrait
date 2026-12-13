@@ -11,13 +11,13 @@
   },
   "source_policy": "One verified primary reference per role. Prefer Wikidata P18 and Wikimedia Commons; then the relevant Wikipedia page image; then a name-matched Bing image search result as an explicitly unverified private research reference. Every downloaded file records its source page, license label, dimensions and SHA-256.",
   "summary": {
-    "collected": 132,
-    "missing": 117,
+    "collected": 133,
+    "missing": 116,
     "by_source": {
       "360-image-search": 10,
       "baidu-baike": 113,
       "existing-reference": 5,
-      "user-provided-direct-image": 4
+      "user-provided-direct-image": 5
     }
   },
   "roles": [
@@ -4021,37 +4021,24 @@
       "stages": [
         "prime"
       ],
-      "local_file": "",
+      "local_file": "character_refs/web_source/zhao_wenhua_reference.png",
       "title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
-      "image_url": "",
-      "source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
+      "image_url": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
+      "source_page": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
       "license": "Unknown; 360 Image Search private reference only",
       "width": 580,
       "height": 294,
       "mime": "image/jpeg",
-      "source_kind": "360-image-search",
+      "source_kind": "user-provided-direct-image",
       "description": "baijiahao.baidu.co...",
       "artist": "",
       "credit": "360 Image Search",
       "thumbnail_url": "",
       "entity_id": "",
-      "bytes": 0,
-      "sha256": "",
-      "confidence": "rejected-reference",
-      "match_scope": "not-a-reference",
-      "rejection": {
-        "reason_code": "modern-media-image",
-        "reason": "原图为影视演员剧照，不是赵文华历史肖像",
-        "reviewed_at": "2026-12-06",
-        "previous_local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
-        "previous_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
-        "previous_thumbnail_url": "https://p0.ssl.qhimgs1.com/t014273951726eb0494.jpg",
-        "previous_bytes": 31277,
-        "previous_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
-        "previous_source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
-        "previous_source_title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
-        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_wenhua_reference.jpg"
-      }
+      "bytes": 1159453,
+      "sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "confidence": "verified-name-matched-reference",
+      "match_scope": "identity"
     },
     {
       "key": "yan_shifan",

@@ -1,5 +1,5 @@
 {
-  "image_count": 132,
+  "image_count": 133,
   "images": [
     {
       "path": "character_refs/web_source/anda_reference.webp",
@@ -2344,6 +2344,16 @@
       "width": 954,
       "height": 1036,
       "aspect_ratio": 0.920849
+    },
+    {
+      "path": "character_refs/web_source/zhao_wenhua_reference.png",
+      "bytes": 1159453,
+      "sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 906,
+      "height": 1172,
+      "aspect_ratio": 0.773038
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11",
+  "source_candidate_manifest": "character_refs/_review_candidates/2026-12-10_baike_com/manifest.json",
+  "decisions": {
+    "zhao_wenhua": {
+      "decision": "approved",
+      "candidate_file": "character_refs/_review_candidates/2026-12-10_baike_com/roles/zhao_wenhua/candidate_01_f1508438.png",
+      "candidate_sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "canonical_reference_file": "character_refs/web_source/zhao_wenhua_reference.png",
+      "canonical_reference_sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "reason": "用户明确确认该图就是赵文华参考图。"
+    },
+    "hu_zongxian": {
+      "decision": "rejected",
+      "candidate_file": "character_refs/_review_candidates/2026-12-10_baike_com/roles/hu_zongxian/candidate_01_8687f51a.jpg",
+      "candidate_sha256": "8687f51a5183835afdad1ae6d61c9e984e2e7704f6ff2daff7c7ef6bf9d0ad62",
+      "retained_reference_file": "character_refs/web_source/hu_zongxian_reference.jpg",
+      "retained_reference_sha256": "6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5",
+      "reason": "用户确认胡宗宪继续使用原有已核验参考图；该 baike.com 候选不作为胡宗宪身份参考。"
+    }
+  }
+}

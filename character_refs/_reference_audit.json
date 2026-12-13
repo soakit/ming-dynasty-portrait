@@ -2838,20 +2838,21 @@
         "zhao_wenhua"
       ],
       "person": "",
-      "local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
-      "sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
-      "status": "rejected",
-      "person_or_statue": false,
-      "identity_confirmed": false,
-      "source_confirmed": false,
-      "source_kind": "360-image-search",
-      "source_title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
-      "verified_source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
-      "verification_method": "2026-12-06 visual and source-content review",
-      "reviewed_at": "2026-12-06",
-      "rejection_code": "modern-media-image",
-      "rejection_reason": "原图为影视演员剧照，不是赵文华历史肖像",
-      "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_wenhua_reference.jpg"
+      "local_file": "character_refs/web_source/zhao_wenhua_reference.png",
+      "sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "status": "verified",
+      "person_or_statue": true,
+      "identity_confirmed": true,
+      "source_confirmed": true,
+      "source_kind": "user-provided-direct-image",
+      "source_title": "User-provided direct reference",
+      "verified_source_page": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
+      "verification_method": "2026-12-11 user-designated reference; single-person visual and face-count review",
+      "reviewed_at": "2026-12-11",
+      "rejection_code": "",
+      "rejection_reason": "",
+      "quarantine_path": "",
+      "verification_note": "用户于 2026-12-11 明确指定该图即赵文华参考图；保留完整原图与 SHA-256。胡宗宪继续使用其原有已核验参考图，本图不作为胡宗宪身份依据。"
     },
     {
       "role_ids": [
@@ -4598,16 +4599,16 @@
     }
   ],
   "summary": {
-    "available_reference_rows": 131,
-    "verified_references": 131,
-    "rejected_references": 117,
-    "person_or_statue_confirmed": 131,
-    "source_confirmed": 131,
+    "available_reference_rows": 132,
+    "verified_references": 132,
+    "rejected_references": 116,
+    "person_or_statue_confirmed": 132,
+    "source_confirmed": 132,
     "source_kind_counts": {
       "360-image-search": 4,
       "baidu-baike": 70,
       "existing-reference": 3,
-      "user-provided-direct-image": 4,
+      "user-provided-direct-image": 5,
       "wikidata-p18": 41,
       "zhwiki-page-image": 9
     }

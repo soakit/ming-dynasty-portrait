@@ -11,13 +11,13 @@
     "stages": 278
   },
   "summary": {
-    "collected": 132,
-    "missing": 117,
+    "collected": 133,
+    "missing": 116,
     "by_source": {
       "360-image-search": 10,
       "baidu-baike": 113,
       "existing-reference": 5,
-      "user-provided-direct-image": 4
+      "user-provided-direct-image": 5
     }
   },
   "missing": [
@@ -130,7 +130,6 @@
     "zhang_zhong",
     "zhao_nanxing",
     "zhao_quan",
-    "zhao_wenhua",
     "zheng_guifei",
     "zheng_guotai",
     "zhou_yanru",

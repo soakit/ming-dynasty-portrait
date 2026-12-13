@@ -130,3 +130,38 @@ py -3 scripts\purge_unapproved_references.py --execute
 py -3 scripts\build_character_reference_table.py
 py -3 scripts\audit_project_state.py --output character_refs\_project_state.json
 ```
+
+## 2026-12-11 赵文华用户指定参考
+
+用户确认 `candidate_01_f1508438.png` 就是赵文华参考图，并明确要求胡宗宪的正式
+参考图保持不动。
+
+- 赵文华参考入库：`character_refs/web_source/zhao_wenhua_reference.png`
+- 赵文华 SHA-256：
+  `f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf`
+- 赵文华来源：`https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E`
+- 胡宗宪正式参考保持：
+  `character_refs/web_source/hu_zongxian_reference.jpg`
+- 胡宗宪 SHA-256：
+  `6e2f6d29cfdd32dc9a4737b4c575dbc678be5b010e661ca0dc205cb8bc2342c5`
+- `hu_zongxian` 的 baike.com 候选图被用户否认为身份参考，不再采用。
+
+恢复清单、候选决定与文档：
+
+- `character_refs/_user_reference_restore_20261211.json`
+- `character_refs/_user_reference_restore_report_20261211.json`
+- `character_refs/_baike_candidate_review_20261211.json`
+- `docs/USER_REFERENCE_RESTORE_20261211.md`
+- `docs/BAIKE_COM_REFERENCE_CANDIDATES_20261210.md`
+
+复现命令：
+
+```powershell
+py -3 scripts\restore_user_references.py `
+  --spec character_refs\_user_reference_restore_20261211.json `
+  --report character_refs\_user_reference_restore_report_20261211.json `
+  --markdown docs\USER_REFERENCE_RESTORE_20261211.md `
+  --execute
+py -3 scripts\build_character_reference_table.py
+py -3 scripts\audit_project_state.py --output character_refs\_project_state.json
+```

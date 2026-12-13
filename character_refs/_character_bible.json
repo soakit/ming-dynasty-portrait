@@ -414,9 +414,9 @@
     "zhao_wenhua": {
       "display_name": "赵文华",
       "first_episode": 619,
-      "reference_status": "no-reliable-portrait",
-      "reference_file": "",
-      "reference_url": "",
+      "reference_status": "verified-name-matched-reference",
+      "reference_file": "character_refs/web_source/zhao_wenhua_reference.png",
+      "reference_url": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
       "identity_dna": "narrow pale face with a pointed jaw, thin high brows, shallow calculating eyes, sharp nose, thin ingratiating smile, sparse moustache and slight stoop",
       "costume": "black gauze cap, red or purple Ming official robe with ornate trim",
       "archetype": "ambitious flatterer and opportunistic scapegoat",
@@ -427,34 +427,12 @@
           "prompt": "mid 40s, sparse black moustache, sycophantic smile that does not reach the eyes, shoulders slightly bent"
         }
       },
-      "reference_image_url": "",
-      "reference_license": "",
-      "reference_source_kind": "",
-      "reference_sha256": "",
-      "reference_collected_at": "",
-      "reference_scope": "",
-      "rejected_reference": {
-        "role_ids": [
-          "zhao_wenhua"
-        ],
-        "local_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
-        "source_title": "如果说明朝赵文华的死因是历史上最奇葩的,恐怕没谁会有异议……",
-        "source_page": "https://baijiahao.baidu.com/s?id=1610266413191442196",
-        "reason_code": "modern-media-image",
-        "reason": "原图为影视演员剧照，不是赵文华历史肖像",
-        "reviewed_at": "2026-12-06",
-        "quarantine_path": "D:\\workspace\\ming-dynasty-portrait_quarantine\\20261206_reference_quality_rejection\\zhao_wenhua_reference.jpg",
-        "previous": {
-          "reference_file": "character_refs/web_source/zhao_wenhua_reference.jpg",
-          "reference_url": "https://baijiahao.baidu.com/s?id=1610266413191442196",
-          "reference_image_url": "https://f10.baidu.com/it/u=1128181182,1395513333&fm=173&app=25&f=JPEG?w=580&h=294&s=223058CBDC61B35D4C5C1C0C0300A042&access=215967316",
-          "reference_license": "Unknown; 360 Image Search private reference only",
-          "reference_source_kind": "360-image-search",
-          "reference_scope": "identity",
-          "reference_sha256": "6d387dd7c67e08362c93325769bb3cfea294cbeb5e3762b1e4bb2524f463e9f4",
-          "reference_collected_at": "2026-12-05T06:16:02+00:00"
-        }
-      },
+      "reference_image_url": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
+      "reference_license": "Unknown; user-provided reference only",
+      "reference_source_kind": "user-provided-direct-image",
+      "reference_sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "reference_collected_at": "2026-12-11T01:39:42.442045+00:00",
+      "reference_scope": "identity",
       "identity_card": {
         "basis": {
           "kind": "project_inference",
@@ -530,7 +508,7 @@
       },
       "portrait_description": "Identity read: Zhao Wenhua reads as flattery bent around calculation. Inward-lifted thin brows, shallow side-avoiding eyes and an uneven ingratiating smile control a narrow pale face with a receding pointed jaw. The stooped forward neck, sparse moustache and ornate red-purple robe make deference look like an active tactic. narrow pale face with a pointed receding jaw; high anxious forehead and hollow narrow cheeks; thin brows lifted at the inner ends; shallow calculating eyes that avoid direct contact; sharp narrow nose with a pinched bridge; thin ingratiating smile with uneven corners; pointed chin and sparse black moustache; mid-forties pale indoor complexion; stooped shoulders and deferential forward neck; black cap and ornate red-purple official robe; key traits: deferential stoop, insincere uneven smile, pointed receding jaw; differentiation: structure=narrow pale face with a receding pointed jaw and high anxious forehead, surface=indoor-flat complexion with thin brows and a sparse moustache, bearing=deferential forward neck over a calculating uneven half-smile; visual basis: identity pressure=court favor must be earned by anticipating stronger men, social silhouette=narrow stooped official silhouette framed by an over-rich robe, age and weathering=indoor-pale skin with sparse facial hair and eye fatigue, costume construction=red-purple brocade robe worn with a too-formal dark gauze cap, habitual motion=his neck extends toward the speaker before his shoulders follow, non-generic detail=one cuff is spotless while the writing hand carries ink shadow 视觉依据：根据人物身份、阶段年龄、服饰轮廓、职业功能与性格气质做项目化推断；面部结构为原创设计，不主张历史真人长相。 造型理由：赵文华的身份是野心大、依附权势又可能成为替罪者的文官，年龄在四十多岁；红紫织金官袍要求外表富丽，苍白室内肤与稀疏胡须暴露缺少真实历练，前伸颈项、微塌肩和不等笑来自逢迎、算计与不安的性格。服饰越华丽，人物越要显得内心不稳。 中文审阅：赵文华要突出“向前凑”的轮廓：窄长后缩的下颌、较高而紧绷的额头、薄眉内端上提、眼睛浅而避视，嘴角形成左右不等的小笑。皮肤白皙少晒，胡须稀疏，和织金红紫官袍的富态形成刺眼反差。颈项前伸、肩背微塌，像随时准备附和却同时计算代价。 差异锚点：结构=narrow pale face with a receding pointed jaw and high anxious forehead；皮相=indoor-flat complexion with thin brows and a sparse moustache；举止=deferential forward neck over a calculating uneven half-smile。",
       "description_status": "project_design_only_no_historical_likeness",
-      "reference_audit_reason": "原图为影视演员剧照，不是赵文华历史肖像"
+      "reference_audit_reason": ""
     },
     "gao_gong": {
       "display_name": "高拱",

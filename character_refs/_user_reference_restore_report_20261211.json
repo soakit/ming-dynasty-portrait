@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11",
+  "status": "accepted",
+  "summary": {
+    "roles": 1,
+    "reference_files": 1,
+    "superseded_files_quarantined": 0,
+    "generation_manifest_rows_updated": 4
+  },
+  "roles": {
+    "zhao_wenhua": {
+      "role_id": "zhao_wenhua",
+      "source_url": "https://www.baike.com/wiki/%E8%B5%B5%E6%96%87%E5%8D%8E",
+      "archive_path": "character_refs/_review_candidates/2026-12-11/zhao_wenhua_source_user.png",
+      "reference_file": "character_refs/web_source/zhao_wenhua_reference.png",
+      "sha256": "f15084381b3f4e8a84d993bf20ba24d26d34edf6837c3fddf45fbce0cfee3abf",
+      "bytes": 1159453,
+      "width": 906,
+      "height": 1172,
+      "format": "JPEG",
+      "mode": "RGB",
+      "verification_note": "用户于 2026-12-11 明确指定该图即赵文华参考图；保留完整原图与 SHA-256。胡宗宪继续使用其原有已核验参考图，本图不作为胡宗宪身份依据。"
+    }
+  },
+  "superseded_files": []
+}

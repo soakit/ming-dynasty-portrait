@@ -27,11 +27,11 @@ class ReferenceAuditTests(unittest.TestCase):
         self.assertEqual(len(references), 248)
         self.assertEqual(
             sum(record["status"] == "verified" for record in references),
-            131,
+            132,
         )
         self.assertEqual(
             sum(record["status"] == "rejected" for record in references),
-            117,
+            116,
         )
         for record in references:
             self.assertIn(record["status"], {"verified", "rejected"})
@@ -64,7 +64,7 @@ class ReferenceAuditTests(unittest.TestCase):
         }
 
         self.assertEqual(table_paths, verified_paths)
-        self.assertEqual(len(table_paths), 131)
+        self.assertEqual(len(table_paths), 132)
 
     def test_rejected_references_are_marked_without_source(self) -> None:
         rejected = {
