@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "cross_threshold": 0.55,
+  "stage_threshold": 0.5,
+  "beam_width": 4096,
+  "group_count": 2,
+  "selected_count": 2,
+  "accepted": true,
+  "selected": {
+    "nurhaci_prime": {
+      "role_id": "nurhaci",
+      "base_name": "nurhaci_prime",
+      "name": "repair12c__nurhaci_prime__stylized",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair12_20261210\\candidates\\round3\\nurhaci_prime__stylized.png",
+      "sha256": "99c3974a1b2e59c5aabfd1544c283a0b05a2b2a7818a937d999efb2468c22458",
+      "face_count": 1,
+      "face_area": 321864,
+      "detection_score": 0.9051173298990772,
+      "quality": 1.0551173298990772,
+      "issues": [],
+      "identity_similarity": 0.479852,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          35.0,
+          32.0,
+          30.0
+        ],
+        "border_abs_rgb": 34.1763,
+        "mean_luma": 72.5291,
+        "median_luma": 34.0,
+        "mean_saturation": 0.3555,
+        "edge_density": 0.0803,
+        "laplacian_energy": 10834.3691,
+        "flat_ratio": 0.7247,
+        "palette_80": 18,
+        "distinct_colors": 838
+      }
+    },
+    "zhu_zhanji_emperor": {
+      "role_id": "zhu_zhanji",
+      "base_name": "zhu_zhanji_emperor",
+      "name": "repair12c__zhu_zhanji_emperor__balanced",
+      "path": "D:\\workspace\\ming-dynasty-portrait\\productions\\pending_head_conflict_repair12_20261210\\candidates\\round3\\zhu_zhanji_emperor__balanced.png",
+      "sha256": "c16f8405132e1cf536ad57565aa5e9380f296855e62f6c5cc1d7df2092ec2ba1",
+      "face_count": 1,
+      "face_area": 197919,
+      "detection_score": 0.9104570297476323,
+      "quality": 1.0604570297476323,
+      "issues": [],
+      "identity_similarity": 0.582886,
+      "style_metrics": {
+        "width": 1792,
+        "height": 1024,
+        "border_rgb": [
+          36.0,
+          34.0,
+          33.0
+        ],
+        "border_abs_rgb": 37.7437,
+        "mean_luma": 77.6306,
+        "median_luma": 35.0,
+        "mean_saturation": 0.2709,
+        "edge_density": 0.0439,
+        "laplacian_energy": 2617.1221,
+        "flat_ratio": 0.7238,
+        "palette_80": 12,
+        "distinct_colors": 404
+      }
+    }
+  },
+  "selected_pairs": [
+    {
+      "first": "nurhaci_prime",
+      "second": "zhu_zhanji_emperor",
+      "similarity": 0.16198983788490295,
+      "relation": "different_roles",
+      "passed": true
+    }
+  ],
+  "cross_max": 0.16198983788490295,
+  "cross_violations": 0,
+  "stage_min": 1.0,
+  "quality_min": 1.0551173298990772,
+  "fixed_embeddings": 0,
+  "group_issues": [],
+  "identity_floor": 0.191077,
+  "style_thresholds": {
+    "min_flat_ratio": 0.6125,
+    "max_edge_density": 0.0833,
+    "max_palette_80": 20
+  },
+  "qualified_counts": {
+    "nurhaci_prime": 3,
+    "zhu_zhanji_emperor": 6
+  },
+  "rejected": {
+    "nurhaci_prime": [
+      {
+        "name": "repair12a__nurhaci_prime__geometry",
+        "reasons": [
+          "edge_density_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12a__nurhaci_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__balanced",
+        "reasons": [
+          "face_count_not_one",
+          "face_area_below_floor",
+          "identity_unmeasurable",
+          "image_size_not_1792x1024",
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12b__nurhaci_prime__stylized",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__nurhaci_prime__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "edge_density_above_ceiling",
+          "palette_80_above_ceiling"
+        ]
+      }
+    ],
+    "zhu_zhanji_emperor": [
+      {
+        "name": "repair12b__zhu_zhanji_emperor__balanced",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__zhu_zhanji_emperor__geometry",
+        "reasons": [
+          "flat_ratio_below_floor",
+          "palette_80_above_ceiling"
+        ]
+      },
+      {
+        "name": "repair12c__zhu_zhanji_emperor__stylized",
+        "reasons": [
+          "palette_80_above_ceiling"
+        ]
+      }
+    ]
+  },
+  "unmet_bases": [],
+  "measurement_count": 18,
+  "expected_bases": [
+    "nurhaci_prime",
+    "zhu_zhanji_emperor"
+  ],
+  "identity_optional_bases": [],
+  "eligible_candidate_count": 9
+}
