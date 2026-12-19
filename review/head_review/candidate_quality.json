@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "quality_version": 5,
-  "generated_at": "2026-12-10T14:51:21.043344+00:00",
+  "generated_at": "2026-12-15T03:48:02.187388+00:00",
   "identity_floor": 0.191077,
   "format_profiles": {
     "head": {
@@ -53769,28 +53769,6 @@
       "quality_version": 5
     },
     {
-      "sha256": "f2ce05198e1e87eaa356393b9431888f7bb3e8445d713432aa92013bfd6e2a24",
-      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/dorgon_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
       "sha256": "5e0cf7f182bdb7d48843717c384b6aae87a92472a5adccd07d8aee19d1fb9107",
       "relative_path": "review/head_review/finalized_heads/hu_zongxian_prime.png",
       "protected": true,
@@ -53823,72 +53801,6 @@
       ],
       "disqualifying_failures": [],
       "quality_version": 5
-    },
-    {
-      "sha256": "7f2b855736c35d44c9698d30c0472dff04f0f5a79419d64e428bccf295472e5f",
-      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/jiao_fang_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
-      "sha256": "ced5a47cf260164e695df812b115f5d9c1071d16bd2658516fc3e3008bb35b56",
-      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/jiao_fang_prime__ainc.png",
-      "protected": false,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
-      "sha256": "7404e41d48ad6a03809d01376a0e4020fe53e5361b7658a61ca935477a242b66",
-      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_rubai_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
     },
     {
       "sha256": "0211f5922e8411730f47dd27ae0d01de983fd3f9c18504db8c5d907c8339e941",
@@ -53925,50 +53837,6 @@
       "quality_version": 5
     },
     {
-      "sha256": "04f084884533f728d4ac91fc0ac3a625619321cc4333aba9616404a1c13dd0c9",
-      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/liu_ji_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
-      "sha256": "874983b6c73eab3b1b308f7c335deae2e0d692508eecbdc4f7b7144347e2effc",
-      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/luo_longwen_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
       "sha256": "2831b6580f3cfbaf2acc558e99a202e2322ae2b11e32deb44ddce6e30c0310b9",
       "relative_path": "review/head_review/finalized_heads/shen_lian_prime.png",
       "protected": true,
@@ -54001,28 +53869,6 @@
       ],
       "disqualifying_failures": [],
       "quality_version": 5
-    },
-    {
-      "sha256": "006d2182db6c93a15b4ad333fb6548a53c0189ed85630b1a08499936c6ecca5d",
-      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_yiguan_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
     },
     {
       "sha256": "2de7887dee448458ba57208144ad3095669efa996b1f62b25edecd0c4bffe03d",
@@ -54091,50 +53937,6 @@
       "quality_version": 5
     },
     {
-      "sha256": "09e347d89df3c5915bf371589c6ebd4cdd5155dc2ab2bd0486a427c33ab09431",
-      "relative_path": "productions/609_identity_global_rebuild_20261208/targeted_warp_candidates/yang_bo_prime__x045.png",
-      "protected": false,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
-      "sha256": "d7f48058c8af6db4373b4b9b89dc2b2ee2280a277733b0d5a5ced56b5ec2886a",
-      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/yang_bo_prime.png",
-      "protected": true,
-      "score": 0.0,
-      "grade": "reject",
-      "score_basis": "unmeasurable",
-      "kind": "head",
-      "components": {
-        "identity": null,
-        "style": 0.0,
-        "face": 0.0
-      },
-      "measurements": {},
-      "hard_failures": [
-        "image_unmeasurable"
-      ],
-      "warnings": [],
-      "disqualifying_failures": [
-        "image_unmeasurable"
-      ]
-    },
-    {
       "sha256": "e51aaf3ef276c348368a5f09b139975272e9d3a5c2d281615a6322dd1428f2c5",
       "relative_path": "review/head_review/finalized_heads/yang_jisheng_prime.png",
       "protected": true,
@@ -54201,6 +54003,236 @@
       "quality_version": 5
     },
     {
+      "sha256": "2b7c0a871ae211e236834ca169b36b5fc8828a8b0ea74bc5a55ebfee95d15303",
+      "relative_path": "review/head_review/finalized_heads/zhao_wenhua_prime.png",
+      "protected": true,
+      "score": 83.1,
+      "grade": "excellent",
+      "score_basis": "identity_style_face",
+      "kind": "head",
+      "components": {
+        "identity": 83.7,
+        "style": 78.6,
+        "face": 93.1
+      },
+      "measurements": {
+        "face_count": 1,
+        "detection_score": 0.9079,
+        "face_area": 149083,
+        "face_measured": true,
+        "identity_similarity": 0.669715,
+        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhao_wenhua_prime.png",
+        "width": 1792,
+        "height": 1024,
+        "flat_ratio": 0.7486,
+        "edge_density": 0.0655,
+        "palette_80": 11,
+        "style_alignment": 1.0
+      },
+      "hard_failures": [],
+      "warnings": [],
+      "disqualifying_failures": [],
+      "quality_version": 5
+    },
+    {
+      "sha256": "f2ce05198e1e87eaa356393b9431888f7bb3e8445d713432aa92013bfd6e2a24",
+      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/dorgon_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "7f2b855736c35d44c9698d30c0472dff04f0f5a79419d64e428bccf295472e5f",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/jiao_fang_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "ced5a47cf260164e695df812b115f5d9c1071d16bd2658516fc3e3008bb35b56",
+      "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/jiao_fang_prime__ainc.png",
+      "protected": false,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "7404e41d48ad6a03809d01376a0e4020fe53e5361b7658a61ca935477a242b66",
+      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/li_rubai_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "04f084884533f728d4ac91fc0ac3a625619321cc4333aba9616404a1c13dd0c9",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/liu_ji_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "874983b6c73eab3b1b308f7c335deae2e0d692508eecbdc4f7b7144347e2effc",
+      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/luo_longwen_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "006d2182db6c93a15b4ad333fb6548a53c0189ed85630b1a08499936c6ecca5d",
+      "relative_path": "productions/609_882_head_style_postpass_20261207/heads_style_balanced_final_1792x1024/shen_yiguan_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "09e347d89df3c5915bf371589c6ebd4cdd5155dc2ab2bd0486a427c33ab09431",
+      "relative_path": "productions/609_identity_global_rebuild_20261208/targeted_warp_candidates/yang_bo_prime__x045.png",
+      "protected": false,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
+      "sha256": "d7f48058c8af6db4373b4b9b89dc2b2ee2280a277733b0d5a5ced56b5ec2886a",
+      "relative_path": "productions/609_style_heads_1_608_20261207/heads_final_1792x1024/yang_bo_prime.png",
+      "protected": true,
+      "score": 0.0,
+      "grade": "reject",
+      "score_basis": "unmeasurable",
+      "kind": "head",
+      "components": {
+        "identity": null,
+        "style": 0.0,
+        "face": 0.0
+      },
+      "measurements": {},
+      "hard_failures": [
+        "image_unmeasurable"
+      ],
+      "warnings": [],
+      "disqualifying_failures": [
+        "image_unmeasurable"
+      ]
+    },
+    {
       "sha256": "dfcca0b168c98ed0d86f36b3b467e47462d405ee673dfd3be47510d146e63f79",
       "relative_path": "productions/609_style_heads_1_608_pilot_20261207/candidates/zhang_min_prime__ainc.png",
       "protected": false,
@@ -54243,38 +54275,6 @@
       "disqualifying_failures": [
         "image_unmeasurable"
       ]
-    },
-    {
-      "sha256": "2b7c0a871ae211e236834ca169b36b5fc8828a8b0ea74bc5a55ebfee95d15303",
-      "relative_path": "review/head_review/finalized_heads/zhao_wenhua_prime.png",
-      "protected": true,
-      "score": 83.1,
-      "grade": "excellent",
-      "score_basis": "identity_style_face",
-      "kind": "head",
-      "components": {
-        "identity": 83.7,
-        "style": 78.6,
-        "face": 93.1
-      },
-      "measurements": {
-        "face_count": 1,
-        "detection_score": 0.9079,
-        "face_area": 149083,
-        "face_measured": true,
-        "identity_similarity": 0.669715,
-        "identity_reference": "D:\\workspace\\ming-dynasty-portrait\\productions\\609_style_heads_1_608_20261207\\masters_1344x768\\zhao_wenhua_prime.png",
-        "width": 1792,
-        "height": 1024,
-        "flat_ratio": 0.7486,
-        "edge_density": 0.0655,
-        "palette_80": 11,
-        "style_alignment": 1.0
-      },
-      "hard_failures": [],
-      "warnings": [],
-      "disqualifying_failures": [],
-      "quality_version": 5
     },
     {
       "sha256": "2c22ac40be40f58a3633045833e7bb664929d1423aaf426fb927404fcae2e79e",
